@@ -1,0 +1,704 @@
+{
+ "fecha": "2026-11-29",
+ "edicion": "tarde",
+ "titulo": "España gira a la derecha, YPF confirma mayor inversión y Colapinto cierra el año",
+ "apertura": "La jornada cerró con el triunfo del Partido Popular en las elecciones generales de España, que junto a Vox pondría fin a ocho años de gobierno de Pedro Sánchez. En la Argentina, YPF, Eni y XRG firmarán mañana la mayor inversión privada de la historia del país para exportar gas de Vaca Muerta, mientras el peronismo empieza a moverse sin las PASO y el Torneo Clausura define a sus semifinalistas. En Qatar, Franco Colapinto cerró con bronca una temporada irregular en la Fórmula 1.",
+ "claves": [
+  "El PP de Feijóo ganó las elecciones en España y, junto a Vox, pondría fin a ocho años de gobierno de Pedro Sánchez, con una participación récord del 68%.",
+  "Este lunes YPF, Eni y XRG firman en el Palacio Libertad la decisión final de inversión del proyecto Argentina LNG, de 50.750 millones de dólares, la mayor inversión privada de la historia del país.",
+  "El Senado dio media sanción a la suspensión de las PASO, lo que reconfigura la interna del peronismo de cara a 2027.",
+  "El Gobierno busca acelerar en Diputados una ley de defensa de la soberanía nacional tras el fallo adverso del Tribunal del Mar sobre Malvinas.",
+  "Un informe de la UBA advirtió que siete de cada diez trabajadores no cubren la canasta básica familiar, y la crisis de la maquinaria agrícola profundiza despidos y concursos preventivos.",
+  "Franco Colapinto terminó 13° en el Gran Premio de Qatar por un error en boxes y cerró así su temporada en Alpine, que concluye en Abu Dabi.",
+  "Francia se consagró campeón del Nations Championship de rugby y Los Pumas terminaron séptimos tras vencer a Escocia.",
+  "Boca y Rosario Central definen este domingo los últimos dos semifinalistas del Torneo Clausura."
+ ],
+ "cifras": [
+  {
+   "nombre": "Inversión del proyecto Argentina LNG",
+   "valor": "US$ 50.750 millones",
+   "fuente": "IB-13"
+  },
+  {
+   "nombre": "Participación electoral en España",
+   "valor": "68%",
+   "variacion": "+15 puntos vs. 2023",
+   "fuente": "AM-07"
+  },
+  {
+   "nombre": "Facturación de maquinaria agrícola (3er trimestre)",
+   "valor": "$ 623.636 millones",
+   "variacion": "-9,9% interanual",
+   "fuente": "IB-21"
+  },
+  {
+   "nombre": "Negocio de apuestas legales (anual)",
+   "valor": "US$ 1.300 millones",
+   "fuente": "LN-13"
+  },
+  {
+   "nombre": "Escaños del PP en España (39,62% escrutado)",
+   "valor": "134 bancas",
+   "fuente": "IB-06"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "LN-24",
+     "titulo": "con las paso a punto de caer, el peronismo busca cómo ordenar su interna",
+     "resumen": "Los sectores de Axel Kicillof, Cristina Kirchner y Sergio Massa empezaron a asumir que no contarán con las primarias abiertas, simultáneas y obligatorias tras la media sanción del Senado el jueves. El peronismo dará la última batalla en Diputados para frenar la suspensión, aunque crece el apoyo a una interna partidaria pese a las dudas sobre el financiamiento. El gobernador José Uñac propuso dividir la disputa por regiones en seis turnos.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/con-las-paso-a-punto-de-caer-el-peronismo-baraja-alternativas-para-administrar-su-interna-y-evitar-nid29112026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/SZFWSCRVB5EUJFXQWR5SGNOSTA.jpg?auth=0442400fb88fcd2aa25aa324e83802523ea130749b6d15235386f8c395e9be65&smart=true&width=900&height=592",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "16:40",
+     "autor": "Javier Fuego Simondet",
+     "titulo_original": "Con las PASO a punto de caer, el peronismo baraja alternativas para administrar su interna y evitar la fractura"
+    },
+    {
+     "id": "CR-02",
+     "titulo": "el oficialismo define mañana su estrategia para el presupuesto 2027 en el senado",
+     "resumen": "Antes de que arranquen las sesiones extraordinarias, entre el 1 y el 31 de diciembre, los responsables de conducir el Presupuesto 2027 se reunirán mañana con el Ejecutivo para resolver si convalidan los aumentos de partidas que la oposición le impuso en Diputados. Las negociaciones por el Súper RIGI también exponen diferencias internas frente a las presiones empresariales. Malvinas, los gobernadores y los jueces electorales completan la agenda de un diciembre que se anticipa caliente.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/cuenta-regresiva-para-un-diciembre-caliente-prioridades-reunion-clave-y-las-presiones-del-enmascarado/",
+     "imagen": "https://www.cronista.com/resizer/v2/KHFBOVQIHJCS3AFCXQX7AIBL54.jpeg?auth=c4d2796e8c57486694ebc2505efeff6e0ce90d1795b493ec2a722394dcc407fc&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "13:07",
+     "autor": "Mariano Beldyk",
+     "titulo_original": "Cuenta regresiva para un diciembre caliente: prioridades, reunión clave y las presiones del “enmascarado”"
+    },
+    {
+     "id": "AM-10",
+     "titulo": "tras el fallo adverso por malvinas, el gobierno acelera una ley de defensa de la soberanía",
+     "resumen": "La Libertad Avanza negocia con los bloques aliados para garantizar el quórum este miércoles en Diputados. El proyecto endurece las sanciones contra empresas que exploten recursos naturales sin autorización argentina y amplía las facultades del Poder Ejecutivo ante amenazas externas. La iniciativa llega después de que el Tribunal del Mar se declarara incompetente para tratar el reclamo argentino.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/politica/tras-el-fallo-adverso-malvinas-el-gobierno-busca-acelerar-la-sancion-la-ley-defensa-la-soberania-nacional-n6350539",
+     "imagen": "https://media.ambito.com/p/afcb695747828c40eb50004208876dae/adjuntos/239/imagenes/039/913/0039913056/1200x675/smart/diputados-malvinasjpeg.jpeg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "15:36",
+     "autor": "",
+     "titulo_original": "Tras el fallo adverso por Malvinas, el Gobierno busca acelerar la sanción de la ley de Defensa de la Soberanía Nacional"
+    },
+    {
+     "id": "IB-26",
+     "titulo": "mayans cruzó a quirno tras el fallo del tribunal del mar sobre malvinas",
+     "resumen": "El senador del PJ José Mayans responsabilizó al canciller Pablo Quirno por el resultado del fallo y afirmó que no entiende de política internacional. Cuestionó la decisión de Javier Milei de llevar el reclamo a ese tribunal y sostuvo que la estrategia oficial se apartó de la posición histórica argentina sobre soberanía. También advirtió sobre el endeudamiento, la pérdida de empleo registrado y el deterioro de las jubilaciones.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/11/29/mayans-cuestiono-a-quirno-tras-el-fallo-del-tribunal-del-mar-no-entiende-nada-de-la-politica-internacional/",
+     "imagen": "https://www.infobae.com/resizer/v2/FEM4FW2DTFAI3EQDOI7IJUC3EM.jpg?auth=9e8eea7ad37a576021c35a3f7a9af0dc36dcc11bfd4e72a72c8a620bf1f82ac6&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:58",
+     "autor": "",
+     "titulo_original": "Mayans cuestionó a Quirno tras el fallo del Tribunal del Mar: “No entiende nada de la política internacional”"
+    },
+    {
+     "id": "CL-22",
+     "titulo": "excarcelaron a facundo leal, extitular de arsat investigado por coimas y drogas",
+     "resumen": "El exdirector de la Empresa Argentina de Soluciones Satelitales cumplía arresto domiciliario por una causa de tenencia de estupefacientes. A Leal le habían encontrado dos millones y medio de dólares en efectivo durante un allanamiento en mayo pasado. También está investigado en una causa por contrataciones irregulares.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/excarcelaron-facundo-leal-extitular-arsat-investigado-coimas-drogas_0_0ne7Ir37yx.html",
+     "imagen": "https://www.clarin.com/img/2026/07/13/62DXpro8E_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "12:13",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Excarcelaron a Facundo Leal, el extitular de Arsat investigado por coimas y drogas"
+    },
+    {
+     "id": "IB-20",
+     "titulo": "milei presenta mañana su nueva trilogía de libros sobre moral y política de estado",
+     "resumen": "El presidente convocó al Gabinete completo, a diputados y senadores para la presentación de La moral como política de Estado, este lunes a las 20.30 en el Palacio Libertad. Milei anticipó que buscará confrontar la posición de Nicolás Maquiavelo y vincular los valores judeocristianos con la economía y la gestión. La presentación llega poco más de un año después de la de su libro anterior, La construcción del milagro, en el Movistar Arena.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/11/29/1500-invitados-la-confrontacion-con-maquiavelo-y-el-pedido-a-los-ministros-los-detalles-de-la-presentacion-de-los-nuevos-libros-de-milei/",
+     "imagen": "https://www.infobae.com/resizer/v2/TBACU3AY7ZFAVMBN3PUAZLEXXU.png?auth=d05b8af82231a38b75ac13b09a94aa075a57916773ca6058b1e623eb93301d08&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "16:36",
+     "autor": "Sofia Rojas",
+     "titulo_original": "1500 invitados, la confrontación con Maquiavelo y el pedido a los ministros: los detalles de la presentación de los nuevos libros de Milei"
+    },
+    {
+     "id": "AM-14",
+     "titulo": "el irízar abrió la campaña antártica en medio de una disputa por el poder en el continente",
+     "resumen": "Más allá del despliegue logístico, la campaña busca ampliar la Base Petrel, impulsar una conexión aérea privada desde Ushuaia y desarrollar capacidades satelitales. El territorio despierta un interés geopolítico creciente entre las principales potencias mundiales.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/politica/antartida-el-irizar-abre-la-campana-y-detras-del-hielo-se-juega-otra-batalla-el-poder-n6350506",
+     "imagen": null,
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "12:39",
+     "autor": "",
+     "titulo_original": "Antártida: el Irízar abre la campaña y detrás del hielo se juega otra batalla por el poder"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "AM-09",
+     "titulo": "siete de cada diez trabajadores no llegan a cubrir la canasta básica familiar",
+     "resumen": "Un informe del Instituto Gino Germani de la UBA advirtió sobre el deterioro de los ingresos y la creciente precarización del mercado laboral. Entre los asalariados informales, casi nueve de cada diez perciben remuneraciones inferiores al costo de la canasta básica de una familia tipo. Para una empresa: el deterioro del poder de compra presiona la demanda y obliga a revisar precios, financiación y mezcla de productos.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/crisis-salarial-siete-cada-diez-trabajadores-argentinos-no-cubren-la-canasta-basica-familiar-n6350542",
+     "imagen": "https://media.ambito.com/p/39d58fa5436619f9594d792b138f2fe5/adjuntos/239/imagenes/043/337/0043337635/1200x675/smart/informalidad1.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "15:48",
+     "autor": "",
+     "titulo_original": "Crisis salarial: siete de cada diez trabajadores argentinos no cubren la canasta básica familiar"
+    },
+    {
+     "id": "IB-23",
+     "titulo": "una medición histórica de la pobreza desde 1974 revela los límites del debate oficial",
+     "resumen": "Una obra multidisciplinaria publicó la primera medición de la pobreza entre 1974 y 2025, comparando el método oficial del INDEC con ajustes que contemplan la desactualización de la Canasta Básica y los cambios en la Encuesta Permanente de Hogares. El editor del trabajo sostuvo que no puede haber una 'explosión social' porque ya hubo una 'implosión'. El informe surge en paralelo a un relevamiento reciente del Observatorio de la Deuda Social de la UCA.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/11/29/las-sorpresas-que-revela-la-medicion-de-la-pobreza-desde-los-anos-setenta/",
+     "imagen": "https://www.infobae.com/resizer/v2/JSQYIVTTAZHJRENZS4HR66JWLU.jpeg?auth=bf729c07c98a2177423661cd972463178d12c8a05941c21aed1c32801800acda&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "15:42",
+     "autor": "Sergio Serrichio",
+     "titulo_original": "Las sorpresas que revela la medición de la pobreza desde los años setenta"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "IB-13",
+     "titulo": "ypf, eni y xrg firman mañana la mayor inversión privada de la historia argentina",
+     "resumen": "Este lunes a las 11, YPF, la italiana Eni y la emiratí XRG firmarán en el Palacio Libertad la decisión final de inversión del proyecto Argentina LNG, por 50.750 millones de dólares. Serán 500 invitados y cerca de 3.000 páginas de contratos; la arquitectura legal del acuerdo hace que, en la práctica, retroceder sea inviable. El proyecto, enmarcado en el RIGI, prevé dos plantas flotantes en el Golfo San Matías y 1.416 pozos en Neuquén para exportar gas no convencional de Vaca Muerta por vía marítima.",
+     "relacionadas": [
+      {
+       "id": "IB-08",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "El corredor de gas patagónico sumará transporte de carga pesada y despacho marítimo",
+       "url": "https://www.infobae.com/movant/2026/11/27/el-corredor-de-gas-patagonico-sumara-transporte-de-carga-pesada-y-despacho-maritimo/"
+      },
+      {
+       "id": "IP-01",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Cómo será la inversión más grande de la historia argentina que anunciará YPF este lunes",
+       "url": "https://www.iprofesional.com/energia/470396-como-sera-la-inversion-mas-grande-de-la-historia-argentina-de-ypf"
+      }
+     ],
+     "url": "https://www.infobae.com/economia/2026/11/29/argentina-lng-manana-arranca-el-camino-de-vaca-muerta-al-mercado-global-de-gas/",
+     "imagen": "https://www.infobae.com/resizer/v2/BCXYMVPHDBDNZFUMKJ7TY5YEYA.jpg?auth=1a349820b48d0a686645c3eda541cb5f36ab2b5550293c260a3889ec4803f017&smart=true&width=900&height=597",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "17:04",
+     "autor": "Lola Loustalot",
+     "titulo_original": "Argentina LNG: mañana arranca el camino de Vaca Muerta al mercado global de gas"
+    },
+    {
+     "id": "IB-21",
+     "titulo": "se profundiza la crisis de la industria de maquinaria agrícola",
+     "resumen": "Según el último informe del INDEC, la facturación del sector entre julio y septiembre fue de 623.636 millones de pesos, un 9,9% menos que en el mismo período de 2025 a precios corrientes, con una caída todavía mayor si se descuenta la inflación. Concursos preventivos, sueldos atrasados y ceses de personal marcan el presente de varias firmas del sector, que además enfrenta competencia importada.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/11/29/se-profundiza-la-crisis-de-un-sector-clave-del-agro-desplome-de-ventas-aumento-de-despidos-y-alarma-en-las-fabricas/",
+     "imagen": "https://www.infobae.com/resizer/v2/6J26UJLTP5FQNB4UCXMUINMWRA.JPG?auth=8643c137d2d501947dcd9eb9559591c0c5c38b3339c1cfbc8eab415ba47e9cc6&smart=true&width=900&height=540",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "16:32",
+     "autor": "",
+     "titulo_original": "Se profundiza la crisis de un sector clave del agro: desplome de ventas, aumento de despidos y alarma en las fábricas"
+    },
+    {
+     "id": "IB-03",
+     "titulo": "mover cargas sobredimensionadas no admite errores de cálculo",
+     "resumen": "Diego Amed, responsable de compras, recursos humanos y logística, explicó cómo se planifica el traslado de palas eólicas y reactores industriales, donde un error en la hoja de ruta puede impedir el montaje. Su experiencia en parques eólicos, petroleras y paradas de planta muestra cómo se integran ingeniería, compras, personal y seguridad para cumplir ventanas de tiempo que no admiten demoras.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/movant/2026/11/27/cargas-criticas-la-logistica-que-pone-orden-en-el-caos-de-los-grandes-proyectos/",
+     "imagen": "https://www.infobae.com/resizer/v2/4SVYPSF75BBQ5ILPJ6AR3S7GDM.jpg?auth=f392291debecfc06464722cbb2dbf9ab30d75b1e5fa77ea34d45c492c8752946&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "18:06",
+     "autor": "Redacción Movant",
+     "titulo_original": "Cargas críticas: la logística que pone orden en el caos de los grandes proyectos"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Impuestos, laboral y normativa",
+   "notas": [
+    {
+     "id": "LN-13",
+     "titulo": "la ley contra la ludopatía apunta a un negocio de apuestas de 1.300 millones de dólares al año",
+     "resumen": "El Congreso sancionó la norma que busca regular la publicidad y los impuestos del sector de las apuestas legales, un negocio que, según la cámara que nuclea a las empresas, mueve 1.300 millones de dólares anuales en el país. El mercado está dominado por siete grandes empresas con conexiones políticas con el peronismo bonaerense y el oficialismo porteño, y una de ellas tiene un exdirectivo en un puesto clave del gobierno libertario. Para una empresa: la norma confirma una tendencia a mayor regulación impositiva y publicitaria sobre sectores de consumo masivo.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/las-apuestas-que-regula-la-ley-de-ludopatia-un-negocio-de-us1300-millones-al-ano-que-se-reparten-nid29112026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/PAW2MSFPC5DXBP2GYVPUZBTSAY.jpg?auth=76aeaaea0f13ca8598b595cff08278fd320d6447a6708bbf81e93fbd279b42da&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:14",
+     "autor": "Ignacio Grimaldi",
+     "titulo_original": "Las apuestas que regula la ley de ludopatía: un negocio de US$1300 millones al año que se reparten siete grandes empresas"
+    }
+   ],
+   "id": "impuestos-laboral-y-normativa"
+  },
+  {
+   "nombre": "Management y finanzas corporativas",
+   "notas": [
+    {
+     "id": "CR-01",
+     "titulo": "las empresas se dejan sorprender por la geopolítica y casi no ensayan cómo responder",
+     "resumen": "Un relevamiento de la consultora Stanton Chase entre 112 altos ejecutivos mostró que el 77% fue tomado por sorpresa por algún acontecimiento internacional en el último año. Sin embargo, más de la mitad de los equipos directivos nunca simuló una crisis de ese tipo, una distancia que el estudio llama la 'brecha de ensayo'. Episodios como la intervención de Estados Unidos en Venezuela o la guerra entre Washington e Irán obligaron a muchas empresas a revisar planes que parecían firmes meses atrás.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/la-brecha-geopolitica-de-las-empresas-las-sorprenden-las-crisis-pero-casi-no-ensayan-como-responder/",
+     "imagen": "https://www.cronista.com/resizer/v2/SB4SGPR6ZFGSZKKA5DP3RLXLTI.jpg?auth=4e3767e7c95501da211db2e09db5d325b550d668f5acb4b0fcddb55be447bebc&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "14:31",
+     "autor": "Equipo Mesa Web",
+     "titulo_original": "La brecha geopolítica de las empresas: las sorprenden las crisis, pero casi no ensayan cómo responder"
+    }
+   ],
+   "id": "management-y-finanzas-corporativas"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "IB-06",
+     "titulo": "el pp gana las elecciones en españa y, con vox, pondría fin a ocho años de sánchez",
+     "resumen": "Con el 39,62% escrutado, el Partido Popular de Alberto Núñez Feijóo obtuvo 134 escaños y, sumado a los de Vox, superaría por ocho diputados el umbral de la mayoría absoluta, con 182 bancas. La participación fue récord, por encima del 68%, 15 puntos más que en 2023. El resultado dejaría fuera de cualquier chance de gobierno a las opciones progresistas y pondría fin a ocho años de Pedro Sánchez en la Moncloa.",
+     "relacionadas": [
+      {
+       "id": "CL-02",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Cierran las urnas en España con participación récord: según los primeros boca de urna, el Partido Popular ganaría las elecciones, pero necesitaría de Vox para gobernar",
+       "url": "https://www.clarin.com/mundo/cierran-urnas-espana-participacion-record-primeros-boca-urna-partido-popular-ganaria-elecciones-necesitaria-vox-gobernar_0_MtMeWbAqDl.html"
+      },
+      {
+       "id": "LN-01",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Resultados en vivo de las elecciones en España: cómo van las generales para presidente 2026",
+       "url": "https://www.lanacion.com.ar/el-mundo/resultados-en-vivo-de-las-elecciones-en-espana-como-van-las-generales-para-presidente-2026-nid29112026/"
+      },
+      {
+       "id": "AM-02",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Elecciones en España: el PP aventaja al PSOE en el primer tramo del escrutinio",
+       "url": "https://www.ambito.com/elecciones-espana-el-partido-popular-y-el-psoe-batallan-cabeza-cabeza-el-primer-lugar-n6350545"
+      },
+      {
+       "id": "AM-07",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Elecciones en España: la participación electoral marca un récord histórico de más de 68% y supera en 15 puntos a la de 2023",
+       "url": "https://www.ambito.com/mundo/elecciones-espana-la-participacion-electoral-marca-un-record-historico-y-supera-cinco-puntos-la-2023-n6350500"
+      }
+     ],
+     "url": "https://www.infobae.com/espana/2026/11/29/el-pp-de-feijoo-gana-las-elecciones-y-su-alianza-con-vox-acaba-con-ocho-anos-de-gobierno-de-pedro-sanchez/",
+     "imagen": "https://www.infobae.com/resizer/v2/3UBHSNFGY5D2VDLQIPCYFDVSSA.png?auth=5791ff91c4e9c001c850aa1e054cd7fa55e998238221c2ee4254312a4f6f343f&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "18:06",
+     "autor": "Daniel Malagón",
+     "titulo_original": "El PP de Alberto Núñez Feijóo gana las elecciones y su alianza con Vox acaba con ocho años de gobierno de Pedro Sánchez"
+    },
+    {
+     "id": "CL-14",
+     "titulo": "fracasó el acercamiento entre netanyahu y eisenkot para un gobierno de unidad en israel",
+     "resumen": "La fuerza Yashar!, liderada por Gadi Eisenkot, descartó nuevos contactos con el Likud tras ratificar su compromiso de armar una coalición junto al bloque opositor. El exjefe del Estado Mayor israelí dispone de plazo hasta el 6 de diciembre para estructurar el nuevo Ejecutivo surgido de las elecciones del 27 de octubre.",
+     "relacionadas": [
+      {
+       "id": "AM-05",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Fracasó la reunión entre Netanyahu y Eisenkot para resolver diferencias y avanzar con el gobierno de unidad",
+       "url": "https://www.ambito.com/mundo/fracaso-la-reunion-netanyahu-y-eisenkot-resolver-diferencias-y-avanzar-el-gobierno-unidad-n6350549"
+      }
+     ],
+     "url": "https://www.clarin.com/mundo/golpe-netanyahu-eisenkot-descarta-gobierno-unidad-avanza-coalicion-oposicion_0_c3rSZuW1a8.html",
+     "imagen": "https://www.clarin.com/img/2026/11/29/cGLnH1nTw_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "14:09",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Golpe para Netanyahu: Eisenkot descarta un gobierno de unidad y avanza en una coalición con la oposición"
+    },
+    {
+     "id": "LN-20",
+     "titulo": "los ataques hutíes exponen la vulnerabilidad militar de arabia saudita",
+     "resumen": "Por segunda vez en menos de una semana, los hutíes atacaron la torre del fondo soberano saudí en Riad, y este domingo reivindicaron nuevos ataques contra el puerto de Yeda y contra plantas de gas. Arabia Saudita, que tiene el octavo presupuesto militar del mundo y pactos de defensa con Estados Unidos, Pakistán y Turquía, respondió bombardeando 19 objetivos en Yemen. El episodio desnuda las debilidades de un ejército diseñado, según el análisis, más para proteger al trono que para librar una guerra.",
+     "relacionadas": [
+      {
+       "id": "IB-15",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Escalada en Medio Oriente: los hutíes reivindicaron ataques al puerto de Yeda y Arabia Saudita bombardeó posiciones en Yemen",
+       "url": "https://www.infobae.com/america/mundo/2026/11/29/escalada-en-medio-oriente-los-huties-reivindicaron-ataques-al-puerto-de-yeda-y-arabia-saudita-bombardeo-posiciones-en-yemen/"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/el-mundo/los-ataques-huties-revelan-la-vulnerabilidad-militar-de-arabia-saudita-y-ponen-a-prueba-sus-alianzas-nid29112026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/3MJMATURERFSVJPPUUFXWR5T7A.jpg?auth=bf54f9b2cd5968381d024f6a441c54fc13fcc7786424213024527c186bad7aab&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "16:51",
+     "autor": "Luisa Corradini",
+     "titulo_original": "Los ataques hutíes revelan la vulnerabilidad militar de Arabia Saudita y ponen a prueba sus alianzas"
+    },
+    {
+     "id": "LN-14",
+     "titulo": "la derrota electoral de trump profundiza la pelea interna del movimiento maga",
+     "resumen": "Elon Musk, uno de los principales financistas de Donald Trump, declaró que ya no se considera parte de MAGA, en una de las señales más visibles de la fractura. Tucker Carlson habló de una 'traición profunda' a los principios del movimiento, mientras la exlegisladora Lauren Boebert reconoció que algunas decisiones de Trump perjudicaron a sus votantes. JD Vance y Marco Rubio aparecen como posibles herederos de un movimiento que busca definir su identidad tras la derrota electoral de noviembre.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/el-mundo/la-derrota-electoral-de-trump-desato-una-guerra-interna-en-el-partido-republicano-por-el-futuro-del-nid29112026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/HCPCXH3RZZHJ5LHQG3CK3QDK5U.jpg?auth=221ad470369f6dfa57c8c3877ea50145b31783190561c2a0178d81b447f29bf6&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:13",
+     "autor": "",
+     "titulo_original": "La derrota electoral de Trump desató una guerra interna en el Partido Republicano por el futuro del movimiento MAGA"
+    },
+    {
+     "id": "CL-16",
+     "titulo": "ucrania teme que rusia desarrolle su propio starlink y gane una ventaja militar clave",
+     "resumen": "Kiev alertó sobre el impacto estratégico del despliegue del sistema satelital ruso Rassvet, diseñado para potenciar los ataques con drones y misiles. El gobierno de Volodímir Zelenski reclama medidas a la Casa Blanca mientras denuncia trabas deliberadas en el uso de las terminales de SpaceX. En paralelo, trascendió que Irán habría usado el servicio de Starlink para atacar a Estados Unidos, lo que, según el Washington Post, 'enfureció' al director ejecutivo de SpaceX, Elon Musk.",
+     "relacionadas": [
+      {
+       "id": "CL-21",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Aseguran que Irán usó el servicio de internet Starlink para atacar a Estados Unidos",
+       "url": "https://www.clarin.com/mundo/aseguran-iran-uso-servicio-internet-starlink-atacar-estados-unidos_0_zBCZBYsdpm.html"
+      }
+     ],
+     "url": "https://www.clarin.com/mundo/alerta-ucrania-temen-rusia-desarrolle-propio-starlink-logre-ventaja-militar-clave_0_CV3zt87Yw8.html",
+     "imagen": "https://www.clarin.com/img/2026/11/29/5d15Fm65D_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "12:58",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Alerta en Ucrania: temen que Rusia desarrolle su propio Starlink y logre una ventaja militar clave"
+    },
+    {
+     "id": "CL-18",
+     "titulo": "israel pide por primera vez la pena de muerte para un palestino",
+     "resumen": "El acusado es señalado por disparar en septiembre contra un grupo de israelíes en Cisjordania y matar a uno de ellos. La pena de muerte es legal en Israel desde marzo pasado, para casos juzgados por un tribunal militar.",
+     "relacionadas": [
+      {
+       "id": "AM-08",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Israel pidió por primera vez la pena de muerte para un palestino acusado de terrorismo",
+       "url": "https://www.ambito.com/mundo/israel-pidio-primera-vez-la-pena-muerte-un-palestino-acusado-terrorismo-n6350534"
+      }
+     ],
+     "url": "https://www.clarin.com/mundo/primera-vez-israel-pide-aplicar-pena-muerte-palestino_0_EAKJRLgN1R.html",
+     "imagen": "https://www.clarin.com/img/2026/03/26/UyqjgWtjE_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "12:44",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Por primera vez, Israel pide aplicar la pena de muerte a un palestino"
+    },
+    {
+     "id": "IB-12",
+     "titulo": "los hitos tecnológicos de 2026, de la superinteligencia al regreso a la luna",
+     "resumen": "El año combinó avances en inteligencia artificial, exploración espacial y entretenimiento masivo: OpenAI presentó un modelo que la propia compañía describió como un paso hacia la superinteligencia, y la NASA llevó astronautas a las inmediaciones de la Luna después de cinco décadas. También se destacaron el regreso de Jensen Huang a la conducción de Nvidia, el primer iPhone plegable de Apple y los primeros ensayos de vehículos voladores de Tesla y BETA Technologies. Cada uno de estos episodios tuvo impacto en los mercados bursátiles y en la vida cotidiana.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/tecno/2026/11/29/hitos-tecnologicos-2026-de-la-superinteligencia-y-el-regreso-a-la-luna-al-salto-de-gta-6/",
+     "imagen": "https://www.infobae.com/resizer/v2/FMYYQXVJLFAAFAQRTT5I5DSLAE.png?auth=34ef0fe1c472368af1d6a5daae241f4612e5e7b05a257fcd5ab07fe36dd837cf&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "18:05",
+     "autor": "Rafael Montoro",
+     "titulo_original": "Hitos tecnológicos 2026: de la superinteligencia y el regreso a la Luna al salto de GTA 6"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Europa y geopolítica",
+   "notas": [
+    {
+     "id": "GC-01",
+     "titulo": "le grand continent sigue la jornada electoral española como un giro europeo hacia la derecha",
+     "resumen": "La revista francesa enmarcó la elección española dentro de un desplazamiento político más amplio en Europa, destacando la participación récord del 68% de los inscritos, la más alta desde el retorno de la democracia, como un dato tan relevante como el resultado mismo. Según sus primeras estimaciones, el PSOE de Pedro Sánchez caería a entre 119 y 124 escaños, mientras una coalición entre el PP y Vox lograría la mayoría absoluta.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/11/29/elecciones-en-espana-segun-las-primeras-estimaciones-la-derecha-obtendria-la-mayoria/",
+     "imagen": null,
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "16:29",
+     "autor": "florent",
+     "titulo_original": "Elecciones en España: según las primeras estimaciones, la derecha obtendría la mayoría, mientras que Vox se encamina hacia un resultado récord"
+    }
+   ],
+   "id": "europa-y-geopolitica"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "AM-06",
+     "titulo": "colapinto terminó 13° en qatar y cerró con bronca su año en la fórmula 1",
+     "resumen": "El piloto argentino tuvo un buen ritmo y superó a su compañero Pierre Gasly, pero perdió posiciones por una parada lenta en boxes que lo relegó al puesto 13. 'Es muy difícil cuando ganás tiempo en la pista y lo perdés en los boxes', se lamentó. Kimi Antonelli ganó su décima carrera de la temporada con una ventaja de 31,4 segundos sobre su compañero George Russell, que sufrió un daño en el auto en la segunda vuelta. La temporada de Fórmula 1 terminará en Abu Dabi.",
+     "relacionadas": [
+      {
+       "id": "CL-07",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "La bronca de Franco Colapinto por quedarse sin puntos en el GP de Qatar: \"Es muy difícil cuando ganás tiempo en la pista y lo perdés en los boxes\"",
+       "url": "https://www.clarin.com/deportes/colapinto_0_gM0apamGSw.html"
+      },
+      {
+       "id": "LN-08",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Alpine mostró todas sus carencias y lo mejor que puede hacer Colapinto es pensar en 2027",
+       "url": "https://www.lanacion.com.ar/deportes/automovilismo/alpine-mostro-todas-sus-carencias-y-lo-mejor-que-puede-hacer-colapinto-es-pensar-en-2027-nid29112026/"
+      },
+      {
+       "id": "IB-19",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "El concluyente elogio del ingeniero de Franco Colapinto por su labor en medio del Gran Premio de Qatar de Fórmula 1",
+       "url": "https://www.infobae.com/deportes/2026/11/29/el-concluyente-elogio-del-ingeniero-de-franco-colapinto-por-su-labor-en-medio-del-gran-premio-de-qatar-de-formula-1/"
+      },
+      {
+       "id": "IB-14",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "El daño que dejó a George Russell afuera de la pelea por la victoria en el GP de Qatar y su sorprendente descargo",
+       "url": "https://www.infobae.com/deportes/2026/11/29/el-dano-que-dejo-a-george-russell-afuera-de-la-pelea-por-la-victoria-en-el-gp-de-qatar-y-su-sorprendente-descargo/"
+      }
+     ],
+     "url": "https://www.ambito.com/deportes/franco-colapinto-termino-13-el-gp-qatar-un-error-alpine-antonelli-gano-su-decima-carrera-n6350538",
+     "imagen": "https://media.ambito.com/p/4f53a02fb7f88533ff68e2c03b71d1ba/adjuntos/239/imagenes/043/231/0043231530/franco-colapinto-china.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "16:05",
+     "autor": "",
+     "titulo_original": "Franco Colapinto terminó 13° en el GP de Qatar por un error de Alpine: Antonelli ganó su décima carrera"
+    },
+    {
+     "id": "LN-02",
+     "titulo": "francia se consagró campeón del nations championship y los pumas cerraron séptimos",
+     "resumen": "Francia venció a Sudáfrica por 40 a 34 en el Twickenham Stadium de Londres y se consagró campeón de la primera edición del Nations Championship, el torneo que cruza a las selecciones de rugby de los hemisferios sur y norte. Los Pumas, dirigidos por Felipe Contepomi, vencieron a Escocia y terminaron séptimos, su tercer triunfo de la temporada tras un año irregular.",
+     "relacionadas": [
+      {
+       "id": "CL-11",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Los Pumas despidieron el año con una sonrisa: triunfo sólido contra Escocia y séptimo puesto en el Nations Championship",
+       "url": "https://www.clarin.com/deportes/pumas-despidieron-ano-sonrisa-triunfo-solido-escocia-septimo-puesto-nations-championship_0_hE2I0c1suz.html"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/deportes/rugby/asi-quedaron-las-posiciones-del-nations-championship-2026-tras-el-titulo-de-francia-nid29112026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/PRWD3F5P6JAOPEOLBOAQCQHCCM.JPG?auth=fd479359522b15664f0045aa73f53d665135e1acfd8cfd3a15d6e92a2322fb82&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "18:03",
+     "autor": "",
+     "titulo_original": "Así quedaron las posiciones del Nations Championship 2026, tras el título de Francia"
+    },
+    {
+     "id": "CL-03",
+     "titulo": "soulé marcó un doblete y la roma goleó a monza para acercarse a la cima de la serie a",
+     "resumen": "El marplatense convirtió dos goles en el 4 a 0 sobre Monza en el estadio Olímpico de Roma. A los 23 años, atraviesa una de las mejores temporadas de su carrera y es cada vez más influyente en el equipo de Gian Piero Gasperini.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/doblete-soule-brillante-grito-agonico-santi-castro-roma-goleo-monza-quedo-tiro-cima-serie_0_dV6H2VXjHs.html",
+     "imagen": "https://www.clarin.com/img/2026/11/29/-hbGBWYeN_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "15:57",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Con un doblete de un Soulé brillante y un grito agónico de Santi Castro, Roma goleó a Monza y quedó a tiro de la cima de la Serie A"
+    },
+    {
+     "id": "CL-12",
+     "titulo": "los argentinos de palmeiras, campeón de la libertadores, ya piensan en la recopa ante boca",
+     "resumen": "Agustín Giay, Flaco López y Barboza fueron fundamentales para que el Verdao consiguiera su cuarta Copa Libertadores, al vencer a Estudiantes de La Plata en Montevideo. Los tres futbolistas se ilusionan ahora con el cruce ante Boca Juniors en la Recopa Sudamericana.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/agustin-giay-flaco-lopez-barboza-argentinos-palmeiras-campeon-fiesta-montevideo-desafio-boca-recopa_0_Bou2U60isa.html",
+     "imagen": "https://www.clarin.com/img/2026/11/29/vXjIiKzHo_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "14:48",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Agustín Giay, Flaco López y Barboza, los argentinos del Palmeiras campeón: de la fiesta en Montevideo al desafío Boca en la Recopa"
+    },
+    {
+     "id": "LN-06",
+     "titulo": "la selección femenina recibe a alemania en la reinauguración del estadio de la plata",
+     "resumen": "El seleccionado argentino afronta este domingo desde las 20.15 una de las pruebas más exigentes de su calendario ante una de las potencias del fútbol femenino, en el camino hacia el Mundial 2027. El partido marca la reinauguración oficial del Estadio Único Tricampeones del Mundo Diego Armando Maradona, de La Plata, y se podrá seguir en vivo y de manera gratuita por streaming a través de LPF Play y AFA Estudio.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/canchallena/por-donde-pasan-argentina-vs-alemania-y-que-canal-transmite-en-vivo-el-partido-de-futbol-femenino-nid29112026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/DKKZ5AQGKBFRHEV36RQ26IARH4.jpg?auth=cfa14b2581f09e7c5a39cebc9b589062e07054112d0d5e6b120246ee3516d8f8&smart=true&width=900&height=675",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:56",
+     "autor": "",
+     "titulo_original": "Por dónde pasan Argentina vs. Alemania y qué canal transmite en vivo el partido de fútbol femenino"
+    },
+    {
+     "id": "CL-20",
+     "titulo": "boca recibe a gimnasia por los cuartos de final del torneo clausura",
+     "resumen": "El Xeneize, campeón de la Copa Sudamericana, busca la clasificación a semifinales este domingo desde las 20.30 en la Bombonera, con arbitraje de Darío Herrera. El partido se transmite únicamente por TNT Sports. El ganador del cruce enfrentará al vencedor entre Rosario Central y Barracas Central.",
+     "relacionadas": [
+      {
+       "id": "LN-18",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "En qué canal pasan hoy Boca vs. Gimnasia por el Torneo Clausura 2026",
+       "url": "https://www.lanacion.com.ar/deportes/futbol/en-que-canal-pasan-hoy-boca-vs-gimnasia-por-el-torneo-clausura-2026-nid29112026/"
+      },
+      {
+       "id": "LN-19",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Por dónde pasan Boca vs. Gimnasia y qué canal lo transmite en vivo",
+       "url": "https://www.lanacion.com.ar/deportes/futbol/por-donde-pasan-boca-vs-gimnasia-y-que-canal-lo-transmite-en-vivo-nid29112026/"
+      }
+     ],
+     "url": "https://www.clarin.com/deportes/boca-vs-gimnasia-plata-vivo-hora-juegan-formaciones-ver-cuartos-torneo-clausura_0_2gB77pVkIy.html",
+     "imagen": "https://www.clarin.com/img/2026/11/27/897H-WrCc_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "12:24",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Boca vs Gimnasia de La Plata, EN VIVO: a qué hora juegan, formaciones y cómo ver los cuartos del Torneo Clausura"
+    },
+    {
+     "id": "LN-16",
+     "titulo": "rosario central recibió a barracas central por el otro cruce de cuartos de final",
+     "resumen": "El Canalla y el Guapo se midieron este domingo desde las 17 en el Gigante de Arroyito, con arbitraje de Pablo Dóvalo y transmisión de ESPN Premium. Rosario Central había eliminado a Gimnasia de Mendoza por 3 a 1 en la fase anterior. Previamente, Vélez e Instituto quedaron eliminados en la definición del cuadro de playoffs.",
+     "relacionadas": [
+      {
+       "id": "LN-21",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Por dónde pasan Rosario Central vs. Barracas Central y qué canal lo transmite en vivo",
+       "url": "https://www.lanacion.com.ar/deportes/canchallena/por-donde-pasan-rosario-central-vs-barracas-central-y-que-canal-lo-transmite-en-vivo-nid29112026/"
+      },
+      {
+       "id": "AM-15",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Así quedó el cuadro de los playoffs del Torneo Clausura 2026: se definió la primera semifinal",
+       "url": "https://www.ambito.com/deportes/asi-quedo-el-cuadro-los-playoffs-del-torneo-clausura-2026-se-definio-la-primera-semifinal-n6350501"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/rosario-central-vs-barracas-central-que-canales-transmiten-en-vivo-el-partido-del-torneo-clausura-nid29112026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/FLN744D2V5BPFGUQMC7VNLRXGU.JPG?auth=060c33972937c365afa7b0fd5eb383ce19b92485aef3c399ee6aebe2ef7668a9&smart=true&width=900&height=599",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:08",
+     "autor": "",
+     "titulo_original": "Rosario Central vs. Barracas Central: qué canales transmiten en vivo el partido del Torneo Clausura 2026"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "AM-12",
+     "titulo": "cuánto cuesta viajar a santiago del estero para ver la final de la copa argentina",
+     "resumen": "Los simpatizantes de Boca y Platense analizan alternativas terrestres y aéreas para asistir al encuentro que definirá al campeón del certamen en la provincia santiagueña.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/cuanto-cuesta-viajar-santiago-del-estero-ver-boca-vs-platense-la-final-la-copa-argentina-n6349979",
+     "imagen": "https://media.ambito.com/p/f410e1686db271e20d0f9673307a5f8e/adjuntos/239/imagenes/043/547/0043547398/viaje-hombre-valija.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "14:00",
+     "autor": "",
+     "titulo_original": "¿Cuánto cuesta viajar a Santiago del Estero para ver Boca vs. Platense en la final de la Copa Argentina?"
+    },
+    {
+     "id": "IB-09",
+     "titulo": "la primera nevada de la temporada cubrió de blanco al ajusco y al iztaccíhuatl, en méxico",
+     "resumen": "La combinación de aire ártico y precipitaciones dejó postales invernales en distintas zonas montañosas del centro de México durante el fin de semana, entre ellas el Pico del Águila, en el Ajusco, y las partes altas del volcán Iztaccíhuatl. Las autoridades mantienen restricciones de acceso para los visitantes.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/mexico/2026/11/29/pico-del-aguila-y-el-iztaccihuatl-se-cubren-de-nieve-tras-la-primera-tormenta-invernal/",
+     "imagen": "https://www.infobae.com/resizer/v2/P6IEHPY7YJBP5IO45AS2O44LOE.jpg?auth=cb5d809e5c1ea94912af00bc4fefa4d814f2c8f9ca679cfa9c892d68505da7ec&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "18:05",
+     "autor": "Nadia Virgilio",
+     "titulo_original": "Pico del Águila y el Iztaccíhuatl se cubren de nieve tras la primera tormenta invernal"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "LN-10",
+     "titulo": "confirmaron en neuquén un caso de sarampión en un hombre que había viajado a méxico",
+     "resumen": "El paciente, de 51 años, fue confirmado como caso positivo por el Laboratorio Nacional de Referencia Anlis Malbrán y se encuentra clínicamente estable, en aislamiento domiciliario. Las autoridades sanitarias activaron un protocolo de bloqueo epidemiológico e instan a la población a completar los esquemas de vacunación con la triple viral.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/sociedad/confirmaron-en-neuquen-un-caso-de-sarampion-en-una-persona-que-viajo-a-mexico-nid29112026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/TCPLIVXYSJFDFC5JACHC7CKNB4.jpg?auth=0b32b28c999b195a5147616a29b2e43040c3762135f50fa2db254f5b348f9ced&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:29",
+     "autor": "",
+     "titulo_original": "Confirmaron en Neuquén un caso de sarampión en un hombre de 51 años que viajó a México"
+    },
+    {
+     "id": "LN-09",
+     "titulo": "cayeron dos ladrones chilenos que robaron 50 millones de pesos en un local de barrio norte",
+     "resumen": "Los sospechosos, de 25 y 30 años, ingresaron por un boquete desde un comercio lindero desocupado a un local de telefonía y escaparon con celulares, parlantes y otros dispositivos. Fueron detenidos horas más tarde en un hotel de Once, donde la policía recuperó la mercadería robada.",
+     "relacionadas": [
+      {
+       "id": "IB-25",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Hicieron un boquete para saquear un local de celulares en Barrio Norte y cayeron ocho horas después con un botín millonario",
+       "url": "https://www.infobae.com/sociedad/policiales/2026/11/29/hicieron-un-boquete-para-saquear-un-local-de-celulares-en-barrio-norte-y-cayeron-ocho-horas-despues-con-un-botin-millonario/"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/seguridad/detuvieron-a-dos-boqueteros-chilenos-que-robaron-50-millones-en-equipos-de-tecnologia-de-un-local-de-nid29112026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/DDE7DTHTE5HAXKGXCPECXZLRBM.jpg?auth=a1f90444049ba835681cdce2a477fdcc3bcba9c59804599912e06d381019cfa7&smart=true&width=867&height=579",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:32",
+     "autor": "",
+     "titulo_original": "Detuvieron a dos boqueteros chilenos que robaron $50 millones en equipos de tecnología de un local de Barrio Norte"
+    },
+    {
+     "id": "IB-22",
+     "titulo": "murió una adolescente de 15 años tras el vuelco de una camioneta en el mercado central",
+     "resumen": "El vehículo, conducido por un joven de 17 años, perdió el control por motivos que investiga la Justicia en la zona del Mercado Central, en La Matanza. Otras dos adolescentes de la misma edad resultaron heridas y están fuera de peligro; se abrió una causa por homicidio culposo.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/policiales/2026/11/29/investigan-el-vuelco-de-una-camioneta-en-el-mercado-central-en-el-que-murio-una-chica-de-15-anos/",
+     "imagen": "https://www.infobae.com/resizer/v2/UAU7L2TRTJFHTNU7C3BFDNSMOM.jpg?auth=604f5a4cd39270f06522a10aa60fc28f30246dc1cd56574703e7d05674757c52&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "16:23",
+     "autor": "",
+     "titulo_original": "Investigan el vuelco de una camioneta en el Mercado Central en el que murió una chica de 15 años"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buenas tardes. Este es el resumen de la tarde del domingo veintinueve de noviembre. La jornada estuvo marcada por el cierre de las elecciones generales en España, donde el Partido Popular de Alberto Núñez Feijóo se impuso y, junto a Vox, pondría fin a ocho años de gobierno de Pedro Sánchez. En la Argentina, el foco pasa mañana a Vaca Muerta, cuando YPF, la italiana Eni y la emiratí XRG firmen la decisión final de inversión del proyecto Argentina LNG, la mayor inversión privada de la historia del país. En lo deportivo, Franco Colapinto cerró una temporada irregular con un decepcionante trece en Qatar, mientras el Torneo Clausura define esta noche a sus semifinalistas. Un repaso de los números del día: el dólar oficial cerró en mil seiscientos veinticinco pesos, el blue en mil seiscientos noventa y cinco y el MEP en mil seiscientos sesenta y dos. El riesgo país se ubica en novecientos sesenta puntos básicos y la inflación interanual del Indec ronda el treinta y tres por ciento, con una suba mensual del dos coma dos por ciento en octubre. El oro cotiza cerca de tres mil seiscientos setenta dólares la onza. En política, el peronismo empieza a digerir el fin de las primarias abiertas, simultáneas y obligatorias, conocidas como las PASO, tras la media sanción del Senado el jueves. Los sectores de Kicillof, Cristina Kirchner y Massa evalúan cómo ordenar su interna sin ese mecanismo, mientras el gobernador Uñac propuso dividirla por regiones en seis turnos, según La Nación. En el Congreso, además, el oficialismo se reúne mañana para definir el rumbo del Presupuesto dos mil veintisiete en el Senado, en medio de tensiones por el Súper RIGI y Malvinas, según El Cronista. Precisamente sobre Malvinas, el Gobierno busca acelerar en Diputados una ley de defensa de la soberanía nacional tras el fallo adverso del Tribunal del Mar, informa Ámbito; el senador peronista José Mayans cuestionó al canciller Pablo Quirno por haber llevado el reclamo a ese tribunal, según Infobae. En la Justicia, fue excarcelado Facundo Leal, extitular de Arsat investigado por coimas y drogas, según Clarín. Y Javier Milei presentará mañana en el Palacio Libertad su trilogía de libros La moral como política de Estado, ante quinientos invitados, reporta Infobae. También el rompehielos Irízar abrió la campaña antártica, con planes para ampliar la Base Petrel y sumar capacidades satelitales en un territorio de creciente interés geopolítico, según Ámbito. En economía, un informe de la Universidad de Buenos Aires advirtió que siete de cada diez trabajadores argentinos no cubren el costo de la canasta básica familiar, y que entre los asalariados informales la proporción sube a nueve de cada diez; para una empresa, eso presiona el consumo y obliga a repensar precios y financiación. Además, una obra multidisciplinaria presentó la primera medición histórica de la pobreza en la Argentina entre mil novecientos setenta y cuatro y dos mil veinticinco, cruzando el método del Indec con ajustes de la UCA, según Infobae. En negocios y empresas, la noticia central sigue siendo la firma mañana de la inversión final del proyecto Argentina LNG: cincuenta mil setecientos cincuenta millones de dólares para llevar gas de Vaca Muerta hasta la costa de Río Negro, con dos plantas flotantes y más de mil cuatrocientos pozos en Neuquén, según Infobae. En cambio, se profundiza la crisis de la maquinaria agrícola: la facturación cayó casi diez por ciento interanual en el tercer trimestre, con concursos preventivos, sueldos atrasados y despidos, también según Infobae. Y en logística, un especialista en cargas sobredimensionadas explicó a Infobae que un error de cálculo en la hoja de ruta puede frenar un montaje completo, por lo que ingeniería, compras, personal y seguridad deben coordinarse sin margen de demora. En impuestos y normativa, el Congreso sancionó la ley contra la ludopatía, que apunta a un negocio de apuestas que mueve mil trescientos millones de dólares al año y está dominado por siete grandes empresas con conexiones políticas, según La Nación. En management y finanzas corporativas, un relevamiento de la consultora Stanton Chase entre ciento doce altos ejecutivos mostró que el setenta y siete por ciento fue sorprendido en el último año por algún episodio geopolítico, pero más de la mitad de los equipos directivos nunca simuló una crisis de ese tipo, lo que el estudio llama la brecha de ensayo, informa El Cronista. En el mundo, con más del sesenta por ciento escrutado en España, el Partido Popular obtiene ciento treinta y cuatro escaños y, con Vox, supera la mayoría absoluta, lo que pondría fin a ocho años de Sánchez, según Infobae, Clarín y Ámbito; la participación fue récord, por encima del sesenta y ocho por ciento, quince puntos más que en dos mil veintitrés. En Israel, fracasó el acercamiento entre Netanyahu y Eisenkot para un gobierno de unidad, y Eisenkot avanza en una coalición con la oposición, con plazo hasta el seis de diciembre, según Clarín y Ámbito. En Medio Oriente escaló el conflicto entre los hutíes y Arabia Saudita, que bombardeó diecinueve objetivos en Yemen tras nuevos ataques rebeldes al puerto de Yeda, en una ofensiva que, según La Nación, expone las debilidades de un ejército con el octavo presupuesto militar del mundo. En Estados Unidos, la derrota electoral de Trump profundizó una pelea interna en el movimiento MAGA, con Elon Musk diciendo que ya no se siente parte de ese espacio, según La Nación. Ucrania advirtió que Rusia podría desarrollar su propio sistema satelital para potenciar ataques con drones y misiles, mientras crecen las versiones de un uso de Starlink por parte de Irán para atacar a Estados Unidos, según Clarín. Y, por primera vez, Israel pidió la pena de muerte para un palestino acusado de matar a un colono, según Clarín y Ámbito. Le Grand Continent siguió la jornada electoral española como parte de un giro más amplio hacia la derecha en Europa, destacando la participación histórica como un dato tan relevante como el resultado mismo. En deportes, Colapinto llegó al final de la temporada con bronca: terminó trece en el Gran Premio de Qatar, perjudicado por una parada en boxes lenta, mientras Kimi Antonelli logró su décima victoria del año; la última carrera será en Abu Dabi. Francia se consagró campeón del primer Nations Championship al vencer a Sudáfrica por cuarenta a treinta y cuatro, y Los Pumas de Felipe Contepomi cerraron séptimos tras ganarle a Escocia. El marplatense Matías Soulé convirtió un doblete en la goleada de la Roma por cuatro a cero sobre el Monza. Los argentinos del Palmeiras, campeón de la Copa Libertadores, ya piensan en la Recopa ante Boca. La selección femenina recibe esta tarde a Alemania en la reinauguración del estadio único de La Plata, de cara al Mundial dos mil veintisiete. Y esta noche se completan los cuartos de final del Clausura: Boca recibe a Gimnasia en la Bombonera desde las ocho y media, mientras Rosario Central ya enfrentó a Barracas Central en Arroyito. En turismo, quienes viajen a Santiago del Estero para la final de la Copa Argentina entre Boca y Platense evalúan opciones terrestres y aéreas. Y en México, la primera nevada de la temporada cubrió de blanco al Ajusco y al volcán Iztaccíhuatl, aunque las autoridades mantienen restricciones de acceso. En sociedad, se confirmó en Neuquén un caso de sarampión en un hombre que había viajado a México, lo que activó un protocolo de bloqueo epidemiológico. En Buenos Aires, dos ladrones chilenos fueron detenidos horas después de robar cincuenta millones de pesos en un local de Barrio Norte. Y en La Matanza, una adolescente de quince años murió tras el vuelco de una camioneta, un hecho que la Justicia investiga. Eso fue todo por ahora. La próxima edición sale mañana a las siete.",
+ "notas_del_editor": "Las ocho fuentes de mercados se actualizaron sin errores (8/8) y no hubo fallas de descarga en esta corrida. La edición omite la sección Consumo, construcción y retail porque el material de las últimas seis horas no trajo novedades propias de esa agenda, y las secciones de Economía e Impuestos quedaron más breves que lo habitual por el mismo motivo, evitando repetir lo ya publicado en las ediciones de la mañana y el mediodía. No apareció ninguna noticia de Club Atlético Tigre en esta corrida, por lo que no se lo menciona.",
+ "slug": "2026-11-29-tarde",
+ "generado_ba": "29/11/2026 21:17"
+}
