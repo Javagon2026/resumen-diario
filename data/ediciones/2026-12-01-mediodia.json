@@ -1,0 +1,887 @@
+{
+ "fecha": "2026-12-01",
+ "edicion": "mediodia",
+ "titulo": "Riesgo país supera los 1.000 puntos, Telecom absorbe a Telefónica y avanza el FAL",
+ "apertura": "El riesgo país volvió a superar los 1.000 puntos y los bonos soberanos caen hasta 1,7% en el arranque de diciembre, mientras el dólar mayorista sigue en alza tras subir casi 5% en noviembre. En el plano empresario, Telecom obtuvo el aval regulatorio definitivo y comenzó a fusionarse con Telefónica, YPF selló junto a ENI y XRG la mayor inversión privada de la historia argentina para el proyecto Argentina LNG, y el Gobierno aprobó un nuevo RIGI para que la colombiana GeoPark invierta en Vaca Muerta. En España, Feijóo presentó su plan de gobierno sin confirmar un pacto con Vox, y en Washington Jensen Huang declaró ante el Congreso por el escándalo de espionaje chino que sacude a Nvidia.",
+ "claves": [
+  "El riesgo país volvió a superar los 1.000 puntos (hasta 1.022) y los bonos soberanos caen hasta 1,7% en el arranque de diciembre.",
+  "Telecom obtuvo el aval regulatorio definitivo y comenzó la fusión por absorción con Telefónica; la marca Movistar desaparecerá en 2027.",
+  "YPF, ENI y XRG firmaron la decisión final de invertir US$ 50.750 millones hasta 2050 en el proyecto Argentina LNG, la mayor inversión privada de la historia del país.",
+  "El Gobierno aprobó un nuevo RIGI: la colombiana GeoPark invertirá más de US$ 1.000 millones en Vaca Muerta.",
+  "Entró en vigencia el FAL (Fondo de Asistencia Laboral) y ARCA publicó el instructivo para que las empresas se adhieran.",
+  "En España, Feijóo presentó su plan de gobierno sin confirmar un pacto con Vox; Milei celebró la derrota del PSOE y busca relanzar el vínculo bilateral.",
+  "Arrancó el SIRCIP, el nuevo sistema que busca unificar las percepciones de Ingresos Brutos en seis provincias.",
+  "Jensen Huang declaró ante el Congreso de Estados Unidos por el escándalo de espionaje chino que afecta a Nvidia, mientras Trump evalúa que el Gobierno compre una participación en la empresa."
+ ],
+ "cifras": [
+  {
+   "nombre": "Inversión de GeoPark en Vaca Muerta (RIGI)",
+   "valor": "US$ 1.000 millones",
+   "fuente": "CR-01"
+  },
+  {
+   "nombre": "Inversión del proyecto Argentina LNG (YPF-ENI-XRG) hasta 2050",
+   "valor": "US$ 50.750 millones",
+   "fuente": "CR-10"
+  },
+  {
+   "nombre": "Compra de Telefónica Argentina por Telecom",
+   "valor": "US$ 1.245 millones",
+   "fuente": "CR-14"
+  },
+  {
+   "nombre": "Liquidación de divisas del agro (noviembre)",
+   "valor": "US$ 2.000 millones",
+   "variacion": "+161% i.a.",
+   "fuente": "CL-25"
+  },
+  {
+   "nombre": "Caída del Merval en dólares (noviembre)",
+   "valor": "-15%",
+   "fuente": "CR-22"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "LN-03",
+     "titulo": "Feijóo presenta su plan para España y evita confirmar un pacto con Vox",
+     "resumen": "El líder del Partido Popular, Alberto Núñez Feijóo, habló en la sede de su partido tras ganar las elecciones del domingo y prometió una \"reconstrucción\" gobernando \"para todos\". El PP obtuvo 132 escaños, más los dos del partido navarro UPN, lejos de la mayoría absoluta de 176, por lo que necesitaría el apoyo de Vox (52 escaños) para formar gobierno. Feijóo no dio pistas sobre eventuales negociaciones con la extrema derecha.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/el-mundo/feijoo-presenta-su-plan-para-espana-promete-una-reconstruccion-y-evita-hablar-de-un-acuerdo-con-vox-nid01122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/X46KGCTFVVHPPEHMCMU6WHPKEE.jpg?auth=cf656d23003d1e0b79076ef89e33a6104b04946db82a00b27c2807d25bd0188e&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "12:03",
+     "autor": "",
+     "titulo_original": "Feijóo presenta su plan para España, promete una “reconstrucción” y evita hablar de un acuerdo con Vox"
+    },
+    {
+     "id": "IB-23",
+     "titulo": "Milei celebra la derrota de Sánchez y apuesta a relanzar el vínculo con España",
+     "resumen": "Tras el triunfo de Feijóo, el presidente Javier Milei celebró en redes sociales que \"ganó la libertad, perdió el socialismo\", y en Casa Rosada esperan retomar el vínculo diplomático con España, enfriado por la tensión con Pedro Sánchez. Milei felicitó tanto a Feijóo como al líder de Vox, Santiago Abascal, y tenía previsto comunicarse con ambos.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/11/30/tras-la-derrota-de-sanchez-milei-apuesta-a-reelanzar-el-vinculo-con-espana-y-proyecta-un-nuevo-escenario-regional/",
+     "imagen": "https://www.infobae.com/resizer/v2/2VZX3JS5EJDTROXT2MMFEZIBJA.jpg?auth=46d7f412abc3353ea64182aae83d5db5d7ce5cd0cab663a696b3598016643b1f&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "09:34",
+     "autor": "Sofia Rojas",
+     "titulo_original": "Tras la derrota de Sánchez, Milei apuesta a relanzar el vínculo con España y proyecta un nuevo escenario regional"
+    },
+    {
+     "id": "CR-09",
+     "titulo": "Larreta no descarta un acuerdo con Cristina Kirchner para enfrentar a Milei en 2027",
+     "resumen": "El legislador porteño y ex jefe de Gobierno, Horacio Rodríguez Larreta, dijo que \"no tendría problema\" en reunirse con la expresidenta, que cumple una condena de seis años de prisión domiciliaria por la causa Vialidad, para armar un frente electoral de cara a 2027. Lo afirmó en una entrevista con el canal de YouTube Ensalada Rusa.",
+     "relacionadas": [
+      {
+       "id": "AM-17",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Horacio Larreta dijo que se reuniría conversar con Cristina Kirchner: \"No tendría problema\"",
+       "url": "https://www.ambito.com/politica/horacio-larreta-dijo-que-se-reuniria-conversar-cristina-kirchner-no-tendria-problema-n6351178"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/rodriguez-larreta-y-cristina-kirchner-aliados-para-2027-el-expro-dice-que-no-tendria-problemas-en-reunirse-con-ella/",
+     "imagen": "https://www.cronista.com/resizer/v2/X3LXGHA3WRDI5MMUD3PWDEVPWA.jpg?auth=d5eb638bfb17e24d568b36e34a17d2041574c073cefaeb518b61ecd17e159c40&smart=true&width=900&height=510",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:26",
+     "autor": "Equipo Mesa Web",
+     "titulo_original": "Larreta sorprendió al hablar de un posible acuerdo con Cristina Kirchner para enfrentar a Milei en 2027"
+    },
+    {
+     "id": "IB-17",
+     "titulo": "La Corte Suprema define si Gildo Insfrán puede ir por un noveno mandato en Formosa",
+     "resumen": "La diputada provincial radical Agostina Villaggi, que impugnó la cláusula transitoria de la nueva Constitución de Formosa que habilitaría la reelección indefinida del gobernador Gildo Insfrán, espera una resolución de la Corte Suprema que \"ponga límites\" a esa posibilidad. Según la legisladora, la causa está en sus pasos finales.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/12/01/definicion-inminente-en-la-causa-por-la-reeleccion-indefinida-de-gildo-insfran-esperamos-que-la-corte-ponga-limites/",
+     "imagen": "https://www.infobae.com/resizer/v2/RSHB5JSGY5GGBNPHPQ6WE22Q4E.png?auth=f1c1adf86ca79a9e8a7ed94ec5c90c8ad8967e0b2b28b3ab561f65ae5810636e&smart=true&width=900&height=507",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "11:00",
+     "autor": "",
+     "titulo_original": "Definición inminente en la causa por la reelección indefinida de Gildo Insfrán: \"Esperamos que la Corte ponga límites\""
+    },
+    {
+     "id": "CR-19",
+     "titulo": "Diego Kravetz deja la Secretaría de Inteligencia para competir por la intendencia de Lanús",
+     "resumen": "El subsecretario de Operaciones de la SIDE, Diego Kravetz, anunció su salida del Gobierno nacional tras dos años en el cargo para lanzar su candidatura a intendente de Lanús en 2027. El exfuncionario de Néstor Grindetti agradeció a Milei y dedicará sus esfuerzos a la campaña en ese municipio del sur del conurbano bonaerense.",
+     "relacionadas": [
+      {
+       "id": "AM-21",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Diego Kravetz deja la SIDE para ir por Lanús y La Libertad Avanza empieza a ordenar sus candidaturas en la Provincia",
+       "url": "https://www.ambito.com/politica/diego-kravetz-deja-la-side-ir-lanus-y-la-libertad-avanza-empieza-ordenar-sus-candidaturas-la-provincia-n6351112"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/diego-kravetz-deja-la-secretaria-de-inteligencia-los-motivos-y-su-apuesta-para-2027/",
+     "imagen": "https://www.cronista.com/resizer/v2/IKT4BSDOVNFBBAJJUCSOVJGBDY.jpg?auth=f43e840a99d46275244177934e0c5b493452f540181d9c57d87831c2956f9661&smart=true&width=900&height=601",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:08",
+     "autor": "Equipo Política",
+     "titulo_original": "Diego Kravetz deja la Secretaría de Inteligencia: los motivos y su apuesta para 2027"
+    },
+    {
+     "id": "LN-25",
+     "titulo": "El Gobierno denunció un caso de adoctrinamiento en una escuela de Zárate",
+     "resumen": "El Ministerio de Capital Humano, a cargo de Sandra Pettovello, pidió explicaciones a la provincia de Buenos Aires después de que un video mostrara al presidente del Concejo Deliberante de Zárate dando un discurso de \"claro contenido político partidario\" durante un acto escolar. El episodio ocurrió en el marco de una entrega de computadoras del programa Conectar Igualdad.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/el-gobierno-denuncio-un-presunto-caso-de-adoctrinamiento-en-una-escuela-de-zarate-y-pidio-nid01122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/TOXE5H4U6RHZZDCLDNJES4VLKM.JPG?auth=c3b2c48d98d5c6cf9c104fff4e30677365088ee7b79f2f2996908da3cbecd011&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "07:29",
+     "autor": "",
+     "titulo_original": "El Gobierno denunció adoctrinamiento en una escuela de Zárate y pidió explicaciones a la Provincia"
+    },
+    {
+     "id": "CL-13",
+     "titulo": "Más de 100 mil personas se anotaron para ser agentes de la SIDE",
+     "resumen": "El vocero presidencial Adrián Ravier informó en conferencia de prensa que más de 100.000 personas se inscribieron para convertirse en agentes de la Secretaría de Inteligencia del Estado, bajo la consigna de que \"sólo los mejores serán seleccionados\".",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/100-mil-personas-anotaron-convertirse-agentes-side-solo-mejores-seleccionados_0_lb5A2hZhSk.html",
+     "imagen": "https://www.clarin.com/img/2026/11/03/QnJzQKIwA_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "11:33",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Más de 100 mil personas se anotaron para convertirse en agentes de la SIDE: \"Sólo los mejores serán seleccionados\""
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "CR-13",
+     "titulo": "El riesgo país vuelve a superar los 1.000 puntos y los bonos caen hasta 1,7%",
+     "resumen": "Los bonos soberanos argentinos en dólares registraron bajas de hasta 1,7% en el arranque de diciembre y el riesgo país elaborado por JP Morgan subió 19 unidades (1,93%) hasta 1.004 puntos básicos, frente a los 985 del cierre anterior, tras haber perforado la barrera de los 1.000 puntos en la última rueda de noviembre. Los títulos de corto plazo ofrecen rendimientos superiores al 18% anual en medio de las dudas sobre el financiamiento del país de cara a 2027. Para una empresa: el encarecimiento del crédito en dólares complica el financiamiento de inversiones y capital de trabajo.",
+     "relacionadas": [
+      {
+       "id": "IB-08",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "El riesgo país volvió a superar los 1.000 puntos en una jornada de presión sobre los bonos soberanos",
+       "url": "https://www.infobae.com/economia/2026/12/01/el-riesgo-pais-volvio-a-superar-los-1000-puntos-en-las-primeras-operaciones-de-este-martes/"
+      },
+      {
+       "id": "AM-08",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El riesgo país vuelve a superar los 1.000 puntos y los bonos soberanos profundizan su caída",
+       "url": "https://www.ambito.com/finanzas/los-bonos-dolares-operan-dispares-el-inicio-diciembre-los-globales-caen-07-n6351162"
+      },
+      {
+       "id": "CL-16",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "El riesgo país vuelve a superar los 1.000 puntos en el arranque de diciembre y el dólar sube a $ 1.635",
+       "url": "https://www.clarin.com/economia/riesgo-pais-vuelve-superar-1000-puntos-dia-caida-bonos-argentinos_0_pliXRnv7mS.html"
+      }
+     ],
+     "url": "https://www.cronista.com/finanzas-mercados/los-bonos-caen-hasta-17-y-el-riesgo-pais-vuelve-a-superar-los-1000-puntos-en-el-comienzo-de-diciembre/",
+     "imagen": "https://www.cronista.com/resizer/v2/TG3ONQ76SND7RJPHVHCVMY6ZEA.jpg?auth=72776344ea5758995d5d8bbc300ce565878b6944ca8c0c94fb5f77b5cfb5b226&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:10",
+     "autor": "Pilar Wolffelt",
+     "titulo_original": "Los bonos caen hasta 1,7% y el riesgo país vuelve a superar los 1000 puntos en el comienzo de diciembre"
+    },
+    {
+     "id": "AM-16",
+     "titulo": "El dólar arranca diciembre bajo presión tras subir casi 5% en noviembre",
+     "resumen": "El dólar mayorista comienza diciembre con nuevas subas luego de acumular un avance de casi 5% el mes pasado, mientras los inversores siguen de cerca la brecha cambiaria, la demanda de cobertura y el nivel de reservas del Banco Central. Para una empresa: la aceleración cambiaria presiona los costos de insumos importados y los plazos de reposición de stock.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/finanzas/el-dolar-comienza-diciembre-presion-cerrar-noviembre-su-maximo-nominal-historico-n6351082",
+     "imagen": "https://media.ambito.com/p/8042c63739d2b8709c08b25290345612/adjuntos/239/imagenes/043/676/0043676191/1200x675/770x450:790x470/dolar-tipo-cambio-divisa.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "10:54",
+     "autor": "",
+     "titulo_original": "El dólar comienza diciembre bajo presión: alcanza un nuevo récord tras cerrar noviembre con un avance del 5%"
+    },
+    {
+     "id": "CR-05",
+     "titulo": "Diciembre marcará el ritmo de 2027, según los economistas",
+     "resumen": "Los analistas creen que el último mes del año puede anticipar el rumbo de un 2027 electoral, con la inflación de noviembre y el posible fin de la recesión técnica en el centro de la discusión. El directorio del FMI se reunirá antes de fin de mes para evaluar la tercera revisión del programa, cuya aprobación implicaría un desembolso de 900 millones de dólares.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/diciembre-marcara-el-ritmo-para-2027-que-esperan-los-economistas/",
+     "imagen": "https://www.cronista.com/resizer/v2/QXOVAZOWWJHRXAVZ5OZCNET7CM.JPG?auth=65263f8fc582b0b2aedb280a5d61f98793dcdc659179d1a5207ce10f6dccbddf&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:40",
+     "autor": "María Victoria Lippo",
+     "titulo_original": "Diciembre marcará el ritmo para 2027: qué esperan los economistas"
+    },
+    {
+     "id": "CL-25",
+     "titulo": "La liquidación de divisas del agro saltó 161% interanual en noviembre",
+     "resumen": "El ingreso de dólares del campo rozó los US$ 2.000 millones en noviembre, un salto de 161% frente a igual mes de 2025, explicado por la eliminación temporal de retenciones de septiembre del año pasado que había adelantado liquidaciones. Respecto de octubre, sin embargo, la liquidación cayó 30%, y el acumulado del año muestra un retroceso del 10%.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/rural/liquidacion-divisas-agro-salto-noviembre-161-interanual-rozo-us-2000-millones_0_VhKDsyjl0F.html",
+     "imagen": "https://www.clarin.com/img/2025/09/24/bMrx07gQA_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "09:10",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "La liquidación de divisas del agro saltó en noviembre 161% interanual y rozó los US$ 2.000 millones"
+    },
+    {
+     "id": "IP-06",
+     "titulo": "La industria no encuentra piso: cayó 1,9% en octubre y acumula una baja de 2,6%",
+     "resumen": "La producción manufacturera retrocedió 1,9% en octubre y acumula una caída de 2,6% en lo que va de 2026. Diez de los dieciséis sectores industriales relevados ya habían retrocedido en septiembre. Para una empresa: la debilidad fabril sostiene la atonía de la demanda de insumos y materiales en varias cadenas de valor.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/economia/470636-la-industria-cayo-19-en-octubre-y-acumula-una-baja-del-26",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/630299.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "11:10",
+     "autor": "",
+     "titulo_original": "La industria no encuentra piso, cayó 1,9% en octubre y acumula una baja del 2,6%"
+    },
+    {
+     "id": "CR-22",
+     "titulo": "El Merval cayó cerca de 15% en dólares en noviembre y la City reordena sus apuestas para diciembre",
+     "resumen": "Según Insider Finance, el Merval retrocedió alrededor de 15% en dólares durante noviembre y los bonos Globales llegaron a perder más de 12% en la corrección. Para diciembre, los analistas concentran sus recomendaciones en energía, exportadoras y deuda corporativa, con YPF entre las principales apuestas pese a la fuerte baja del mes pasado.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/las-inversiones-que-llegan-mejor-posicionadas-a-diciembre-y-cuales-son-las-preferidas-de-la-city/",
+     "imagen": "https://www.cronista.com/resizer/v2/DEN6YXUCM5GS5CXZCC3UVMQ5UQ.png?auth=9ed137eadaee7fcf821db597185fcafc013dc7cca887aee0eb0a510a87636776&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "09:57",
+     "autor": "Pilar Wolffelt",
+     "titulo_original": "Las inversiones que llegan mejor posicionadas a diciembre y cuáles son las preferidas de la City"
+    },
+    {
+     "id": "AM-11",
+     "titulo": "Un economista de Wall Street advirtió sobre el riesgo de una crisis cambiaria en Argentina",
+     "resumen": "El especialista aseguró que hay 100% de probabilidad de que el esquema cambiario actual fracase y cuestionó que el país vuelva a usar el dólar como ancla, en medio de la tensión por la suba de las cotizaciones.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/dolar-un-guru-wall-street-advirtio-el-riesgo-una-crisis-cambiaria-argentina-n6351185",
+     "imagen": "https://media.ambito.com/p/43ca1d37a632f6dec20f5081f89e0ff0/adjuntos/239/imagenes/043/657/0043657207/1200x675/2975x1126:2995x1146/mercados-acciones-bolsas-cedear-inversiones-finanzas-vivo-wall-street-cedears-riesgo-pais-merval-dolar.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "11:19",
+     "autor": "",
+     "titulo_original": "Dólar: un gurú de Wall Street advirtió sobre el riesgo de una crisis cambiaria en Argentina"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "CR-10",
+     "titulo": "YPF, ENI y XRG sellan la mayor inversión privada de la historia argentina para exportar GNL",
+     "resumen": "Tras más de un año de trabajo, YPF, la italiana ENI y la emiratí XRG firmaron la decisión final de invertir US$ 50.750 millones hasta 2050 en el proyecto Argentina LNG, que busca convertir al país en el sexto exportador mundial de gas natural licuado. La primera etapa, de entre US$ 16.000 y US$ 20.000 millones hasta 2030, se financiará con capital propio de YPF, deuda y préstamos de organismos multilaterales y agencias de crédito a la exportación.",
+     "relacionadas": [
+      {
+       "id": "LN-19",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Se firmó el histórico acuerdo de inversión privada Argentina LNG entre YPF y dos empresas extranjeras",
+       "url": "https://www.lanacion.com.ar/economia/se-firma-el-historico-acuerdo-de-inversion-privada-argentina-lng-entre-ypf-y-dos-empresas-nid30112026/"
+      },
+      {
+       "id": "IB-16",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Zapatillas de lona, lágrimas, champagne y empresarios de tres continentes: así fue la presentación de Argentina LNG",
+       "url": "https://www.infobae.com/economia/2026/12/01/zapatillas-de-lona-lagrimas-champagne-y-empresarios-de-tres-continentes-asi-fue-la-presentacion-de-argentina-lng/"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/como-se-financiara-el-proyecto-que-traera-una-lluvia-de-dolares-al-pais/",
+     "imagen": "https://www.cronista.com/resizer/v2/V3UCL2KFVZDGDGJ4GILGMIHFVM.jpeg?auth=cb95f4dece279455e48084de59141169588b47ac1a63877cf1511c02a4a5a317&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:25",
+     "autor": "Natalí Risso",
+     "titulo_original": "Cómo se financiará el proyecto que busca convertir a Argentina en potencia de GNL"
+    },
+    {
+     "id": "CR-01",
+     "titulo": "Nuevo RIGI: la colombiana GeoPark invertirá más de US$ 1.000 millones en Vaca Muerta",
+     "resumen": "GeoPark ingresó al Régimen de Incentivo para Grandes Inversiones junto con la estatal Gas y Petróleo del Neuquén para desarrollar los bloques Loma Jarillosa Este y Puesto Silva Oeste, con una inversión superior a los US$ 1.000 millones. El proyecto incluye una planta de procesamiento y ductos de evacuación, apunta a una producción máxima de 20.000 barriles diarios y prevé generar 680 puestos de trabajo y exportaciones por más de US$ 400 millones anuales en su pico.",
+     "relacionadas": [
+      {
+       "id": "AM-12",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El Gobierno aprobó un nuevo RIGI: GeoPark invertirá u$s1.068 millones en Vaca Muerta",
+       "url": "https://www.ambito.com/energia/el-gobierno-aprobo-un-nuevo-rigi-vaca-muerta-geopark-invertira-us1068-millones-neuquen-n6351198"
+      }
+     ],
+     "url": "https://www.cronista.com/negocios/vaca-muerte-sigue-de-racha-y-suma-un-nuevo-rigi-la-colombiana-geopark-invertira-mas-de-us-1000-millones/",
+     "imagen": "https://www.cronista.com/resizer/v2/6IEYT4CYVVC77KCF76BWVSLX5I.jpeg?auth=1292e82be0914d93a891592717191fe66055a68e07188ab8db998ee28c39d21e&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "12:08",
+     "autor": "",
+     "titulo_original": "Vaca Muerte sigue de racha y suma un nuevo RIGI: la colombiana GeoPark invertirá más de u$s 1000 millones"
+    },
+    {
+     "id": "CR-14",
+     "titulo": "Telecom completó la compra de Telefónica y arrancó la fusión: Movistar desaparecerá en 2027",
+     "resumen": "Telecom obtuvo las autorizaciones regulatorias definitivas y puso en marcha este martes la fusión por absorción con Telefónica Móviles Argentina, una operación de US$ 1.245 millones anunciada hace 21 meses. El aval llegó después de que la compañía se desprendiera de una cartera de seis millones de usuarios móviles y 200.000 accesos de internet fija para cumplir con las condiciones de defensa de la competencia. Los clientes de Movistar empezarán a migrar a los sistemas de Personal recién en 2027, año en que desaparecerá la marca española del mercado argentino.",
+     "relacionadas": [
+      {
+       "id": "IP-05",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "El Gobierno dio luz verde a la concentración y Telecom empieza a integrar las operaciones",
+       "url": "https://www.iprofesional.com/negocios/470634-el-gobierno-habilito-la-concentracion-entre-telecom-y-telefonica-y-habilito-la-integracion"
+      },
+      {
+       "id": "IB-19",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "El Gobierno autorizó la compra de Telefónica por parte de Telecom y las empresas inician el proceso de fusión",
+       "url": "https://www.infobae.com/economia/2026/12/01/el-gobierno-autorizo-la-compra-de-telefonica-por-parte-de-telecom-y-las-empresas-inician-el-proceso-de-fusion/"
+      }
+     ],
+     "url": "https://www.cronista.com/negocios/telecom-completo-la-compra-de-telefonica-que-pasa-a-partir-de-ahora-con-movistar-y-sus-clientes/",
+     "imagen": "https://www.cronista.com/resizer/v2/XZC2IFSL6NDUBKDJIRFSP2YX2Y.jpg?auth=b685017dbdf66b0f5311fa55fb96c366fafbb99cd9cfd9b8ca8569711f496cbc&smart=true&width=900&height=675",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:59",
+     "autor": "Ricardo Quesada",
+     "titulo_original": "Telecom completó la compra de Telefónica: qué pasa a partir de ahora con Movistar y sus clientes"
+    },
+    {
+     "id": "IP-07",
+     "titulo": "La cerealera 3 Arroyos sigue en crisis y 52 trabajadores esperan cobrar y volver a la fábrica",
+     "resumen": "La firma Expansión Capital negocia hacerse cargo de la planta de Pilar de la cerealera 3 Arroyos, en crisis desde hace meses. El sindicato exige conservar la totalidad de los puestos de trabajo y garantizar el pago de los salarios adeudados a los 52 empleados.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/470630-cerealera-3-arroyos-como-sigue-el-conflicto-por-los-salarios-impagos",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/630994.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "11:04",
+     "autor": "",
+     "titulo_original": "Cerealera 3 Arroyos sigue en crisis, 52 trabajadores esperan cobrar y volver a la fábrica"
+    },
+    {
+     "id": "CR-21",
+     "titulo": "Las acciones de los bancos cotizan a mínimos históricos: ¿es una oportunidad de compra?",
+     "resumen": "Los balances del tercer trimestre de Galicia, BBVA, Supervielle y Macro muestran un sector que pasa de un negocio sostenido por inflación y tasas altas a uno que depende del volumen de crédito, con rentabilidad en baja por la compresión de márgenes. El sector cotiza entre 0,6 y 0,8 veces su valor libros, en zona de mínimos históricos, aunque los analistas de Delphos Investment ubican la recuperación recién para 2027.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/las-acciones-de-los-bancos-cotizan-a-minimos-historicos-es-una-oportunidad-de-compra/",
+     "imagen": "https://www.cronista.com/resizer/v2/37B5VI6XP5ADFETU2COC3AZWOQ.jpg?auth=2d36f43ae8fe6b2403a24313046ce23b82ec7c2b74090ff70e5ab18a27ec01cf&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:03",
+     "autor": "Mariano Gorodisch",
+     "titulo_original": "Las acciones de los bancos cotizan a mínimos históricos: ¿es una oportunidad de compra?"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Impuestos, laboral y normativa",
+   "notas": [
+    {
+     "id": "CR-18",
+     "titulo": "FAL: de dónde salen los fondos y quiénes ganan y pierden con el nuevo sistema",
+     "resumen": "El Fondo de Asistencia Laboral, creado por la ley de Modernización Laboral 27.802, entró en vigencia este martes 1 de diciembre y obliga a los empleadores privados a integrar mensualmente recursos para cubrir indemnizaciones por despido. El dinero se acumulará en cuentas por empleador, administradas por entidades autorizadas por la Comisión Nacional de Valores, que podrán invertirlo en instrumentos del mercado de capitales local.",
+     "relacionadas": [
+      {
+       "id": "AM-19",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Qué es el FAL y cómo funcionará el fondo para pagar indemnizaciones",
+       "url": "https://www.ambito.com/que-es-el-fal-y-como-funcionara-el-fondo-pagar-indemnizaciones-n6328817"
+      },
+      {
+       "id": "IP-25",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Qué es el FAL y cómo se verán afectados tus aportes para la jubilación",
+       "url": "https://www.iprofesional.com/impuestos/470552-fal-y-como-afecta-aportes-jubilacion-empleados"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/fal-de-donde-salen-los-fondos-quienes-ganan-y-quienes-pueden-perder-con-el-nuevo-sistema/",
+     "imagen": "https://www.cronista.com/resizer/v2/PSPKKYLQ2BEBXCBRGNW5YOGYSY.jpg?auth=4f045b7c7066cd300c34ae5dd36a111445c0dfb16bb4b090864c2f297e4b0f53&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:23",
+     "autor": "Adrián Mansilla",
+     "titulo_original": "FAL: de dónde salen los fondos, quiénes ganan y quiénes pierden con el nuevo sistema"
+    },
+    {
+     "id": "IP-15",
+     "titulo": "ARCA publicó el instructivo para adherir al FAL",
+     "resumen": "El organismo detalló el trámite paso a paso para que las empresas obtengan su identificación ID FAL en una administradora de Fondos de Asistencia Laboral. El primer aporte, de entre 1% y 2,5% de la masa salarial según el tipo de empresa, corresponde al devengado de diciembre.",
+     "relacionadas": [
+      {
+       "id": "AM-10",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "FAL: cómo adherirse desde ARCA y qué pasos deben seguir los empleadores para realizar el trámite",
+       "url": "https://www.ambito.com/economia/fal-como-adherirse-arca-y-que-pasos-deben-seguir-los-empleadores-realizar-el-tramite-n6351206"
+      }
+     ],
+     "url": "https://www.iprofesional.com/impuestos/470597-arca-publico-guia-adherir-fondo-de-asistencia-laboral-tramite",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/06/618145.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "09:25",
+     "autor": "",
+     "titulo_original": "ARCA publicó el instructivo para adherir al FAL: cómo es el trámite paso a paso"
+    },
+    {
+     "id": "CR-17",
+     "titulo": "Arrancó el SIRCIP, el nuevo sistema para unificar las percepciones de Ingresos Brutos",
+     "resumen": "El Sistema Informático de Recaudación, Control e Información de Percepciones comenzó a funcionar este martes 1 de diciembre en Chaco, La Pampa, Río Negro, San Juan, Santiago del Estero y Tierra del Fuego, como primera etapa. Busca unificar y simplificar los regímenes de percepción de Ingresos Brutos, uno de los impuestos más distorsivos del sistema tributario, que genera una fuerte acumulación de saldos a favor en las empresas. Para una empresa: menos saldos atrapados en percepciones significa más liquidez disponible.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/cambios-en-ingresos-brutos-como-funcionara-el-nuevo-sistema-que-busca-reducir-la-acumulacion-de-saldos-a-favor/",
+     "imagen": "https://www.cronista.com/resizer/v2/J2DE6PHWYRCS5CWROGAXSAFD54.jpg?auth=3a656315e68f6ec03ae1982e61e0054b6a13b8fdcf3c451a651cad4249cd603c&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:34",
+     "autor": "Matías Rufino",
+     "titulo_original": "Cambios en Ingresos Brutos: cómo funcionará el nuevo sistema que busca reducir la acumulación de saldos a favor"
+    },
+    {
+     "id": "IP-03",
+     "titulo": "Ganancias: vence el plazo del SIRADIG para recuperar deducciones de 2026",
+     "resumen": "Las deducciones del Impuesto a las Ganancias deben cargarse en el sistema SIRADIG antes del 15 de diciembre para no quedar pendientes de reintegro hasta abril de 2027.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/impuestos/470617-ganancias-vence-siradig-recuperar-deducciones-2026",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpeg/2026/12/630990.jpeg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "11:40",
+     "autor": "",
+     "titulo_original": "Ganancias: vence el plazo del SIRADIG para recuperar deducciones en 2026"
+    },
+    {
+     "id": "IP-13",
+     "titulo": "FAL: qué empresas tendrán un costo adicional en sus contribuciones patronales",
+     "resumen": "El nuevo fondo resulta neutro en materia de contribuciones patronales para las empresas del régimen general, pero representa un costo extra para los beneficiarios del Régimen de Incentivo Fiscal Laboral (RIFL), según el detalle difundido por ARCA.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/impuestos/470609-fal-empresas-rifl-costo-adicional-contribuciones",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpeg/2026/12/630986.jpeg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "10:09",
+     "autor": "",
+     "titulo_original": "FAL: qué empresas tendrán un costo adicional en contribuciones patronales"
+    }
+   ],
+   "id": "impuestos-laboral-y-normativa"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "notas": [
+    {
+     "id": "CR-11",
+     "titulo": "TAMAR más 6 puntos: cuánto cuesta adelantar el cobro de un certificado de obra en el Banco Nación",
+     "resumen": "El Banco Nación fijó en la tasa TAMAR más 6 puntos porcentuales anuales el costo de los préstamos con caución de certificados de obra para micro, pequeñas y medianas empresas constructoras, y en TAMAR más 6,5 puntos para el resto. La línea permite a las constructoras recibir fondos antes de cobrar los trabajos ya certificados, en un contexto en que adelantar ese cobro cuesta cerca de 30% nominal anual. Para una empresa: es una vía de financiamiento de capital de trabajo para obra pública y privada mientras se espera el pago del comitente.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/tamar-mas-6-puntos-para-pymes-como-adelantar-el-cobro-de-un-certificado-de-obra-en-el-banco-nacion/",
+     "imagen": "https://www.cronista.com/resizer/v2/A3TDLIZBM5G7FEHTLOHI6Y3ITM.jpg?auth=a003e75ffc67ef7c59c33b6192d80e94a6891691b2dd6a5757012137eaa953b3&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:19",
+     "autor": "Alejandro Di Russo",
+     "titulo_original": "TAMAR más 6 puntos para pymes: cómo adelantar el cobro de un certificado de obra en el Banco Nación"
+    },
+    {
+     "id": "IP-16",
+     "titulo": "Una conocida cadena de electrodomésticos sigue cerrando locales",
+     "resumen": "La compañía avanza con una reducción de su estructura comercial en distintas provincias del país, en medio de una fuerte caída de las ventas del sector.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/470492-la-conocida-cadena-de-electrodomesticos-que-sigue-cerrando-locales",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/630902.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "09:15",
+     "autor": "",
+     "titulo_original": "La conocida cadena de electrodomésticos que sigue cerrando locales"
+    },
+    {
+     "id": "AM-03",
+     "titulo": "Aumenta 4,2% el transporte público en la Ciudad y también suben los colectivos bonaerenses",
+     "resumen": "El Gobierno porteño aplicó este martes una suba de 4,2% en las tarifas de subte y colectivos, mientras los peajes se actualizaron según la inflación y también aumentaron los colectivos de la provincia de Buenos Aires. Para una empresa: el ajuste impacta en los costos logísticos y de traslado de personal en el AMBA.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/hoy-aumenta-el-transporte-publico-42-cuanto-costara-el-subte-y-colectivos-n6351194",
+     "imagen": "https://media.ambito.com/p/21aab506a4f49a99051d4423c526cfa6/adjuntos/239/imagenes/043/743/0043743316/1200x675/710x644:730x664/sube-transporte-publico-subte-1500-x-1000.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "11:53",
+     "autor": "",
+     "titulo_original": "Hoy aumenta el transporte público 4,2%: cuánto costará el subte y colectivos"
+    },
+    {
+     "id": "IP-01",
+     "titulo": "Usuarios reclaman en la Justicia que PedidosYa deje de cargar propinas antes del delivery",
+     "resumen": "Un reclamo judicial cuestiona el sistema de propinas precargadas de la aplicación y pide que la empresa lo modifique, reintegre los cargos cobrados y pague una multa civil.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/470622-avanza-causa-colectiva-contra-pedidosya-por-las-propinas",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/02/612437.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "12:05",
+     "autor": "",
+     "titulo_original": "Usuarios reclaman que PedidosYa deje de cargar propinas antes de que llegue el delivery"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "LN-14",
+     "titulo": "Kim Jong-un llegó a China en su primera visita de Estado y fue recibido con un banquete por Xi Jinping",
+     "resumen": "El líder norcoreano arribó a Pekín y se reunió con el presidente chino Xi Jinping, que le expresó su \"apoyo firme\" al liderazgo de Kim y pidió impulsar el comercio entre ambos países. La visita busca reforzar los vínculos económicos y diplomáticos de Corea del Norte con su principal aliado, en medio de su acercamiento a Rusia y las tensiones con Estados Unidos.",
+     "relacionadas": [
+      {
+       "id": "IB-13",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Xi Jinping recibió al dictador norcoreano Kim Jong-un con un banquete y promesas: “apoyo firme” y mayor flujo comercial",
+       "url": "https://www.infobae.com/america/mundo/2026/12/01/xi-jinping-recibio-al-dictador-norcoreano-kim-jong-un-con-un-banquete-y-promesas-apoyo-firme-y-mayor-flujo-comercial/"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/el-mundo/por-primera-vez-kim-jong-un-llego-en-una-visita-de-estado-a-china-que-significa-y-por-que-el-momento-nid01122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/LK43FFZ3PNDTHG42VMCSOEDAEM.JPG?auth=82cc3428b5ce3aab902521b89268cba45c2092d8c274d76d66261d16d044e303&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "11:51",
+     "autor": "",
+     "titulo_original": "Por primera vez, Kim Jong-un llegó en una visita de Estado a China: qué significa y por qué el momento es clave"
+    },
+    {
+     "id": "LN-12",
+     "titulo": "Eisenkot suma a Bennett y Lapid a su coalición y avanza para desplazar a Netanyahu en Israel",
+     "resumen": "El exjefe del Estado Mayor israelí Gadi Eisenkot alcanzó un acuerdo de coalición con el partido de centroderecha B'Yachad, liderado por Naftali Bennett, que obtendría los ministerios de Finanzas, Exteriores y Transporte. Con este pacto, Eisenkot reúne 48 bancas y todavía negocia el reclutamiento de los ultraortodoxos para alcanzar la mayoría parlamentaria.",
+     "relacionadas": [
+      {
+       "id": "CL-23",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Gari Eisenkot alcanza otro acuerdo de coalición y se acerca a formar gobierno en Israel sin Netanyahu: ¿Qué le falta?",
+       "url": "https://www.clarin.com/mundo/gari-eisenkot-alcanza-acuerdo-coalicion-acerca-formar-gobierno-israel-netanyahu-falta_0_PkUSwSdsQl.html"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/el-mundo/eisenkot-suma-a-bennett-y-lapid-a-su-coalicion-y-avanza-en-su-intento-de-desplazar-a-netanyahu-nid01122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/RXSOGFR5VRGJPOBK6BGR4NHSOU.JPG?auth=ba8b42e5e65ba9266e094eb4d96e7cac564caec8f50384f7103d992d7e0c0151&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "11:54",
+     "autor": "",
+     "titulo_original": "Eisenkot suma a Bennett y Lapid a su coalición y avanza en su intento de desplazar a Netanyahu"
+    },
+    {
+     "id": "CL-14",
+     "titulo": "Jensen Huang declaró ante el Congreso de Estados Unidos por el escándalo de espionaje chino",
+     "resumen": "El CEO de Nvidia negó haber compartido información sensible con una presunta espía china con la que mantuvo una relación extramatrimonial, en una audiencia a puertas cerradas ante comités de la Cámara de Representantes. El Congreso investiga si hubo violaciones a las leyes de exportación de chips de inteligencia artificial a China, en medio de presiones bipartidistas sobre el empresario. En paralelo, Donald Trump evalúa que el Gobierno de Estados Unidos compre una participación en Nvidia, lo que impulsó un salto de las acciones de la compañía.",
+     "relacionadas": [
+      {
+       "id": "CL-04",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "El patrón de Nvidia asegura ante el Congreso de EEUU que no cometió ninguna falta",
+       "url": "https://www.clarin.com/estados-unidos/el-patron-de-nvidia-asegura-ante-el-congreso-de-eeuu-que-no-cometio-ninguna-falta_0_MZT00nLh1O.html"
+      },
+      {
+       "id": "CL-10",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Líder de Nvidia comparecerá ante el Capitolio de EEUU, planea disculparse por sus aventuras amorosas",
+       "url": "https://www.clarin.com/estados-unidos/lider-de-nvidia-comparecera-ante-el-capitolio-de-eeuu-planea-disculparse-por-sus-aventuras-amorosas_0_3GnTL43Ha9.html"
+      },
+      {
+       "id": "CR-12",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "Caso Nvidia: Jensen Huang afirma que no le dio información sensible a una presunta espía china",
+       "url": "https://www.cronista.com/financial-times/caso-nvidia-jensen-huang-afirma-que-no-le-dio-informacion-sensible-a-una-presunta-espia-china/"
+      },
+      {
+       "id": "AM-23",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Donald Trump evalúa que el Gobierno de EEUU compre una participación en Nvidia: se disparan las acciones",
+       "url": "https://www.ambito.com/finanzas/donald-trump-evalua-comprar-una-participacion-nvidia-y-las-acciones-la-compania-suben-mas-3-n6351129"
+      }
+     ],
+     "url": "https://www.clarin.com/mundo/caso-nvidia-jensen-huang-responde-congreso-escandalo-espionaje-chino-amante_0_5icY1aCKWx.html",
+     "imagen": "https://www.clarin.com/img/2026/12/01/jce_nr6fd_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "11:22",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Caso Nvidia: Jensen Huang responde en el Congreso por el escándalo de espionaje chino con su amante"
+    },
+    {
+     "id": "CL-22",
+     "titulo": "El Vaticano declaró cismática la ordenación de obispos lefebvrianos sin aval de León XIV",
+     "resumen": "Un decreto firmado por el cardenal Manuel Fernández estableció que los seis obispos de la Fraternidad Sacerdotal San Pío X que rechazan documentos papales cometieron \"un acto de naturaleza cismática\" al ser ordenados sin autorización.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/mundo/confirmado-vaticano-declaro-acto-cismatico-ordenacion-obispos-lefebvrianos-aval-leon-xiv_0_9QTOWH48vU.html",
+     "imagen": "https://www.clarin.com/img/2026/12/01/SQnwnQRW9_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "10:10",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Confirmado: el Vaticano declaró acto cismático la ordenación de obispos lefebvrianos sin el aval de León XIV"
+    },
+    {
+     "id": "IB-22",
+     "titulo": "La purga de Xi Jinping alcanza a un dirigente con proyección en el Partido Comunista chino",
+     "resumen": "El 24 de noviembre se anunció una investigación contra Chen Jining, máxima autoridad del Partido Comunista en Shanghái e integrante del Politburó, por \"graves violaciones de la disciplina y la ley\". Su caída se produce en la antesala del congreso partidario de 2027 que renovará la dirigencia china.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2026/12/01/pelea-por-el-poder-en-china-que-revelan-las-purgas-de-xi-jinping-y-la-misteriosa-caida-del-lider-del-partido-comunista-de-shanghai/",
+     "imagen": "https://www.infobae.com/resizer/v2/IMGCOWSINNF75NWUFIB5THAJWI.JPG?auth=cb184c370d06bcf2cda23ccb9438bc453eb0393f30783639d6b3f69fc3a5ba8d&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "09:55",
+     "autor": "Andrea Bonzo",
+     "titulo_original": "Pelea por el poder en China: qué revelan las purgas de Xi Jinping y la misteriosa caída del líder del Partido Comunista de Shanghai"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Europa y geopolítica",
+   "intro": "Le Grand Continent analiza el desplazamiento de la narrativa mundial hacia China y cuestiona la publicación del diario íntimo del papa Francisco.",
+   "notas": [
+    {
+     "id": "GC-01",
+     "titulo": "Le Grand Continent: \"el fin de Occidente es una oportunidad para Europa\"",
+     "resumen": "La revista analiza que, por primera vez en la historia reciente, la narrativa mundial dominante es china, en referencia al relato que proyectó Xi Jinping desde Shenzhen el 18 de noviembre sobre el fin del \"siglo de la humillación\" y el reenfoque del mundo hacia el Imperio del Medio. Para Le Grand Continent, ese desplazamiento obliga a Europa a repensar su lugar y extraer lecciones del ascenso chino en lugar de limitarse a resistirlo.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/12/01/el-fin-de-occidente-es-una-oportunidad-para-europa/",
+     "imagen": "https://legrandcontinent.eu/es/wp-content/uploads/sites/2/2026/11/Kunyu_Wanguo_Quantu_坤輿萬國全圖-125x56.jpeg",
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "09:56",
+     "autor": "Louis Puel",
+     "titulo_original": "El fin de Occidente es una oportunidad para Europa"
+    },
+    {
+     "id": "GC-02",
+     "titulo": "Le Grand Continent cuestiona la publicación del diario íntimo del papa Francisco",
+     "resumen": "La revista analiza la decisión del cardenal Víctor Manuel Fernández de publicar una antología de los escritos privados del papa Francisco, compilada según sus propios criterios, y la describe como una falta de buen gusto sin precedentes en la historia del catolicismo romano. Según uno de los grandes historiadores de la Iglesia citado por la publicación, el episodio también constituye una falta contra la interpretación histórica de la figura jesuita de Francisco.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/12/01/de-verdad-vio-el-diablo-al-papa/",
+     "imagen": null,
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "06:24",
+     "autor": "anainesfernandez",
+     "titulo_original": "¿De verdad vio el diablo al papa?"
+    }
+   ],
+   "id": "europa-y-geopolitica"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "LN-17",
+     "titulo": "Messi encabeza la lista confirmada de figuras para la despedida de Carlos Tevez",
+     "resumen": "La Bombonera se prepara para el partido homenaje \"Adiós Apache\" el domingo 20 de diciembre, con Lionel Messi a la cabeza de la nómina de estrellas confirmadas. Según Transfermarkt, Messi y Tevez jugaron 47 partidos juntos en la Selección argentina.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/la-lista-de-todos-los-jugadores-confirmados-para-la-despedida-de-carlos-tevez-nid01122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/URY7DMB5WRD2HPWVJGGVKRQOMI.JPG?auth=d6b940bedb4ac17cb93ffa6c7c95eecd24c7e078edf2f528e096916cd3851985&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "08:39",
+     "autor": "",
+     "titulo_original": "La lista de todos los jugadores confirmados para la despedida de Carlos Tevez"
+    },
+    {
+     "id": "LN-22",
+     "titulo": "Cadillac no sumó puntos en su primer año de Fórmula 1 y su socio mayoritario busca vender",
+     "resumen": "La escudería debutante no logró sumar puntos en 2026 y Mark Walter, director ejecutivo de TWG Global y socio mayoritario del equipo, analiza vender su porcentaje en US$ 3.000 millones en medio de una investigación por estafa que lo afecta. Mercedes, en tanto, retuvo los títulos de Pilotos y Constructores tras el Gran Premio de Qatar.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/automovilismo/cadillac-en-apuros-el-equipo-no-sumo-puntos-y-el-socio-mayoritario-es-investigado-por-estafa-y-nid01122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/6ZHCBGJPARCWPNBOCXPNWTWKJE.jpg?auth=55c4db4c4f1f70690fcc351c33d662f225c94ab2fb759c5847fb258ef8b4defd&smart=true&width=900&height=601",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "08:08",
+     "autor": "Alberto Cantore",
+     "titulo_original": "Cadillac, en apuros: el equipo no sumó puntos y el socio mayoritario es investigado por estafa y quiere salir de la F.1"
+    },
+    {
+     "id": "AM-15",
+     "titulo": "Franco Colapinto cierra la temporada de Fórmula 1 este fin de semana en Abu Dabi",
+     "resumen": "Colapinto y el resto de los pilotos disputan la última fecha del campeonato 2026 en el circuito de Yas Marina, tras el intenso fin de semana que tuvo lugar en Qatar.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/deportes/ultima-fecha-formula-1-el-gran-premio-abu-dabi-cronograma-completo-y-como-verlo-vivo-n6351177",
+     "imagen": "https://media.ambito.com/p/57af36919a15ae1f5c6c5034977d5b13/adjuntos/239/imagenes/043/806/0043806964/1200x675/979x622:999x642/abu-dabi-gp.jpeg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "10:54",
+     "autor": "",
+     "titulo_original": "Última fecha de Fórmula 1 en el Gran Premio de Abu Dabi: cronograma completo y cómo verlo en vivo"
+    },
+    {
+     "id": "CL-24",
+     "titulo": "Matías Biscay está cerca de asumir como entrenador de Huracán",
+     "resumen": "Tras separarse de Marcelo Gallardo en River, Biscay negocia con la dirigencia de Huracán para cubrir la vacante que dejó la renuncia de Diego Martínez. El aspecto económico es el punto clave que resta definir para que sea su primera experiencia como director técnico principal.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/separarse-gallardo-matias-biscay-cerca-asumir-entrenador-huracan_0_uEjLwM5KVX.html",
+     "imagen": "https://www.clarin.com/img/2026/12/01/IyGHSdcyH_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "10:03",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Tras separarse de Gallardo, Matías Biscay está cerca de asumir como entrenador de Huracán"
+    },
+    {
+     "id": "CL-09",
+     "titulo": "Por primera vez en 97 años, una fecha de la Serie A no tuvo goles de futbolistas italianos",
+     "resumen": "Los 22 goles del último fin de semana en el torneo italiano fueron convertidos por jugadores extranjeros, con una destacada presencia de atacantes argentinos, algo inédito desde 1929.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/inedito-serie-primera-vez-97-anos-fecha-goles-futbolistas-italianos-brillaron-argentinos_0_TBLTJu0ZbP.html",
+     "imagen": "https://www.clarin.com/img/2026/11/29/vnwIxQMqI_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "11:41",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Inédito en la Serie A: por primera vez en 97 años, una fecha no tuvo goles de futbolistas italianos y brillaron los argentinos"
+    },
+    {
+     "id": "LN-23",
+     "titulo": "Los Pumas cierran un 2026 caótico con un progreso menor al esperado",
+     "resumen": "El seleccionado argentino de rugby tuvo un año con numerosos imprevistos y un funcionamiento oscilante, con objetivos de crecimiento no cumplidos pese al triunfo ante Escocia, a once meses del Mundial de Australia.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/rugby/balance-2026-un-ano-caotico-y-un-progreso-menor-al-esperado-que-mantiene-a-los-pumas-en-un-estado-de-nid01122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/5K2XQNKMZ5A5FADHGAVHR2IQFE.jpg?auth=e8bcf1eb0e840bb3f61ceaf048505f5738e7abb37425bb8b88d6e11484f954a8&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "08:00",
+     "autor": "Alejo Miranda",
+     "titulo_original": "Balance 2026: un año caótico y un progreso menor al esperado que mantiene a los Pumas en un estado de incertidumbre"
+    },
+    {
+     "id": "IB-20",
+     "titulo": "Juan Estévez, el tenista bonaerense de 21 años que ganó dos torneos seguidos y un premio de 40.000 dólares",
+     "resumen": "El jugador de 25 de Mayo se consagró campeón en los M15 de Roldán y Olavarría tras una racha de ocho eliminaciones en primera ronda, y sumó un tercer título en el año tras el de La Plata en marzo. Su próximo desafío será la Next Gen en La Semana del Tenis.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2026/11/30/el-joven-tenista-que-gano-dos-torneos-seguidos-en-el-pais-y-logro-un-premio-de-usd-40000-no-voy-a-tener-que-pedirles-plata-a-mis-viejos/",
+     "imagen": "https://www.infobae.com/resizer/v2/2WJ5MRZ5QBAJ5F37FFR65DI33Q.jpg?auth=3d65792854d61dea8acf0fdd03e9dc439d5654d9477a86790d9b73c9bfea22ea&smart=true&width=740&height=530",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:25",
+     "autor": "",
+     "titulo_original": "El joven tenista que ganó dos torneos seguidos en el país y logró un premio de USD 40.000: “No voy a tener que pedirles plata a mis viejos”"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "IP-21",
+     "titulo": "Se viene la primera Fiesta del Pan Dulce Artesanal en un pueblo bonaerense",
+     "resumen": "La localidad de la provincia de Buenos Aires es ideal para visitar en familia y albergará, además del festejo central, una feria de panaderos y emprendedores, un concurso gastronómico y música en vivo.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/turismo/470520-fiesta-pan-dulce-villa-lia-entrada-gratis-degustacion",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/630977.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "07:45",
+     "autor": "",
+     "titulo_original": "Se viene la primera Fiesta del Pan Dulce Artesanal: cuándo y dónde será"
+    },
+    {
+     "id": "LN-24",
+     "titulo": "La inteligencia artificial eligió la mejor playa de Uruguay para este verano",
+     "resumen": "Entre los destinos más elegidos por los argentinos en la costa uruguaya, como Punta del Este, Punta del Diablo, La Paloma y Piriápolis, una consulta a ChatGPT arrojó una recomendación que sorprendió a los usuarios.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/tecnologia/la-ia-definio-la-playa-de-uruguay-que-hay-que-visitar-este-verano-y-nadie-se-esperaba-esa-definicion-nid30112026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/YBHFFXM3WVDNBOJTD2G3YBY5FI.png?auth=681928153b3c526c340b13b9ce389a9b520945699c81e658cad6e787720be45a&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "07:46",
+     "autor": "",
+     "titulo_original": "La IA definió la playa de Uruguay que hay que visitar este verano y nadie se esperaba esa definición"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "CR-06",
+     "titulo": "Fundación Huésped denunció que el Gobierno no distribuyó test de VIH y subejecutó el presupuesto de Salud",
+     "resumen": "En el Día Mundial de la Lucha contra el Sida, la organización afirmó que el Ministerio de Salud no distribuyó los insumos previstos en el Programa Nacional de VIH durante 2026 y detectó subejecución presupuestaria al tercer trimestre del año. En el último año se registraron casi 7.000 nuevos diagnósticos en el país.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/dia-mundial-del-sida-denuncian-que-el-gobierno-no-distribuyo-los-test-de-vih-y-que-subejecuto-el-presupuesto-de-salud/",
+     "imagen": "https://www.cronista.com/resizer/v2/BFZPLKF665EDNN4JYJ64HHSBWY.jpg?auth=2a677e17235e60edc8470a49354b44bc53b741df00c58a8c26459eca7be81429&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:35",
+     "autor": "",
+     "titulo_original": "Día Mundial del Sida: denuncian que el Gobierno no distribuyó los test de VIH y que subejecutó el presupuesto de Salud"
+    },
+    {
+     "id": "IP-14",
+     "titulo": "La Justicia ordenó a PAMI cubrir el 100% de Ozempic a una afiliada con diabetes tipo 2",
+     "resumen": "El Tribunal Superior de Justicia priorizó la indicación médica y el derecho a la salud de la paciente y ordenó la cobertura total de semaglutida para el control de su diabetes avanzada.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/legales/470619-fallo-judicial-pami-debera-garantizar-la-cobertura-total-de-ozempic",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/05/616585.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "09:45",
+     "autor": "",
+     "titulo_original": "La Justicia ordenó al PAMI cubrir el 100% de Ozempic a una afiliada con diabetes tipo 2"
+    },
+    {
+     "id": "IB-25",
+     "titulo": "Tormentas y un fuerte descenso de temperatura golpean al AMBA durante toda la jornada",
+     "resumen": "Un frente frío que ingresó con lluvia y viento provocará chaparrones intermitentes hasta la noche en el Área Metropolitana, después de un lunes que había llegado a los 35 grados. Las temperaturas bajarán progresivamente hasta rozar los 14 grados el jueves.",
+     "relacionadas": [
+      {
+       "id": "LN-09",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Llega un brusco descenso de temperaturas a Buenos Aires y una mínima de 9 grados a principios de diciembre",
+       "url": "https://www.lanacion.com.ar/sociedad/llega-un-brusco-descenso-de-temperaturas-a-buenos-aires-y-una-minima-de-9-grados-a-principios-de-nid01122026/"
+      },
+      {
+       "id": "LN-15",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Del calor extremo a la lluvia: a qué hora llegan las tormentas en el AMBA y a cuánto baja la temperatura",
+       "url": "https://www.lanacion.com.ar/sociedad/del-calor-extremo-a-la-lluvia-a-que-hora-llegan-las-tormentas-en-el-amba-y-a-cuanto-baja-la-nid01122026/"
+      },
+      {
+       "id": "CL-26",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Súper Niño en Argentina, en VIVO: rigen alertas del SMN por tormentas en veinte provincias",
+       "url": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-rigen-alertas-smn-tormentas-veinte-provincias_0_AommJcpBxd.html"
+      }
+     ],
+     "url": "https://www.infobae.com/sociedad/2026/12/01/calor-extremo-en-el-amba-a-que-hora-llegan-las-tormentas-y-cuanto-bajara-la-temperatura/",
+     "imagen": "https://www.infobae.com/resizer/v2/ULC5H2K6MNCMJBJO6TKYD4J6NA.webp?auth=5963a211e48530b2c016a6f3b0290b5b0a756f34db5e844cee0711798668c75b&smart=true&width=610&height=343",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "09:10",
+     "autor": "",
+     "titulo_original": "Calor extremo y lluvias en el AMBA: a qué hora llegan las tormentas y cuánto bajará la temperatura"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buen día. Este es el resumen del mediodía del martes primero de diciembre.\n\nEl panorama de este mediodía está marcado por la tensión financiera que arrancó el mes: el riesgo país volvió a superar los mil puntos y los bonos soberanos caen hasta uno coma siete por ciento, mientras el dólar mayorista sigue en alza después de subir casi cinco por ciento en noviembre. En el plano empresario, Telecom obtuvo el aval regulatorio definitivo y arrancó la fusión con Telefónica, YPF selló junto a las petroleras ENI y XRG la mayor inversión privada de la historia argentina para exportar gas natural licuado, y el Gobierno aprobó un nuevo régimen de incentivo para que la colombiana GeoPark invierta en Vaca Muerta. En España, Alberto Núñez Feijóo presentó su plan de gobierno sin confirmar un pacto con Vox, y en Washington el máximo ejecutivo de Nvidia declaró ante el Congreso por el escándalo de espionaje chino que sacude a la empresa.\n\nUn repaso de los números del día. El dólar oficial cotiza en mil seiscientos treinta y cinco pesos y el mayorista en mil seiscientos diecisiete pesos, ambos en alza respecto de ayer. El dólar blue baja a mil seiscientos sesenta y cinco pesos y el dólar MEP se ubica en mil seiscientos cincuenta y seis pesos. El riesgo país, que había cerrado ayer en novecientos ochenta y cinco puntos, llegó a superar los mil veinte puntos durante la rueda de hoy. El oro cotiza en tres mil seiscientos setenta y cuatro dólares la onza.\n\nEn política, el resultado electoral en España sigue marcando la agenda. Feijóo habló en la sede de su partido y prometió una reconstrucción gobernando para todos, aunque todavía no confirmó negociaciones con Vox para alcanzar la mayoría parlamentaria. En Casa Rosada, Javier Milei celebró en las redes sociales la derrota del socialismo español y el Gobierno apuesta a relanzar el vínculo bilateral, enfriado en los últimos años por la tensión con Pedro Sánchez. En el plano local, el legislador porteño Horacio Rodríguez Larreta dijo que no tendría problema en reunirse con Cristina Kirchner para analizar un frente electoral de cara a dos mil veintisiete. En Formosa, la Corte Suprema podría resolver pronto si el gobernador Gildo Insfrán puede ir por un noveno mandato consecutivo. Y el subsecretario de Operaciones de la Secretaría de Inteligencia, Diego Kravetz, anunció que deja el cargo para competir por la intendencia de Lanús el año próximo.\n\nEn economía, la city abrió diciembre con el mismo nerviosismo con que cerró noviembre. Según El Cronista, el riesgo país que elabora JP Morgan subió hoy a mil cuatro puntos básicos y los bonos soberanos en dólares caen hasta uno coma siete por ciento, en medio de dudas sobre el financiamiento del país de cara a las elecciones de dos mil veintisiete. El directorio del Fondo Monetario Internacional se reunirá antes de fin de mes para evaluar la tercera revisión del programa, cuya aprobación implicaría un desembolso de novecientos millones de dólares. La liquidación de divisas del agro saltó ciento sesenta y uno por ciento interanual en noviembre, aunque cayó treinta por ciento frente a octubre. La industria, en tanto, no encuentra piso: cayó uno coma nueve por ciento en octubre y acumula una baja de dos coma seis por ciento en el año. El Merval cerró noviembre con una caída cercana al quince por ciento en dólares, aunque los analistas ya reordenan sus carteras hacia energía, exportadoras y deuda corporativa para diciembre.\n\nEn negocios y empresas, la noticia central es el proyecto Argentina LNG. YPF, la petrolera italiana ENI y la emiratí XRG firmaron la decisión final de invertir cincuenta mil setecientos cincuenta millones de dólares hasta el año dos mil cincuenta para convertir a la Argentina en el sexto exportador mundial de gas natural licuado, con una primera etapa financiada con capital propio, deuda y préstamos de organismos multilaterales. En paralelo, el Gobierno aprobó un nuevo régimen de incentivo para que la petrolera colombiana GeoPark invierta más de mil millones de dólares en dos bloques de Vaca Muerta, con una proyección de seiscientos ochenta puestos de trabajo. Telecom, por su parte, obtuvo las autorizaciones definitivas y arrancó la fusión con Telefónica Móviles Argentina, una operación de mil doscientos cuarenta y cinco millones de dólares; la marca Movistar desaparecerá recién en dos mil veintisiete. Y las acciones de los bancos Galicia, BBVA, Supervielle y Macro cotizan en mínimos históricos, mientras el sector espera que la recuperación llegue el año próximo.\n\nEn impuestos, laboral y normativa, el Fondo de Asistencia Laboral, que entró en vigencia hoy, sigue siendo la noticia central: las empresas deberán integrar mensualmente entre uno y dos coma cinco por ciento de la masa salarial en cuentas individuales para cubrir futuras indemnizaciones, y ARCA ya publicó el instructivo paso a paso para la adhesión. También comenzó a funcionar el nuevo sistema para unificar las percepciones de Ingresos Brutos, llamado SIRCIP, que arranca en seis provincias y busca reducir la acumulación de saldos a favor de las empresas. Y quienes quieran recuperar deducciones del Impuesto a las Ganancias tienen plazo hasta el quince de diciembre para cargarlas en el sistema SIRADIG.\n\nEn consumo, construcción y retail, el Banco Nación definió que adelantar el cobro de un certificado de obra cuesta la tasa TAMAR más seis puntos porcentuales para las pequeñas y medianas empresas constructoras, una herramienta de financiamiento mientras se espera el pago de las obras certificadas. Una conocida cadena de electrodomésticos sigue cerrando locales en medio de la caída de ventas del sector, y hoy aumentó cuatro coma dos por ciento el transporte público porteño, con subas también en los colectivos bonaerenses.\n\nEn el mundo, el líder norcoreano Kim Jong-un llegó a Pekín en su primera visita de Estado y fue recibido por el presidente chino Xi Jinping con un banquete y promesas de apoyo firme a su liderazgo. En Israel, el exjefe del Estado Mayor Gadi Eisenkot sumó a su coalición a los partidos de Naftali Bennett y Yair Lapid y avanza en su intento de desplazar al primer ministro Benjamin Netanyahu. Y en Washington, el máximo ejecutivo de Nvidia, Jensen Huang, declaró a puertas cerradas ante el Congreso que no compartió información sensible con una presunta espía china con la que mantuvo una relación personal, mientras el gobierno de Donald Trump evalúa comprar una participación en la empresa.\n\nLe Grand Continent analiza dos temas en esta edición. Por un lado, sostiene que el fin de la hegemonía occidental puede ser una oportunidad para que Europa repiense su lugar en el mundo, a partir del relato que exhibió Xi Jinping en Shenzhen a mediados de noviembre. Por otro lado, cuestiona con dureza la publicación del diario íntimo del papa Francisco, impulsada por el cardenal Víctor Manuel Fernández, a la que describe como una falta de buen gusto sin precedentes en la historia del catolicismo.\n\nEn deportes, Lionel Messi encabeza la lista de figuras confirmadas para la despedida de Carlos Tevez, que se jugará en la Bombonera el domingo veinte de diciembre. En la Fórmula uno, la escudería Cadillac no sumó puntos en su primer año en la categoría y su socio mayoritario busca vender su parte del equipo en tres mil millones de dólares; este fin de semana, en Abu Dabi, Franco Colapinto y el resto de los pilotos cierran la temporada dos mil veintiséis. En el fútbol argentino, Matías Biscay está cerca de asumir como entrenador de Huracán tras su salida de River junto a Marcelo Gallardo. En Italia, por primera vez en noventa y siete años, una fecha de la Serie A no tuvo goles de futbolistas locales, con una destacada presencia de atacantes argentinos. Los Pumas, por su parte, cierran un dos mil veintiséis caótico y con un progreso menor al esperado, a once meses del Mundial de Australia. Y en el tenis, el bonaerense Juan Estévez, de veintiún años, ganó dos torneos seguidos y sumó un premio de cuarenta mil dólares.\n\nEn turismo, un pueblo de la provincia de Buenos Aires se prepara para la primera Fiesta del Pan Dulce Artesanal, con feria de panaderos, concurso gastronómico y música en vivo. Y para quienes piensan en el verano uruguayo, una consulta a una inteligencia artificial arrojó una recomendación de playa que sorprendió a varios usuarios.\n\nEso fue todo por ahora. La próxima edición sale a las seis de la tarde.",
+ "slug": "2026-12-01-mediodia",
+ "generado_ba": "01/12/2026 15:16"
+}
