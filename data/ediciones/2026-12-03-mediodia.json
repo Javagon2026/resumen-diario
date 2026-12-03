@@ -1,0 +1,915 @@
+{
+ "fecha": "2026-12-03",
+ "edicion": "mediodia",
+ "titulo": "Riesgo país supera 1.000 puntos, cae el Bitcoin y avanza Vicuña",
+ "apertura": "El riesgo país volvió a superar los 1.000 puntos básicos este jueves, con picos de hasta 1.054 unidades, en una jornada marcada además por el derrumbe del Bitcoin tras una advertencia conjunta de ciberseguridad de las grandes tecnológicas. En el plano empresario, BHP y Lundin Mining confirmaron una inversión de US$ 8.700 millones para el proyecto minero Vicuña en San Juan, YPF consiguió el mayor financiamiento corporativo de la historia argentina e IRSA reabrió el shopping de Haedo como outlet. En el resto de la agenda, el Senado de Estados Unidos interrogó al CEO de Nvidia por el contrabando de chips hacia China y Boca Juniors confirmó los invitados a la despedida de Carlos Tevez.",
+ "claves": [
+  "El riesgo país volvió a superar los 1.000 puntos básicos, con picos de hasta 1.054 unidades, en medio de caídas de bonos y acciones argentinas.",
+  "Grandes tecnológicas (Apple, Google, Microsoft, Anthropic, OpenAI) advirtieron sobre una amenaza de ciberseguridad vinculada a la computación cuántica, lo que desató una fuerte caída del Bitcoin, que llegó a rozar los US$ 51.000.",
+  "BHP y Lundin Mining confirmaron una inversión de US$ 8.700 millones para la primera etapa del proyecto minero Vicuña en San Juan, dentro del RIGI.",
+  "YPF obtuvo un financiamiento de US$ 1.700 millones de 12 bancos internacionales para Argentina LNG, el mayor préstamo corporativo conseguido por una empresa argentina.",
+  "IRSA reabrió el shopping de Haedo, ahora Oeste Outlet, tras una inversión de US$ 23 millones.",
+  "El Congreso debatirá en sesiones extraordinarias once proyectos, entre ellos el Súper RIGI, un mercado de carbono y un régimen de incentivo a inversiones.",
+  "El CEO de Nvidia, Jensen Huang, declaró ante el Senado de Estados Unidos en medio de una investigación que vincula chips de la empresa con un satélite chino usado por Irán contra bases militares estadounidenses.",
+  "Boca Juniors sumó su tercer título en 25 días y confirmó a Lionel Messi y Franco Colapinto entre los invitados a la despedida de Carlos Tevez, el 20 de diciembre."
+ ],
+ "cifras": [
+  {
+   "nombre": "Inversión RIGI en el proyecto minero Vicuña (cobre, oro y plata)",
+   "valor": "US$ 8.700 millones",
+   "fuente": "CL-04"
+  },
+  {
+   "nombre": "Cartera total del RIGI (32 proyectos aprobados)",
+   "valor": "US$ 131.000 millones",
+   "fuente": "CR-03"
+  },
+  {
+   "nombre": "Índice del dólar estadounidense (DXY)",
+   "valor": "+105 puntos",
+   "variacion": "máximo en 21 meses",
+   "fuente": "AM-21"
+  },
+  {
+   "nombre": "Pobreza multidimensional (UCA)",
+   "valor": "43,4%",
+   "variacion": "vs. 32,3% del INDEC; Infobae cita 38,3%",
+   "fuente": "AM-15"
+  },
+  {
+   "nombre": "Trabajadores argentinos con burnout (Bumeran)",
+   "valor": "67%",
+   "variacion": "-25 p.p. vs. 2025",
+   "fuente": "IB-14"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "IB-17",
+     "titulo": "Bullrich afirmó que ganó el juicio a Alberto Fernández por la negociación con Pfizer",
+     "resumen": "La senadora Patricia Bullrich afirmó que ganó el juicio que le habían iniciado el expresidente Alberto Fernández y el exministro de Salud Ginés González García por sus declaraciones sobre supuestos pedidos de sobornos en la negociación de vacunas Pfizer durante la pandemia. Fernández le reclamaba 100 millones de pesos por esos dichos. \"Lo gané\", afirmó Bullrich, que ratificó que \"hubo cosas raras en el medio\" de esas tratativas.",
+     "relacionadas": [
+      {
+       "id": "CL-02",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Bullrich reveló que le ganó a Alberto Fernández el juicio por sus críticas a la negociación con Pfizer en la pandemia: \"La Justicia me dio la razón\"",
+       "url": "https://www.clarin.com/politica/bullrich-revelo-gano-alberto-fernandez-juicio-criticas-negociacion-pfizer-pandemia-justicia-dio-razon_0_LDoEzNSxVT.html"
+      }
+     ],
+     "url": "https://www.infobae.com/politica/2026/12/03/covid-19-bullrich-dijo-que-le-gano-un-juicio-a-alberto-fernandez-por-una-denuncia-sobre-coimas-a-un-laboratorio/",
+     "imagen": "https://www.infobae.com/resizer/v2/4W6BDYRATBCKLINH7M2TKYKDP4.jpg?auth=1c492572fb0a1ad9b1395e1767c5cb676db8b51ae66cdcc7fbf7839a97b60f92&smart=true&width=900&height=507",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "11:11",
+     "autor": "",
+     "titulo_original": "Covid-19: Bullrich dijo que le ganó un juicio a Alberto Fernández por una denuncia sobre coimas a un laboratorio"
+    },
+    {
+     "id": "CL-05",
+     "titulo": "Martín Menem presiona para suspender las PASO en 2027",
+     "resumen": "Tras ser reelecto como presidente de la Cámara de Diputados, Martín Menem impulsa la suspensión de las PASO para 2027 y se mostró optimista sobre conseguir los votos necesarios. El legislador libertario sostuvo que no se puede \"votar cada dos años\" y pidió que los partidos resuelvan sus internas \"sin que la gente lo soporte con sus impuestos\".",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/reelecto-presidente-diputados-martin-menem-presiona-suspender-paso-engendro-creo-kirchnerismo_0_fZv9BYIObt.html",
+     "imagen": "https://www.clarin.com/img/2026/12/03/LuIR6726V_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "11:41",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Tras ser reelecto como presidente de Diputados, Martín Menem presiona para suspender las PASO: “Es un engendro que creó el kirchnerismo”"
+    },
+    {
+     "id": "AM-01",
+     "titulo": "Menem rechazó la suba de dietas que había reclamado Pichetto",
+     "resumen": "El presidente de la Cámara de Diputados, Martín Menem, rechazó la suba de las dietas legislativas que había reclamado Miguel Ángel Pichetto, jefe del bloque Encuentro Federal, y calificó de \"magros\" los sueldos de 6,5 millones de pesos. Menem sostuvo que \"la gente no gana 6,5 millones de pesos\" y defendió los recortes vigentes en el Palacio Legislativo, mientras Pichetto había pedido revisar la distancia entre los ingresos de diputados y senadores.",
+     "relacionadas": [
+      {
+       "id": "CR-21",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "El polémico reclamo de Pichetto para aumentar los “magros” sueldos de los diputados: cobran $ 6,5 millones",
+       "url": "https://www.cronista.com/economia-politica/el-polemico-reclamo-de-pichetto-para-aumentar-los-magros-sueldos-de-los-diputados-cobran-65-millones/"
+      }
+     ],
+     "url": "https://www.ambito.com/politica/martin-menem-rechazo-el-aumento-las-dietas-diputados-la-gente-no-gana-65-millones-n6352142",
+     "imagen": "https://media.ambito.com/p/26547de511c64f8d67712af9f6aaf877/adjuntos/239/imagenes/043/383/0043383922/1200x675/896x301:916x321/martin-menem.jpeg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "12:02",
+     "autor": "",
+     "titulo_original": "Martín Menem rechazó el aumento de las dietas en Diputados: \"La gente no gana $6,5 millones\""
+    },
+    {
+     "id": "CL-16",
+     "titulo": "Milei visita una planta de Toyota antes de viajar a Uruguay por el Mercosur",
+     "resumen": "El presidente Javier Milei visitará este jueves por la tarde una planta de Toyota, acompañado por su hermana Karina Milei, el jefe de Gabinete Diego Santilli y el ministro de Economía Luis Caputo, antes de viajar a Uruguay para la cumbre del Mercosur.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/javier-milei-medidas-vivo-presidente-visita-planta-automotriz-viaje-uruguay-mercosur_0_AqArJTeKfi.html",
+     "imagen": "https://www.clarin.com/img/2026/12/03/yZOHrzdoV_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "10:11",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Javier Milei y sus medidas, EN VIVO: el Presidente visita una planta automotriz antes de su viaje a Uruguay por el Mercosur"
+    },
+    {
+     "id": "AM-03",
+     "titulo": "Jorge Macri se encamina a conseguir la aprobación del Presupuesto 2027 de la Ciudad",
+     "resumen": "El jefe de Gobierno porteño Jorge Macri se encamina a conseguir la aprobación del Presupuesto 2027 de la Ciudad, que el oficialismo llevará a sesión este mediodía junto con los dictámenes de las leyes Arancelaria e Impositiva.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/politica/jorge-macri-se-encamina-conseguir-la-aprobacion-del-presupuesto-2027-caba-n6351881",
+     "imagen": "https://media.ambito.com/p/05de0246f74320be493429aa81a47e28/adjuntos/239/imagenes/043/750/0043750679/1200x675/718x306:738x326/legiscaba-prensa-legislatura-portena.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "12:00",
+     "autor": "",
+     "titulo_original": "Jorge Macri se encamina a conseguir la aprobación del Presupuesto 2027 de CABA"
+    },
+    {
+     "id": "AM-23",
+     "titulo": "El Congreso debatirá en extraordinarias el Súper RIGI y un nuevo mercado de carbono",
+     "resumen": "El Congreso debatirá en sesiones extraordinarias, entre el 1 y el 31 de diciembre, un temario de once iniciativas que incluye el Presupuesto 2027, la reforma electoral, el Súper RIGI y el acuerdo comercial con Estados Unidos. El Poder Ejecutivo sumó además, por decreto, un proyecto de mercado de carbono y un régimen de incentivo a inversiones. Para una empresa: el Súper RIGI y el nuevo régimen de incentivos podrían ampliar los beneficios impositivos para proyectos de inversión de gran escala.",
+     "relacionadas": [
+      {
+       "id": "AM-26",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El Gobierno sumó el mercado de carbono y un régimen de incentivo a inversiones al temario de sesiones extraordinarias",
+       "url": "https://www.ambito.com/politica/el-gobierno-sumo-el-mercado-carbono-y-un-regimen-incentivo-inversiones-al-temario-extraordinarias-n6351993"
+      }
+     ],
+     "url": "https://www.ambito.com/politica/presupuesto-2027-super-rigi-ley-soberania-y-mas-uno-uno-los-proyectos-que-debatira-el-congreso-sesiones-extraordinarias-n6351102",
+     "imagen": "https://media.ambito.com/p/76bb73c6ff2da7811965e749bf7749fc/adjuntos/239/imagenes/043/258/0043258378/congreso.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "08:50",
+     "autor": "",
+     "titulo_original": "Presupuesto 2027, Súper RIGI, ley de Soberanía y más: uno a uno, los proyectos que debatirá el Congreso en sesiones extraordinarias"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "CR-08",
+     "titulo": "El riesgo país volvió a superar los 1.000 puntos básicos",
+     "resumen": "El riesgo país volvió a superar la barrera de los 1.000 puntos básicos este jueves: abrió en 1.012 unidades, llegó a tocar 1.054 en la apertura y hacia las 11 se ubicaba en 1.030 puntos, con una suba de más del 3% frente al cierre previo de 996, según El Cronista e Infobae. Los bonos soberanos en dólares caen hasta 1,75% y las acciones argentinas operan en baja, en medio de las dudas sobre el programa financiero de 2027. Para una empresa: un riesgo país en alza encarece el costo de financiamiento externo y presiona sobre el crédito en dólares.",
+     "relacionadas": [
+      {
+       "id": "IB-16",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "El riesgo país vuelve a subir y supera los 1.000 puntos básicos en la apertura de los mercados",
+       "url": "https://www.infobae.com/economia/2026/12/03/el-riesgo-pais-da-otro-salto-y-supera-los-1000-puntos-basicos-en-la-apertura-de-los-mercados/"
+      },
+      {
+       "id": "CL-15",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "El riesgo país no frena: volvió a superar los 1.000 puntos en otro día de caída de los bonos argentinos",
+       "url": "https://www.clarin.com/economia/riesgo-pais-frena-volvio-superar-1000-puntos-dia-caida-bonos-argentinos_0_gLeYX2muwZ.html"
+      },
+      {
+       "id": "LN-11",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Javier Milei y sus medidas, en VIVO: el Presidente dijo que “la minería les va a dar autonomía” a las provincias",
+       "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-dijo-que-la-mineria-les-va-a-dar-autonomia-a-las-nid03122026/"
+      }
+     ],
+     "url": "https://www.cronista.com/finanzas-mercados/el-riesgo-pais-se-enamora-de-los-1000-puntos-y-vuelve-a-superar-ese-nivel-caen-bonos-y-acciones/",
+     "imagen": "https://www.cronista.com/resizer/v2/CAGINVUKONBQDA2GIR7C43WFCE.png?auth=20b50a32d4d8c3de5b4b9557747dbd3054c74a183bbac3660360f6a0ee95e1fc&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:23",
+     "autor": "Pilar Wolffelt",
+     "titulo_original": "El riesgo país se enamora de los 1000 puntos y vuelve a superar ese nivel: caen bonos y acciones"
+    },
+    {
+     "id": "CR-09",
+     "titulo": "Tecnológicas y la NSA advierten sobre una amenaza de ciberseguridad vinculada a la IA",
+     "resumen": "Grandes empresas tecnológicas y de inteligencia artificial, entre ellas Apple, Google, Microsoft, Anthropic y OpenAI, lanzaron un llamado conjunto para adoptar de inmediato estándares de cifrado más estrictos, después de que la Agencia de Seguridad Nacional de Estados Unidos advirtiera sobre una amenaza \"significativa\" para los sistemas criptográficos que protegen datos sensibles como transferencias bancarias. La advertencia generó una ola de ventas en los mercados financieros globales.",
+     "relacionadas": [
+      {
+       "id": "CL-19",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Las empresas tecnológicas hacen un llamado urgente para que se mejore la seguridad ante la amenaza de la IA",
+       "url": "https://www.clarin.com/mundo/empresas-tecnologicas-hacen-llamado-urgente-mejore-seguridad-amenaza-ia_0_CSETzHybHi.html"
+      }
+     ],
+     "url": "https://www.cronista.com/financial-times/eeuu-y-las-tecnologicas-alertan-sobre-una-amenaza-que-podria-dejar-expuestos-millones-de-mensajes-y-datos/",
+     "imagen": "https://www.cronista.com/resizer/v2/SYBK2J5QRJAMXM5HSNKJQUEFFU.jpg?auth=ba55b4081395323e05836a63d814bae8883aa56de7d5f89a08008e6fb99b4fa0&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:18",
+     "autor": "Tom Wilson, Michael Acton",
+     "titulo_original": "EE.UU. y las tecnológicas alertan sobre una amenaza que podría dejar expuestos millones de mensajes y datos"
+    },
+    {
+     "id": "CR-11",
+     "titulo": "El Bitcoin se desplomó hasta un 12% por el temor a la computación cuántica",
+     "resumen": "El Bitcoin se desplomó hasta un 12% este jueves y llegó a rozar los 51.000 dólares, su valor mínimo en dos años, arrastrado por la advertencia de ciberseguridad de la NSA y las grandes tecnológicas sobre la amenaza de la computación cuántica. Otras criptomonedas como Ethereum, Solana y Dogecoin cayeron entre 9% y 13% en la misma jornada. En medio de la corrida, JP Morgan publicó por primera vez una proyección a diez años sobre el precio del Bitcoin.",
+     "relacionadas": [
+      {
+       "id": "IP-02",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Se derrumba el Bitcoin y JP Morgan por primera vez proyecta su precio a 10 años",
+       "url": "https://www.iprofesional.com/finanzas/470605-se-derrumba-el-bitcoin-y-jp-morgan-proyecta-su-precio-a-10-anos"
+      },
+      {
+       "id": "IP-03",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Bitcoin se desploma 10%: llegó a u$s52.000 por amenazas a su seguridad",
+       "url": "https://www.iprofesional.com/finanzas/470949-bitcoin-se-desploma-10-por-ciento-amenazas-a-su-seguridad"
+      },
+      {
+       "id": "AM-17",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El Bitcoin se derrumba 12% en un día negro para las cripto y llega a mínimos del año",
+       "url": "https://www.ambito.com/finanzas/el-bitcoin-se-derrumba-14-un-dia-negro-las-cripto-y-llega-minimos-del-ano-n6352038"
+      }
+     ],
+     "url": "https://www.cronista.com/finanzas-mercados/el-bitcoin-cae-a-minimos-de-dos-anos-tras-la-advertencia-de-los-popes-de-la-ia-por-la-seguridad-de-los-sistemas-criptograficos/",
+     "imagen": "https://www.cronista.com/resizer/v2/Y6C3IJUOWJDRJDGXEYEXYR7RMY.556?auth=40a05dcb817552a70c4bd80186d59b3296c9d352489f2473db3e3c2379c34449&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:15",
+     "autor": "Equipo Mesa Web",
+     "titulo_original": "El Bitcoin cae a mínimos de dos años tras la advertencia de los “popes de la IA” por la ciberseguridad"
+    },
+    {
+     "id": "LN-02",
+     "titulo": "Un sociólogo de la UCA cuestionó la medición oficial de pobreza",
+     "resumen": "El sociólogo Agustín Salvia, director del Observatorio de la Deuda Social de la UCA, cuestionó la medición oficial de pobreza y reclamó actualizar la Canasta Básica Total, que a su juicio no refleja el cambio en la composición del gasto de los hogares. El último informe de la UCA sobre pobreza multidimensional generó discrepancias entre las fuentes: Infobae cita un 38,3% y Ámbito un 43,4%, frente al 32,3% de pobreza y 7,5% de indigencia que mide el INDEC. La ministra Sandra Pettovello insistió en que la única medición oficial es la del INDEC.",
+     "relacionadas": [
+      {
+       "id": "IB-21",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "El Gobierno rechazó el dato de pobreza que difundió la UCA y aclaró que la única medición oficial es la del Indec",
+       "url": "https://www.infobae.com/politica/2026/12/03/el-gobierno-rechazo-el-dato-de-pobreza-que-difundio-la-uca-y-aclaro-que-la-unica-medicion-oficial-es-la-del-indec/"
+      },
+      {
+       "id": "AM-15",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Sandra Pettovello cuestionó el dato de pobreza de la UCA y revindicó las estadísticas del INDEC",
+       "url": "https://www.ambito.com/politica/sandra-pettovello-cuestiono-el-dato-pobreza-la-uca-y-revindico-las-estadisticas-del-indec-n6352091"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/economia/agustin-salvia-el-director-del-observatorio-de-la-uca-cuestiono-la-medicion-de-pobreza-del-indec-y-nid03122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/4NK2EZC4FNESLLYUU55KVADKOQ.JPG?auth=26daa542981448325d399ea6afe95698bb69aaa3a3adea8bacf2f3d94a6b8c98&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "12:05",
+     "autor": "",
+     "titulo_original": "Agustín Salvia, el director del Observatorio de la UCA, cuestionó la medición de pobreza del Indec y explicó las diferencias"
+    },
+    {
+     "id": "AM-21",
+     "titulo": "El dólar global alcanzó su nivel más alto en 21 meses ante la expectativa de la Fed",
+     "resumen": "El índice del dólar estadounidense superó los 105 puntos y alcanzó su nivel más alto en 21 meses, ante la expectativa de que la Reserva Federal suba las tasas de interés en su última reunión del año. Japón y Estados Unidos evalúan intervenir para contener al yen. Wall Street, por su parte, extendió las bajas tras la advertencia de ciberseguridad de las tecnológicas, a pocos días de la decisión de la Fed.",
+     "relacionadas": [
+      {
+       "id": "AM-02",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Wall Street extiende las bajas tras las nuevas advertencias sobre la IA y los inversores esperan por la Fed",
+       "url": "https://www.ambito.com/finanzas/los-futuros-wall-street-retroceden-la-espera-del-dato-empleo-y-la-reunion-la-fed-n6352030"
+      }
+     ],
+     "url": "https://www.ambito.com/uruguay/el-dolar-global-sigue-al-alza-la-expectativa-una-suba-tasas-la-reserva-federal-n6352039",
+     "imagen": "https://media.ambito.com/p/5057d8259f45ee5462114e5e8d8b5bf2/adjuntos/351/imagenes/042/302/0042302134/1200x675/smart/dolar-billetejpg.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "09:14",
+     "autor": "",
+     "titulo_original": "El dólar global sigue al alza ante la expectativa de una suba de tasas de la Reserva Federal"
+    },
+    {
+     "id": "AM-18",
+     "titulo": "El petróleo cae pese a los ataques en el estrecho de Ormuz",
+     "resumen": "El precio del petróleo cae mientras el mercado analiza el aumento de la oferta global: la producción de crudo de Estados Unidos alcanzó un máximo histórico por sexta semana consecutiva. Sin embargo, los ataques registrados en el estrecho de Ormuz mantienen un piso elevado para el precio. Para una empresa: una eventual baja sostenida del petróleo podría aliviar costos logísticos y de combustibles, aunque la tensión en Medio Oriente es un factor de riesgo.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/uruguay/el-petroleo-cae-mientras-el-mercado-analiza-el-aumento-la-oferta-y-mas-ataques-medio-oriente-n6352070",
+     "imagen": "https://media.ambito.com/p/c8d21bc5be058bcd98bc129b0538e3a6/adjuntos/351/imagenes/041/959/0041959605/1200x675/smart/petroleo-1jpg.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "09:51",
+     "autor": "",
+     "titulo_original": "El petróleo cae, mientras el mercado analiza el aumento de la oferta y más ataques en Medio Oriente"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "CR-02",
+     "titulo": "BHP y Lundin Mining confirman US$ 8.700 millones para el proyecto Vicuña en San Juan",
+     "resumen": "BHP y Lundin Mining confirmaron la decisión final de inversión por 8.700 millones de dólares para la primera etapa de Vicuña, el proyecto minero en San Juan que explotará los yacimientos de cobre, oro y plata Josemaría y Filo del Sol, con producción prevista desde 2030. La aprobación llega cuatro meses después de que el Gobierno incorporara a Vicuña al RIGI por 9.737 millones de dólares, el mayor monto autorizado hasta ahora en minería. El régimen ya reúne 32 proyectos aprobados por 131.000 millones de dólares en total, con otras 21 iniciativas en evaluación.",
+     "relacionadas": [
+      {
+       "id": "CL-04",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Vicuña confirmó la inversión RIGI de US$ 8.700 millones para la primera mina de cobre en San Juan",
+       "url": "https://www.clarin.com/energia-y-mineria/gobierno-aprobo-inversion-rigi-us-8700-millones-primera-mina-cobre-san-juan_0_46VizzdzZi.html"
+      },
+      {
+       "id": "CR-03",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "Las 3 inversiones más grandes del RIGI y los proyectos que están en carpeta",
+       "url": "https://www.cronista.com/economia-politica/las-3-inversiones-mas-grandes-del-rigi-y-los-proyectos-que-estan-en-carpeta/"
+      }
+     ],
+     "url": "https://www.cronista.com/negocios/luz-verde-para-la-mayor-inversion-minera-del-pais-dos-gigantes-desembolsaran-us-8700-millones-en-san-juan/",
+     "imagen": "https://www.cronista.com/resizer/v2/SNZR6FOA6BFS3JIW2TZJHELG7M.jpg?auth=bf7bbae28fbac4e91ddee288b0733e551a41e51d71764ac8c9f553e6495be90d&smart=true&width=780&height=585",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:57",
+     "autor": "Micaela Mura",
+     "titulo_original": "Luz verde para la mayor inversión minera del país: dos gigantes desembolsarán u$s 8700 millones en San Juan"
+    },
+    {
+     "id": "CR-26",
+     "titulo": "IRSA reabre el shopping de Haedo como Oeste Outlet",
+     "resumen": "IRSA reabre este jueves el histórico shopping de Haedo, ahora rebautizado Oeste Outlet, tras una inversión total de 23 millones de dólares entre la compra del inmueble y su remodelación. El complejo, que preside Eduardo Elsztain, suma más de 50 locales, 14 salas de cine y un espacio recreativo de 3.000 metros cuadrados, y marca el regreso de la compañía a la apertura de shoppings en el país después de más de una década.",
+     "relacionadas": [
+      {
+       "id": "CL-17",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "IRSA invierte US$ 23 millones para recuperar un histórico shopping en la zona oeste",
+       "url": "https://www.clarin.com/economia/irsa-vuelve-apostar-outlets-invertira-us-23-millones-reconvertir-clasico-shopping-oeste_0_QNEqAa1myt.html"
+      },
+      {
+       "id": "IP-20",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Regalos y descuentos en la apertura del nuevo shopping outlet",
+       "url": "https://www.iprofesional.com/negocios/470881-regalos-y-descuentos-en-la-apertura-del-nuevo-shopping-outlet"
+      }
+     ],
+     "url": "https://www.cronista.com/negocios/irsa-reabre-un-historico-shopping-del-oeste-del-gba-y-lo-convierte-en-un-outlet-de-grandes-marcas/",
+     "imagen": "https://www.cronista.com/resizer/v2/UAQYS7CPNFD5JLB5U5I3YGOJSI.png?auth=59c9df27a6ec6b285ed0ef34f27c66ebbd2f0254a864636a11d1a353d85710d9&smart=true&width=900&height=675",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "07:45",
+     "autor": "Micaela Mura",
+     "titulo_original": "IRSA reabre un histórico shopping del oeste del GBA y lo convierte en un outlet de grandes marcas"
+    },
+    {
+     "id": "CR-19",
+     "titulo": "YPF consiguió el mayor financiamiento corporativo de la historia argentina",
+     "resumen": "YPF obtuvo un financiamiento de hasta 1.700 millones de dólares otorgado por un consorcio de 12 bancos internacionales liderado por Santander, que la petrolera calificó como el mayor financiamiento corporativo realizado por una empresa argentina. El préstamo, destinado a Argentina LNG, tiene un período de gracia de 30 meses y vence en 2032, con desembolsos entre 2027 y 2028.",
+     "relacionadas": [
+      {
+       "id": "AM-16",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "YPF obtuvo un préstamo de u$s1.700 millones de bancos internacionales para financiar su plan de crecimiento",
+       "url": "https://www.ambito.com/energia/ypf-obtuvo-un-prestamo-us1700-millones-bancos-internacionales-financiar-su-plan-crecimiento-n6352074"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/ypf-consiguio-financiamiento-record-de-12-bancos-internacionales-y-suma-fondos-para-argentina-lng/",
+     "imagen": "https://www.cronista.com/resizer/v2/DK2FIKEM25HJVAMZFCHPWI5GOQ.jpg?auth=6b2c2b390a17f8a3032cd8583f83a2badea9ba78aca751be302c08ea17d598bd&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:00",
+     "autor": "Equipo Economía",
+     "titulo_original": "YPF consiguió financiamiento récord de 12 bancos internacionales y suma fondos para Argentina LNG"
+    },
+    {
+     "id": "CR-20",
+     "titulo": "Goldman Sachs proyecta un mercado de US$ 138.300 millones para los robots humanoides",
+     "resumen": "Goldman Sachs proyecta que el mercado global de robots humanoides alcanzará los 138.300 millones de dólares en 2035 y señala a las automotrices como actores bien posicionados para aprovechar esa expansión. El banco considera a Tesla el jugador tecnológico más completo del sector, mientras que recomienda comprar acciones de XPeng y Toyota.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/hasta-78-de-potencial-que-acciones-recomienda-goldman-sachs-en-la-carrera-de-los-robots/",
+     "imagen": "https://www.cronista.com/resizer/v2/SM6JCDVPZNFEHG4JZPMQOHIP6Q.jpg?auth=14ab48827e626c4a52e8518abbf3bf6f25503bcfe28007e7d113317cd8b5514f&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "09:55",
+     "autor": "Santiago Escobar",
+     "titulo_original": "Hasta 78% de potencial: qué acciones recomienda Goldman Sachs en la carrera de los robots"
+    },
+    {
+     "id": "CR-14",
+     "titulo": "Los bancos tradicionales preparan su contraofensiva frente a Mercado Pago",
+     "resumen": "Los bancos tradicionales preparan una contraofensiva frente al avance de Mercado Pago como banco digital: apuntan a bajar el costo de prestar servicios, digitalizar sucursales y usar inteligencia artificial, mientras celebran que ahora competirán con la misma regulación que la fintech de Marcos Galperin, que ya suma 24,5 millones de usuarios.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/mercado-pago-se-prueba-el-traje-de-banco-100-digital-su-plan-para-competir-y-la-respuesta-de-la-city/",
+     "imagen": "https://www.cronista.com/resizer/v2/PRTZYHQN35FIJM3YC5F5CVQYRY.jpg?auth=9c05da636f77242cfc40a7588c8f0a0ed29e11e8a7b37561d5e496261f847095&smart=true&width=900&height=440",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:20",
+     "autor": "Leandro Dario",
+     "titulo_original": "Contraofensiva de los bancos para competir con Mercado Pago: sucursales digitales, IA y regulación"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Impuestos, laboral y normativa",
+   "notas": [
+    {
+     "id": "CR-12",
+     "titulo": "Monotributo: la recategorización de febrero mirará cinco datos además de la facturación",
+     "resumen": "La próxima recategorización del Monotributo será en febrero de 2027: ARCA revisará cinco datos de cada contribuyente, además de la facturación, como los alquileres pagados, la superficie del local y el consumo de energía eléctrica, para definir si corresponde cambiar de categoría. Antes de esa fecha, los monotributistas deben controlar la facturación de diciembre para no superar el límite anual vigente y evitar la recategorización de oficio o la exclusión del régimen.",
+     "relacionadas": [
+      {
+       "id": "IP-07",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Monotributo: cuánto se puede facturar en diciembre para no superar el límite anual",
+       "url": "https://www.iprofesional.com/impuestos/470925-monotributo-cuanto-facturar-diciembre-para-evitar-limite-anual"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/monotributo-2027-llega-una-nueva-recategorizacion-y-arca-mirara-5-datos-para-definirla/",
+     "imagen": "https://www.cronista.com/resizer/v2/HUHIM32TQJD2TBYVEE2Y6PKUKA.jpg?auth=4dbe2fecd95227b8442b9dfe933c32d716fbf92676ac3d9d37069ecc062897a8&smart=true&width=800&height=554",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:01",
+     "autor": "Audiencias Member",
+     "titulo_original": "Monotributo 2027: llega una nueva recategorización y ARCA mirará 5 datos para definirla"
+    },
+    {
+     "id": "IP-23",
+     "titulo": "RIFL: ARCA responde las principales consultas sobre el blanqueo laboral",
+     "resumen": "ARCA difundió respuestas a las principales consultas sobre el Régimen de Incentivo para la Formalización Laboral (RIFL), que establece beneficios sobre las contribuciones patronales para las empresas que generen determinadas nuevas relaciones laborales.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/impuestos/470916-blanqueo-laboral-rifl-arca-da-respuestas-a-las-principales-consultas-sobre-el-regimen",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/630200.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "08:12",
+     "autor": "",
+     "titulo_original": "Blanqueo laboral - RIFL: ARCA da respuestas a las principales consultas sobre el régimen"
+    },
+    {
+     "id": "CL-03",
+     "titulo": "Empleadas domésticas: qué deben pagar los empleadores en diciembre",
+     "resumen": "Los empleadores de empleadas domésticas deben liquidar en diciembre el sueldo, el aguinaldo y los aportes y contribuciones según las horas trabajadas, con un nuevo aumento salarial del 1,6% y un límite para el pago obligatorio fijado en el 10 de diciembre.",
+     "relacionadas": [
+      {
+       "id": "IP-09",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Empleadas domésticas: qué paga el empleador y qué obligaciones rigen en diciembre de 2026",
+       "url": "https://www.iprofesional.com/management/470493-empleadas-domesticas-pagos-y-obligaciones-del-empleador-en-diciembre"
+      }
+     ],
+     "url": "https://www.clarin.com/informacion-general/empleadas-domesticas-pagar-aportes-contribuciones-diciembre-2026_0_UxVD5uccII.html",
+     "imagen": "https://www.clarin.com/img/2014/05/07/SJf8V8F3Xl_1200x630.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "11:42",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Empleadas domésticas: cuánto hay que pagar de aportes y contribuciones en diciembre de 2026"
+    },
+    {
+     "id": "CR-05",
+     "titulo": "ANSES oficializó un aumento del 2,17% para la AUH en diciembre",
+     "resumen": "ANSES oficializó para diciembre un aumento del 2,17% en las Asignaciones Familiares y la AUH, con un valor bruto de 530.982 pesos mensuales para la Asignación Universal por Hijo con discapacidad. El organismo acredita directamente solo el 80% del monto, ya que retiene el 20% restante hasta la corroboración de los datos del titular.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/excelente-noticia-de-anses-el-gobierno-pagara-un-monto-de-mas-de-500000-por-auh-a-quienes-cumplan-este-requisito/",
+     "imagen": "https://www.cronista.com/resizer/v2/C3IN5DHTIVE3NDZQRG542N3PXQ.png?auth=da7da3a700e7866b970241eaddde3ce9eb13ddb33f96b9e5ef2b17f1547cbbf8&smart=true&width=800&height=450",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:53",
+     "autor": "Florencia Ojeda",
+     "titulo_original": "Excelente noticia de ANSES: el Gobierno pagará un monto de más de $ 500.000 por AUH a quienes cumplan este requisito"
+    }
+   ],
+   "id": "impuestos-laboral-y-normativa"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "notas": [
+    {
+     "id": "IP-21",
+     "titulo": "Grupo 8.66 desarrollará una nueva torre de lujo en Costanera Sur",
+     "resumen": "Grupo 8.66 desarrollará una nueva torre en Ramblas del Plata, el complejo que impulsa IRSA en Costanera Sur, con departamentos de lujo desde 62 metros cuadrados y vista a la Reserva Ecológica. Para una empresa de materiales de construcción: el proyecto se suma a una ola de desarrollos premium en la Ciudad que sostiene la demanda de insumos de obra de alta gama.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/realestate/467803-ramblas-del-plata-cuanto-cuesta-vivir-torre-lujo-costanera-sur",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/10/628690.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "09:10",
+     "autor": "",
+     "titulo_original": "Así es el edificio que desarrollará Grupo 8.66 en Ramblas del Plata, el complejo de IRSA"
+    },
+    {
+     "id": "IP-22",
+     "titulo": "Abrió en Zona Norte un polo gastronómico y comercial hecho con contenedores",
+     "resumen": "Un nuevo polo gastronómico y comercial construido con containers abrió en el kilómetro 54 de la Panamericana, en Zona Norte, con una inversión de 6 millones de dólares y varios locales ya en funcionamiento, antes de lo previsto originalmente.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/realestate/470915-shopping-containers-revoluciono-zona-norte-propuesta-disruptiva-inversion-record",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631208.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "08:39",
+     "autor": "",
+     "titulo_original": "Está hecho de containers: abrió en Zona Norte un nuevo polo gastronómico y comercial"
+    },
+    {
+     "id": "IP-15",
+     "titulo": "Las cajas navideñas más baratas arrancan en $ 7.875 en los supermercados",
+     "resumen": "Las principales cadenas de supermercados —Jumbo, Carrefour, Coto y ChangoMás— ofrecen cajas navideñas desde 7.875 pesos en sus versiones más económicas, con opciones premium de mayor precio, de cara a las fiestas de fin de año.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/economia/470668-navidad-2026-las-cajas-navidenas-mas-baratas-parten-desde-los-7875-en-supermercados",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631015.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "10:47",
+     "autor": "",
+     "titulo_original": "Navidad 2026: cuánto salen las cajas navideñas más baratas en las grandes cadenas del país"
+    },
+    {
+     "id": "LN-19",
+     "titulo": "Instalaron en Córdoba la primera máquina expendedora de carne del país",
+     "resumen": "Dos emprendedores cordobeses instalaron la primera máquina expendedora de carne del país, llamada Dotería, en el barrio Villa Warcalde de la ciudad de Córdoba, con cortes envasados al vacío que se pagan con código QR y están disponibles las 24 horas.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/economia/campo/fueron-a-comprar-asado-se-les-ocurrio-una-idea-y-pusieron-la-primera-maquina-expendedora-de-carne-nid02122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/VJBDERVTJZBTRJK5CZ3DT2A6KE.jpeg?auth=0f9ac1231f6734b638cc5a73df1723dfaf07a798698890318fc9c85998bc40e6&smart=true&width=900&height=602",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "09:07",
+     "autor": "Gabriela Origlia",
+     "titulo_original": "Compraron asado, se les ocurrió una idea y pusieron la primera máquina expendedora de carne del país"
+    },
+    {
+     "id": "AM-12",
+     "titulo": "El service del auto antes de un fin de semana largo cuesta como dos noches de hotel",
+     "resumen": "De cara al próximo fin de semana largo, el mantenimiento preventivo del auto antes de salir a la ruta exige un desembolso similar al de dos noches de alojamiento turístico, según un relevamiento de Ámbito.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/service-del-auto-vs-escapada-la-costa-cuanto-cuesta-salir-la-ruta-n6351587",
+     "imagen": "https://media.ambito.com/p/d82f4aef1b72eb8fbfe68a13161ea5d8/adjuntos/239/imagenes/043/462/0043462810/escapada-auto-viaje-ruta.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "11:00",
+     "autor": "",
+     "titulo_original": "Service del auto vs. escapada a la costa: cuánto cuesta salir a la ruta"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Management y finanzas corporativas",
+   "notas": [
+    {
+     "id": "IB-14",
+     "titulo": "El 67% de los trabajadores argentinos sufrió o sufre burnout laboral",
+     "resumen": "Un informe de Bumeran reveló que el 67% de los trabajadores argentinos afirma haber sufrido o estar sufriendo burnout laboral, 25 puntos porcentuales menos que en 2025, aunque el 84% dice sentirse más cansado que el año pasado. Para la gestión de equipos, el dato sugiere que, pese a la mejora relativa, el agotamiento sigue siendo un desafío central para sostener la productividad y el compromiso del personal.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/12/03/burnout-laboral-el-67-de-los-trabajadores-argentinos-se-siente-agotado/",
+     "imagen": "https://www.infobae.com/resizer/v2/B7O5SLQJAJGETH3V6WHH5TM3HI.png?auth=255d050bfd8847d8ebd0d105bf43c150fefd9f8cfcac117711bdb5fa910f75c1&smart=true&width=900&height=491",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "11:24",
+     "autor": "",
+     "titulo_original": "Burnout laboral: el 67% de los trabajadores argentinos se siente agotado"
+    }
+   ],
+   "id": "management-y-finanzas-corporativas"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "LN-09",
+     "titulo": "Un ataque ruso dañó la Ópera de Kiev y mató a un músico de la orquesta",
+     "resumen": "Un ataque ruso con drones dañó el edificio de la Ópera Nacional de Ucrania en Kiev y mató al contrabajista de la orquesta, Oleksandr Melnyk, de 80 años, lo que obligó a cancelar todas las funciones. Un nuevo bombardeo este jueves alcanzó además un centro comercial de la capital ucraniana y dejó cinco muertos.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/el-mundo/rusia-dano-la-opera-nacional-de-ucrania-en-un-fuerte-ataque-con-drones-en-kiev-murio-un-musico-de-la-nid03122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/QQRUQMWWHBFAFBYVGT4SK63DDQ.JPG?auth=ff5653ad5ff018b77a892f4fcdd6f736c6163b5de9b7e5ce581ae1ce47e7108f&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "12:01",
+     "autor": "",
+     "titulo_original": "Rusia dañó la Ópera Nacional de Ucrania en un fuerte ataque con drones en Kiev: murió un músico de la orquesta"
+    },
+    {
+     "id": "IB-01",
+     "titulo": "El CEO de Nvidia declaró ante el Senado de Estados Unidos por el contrabando de chips a China",
+     "resumen": "El CEO de Nvidia, Jensen Huang, declaró ante el Senado de Estados Unidos que la compañía reforzará sus controles contra el contrabando de chips hacia China, en medio del escándalo por el distribuidor Megaspeed y una investigación que reveló que procesadores A800 de Nvidia entrenaron la inteligencia artificial de un satélite chino usado por Irán para atacar bases militares estadounidenses en Medio Oriente. El director jurídico de la empresa, Tim Teter, había contradicho previamente ante el Congreso la versión de Huang sobre sus vínculos con una ejecutiva con la que mantuvo una relación extramatrimonial.",
+     "relacionadas": [
+      {
+       "id": "LN-08",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "El CEO de Nvidia Jensen Huang enfrenta su primera comparecencia pública ante el Congreso tras el escándalo",
+       "url": "https://www.lanacion.com.ar/estados-unidos/el-ceo-de-nvidia-jensen-huang-enfrenta-su-primera-comparecencia-publica-ante-el-congreso-tras-el-nid03122026/"
+      },
+      {
+       "id": "IB-08",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Chips de Nvidia entrenaron la IA de un satélite chino que Irán usó contra bases militares de Estados Unidos",
+       "url": "https://www.infobae.com/estados-unidos/2026/12/03/chips-de-nvidia-entrenaron-la-ia-de-un-satelite-chino-que-iran-uso-contra-bases-de-estados-unidos/"
+      },
+      {
+       "id": "AM-10",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El abogado de Nvidia contradijo a Jensen Huang y reveló que el CEO evaluó contratar a su presunta amante",
+       "url": "https://www.ambito.com/mundo/el-abogado-nvidia-contradijo-jensen-huang-y-revelo-que-el-ceo-evaluo-contratar-su-presunta-amante-n6352129"
+      }
+     ],
+     "url": "https://www.infobae.com/estados-unidos/2026/12/03/antes-de-responder-al-senado-jensen-huang-aseguro-que-nvidia-reforzara-sus-controles-contra-el-contrabando-hacia-china/",
+     "imagen": "https://www.infobae.com/resizer/v2/G2ZBCSJCVBHDHMYJP3RLA4VKCI.JPG?auth=698338478cf4bf61efe7116234a89d33329dfddd62edf86f8cd8f64b6bf5430b&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:06",
+     "autor": "",
+     "titulo_original": "Antes de responder al Senado, Jensen Huang aseguró que Nvidia reforzará sus controles contra el contrabando hacia China"
+    },
+    {
+     "id": "IB-04",
+     "titulo": "Sheinbaum viajará a Miami el 13 de diciembre para la cumbre del G20",
+     "resumen": "La presidenta de México, Claudia Sheinbaum, viajará a Miami el 13 de diciembre para la cumbre del G20 y podría reunirse con Donald Trump, aunque la fecha no está confirmada. El Gobierno estadounidense, además, decidió no invitar a los titulares del FMI y del Banco Mundial a la cumbre, en medio de críticas de la administración Trump a ambos organismos.",
+     "relacionadas": [
+      {
+       "id": "AM-20",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "EEUU no invitará a los titulares del FMI y del Banco Mundial a la cumbre del G20 en Miami",
+       "url": "https://www.ambito.com/economia/eeuu-no-invitara-los-titulares-del-fmi-y-del-banco-mundial-la-cumbre-del-g20-miami-n6352033"
+      }
+     ],
+     "url": "https://www.infobae.com/mexico/2026/12/03/agenda-de-sheinbaum-en-miami-fechas-clave-de-su-viaje-al-g20-y-su-posible-reunion-con-trump/",
+     "imagen": "https://www.infobae.com/resizer/v2/OJDWTJRVTVFM3H3OCSLDF6MKKU.png?auth=489fb63d0bbaaf0c75b2afe3a52e1c8c5914792a254b202677228a0c02691b6a&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:05",
+     "autor": "Itzallana López Castillo",
+     "titulo_original": "Agenda de Sheinbaum en Miami: fechas clave de su viaje al G20 y su posible reunión con Trump"
+    },
+    {
+     "id": "IB-19",
+     "titulo": "Una bebida artesanal tóxica dejó 49 muertos en Nigeria",
+     "resumen": "Al menos 49 personas murieron y otras 182 resultaron afectadas en el estado de Ondo, Nigeria, tras consumir una bebida artesanal conocida como \"Monkey Tail\" en dos ceremonias tradicionales; los análisis detectaron altas concentraciones de metanol y cannabis en las muestras.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2026/12/03/que-es-monkey-tail-la-bebida-artesanal-que-dejo-casi-50-muertos-en-nigeria-y-encendio-las-alarmas-por-una-sustancia-toxica/",
+     "imagen": "https://www.infobae.com/resizer/v2/2PV6ELVRBZEQHBJNLLDX67SRNI.png?auth=c32a9af878db472c9819589d80e2301cd0a3f1e0a9775ff6e11f94f8e1cd5343&smart=true&width=900&height=463",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:47",
+     "autor": "Ismael Yasnikowski",
+     "titulo_original": "Qué es “Monkey Tail”: la bebida artesanal que dejó casi 50 muertos en Nigeria y encendió las alarmas por una sustancia tóxica"
+    },
+    {
+     "id": "LN-18",
+     "titulo": "La ONU advirtió que El Niño se extenderá hasta marzo, con riesgo de sequías e inundaciones",
+     "resumen": "La Organización Meteorológica Mundial advirtió que el fenómeno de El Niño, el más potente jamás registrado, se mantendrá hasta marzo y tiene casi un 80% de probabilidades de extenderse hasta mayo, con riesgo de inundaciones, sequías y consecuencias económicas en toda América Latina. La titular de la OMM, la argentina Celeste Saulo, afirmó que su avance está fuera de los registros históricos de la meteorología. Para una empresa: la persistencia del fenómeno puede afectar cosechas, logística y precios de materias primas en la región.",
+     "relacionadas": [
+      {
+       "id": "CL-12",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "El Niño seguirá hasta mayo y una experta argentina advierte: \"Hará daño... o ya lo está haciendo\"",
+       "url": "https://www.clarin.com/mundo/nino-seguira-mayo-experta-argentina-advierte-hara-dano-haciendo_0_Ha1xis0Tdg.html"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/sociedad/la-onu-advirtio-que-el-fenomeno-el-nino-durara-hasta-marzo-de-2027-por-las-sequias-e-inundaciones-nid03122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/2A6HICDDTNACDBHEAJI27YJ2O4.JPG?auth=34b73bc33c71f4a4a067af9f268aa2d8ca62b3bf8841d9b9528a6cdf495f2237&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "09:13",
+     "autor": "",
+     "titulo_original": "La ONU advirtió que el fenómeno El Niño durará hasta marzo de 2027 por las sequías e inundaciones"
+    },
+    {
+     "id": "IB-07",
+     "titulo": "La Operación Enjambre contra funcionarios corruptos suma detenciones en el Estado de México",
+     "resumen": "La Operación Enjambre contra funcionarios mexicanos vinculados al crimen organizado sumó la detención de cuatro alcaldes, un expresidente municipal y ocho funcionarios más en el Estado de México, incluida la alcaldesa de Valle de Bravo, Michelle Núñez Ponce, acusada de extorsión. El titular de seguridad Omar García Harfuch adelantó que habrá más arrestos.",
+     "relacionadas": [
+      {
+       "id": "IB-03",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Así ingresó al penal de Santiaguito Michelle Núñez, alcaldesa de Valle de Bravo detenida por presunta extorsión",
+       "url": "https://www.infobae.com/mexico/2026/12/03/asi-ingreso-al-penal-de-santiaguito-michelle-nunez-alcaldesa-de-valle-de-bravo-detenida-por-presunta-extorsion/"
+      }
+     ],
+     "url": "https://www.infobae.com/mexico/2026/12/03/no-solo-fue-michelle-nunez-harfuch-informa-arresto-de-otros-tres-alcaldes-y-un-expresidente-municipal-del-edomex-por-extorsion/",
+     "imagen": "https://www.infobae.com/resizer/v2/A5Q4BKORONELBFSC6SDPHBRU44.jpg?auth=48bc97de26a079315ad484539cce522ed1bf28e6f4c9bcfd95fe7d62facc2b80&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:04",
+     "autor": "Ale Huitron",
+     "titulo_original": "Operación Enjambre arrasa con 4 alcaldes, un expresidente municipal y ocho funcionarios en Edomex: advierten más arrestos"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Europa y geopolítica",
+   "notas": [
+    {
+     "id": "GC-01",
+     "titulo": "Le Grand Continent debate condonar deuda pública en la zona euro para financiar inversiones",
+     "resumen": "Le Grand Continent analiza una propuesta de la economista Jézabel Couppey-Soubeyran para que los bancos centrales de la zona euro condonen cerca de 3 billones de euros de deuda pública que tienen en su poder, de modo que los Estados puedan pedir prestado un monto equivalente para financiar las inversiones adicionales de entre 750.000 y 800.000 millones de euros anuales que, según el informe Draghi, necesita la Unión Europea. La revista advierte sobre el riesgo que ese esquema implicaría para la independencia del Banco Central Europeo.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/12/03/el-precio-oculto-de-condonacion-de-la-deuda-europea/",
+     "imagen": null,
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "09:05",
+     "autor": "Louis Puel",
+     "titulo_original": "El costo oculto de la condonación de la deuda europea"
+    }
+   ],
+   "id": "europa-y-geopolitica"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "CL-14",
+     "titulo": "Argentina enfrenta a Croacia por los octavos del Mundial Sub 17",
+     "resumen": "La selección argentina sub 17, dirigida por Diego Placente, enfrenta este jueves a Croacia por los octavos de final del Mundial de la categoría, en busca de un lugar en cuartos de final. El equipo llega tras golear a México, mientras que los croatas se presentan invictos en el torneo.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/argentina-vs-croacia-mundial-sub-17-vivo-juegan-horario-formaciones-ver-partido-octavos-final_0_96tNu7KNph.html",
+     "imagen": "https://www.clarin.com/img/2026/12/03/gLhCAua1d_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "10:28",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Argentina vs. Croacia, por el Mundial Sub-17, EN VIVO: cómo va, resultado y minuto a minuto del partido de octavos de final"
+    },
+    {
+     "id": "LN-23",
+     "titulo": "Messi, Colapinto y Riquelme, entre los invitados a la despedida de Tevez",
+     "resumen": "La organización del partido despedida de Carlos Tevez, \"Adiós Apache\", confirmó parte de la lista de invitados para el evento del domingo 20 de diciembre en la Bombonera, encabezada por Lionel Messi, con quien Tevez compartió 47 partidos en la selección, además de Franco Colapinto y Juan Román Riquelme.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/la-lista-de-todos-los-jugadores-confirmados-para-la-despedida-de-carlos-tevez-nid01122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/URY7DMB5WRD2HPWVJGGVKRQOMI.JPG?auth=d6b940bedb4ac17cb93ffa6c7c95eecd24c7e078edf2f528e096916cd3851985&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "08:57",
+     "autor": "",
+     "titulo_original": "Así es la lista completa de invitados a la despedida de Tevez: de Messi a Colapinto y Riquelme"
+    },
+    {
+     "id": "LN-20",
+     "titulo": "La intimidad de los festejos de Boca campeón en Santiago del Estero",
+     "resumen": "Boca Juniors celebró en la intimidad del vestuario de Santiago del Estero su tercera consagración en 25 días tras ganar la Copa Argentina, con los festejos de Leandro Paredes y Miguel Merentiel junto a sus hijos y la reflexión del arquero Javier García sobre un plantel que, pese a la euforia, ya piensa en lo que viene.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/boca-campeon-de-la-copa-argentina-la-intimidad-de-los-festejos-en-santiago-del-estero-nid03122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/Z3U6HXERQ5BMLGLFYXNCYYZNGU.jpg?auth=723558eb8a82b4e10c691f18bd0bcd9fdcbcea0a3c92e232fb48e5c9e7f44b8f&smart=true&width=900&height=506",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "09:06",
+     "autor": "Augusto Sanz",
+     "titulo_original": "Boca campeón de la Copa Argentina: la intimidad de los festejos en Santiago del Estero"
+    },
+    {
+     "id": "IB-15",
+     "titulo": "Hamilton presentó un plan en Ferrari para resolver las tensiones con Leclerc",
+     "resumen": "Lewis Hamilton anunció que presentó un plan en Ferrari para resolver las tensiones con su compañero Charles Leclerc, tras los cruces que protagonizaron en las últimas carreras de Fórmula 1. El piloto británico respaldó la orden de la escudería de no pelear por posiciones en el Gran Premio de Qatar y planteó revisar internamente lo ocurrido una vez terminada la temporada.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2026/12/03/lewis-hamilton-sorprendio-y-anuncio-que-presento-un-plan-en-ferrari-para-resolver-los-roses-con-charles-leclerc/",
+     "imagen": "https://www.infobae.com/resizer/v2/SUKY3M753JCMZDSEBI6EKUCHQM.JPG?auth=fefc1625e72b99fc6b1c71a24a92a769ad1061dc6b4fed360ff2c99d01041a14&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "11:18",
+     "autor": "",
+     "titulo_original": "Lewis Hamilton anunció que presentó un plan en Ferrari para resolver los cortocircuitos con Charles Leclerc"
+    },
+    {
+     "id": "AM-14",
+     "titulo": "El Mundial Femenino de Brasil 2027 vendió un récord de entradas en 24 horas",
+     "resumen": "El Mundial Femenino de Brasil 2027 vendió más de 518.000 entradas en sus primeras 24 horas de venta, un récord para la historia del certamen, con demanda desde 99 países. El paquete para seguir a la selección brasileña se agotó en 90 minutos, y el presidente de la FIFA, Gianni Infantino, calificó el torneo como potencialmente histórico.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/deportes/el-mundial-femenino-brasil-2027-rompe-records-vendio-mas-518000-entradas-sus-primeras-24-horas-n6352076",
+     "imagen": null,
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "10:24",
+     "autor": "",
+     "titulo_original": "El Mundial Femenino de Brasil 2027 rompe récords: vendió más de 518.000 entradas en sus primeras 24 horas"
+    },
+    {
+     "id": "IB-13",
+     "titulo": "El técnico de Gremio celebró vestido de Superman la permanencia en primera",
+     "resumen": "El técnico de Gremio, Renato Portaluppi, celebró vestido de \"Superman\" la permanencia del equipo en la Serie A de Brasil, tras ganarle 1 a 0 a Mirassol en Porto Alegre en un resultado que evitó el descenso del conjunto gaúcho.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2026/12/03/renato-salvo-al-gremio-del-descenso-y-monto-un-show-en-la-conferencia-vestido-de-superman-soy-clarck-portaluppi/",
+     "imagen": "https://www.infobae.com/resizer/v2/QFXSRLCTOJG6TN6OARYG5WYQ4M.jpg?auth=bb7679050ab8f54ce5b349ea1973711d2adde106d87f2313e583cc712f4376df&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "11:28",
+     "autor": "",
+     "titulo_original": "Renato salvó al Gremio del descenso y montó un show en la conferencia vestido de “Superman”: “Soy Clarck Portaluppi”"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "CR-22",
+     "titulo": "Un road trip por Córdoba con nueve hoteles para recorrer la provincia",
+     "resumen": "La cadena Howard Johnson propone un recorrido en auto por Córdoba a través de sus nueve hoteles distribuidos en distintos puntos de la provincia, que por su ubicación en el centro geográfico del país y su variedad de paisajes —sierras, ríos y lagos— puede visitarse los 365 días del año.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/clase/break/road-trip-por-cordoba-9-hoteles-howard-johnson-para-descubrir-la-provincia-a-tu-ritmo/",
+     "imagen": "https://www.cronista.com/resizer/v2/ZVMR3IOCJFACVGOJYBZF5MUDEQ.jpg?auth=58cea8a4385aa6b8971df5ac3404af70e0f98c84936bdd0810ddcb24b97d29fc&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "09:30",
+     "autor": "Equipo de IA",
+     "titulo_original": "Road Trip por Córdoba: 9 hoteles Howard Johnson para descubrir la provincia a tu ritmo"
+    },
+    {
+     "id": "LN-01",
+     "titulo": "El sur de Brasil espera un récord de turistas argentinos pese a la suba de los alquileres",
+     "resumen": "El sur de Brasil espera un récord de turistas argentinos este verano: las playas de Santa Catarina ya registran un 50% de reservas y el 60% de los alquileres son tomados por argentinos. Pese a que los operadores subieron los precios unos 100 reales por día respecto de la temporada anterior, un departamento frente al mar en Florianópolis sigue rondando los 100 dólares por noche, con Canasvieiras, Praia dos Ingleses y Jurerê como las playas preferidas.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/salud/el-sur-de-brasil-espera-record-de-argentinos-a-pesar-del-aumento-en-los-alquileres-nid01122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/ECUET7VLUNB2DHGSP2WLJEQLHQ.JPG?auth=aaae6ec1d714d95fb072fa66fe047f1e9bf12cd48ad8ab546511cb3e9176201d&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "12:05",
+     "autor": "Silvina Pini",
+     "titulo_original": "El sur de Brasil espera récord de argentinos, a pesar del aumento en los alquileres"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "CL-06",
+     "titulo": "Identificaron en Córdoba los restos de un escribano desaparecido durante la dictadura",
+     "resumen": "El Equipo Argentino de Antropología Forense identificó en el centro clandestino de detención La Perla, en Córdoba, los restos del escribano Vicente Fernández Quintana, desaparecido durante la última dictadura militar. \"Tener la certeza de su muerte es muy importante para después poder hacer el rito\", dijo su hijo.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/cordoba-identificaron-restos-escribano-vicente-fernandez-quintana-desaparecido-dictadura-militar_0_vNM0dTTfnU.html",
+     "imagen": "https://www.clarin.com/img/2026/12/03/027Y9mOhz_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "11:32",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Córdoba: identificaron los restos del escribano Vicente Fernández Quintana, desaparecido durante la dictadura militar"
+    },
+    {
+     "id": "IP-16",
+     "titulo": "Contuvieron el incendio en la planta de Pecom en Comodoro Rivadavia",
+     "resumen": "El incendio registrado durante la madrugada en instalaciones de Pecom, en el Parque Industrial de Comodoro Rivadavia, fue contenido esta mañana y todo el personal fue evacuado de manera segura, según informó la empresa.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/energia/470934-gran-incendio-en-pecom-de-comodoro-rivadavia-que-dijo-la-empresa",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/630170.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "10:25",
+     "autor": "",
+     "titulo_original": "Gran incendio en PECOM de Comodoro Rivadavia: qué dijo la empresa"
+    },
+    {
+     "id": "CL-11",
+     "titulo": "Estafaron a más de 400 corredores que iban a correr El Cruce de Bariloche",
+     "resumen": "Más de 400 corredores fueron estafados por la agencia Punto Fans, que les vendió pasajes para la prueba de trekking El Cruce de Bariloche —que comienza este viernes— y luego dejó de responder sus mensajes. Hay damnificados de Argentina, Paraguay y Uruguay.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/sociedad/estafaron-400-runners-agencia-turismo-vendio-pasajes-cruce-bariloche-desaparecio-carrera_0_tTCgJlO6d6.html",
+     "imagen": "https://www.clarin.com/img/2026/12/03/2PDAD-Axq_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "11:25",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Estafaron a más de 400 runners: una agencia de turismo les vendió pasajes para El Cruce de Bariloche y desapareció antes de la carrera"
+    },
+    {
+     "id": "LN-24",
+     "titulo": "Encontraron 100 animales silvestres escondidos en un camión en la ruta 34",
+     "resumen": "Gendarmería Nacional detectó en un control vial de la ruta nacional 34, a la altura de Rafaela, un camión que transportaba de forma clandestina 100 animales silvestres —40 loros en cajas y 60 tortugas terrestres en bolsas de arpillera— desde Salta hacia Buenos Aires.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/sociedad/carga-clandestina-en-la-ruta-34-frenaron-un-camion-que-iba-de-salta-a-buenos-aires-y-en-el-acoplado-nid03122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/EGWCXSQGN5B4PG6TTSLIIOZXYU.jpg?auth=f245a78b8fcabb18db237dc364533eeb2dfe4f2dd3430a178ca3bf19a52e6e3f&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "08:52",
+     "autor": "",
+     "titulo_original": "Carga clandestina en la ruta 34: frenaron un camión que iba de Salta a Buenos Aires y en el acoplado hallaron 100 animales escondidos en bolsas y cajas"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buen día. Este es el resumen del mediodía del jueves 3 de diciembre. El dólar oficial cotiza en mil seiscientos cuarenta y cinco pesos para la venta, el dólar blue en mil seiscientos setenta y cinco pesos, y el oro ronda los tres mil setecientos ochenta y ocho dólares la onza. El riesgo país, que había cerrado el lunes en novecientos sesenta y nueve puntos básicos, volvió a superar los mil puntos esta mañana y llegó a tocar los mil cincuenta y cuatro, con bonos y acciones argentinas en baja. A esto se sumó un derrumbe del Bitcoin, que llegó a rozar los cincuenta y un mil dólares, tras una advertencia conjunta de las grandes tecnológicas sobre una amenaza de ciberseguridad.\n\nEn política, la senadora Patricia Bullrich afirmó que ganó el juicio que le habían iniciado el expresidente Alberto Fernández y el exministro Ginés González García por sus dichos sobre supuestos sobornos en la negociación de las vacunas Pfizer, según Infobae. Martín Menem, reelecto al frente de Diputados, impulsa la suspensión de las PASO para 2027, aunque rechazó la suba de dietas legislativas que había reclamado Miguel Ángel Pichetto, cuenta Ámbito. El presidente Javier Milei visita esta tarde una planta de Toyota antes de viajar a Uruguay para la cumbre del Mercosur, y el Congreso debatirá en extraordinarias once proyectos, entre ellos el Súper RIGI y un nuevo régimen de incentivo a inversiones.\n\nEn economía y mercados, el riesgo país que elabora JP Morgan subió más de tres por ciento este jueves y los bonos caen hasta uno coma setenta y cinco por ciento, en medio de dudas sobre el programa financiero de 2027, según El Cronista. Para una empresa, un riesgo país en alza encarece el crédito externo. Grandes tecnológicas, entre ellas Apple, Google, Microsoft, Anthropic y OpenAI, pidieron adoptar de inmediato estándares de cifrado más estrictos tras una advertencia de la Agencia de Seguridad Nacional de Estados Unidos, lo que desató una ola de ventas globales y hundió al Bitcoin hasta un doce por ciento. El sociólogo Agustín Salvia, de la UCA, cuestionó la medición oficial de pobreza y reclamó actualizar la Canasta Básica Total; el informe de la universidad habla de entre treinta y ocho y cuarenta y tres por ciento de pobreza, frente al treinta y dos coma tres por ciento del INDEC, según La Nación. El índice del dólar estadounidense, por su parte, superó los ciento cinco puntos, su nivel más alto en veintiún meses, ante la expectativa de una suba de tasas de la Reserva Federal, informa Ámbito.\n\nEn negocios y empresas, BHP y Lundin Mining confirmaron la decisión final de inversión de ocho mil setecientos millones de dólares para la primera etapa del proyecto minero Vicuña, en San Juan, que explotará cobre, oro y plata desde dos mil treinta, cuenta El Cronista; el RIGI ya reúne treinta y dos proyectos aprobados por ciento treinta y un mil millones de dólares. YPF obtuvo un financiamiento de mil setecientos millones de dólares de doce bancos internacionales liderados por Santander, el mayor préstamo corporativo conseguido por una empresa argentina, destinado a Argentina LNG. IRSA reabrió el histórico shopping de Haedo, ahora Oeste Outlet, tras una inversión total de veintitrés millones de dólares. Y Goldman Sachs proyectó que el mercado global de robots humanoides alcanzará los ciento treinta y ocho mil trescientos millones de dólares en dos mil treinta y cinco, con Tesla como el jugador más completo del sector.\n\nEn impuestos, laboral y normativa, la próxima recategorización del Monotributo será en febrero de dos mil veintisiete, y ARCA revisará cinco datos de cada contribuyente además de la facturación, como los alquileres, la superficie del local y el consumo eléctrico; antes, hay que controlar la facturación de diciembre para no superar el límite anual. Los empleadores de empleadas domésticas deben liquidar en diciembre el sueldo, el aguinaldo y los aportes, con un límite de pago fijado para el diez de diciembre. Y ANSES oficializó un aumento del dos coma diecisiete por ciento en las asignaciones familiares, con un valor bruto de quinientos treinta mil novecientos ochenta y dos pesos para la Asignación Universal por Hijo con discapacidad.\n\nEn consumo, construcción y retail, el grupo ocho punto sesenta y seis desarrollará una nueva torre de lujo en Ramblas del Plata, el complejo que impulsa IRSA en Costanera Sur, con departamentos desde sesenta y dos metros cuadrados; para una empresa de materiales de construcción, se suma a una ola de desarrollos premium que sostiene la demanda de insumos de obra. En zona norte abrió un polo gastronómico construido con contenedores, con una inversión de seis millones de dólares, y las cadenas de supermercados ya ofrecen cajas navideñas desde siete mil ochocientos setenta y cinco pesos.\n\nEn management y finanzas corporativas, un informe de Bumeran mostró que el sesenta y siete por ciento de los trabajadores argentinos afirma haber sufrido o estar sufriendo agotamiento laboral, veinticinco puntos menos que el año pasado, aunque el ochenta y cuatro por ciento dice sentirse más cansado que en 2025; para la gestión de equipos, el desafío del agotamiento sigue vigente pese a la mejora relativa.\n\nEn el mundo, un ataque ruso con drones dañó la Ópera Nacional de Ucrania en Kiev y mató al contrabajista de la orquesta, de ochenta años, mientras un nuevo bombardeo golpeó un centro comercial de la capital, informa La Nación. El CEO de Nvidia, Jensen Huang, declaró ante el Senado de Estados Unidos que la compañía reforzará sus controles contra el contrabando de chips hacia China, en medio de una investigación que reveló que procesadores de la empresa entrenaron la inteligencia artificial de un satélite chino usado por Irán para atacar bases militares estadounidenses en Medio Oriente, cuenta Infobae. La presidenta de México, Claudia Sheinbaum, viajará a Miami el trece de diciembre para la cumbre del G20. Y la Organización Meteorológica Mundial advirtió que El Niño, el más potente jamás registrado, se mantendrá hasta marzo y podría extenderse hasta mayo, con riesgo de inundaciones y sequías en toda América Latina; para una empresa, su persistencia puede afectar cosechas, logística y precios de materias primas.\n\nLe Grand Continent analiza una propuesta para que los bancos centrales de la zona euro condonen cerca de tres billones de euros de deuda pública, de modo que los Estados puedan pedir prestado un monto equivalente para financiar las inversiones que, según el informe Draghi, necesita la Unión Europea, aunque advierte sobre el riesgo para la independencia del Banco Central Europeo.\n\nEn deportes, la selección argentina sub diecisiete enfrenta hoy a Croacia por los octavos de final del Mundial de la categoría. Boca Juniors celebró en la intimidad de Santiago del Estero su tercera consagración en veinticinco días, y la despedida de Carlos Tevez, el próximo veinte de diciembre en la Bombonera, confirmó entre los invitados a Lionel Messi, Franco Colapinto y Juan Román Riquelme. El Mundial Femenino de Brasil dos mil veintisiete vendió más de quinientas dieciocho mil entradas en sus primeras veinticuatro horas, un récord para el certamen.\n\nEn turismo, la cadena Howard Johnson propone recorrer Córdoba en auto a través de sus nueve hoteles, una provincia que por su ubicación central puede visitarse todo el año. Y el sur de Brasil espera un récord de turistas argentinos este verano: las playas de Santa Catarina ya registran la mitad de las reservas, con un departamento frente al mar que ronda los cien dólares por noche.\n\nPara cerrar, el Equipo Argentino de Antropología Forense identificó en el centro clandestino La Perla, en Córdoba, los restos del escribano Vicente Fernández Quintana, desaparecido durante la última dictadura militar. El incendio registrado durante la madrugada en una planta de Pecom, en Comodoro Rivadavia, fue contenido y todo el personal fue evacuado de manera segura. Y más de cuatrocientos corredores fueron estafados por una agencia de turismo que les vendió pasajes para la prueba El Cruce de Bariloche y luego desapareció.\n\nEso fue todo por ahora. La próxima edición sale a las seis de la tarde.",
+ "notas_del_editor": "La nota marcada como CR-01 en el material crudo (\"PENTEST-MARKER-65060\") es un marcador de prueba sin contenido periodístico real; se descartó por completo y no se usó como fuente de ninguna cifra ni noticia. La sección Europa y geopolítica trajo solo una nota nueva de Le Grand Continent (GC-01); la otra nota del feed (GC-02) repetía la cobertura de bajas del ejército ruso ya publicada en la edición de la mañana, por lo que no se repitió. La sección Management y finanzas corporativas quedó con una sola nota por falta de más material de valor en esta corrida. No hubo novedades de Franco Colapinto en carreras ni de Club Atlético Tigre en esta corrida (más allá de su mención como invitado a la despedida de Tevez), por lo que no se incluyó nada forzado al respecto.",
+ "slug": "2026-12-03-mediodia",
+ "generado_ba": "03/12/2026 15:21"
+}
