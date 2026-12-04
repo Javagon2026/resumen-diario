@@ -1,0 +1,962 @@
+{
+ "fecha": "2026-12-04",
+ "edicion": "manana",
+ "titulo": "Negociación por fondos universitarios, dólar firme y Colapinto arranca en Abu Dabi",
+ "apertura": "El oficialismo negocia con los bloques dialoguistas del Senado una salida para destrabar los fondos universitarios del Presupuesto 2027, mientras Patricia Bullrich marcó distancia del Gobierno por el video hecho con inteligencia artificial que compartió Javier Milei. En los mercados, el dólar oficial cerró el jueves en 1.645 pesos y el riesgo país volvió a ubicarse por debajo de los 1.000 puntos, aunque las acciones argentinas cayeron en Wall Street y el Gobierno ya empezó a usar parte de su esquema de contención cambiaria. En el plano deportivo arrancó el fin de semana de Fórmula 1 en Abu Dabi con Franco Colapinto en pista, mientras Boca y River definen sus semifinales con la chance de una nueva final cruzada.",
+ "claves": [
+  "Bullrich criticó el video hecho con inteligencia artificial que mostró a Milei golpeando periodistas y anticipó que hablará con el Presidente.",
+  "El Senado negocia los fondos universitarios del Presupuesto 2027; los bloques dialoguistas piden el aval de los rectores antes de dictaminar.",
+  "La producción automotriz cayó 17,8% en noviembre y acumula una baja de 15,7% en el año, según ADEFA.",
+  "El riesgo país cerró por debajo de los 1.000 puntos, pero las acciones argentinas en Wall Street llegaron a caer 6%.",
+  "El Gobierno desplegó parte de su esquema de 125.000 millones de dólares para contener el dólar y la brecha cambiaria.",
+  "ARCA avanza con una medida que permitirá a las pymes computar el 100% de sus créditos por IVA de exportación o reintegros.",
+  "Edmundo González Urrutia regresó a Venezuela tras más de dos años de exilio y fue recibido por María Corina Machado.",
+  "Franco Colapinto corrió la primera práctica libre del Gran Premio de Abu Dabi, la última carrera de la temporada de Fórmula 1."
+ ],
+ "cifras": [
+  {
+   "nombre": "Producción automotriz",
+   "valor": "31.210 vehículos en noviembre",
+   "variacion": "-17,8% interanual",
+   "fuente": "CL-04"
+  },
+  {
+   "nombre": "Costo de la construcción en CABA",
+   "valor": "US$ 1.100 por m2",
+   "variacion": "+21,4% en 2026",
+   "fuente": "CR-06"
+  },
+  {
+   "nombre": "Créditos hipotecarios",
+   "valor": "suba real mensual de más de 3% en noviembre",
+   "variacion": "+25% interanual",
+   "fuente": "IP-16"
+  },
+  {
+   "nombre": "Mora de familias (BCRA)",
+   "valor": "11,7% en octubre",
+   "variacion": "bajó desde 12,2%",
+   "fuente": "LN-17"
+  },
+  {
+   "nombre": "Cosecha de trigo 2026/2027",
+   "valor": "25 millones de toneladas",
+   "fuente": "LN-13"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "LN-14",
+     "titulo": "el Senado negocia los fondos universitarios para destrabar el Presupuesto 2027",
+     "resumen": "El jefe de Gabinete, Diego Santilli, y Patricia Bullrich se reunieron con senadores aliados para buscar una salida de consenso sobre el financiamiento universitario, tras la derrota del Gobierno en Diputados. Los bloques dialoguistas piden que los rectores avalen públicamente la propuesta y que el Ejecutivo se comprometa a cumplirla, con la amenaza de un veto presidencial sobre la mesa. El oficialismo postergó el dictamen para dar margen a las negociaciones, que deben definirse antes del próximo jueves.",
+     "relacionadas": [
+      {
+       "id": "AM-15",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Diego Santilli y Patricia Bullrich negocian con los bloques dialoguistas los fondos universitarios del Presupuesto 2027",
+       "url": "https://www.ambito.com/politica/diego-santilli-y-patricia-bullrich-negocian-los-bloques-dialoguistas-los-fondos-universitarios-del-presupuesto-2027-n6352407"
+      },
+      {
+       "id": "IP-05",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Bullrich y Santilli abren negociación por fondos universitarios para salvar el Presupuesto",
+       "url": "https://www.iprofesional.com/politica/471013-presupuesto-la-negociacion-que-abrieron-bullrich-y-santilli-por-fondos-universitarios"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/politica/presupuesto-2027-santilli-y-bullrich-se-reunen-con-los-rectores-para-destrabar-la-pulseada-por-los-nid03122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/2HRJ6QP7WJA4HEETEK34DQ7CPU.jpeg?auth=e2e01d38c7c62ace2902e2a760a400deebbae4323725d1f67270f851413cddff&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "19:50",
+     "autor": "Delfina Celichini",
+     "titulo_original": "Presupuesto 2027: los aliados le exigieron a Bullrich y Santilli el aval de los rectores para revisar los fondos universitarios"
+    },
+    {
+     "id": "LN-08",
+     "titulo": "Bullrich cuestionó el video con inteligencia artificial de Milei golpeando periodistas",
+     "resumen": "La senadora de La Libertad Avanza Patricia Bullrich dijo que el video hecho con inteligencia artificial que compartió Javier Milei, donde se lo ve atacar a periodistas, \"es algo que no tiene que pasar\" y adelantó que lo discutirá con el Presidente. Remarcó que quien ejerce el poder debe bancarse las críticas de la prensa, tal como lo hicieron todos los mandatarios anteriores, incluida Cristina Kirchner.",
+     "relacionadas": [
+      {
+       "id": "CL-15",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "\"La libertad de expresión se la bancaron todos los presidentes, incluso Cristina\": crítica de Bullrich a Milei tras el video hecho con IA en el que aparece golpeando a periodistas",
+       "url": "https://www.clarin.com/politica/libertad-expresion-bancaron-presidentes-incluso-cristina-critica-bullrich-milei-video-hecho-ia-aparece-golpeando-periodistas_0_8hYWpIa17A.html"
+      },
+      {
+       "id": "CL-18",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "\"Le hacen una emboscada\": la insólita explicación del cineasta de Milei para justificar el video hecho con IA del Presidente golpeando a periodistas",
+       "url": "https://www.clarin.com/politica/hacen-emboscada-insolita-explicacion-cineasta-milei-justificar-video-hecho-ia-presidente-golpeando-periodistas_0_ImXIDhZ3cO.html"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/politica/bullrich-critico-el-video-hecho-con-inteligencia-artificial-en-el-que-milei-golpea-a-periodistas-es-nid03122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/LOG254R4SRDLLMVFSODKE4MWQY.JPG?auth=24dd380de80ae94be3b0454511aeb109e50e01a50fba70d06c054e69f30cfa2f&smart=true&width=900&height=602",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "06:23",
+     "autor": "",
+     "titulo_original": "Bullrich criticó el video hecho con inteligencia artificial en el que Milei golpea a periodistas: “Es algo que no tiene que pasar”"
+    },
+    {
+     "id": "CL-21",
+     "titulo": "el Senado comenzó a tratar el acuerdo comercial con Estados Unidos entre críticas de la oposición",
+     "resumen": "La iniciativa incluye convenios de propiedad intelectual, cambios en la Ley Argentina Digital y una ampliación a 100.000 toneladas de la cuota de exportación de carne vacuna. El Gobierno defendió el acuerdo y estimó ingresos adicionales de hasta 1.200 millones de dólares, mientras la oposición cuestionó sus términos.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/senado-comenzo-tratar-acuerdo-comercial-eeuu-criticas-oposicion_0_cyhExGEFRo.html",
+     "imagen": "https://www.clarin.com/img/2026/12/03/28V5cyt9M_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "20:32",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El Senado comenzó a tratar el acuerdo comercial con EE.UU. bajo críticas de la oposición"
+    },
+    {
+     "id": "LN-15",
+     "titulo": "citaron a indagatoria a un oficial de Gendarmería por el ataque al fotógrafo Pablo Grillo",
+     "resumen": "La jueza federal María Servini citó a indagatoria al alférez Gonzalo Gabriel Goulart, que comandaba la unidad de Gendarmería presente en la plaza del Congreso el 12 de marzo de 2025, cuando Grillo recibió el impacto de un proyectil lacrimógeno. El cabo que disparó el cartucho ya fue elevado a juicio oral; Goulart deberá presentarse en Comodoro Py el 16 de diciembre.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/citan-a-indagatoria-a-un-oficial-de-gendarmeria-por-el-ataque-al-fotografo-pablo-grillo-nid03122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/HZQSRMAZMJF6PLSJB23JIR65AY.jpg?auth=7d572facb2b9adbf3c16edefaea4d8422dec162628d75af1a77af4138110321a&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "19:42",
+     "autor": "",
+     "titulo_original": "Citan a indagatoria a un oficial de Gendarmería por el ataque al fotógrafo Pablo Grillo"
+    },
+    {
+     "id": "IB-16",
+     "titulo": "el RENAR reglamentó la regularización de armas de fuego no registradas",
+     "resumen": "A través de la Resolución 79/2026, el Registro Nacional de Armas puso en marcha la Ley 27.805 con un circuito digital para declarar y regularizar armas y repuestos sin inscripción válida. El régimen alcanza a armas de uso civil y civil condicional, pero no es automático: exige verificaciones de identidad, controles técnicos, registrales y jurídicos, además de habilitar la participación de mecánicos armeros.",
+     "relacionadas": [
+      {
+       "id": "CL-12",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "El Gobierno reglamentó cómo podrán regularizarse armas de fuego no registradas",
+       "url": "https://www.clarin.com/sociedad/gobierno-reglamento-podran-regularizarse-armas-fuego-registradas_0_fFaWsuGEBM.html"
+      }
+     ],
+     "url": "https://www.infobae.com/politica/2026/12/04/el-renar-reglamento-la-regularizacion-de-armas-no-registradas-como-sera-el-tramite/",
+     "imagen": "https://www.infobae.com/resizer/v2/GAXHDGNPZRADVFCDRB5I3TDJIQ.jpg?auth=6b290dc306c964816bbabe27331c1bcfc4384f4ce0d2e99042d2a9a8d7ae25a3&smart=true&width=900&height=491",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "04:14",
+     "autor": "",
+     "titulo_original": "El RENAR reglamentó la regularización de armas no registradas: cómo será el trámite"
+    },
+    {
+     "id": "AM-25",
+     "titulo": "Milei viaja a Uruguay para la cumbre del Mercosur sin reunión prevista con Lula",
+     "resumen": "El Presidente participará este viernes del encuentro de mandatarios del bloque en Montevideo, donde traspasará la presidencia del Mercosur, y tiene previsto regresar a Buenos Aires por la tarde. El canciller Pablo Quirno confirmó que no habrá reunión bilateral con Lula da Silva, aunque remarcó que las diferencias ideológicas no afectaron la relación comercial entre ambos países desde que Brasil retiró a su embajador en agosto.",
+     "relacionadas": [
+      {
+       "id": "AM-12",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Mercosur: Lula defenderá el arancel común y criticará las negociaciones de Javier Milei con EEUU",
+       "url": "https://www.ambito.com/politica/mercosur-lula-defendera-el-arancel-comun-y-criticara-las-negociaciones-javier-milei-eeuu-n6352403"
+      },
+      {
+       "id": "LN-11",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Quirno: “No está prevista una reunión entre Milei y Lula”",
+       "url": "https://www.lanacion.com.ar/politica/quirno-no-esta-prevista-una-reunion-entre-milei-y-lula-nid03122026/"
+      }
+     ],
+     "url": "https://www.ambito.com/politica/la-agenda-javier-milei-uruguay-reunion-yamandu-orsi-y-traspaso-la-presidencia-del-mercosur-n6352350",
+     "imagen": "https://media.ambito.com/p/bf47da0435f370ef0e0df6ecbe1d7fbc/adjuntos/239/imagenes/042/725/0042725207/el-gobierno-planea-ajustar-el-protocolo-de-seguridad-de-javier-milei-en-viajes-internacionales-2049152-1jpg.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "18:18",
+     "autor": "",
+     "titulo_original": "La agenda de Javier Milei en Uruguay: reunión con Yamandú Orsi y traspaso de la presidencia del Mercosur"
+    },
+    {
+     "id": "AM-13",
+     "titulo": "la causa por el caso dólar Libra logró apartar a una jueza clave",
+     "resumen": "La defensa de Mauricio Novelli consiguió apartar a la jueza Ángela Ledesma de la discusión sobre el regreso de los inversores al expediente. La Cámara de Casación rechazó un planteo contra el juez Guillermo Yacobucci, que ahora deberá sortear un reemplazante para definir si los damnificados pueden volver a ser querellantes y cuestionar los sobreseimientos de Javier y Karina Milei y los demás imputados.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/politica/caso-libra-consiguen-apartar-una-jueza-clave-n6352416",
+     "imagen": "https://media.ambito.com/p/11f65d370596f69a6784c9284449557a/adjuntos/239/imagenes/043/748/0043748114/1200x675/693x335:713x355/causa-libra.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "21:25",
+     "autor": "",
+     "titulo_original": "Caso $LIBRA: consiguen apartar a una jueza clave"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "IB-21",
+     "titulo": "el Gobierno empezó a usar su \"bazuca\" de 125.000 millones de dólares para contener el dólar",
+     "resumen": "Milei aseguró contar con una \"bazuca\" de 125.000 millones de dólares para enfrentar presiones cambiarias en 2027, de los cuales Analytica relevó anuncios por 32.340 millones, aunque solo 8.040 millones corresponden a mecanismos ya comprobados o adjudicados. En paralelo, se intensificaron las ventas de futuros de tipo de cambio y de bonos ajustados al dólar oficial, lo que llevó la brecha con el MEP a menos del 1%, tras haber superado el 8% a mediados de noviembre.",
+     "relacionadas": [
+      {
+       "id": "IB-20",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "El Gobierno empezó a usar su “bazuca” para contener el dólar y el aumento de la brecha cambiaria",
+       "url": "https://www.infobae.com/economia/2026/12/04/el-gobierno-empezo-a-usar-su-bazuca-para-contener-el-dolar-y-el-aumento-de-la-brecha-cambiaria/"
+      }
+     ],
+     "url": "https://www.infobae.com/economia/2026/12/04/la-bazuca-del-gobierno-cuanto-de-los-usd-125000-millones-ya-tiene-respaldo-y-que-montos-siguen-en-duda/",
+     "imagen": "https://www.infobae.com/resizer/v2/CJ7IKT6NUNDMHISENLMRJWJI4U.JPG?auth=5014a697bf9deee54e1266cfacdc1f1b915649ede99c3f85ea3e20c9ae2c9ec0&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "02:18",
+     "autor": "Lucrecia Eterovich",
+     "titulo_original": "La “bazuca” del Gobierno: cuánto de los USD 125.000 millones ya tiene respaldo y qué montos siguen en duda"
+    },
+    {
+     "id": "IP-20",
+     "titulo": "el riesgo país cedió por debajo de los 1.000 puntos pero las acciones cayeron hasta 6%",
+     "resumen": "El indicador llegó a tocar los 1.010 puntos al inicio de la rueda del jueves y luego revirtió esa suba para cerrar por debajo de los 1.000 puntos. Pese a esa mejora, los ADR argentinos en Wall Street cayeron hasta 6% en la misma jornada.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/finanzas/470955-el-riesgo-pais-cedio-y-cerro-por-debajo-de-los-1000-puntos-pero-adrs-cayeron-hasta-6",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/09/602479.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "17:35",
+     "autor": "",
+     "titulo_original": "El riesgo país cedió y cerró por debajo de los 1.000 puntos, pero ADRs cayeron hasta 6%"
+    },
+    {
+     "id": "CR-24",
+     "titulo": "el dólar mayorista subió pese a la intervención oficial y el Banco Central volvió a comprar reservas",
+     "resumen": "El tipo de cambio mayorista superó los 1.617 pesos en una rueda de mayor volumen, mientras la brecha con el contado con liquidación se ubicó en torno al 8%. Los operadores anticipan una semana de menor actividad por los feriados y no descartan nuevas intervenciones oficiales de cara a los próximos vencimientos de deuda.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/la-presion-cambiaria-se-contuvo-pero-el-mayorista-subio-cuantos-dolares-compro-el-bcra-y-que-esperar/",
+     "imagen": "https://www.cronista.com/resizer/v2/EUI37ERMCFCM5OGOOK6JJA6BIU.jpg?auth=fb33e3db16671e48ef8fd99a01b60f2aa045d43c06cc6e5d98f018086fc52057&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "18:44",
+     "autor": "Pilar Wolffelt",
+     "titulo_original": "Pese a la intervención oficial, el mayorista subió: BCRA salió de compras, ¿qué desafío enfrenta?"
+    },
+    {
+     "id": "AM-11",
+     "titulo": "los bancos ven poco margen para bajar las tasas en 2027 por la incertidumbre electoral",
+     "resumen": "El sector financiero anticipa tensiones cambiarias de cara a las elecciones presidenciales, aunque confía en que el mayor ingreso de dólares por energía y minería modere la volatilidad. La elevada presión impositiva y la morosidad limitan las perspectivas de una baja de tasas, según el relevamiento de bancos recogido por Ámbito.",
+     "relacionadas": [
+      {
+       "id": "AM-06",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Inflación, dólar y PBI: los gurúes de la city renuevan pronósticos para 2026 y 2027 en medio de la presión cambiaria",
+       "url": "https://www.ambito.com/economia/inflacion-dolar-y-pbi-los-gurues-la-city-renuevan-pronosticos-2026-y-2027-medio-la-presion-cambiaria-n6352415"
+      },
+      {
+       "id": "AM-07",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Lo que se dice en las mesas: el desafiante dilema que enfrenta el BCRA en 2027",
+       "url": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-el-desafiante-dilema-que-enfrenta-el-bcra-2027-n6352424"
+      }
+     ],
+     "url": "https://www.ambito.com/economia/dolar-presion-y-poco-margen-bajar-las-tasas-que-anticipan-los-bancos-2027-n6352362",
+     "imagen": "https://media.ambito.com/p/191aeae040a5cd8d9946095eb670777f/adjuntos/239/imagenes/042/543/0042543420/pesos-dolarjpg.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "21:36",
+     "autor": "",
+     "titulo_original": "Dólar bajo presión y poco margen para bajar las tasas: qué anticipan los bancos para 2027"
+    },
+    {
+     "id": "LN-17",
+     "titulo": "la mora de las familias bajó porque los bancos pasaron a pérdida 540.000 millones de pesos en créditos",
+     "resumen": "La morosidad de los créditos a familias bajó por tercer mes consecutivo, de 12,2% a 11,7% en octubre, pero buena parte de la caída se explica porque los bancos dieron de baja préstamos ya clasificados como irrecuperables. En las empresas, en cambio, la mora subió de 3,82% a 3,87% y encadenó 23 subas mensuales consecutivas desde diciembre de 2024. Para una empresa: el deterioro del crédito corporativo puede traducirse en condiciones más exigentes para financiar capital de trabajo.",
+     "relacionadas": [
+      {
+       "id": "CR-25",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "Luces amarillas para las finanzas de las empresas: lo sienten los bancos y condiciona los créditos",
+       "url": "https://www.cronista.com/finanzas-mercados/luces-amarillas-para-las-finanzas-de-las-empresas-lo-sienten-los-bancos-y-condiciona-los-creditos/"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/economia/la-mora-de-las-familias-bajo-porque-los-bancos-pasaron-a-perdida-540000-millones-en-creditos-nid03122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/QZLRPFJXARBWFE4NE2UTC6PXSE.jpg?auth=7616d7dea1c988a9dbf0040362859710aa09baabccc69bbcf827fb1331631310&smart=true&width=900&height=599",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "19:27",
+     "autor": "Agustín Maza",
+     "titulo_original": "La mora de las familias bajó porque los bancos pasaron a pérdida $540.000 millones en créditos"
+    },
+    {
+     "id": "CL-22",
+     "titulo": "el temor a que la inteligencia artificial rompa el cifrado de internet golpeó al bitcoin",
+     "resumen": "Google, Apple y OpenAI pidieron acelerar el cambio hacia estándares de criptografía poscuántica, después de que los avances en inteligencia artificial generaran dudas sobre la resiliencia de los sistemas que protegen las comunicaciones digitales. El bitcoin llegó a caer casi 14% y arrastró a todo el mercado de criptomonedas a mínimos de más de dos años.",
+     "relacionadas": [
+      {
+       "id": "CR-02",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "Bitcoin avisa: la amenaza tecnológica que se cierne sobre los bancos y las tarjetas de crédito",
+       "url": "https://www.cronista.com/finanzas-mercados/bitcoin-avisa-la-amenaza-tecnologica-que-se-cierne-sobre-los-bancos-y-las-tarjetas-de-credito/"
+      },
+      {
+       "id": "AM-18",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El Bitcoin se hunde 10% y toca mínimos de más de dos años en medio de una fuerte ola de ventas de criptomonedas",
+       "url": "https://www.ambito.com/finanzas/el-bitcoin-se-derrumba-14-un-dia-negro-las-cripto-y-llega-minimos-del-ano-n6352038"
+      },
+      {
+       "id": "IP-10",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Tras el desplome que asustó al mercado, ¿hay riesgos de que se pulverice el Bitcoin?",
+       "url": "https://www.iprofesional.com/finanzas/471007-bitcoin-se-desplomo-en-minutos-y-expertos-anticipan-si-puede-caer-mas"
+      }
+     ],
+     "url": "https://www.clarin.com/tecnologia/temor-ia-rompa-cifrado-internet-golpeo-bitcoin-tecnologicas-lanzaron-advertencia_0_LCp6sjkzCN.html",
+     "imagen": "https://www.clarin.com/img/2026/12/03/uxFHPv4ZG_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "19:39",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El temor a que la IA rompa el cifrado de internet golpeó a bitcoin y las tecnológicas lanzaron una advertencia"
+    },
+    {
+     "id": "CR-13",
+     "titulo": "Moody's advierte sobre el impacto de las elecciones y la morosidad en el crédito de 2027",
+     "resumen": "La emisión de fideicomisos financieros creció 20,8% en cantidad entre enero y octubre de 2026 frente a igual período de 2025, pero la calificadora anticipa un financiamiento más desafiante el año próximo. Moody's espera una mayor concentración de colocaciones en el primer semestre, condicionada por el proceso electoral, la morosidad y la volatilidad de tasas.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/credito-en-2027-moodys-advierte-sobre-el-impacto-de-las-elecciones-la-morosidad-y-menores-ingresos/",
+     "imagen": "https://www.cronista.com/resizer/v2/DWBHDUTQZJCSNDIVWJTVU2Z67Y.jpg?auth=2ade69f5043b9ddd808b2aa857d1af553de48d6aa684d005d9c16d86d4bb3035&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "19:46",
+     "autor": "Ariel Cohen",
+     "titulo_original": "Crédito en 2027: Moody’s advierte sobre el impacto de las elecciones, la morosidad y menores ingresos"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "CL-04",
+     "titulo": "la producción automotriz cayó 17,8% en noviembre y acumula una baja de 15,7% en el año",
+     "resumen": "Las terminales agrupadas en ADEFA fabricaron 31.210 vehículos en noviembre y 391.654 en los primeros once meses del año. En el mes retrocedieron tanto las ventas al mercado interno como las exportaciones, que cayeron más de 31% en la comparación anual.",
+     "relacionadas": [
+      {
+       "id": "AM-14",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "La producción automotriz cayó 17,8% interanual en noviembre y acumula un retroceso del 15,7% en 2026",
+       "url": "https://www.ambito.com/economia/la-produccion-automotriz-cayo-178-interanual-noviembre-y-acumula-un-retroceso-del-157-2026-n6352413"
+      }
+     ],
+     "url": "https://www.clarin.com/economia/produccion-automotriz-cayo-178-noviembre-acumula-157-ano_0_ZgZJn1aH7l.html",
+     "imagen": "https://www.clarin.com/img/2026/12/03/CJ8Y2VDJc_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "06:01",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "La producción automotriz cayó 17,8% en noviembre y acumula -15,7% en el año"
+    },
+    {
+     "id": "CR-05",
+     "titulo": "una cadena global de oficinas flexibles invertirá 120 millones de dólares y llegará a Vaca Muerta",
+     "resumen": "IWG, dueño de las marcas Regus y Spaces, proyecta inversiones por 120 millones de dólares en cinco años para pasar de 6 a 100 centros en el país, con una primera etapa de 20 millones de dólares y 24 aperturas en 2027. La compañía selló una alianza con Grupo M&M y apunta, entre los factores de la decisión, a la baja del riesgo país, la flexibilización cambiaria y el RIGI.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/una-cadena-global-de-oficinas-flexibles-corpo-invertira-us-120-millones-para-llegar-a-100-sedes-y-desembarcar-en-vaca-muerta/",
+     "imagen": "https://www.cronista.com/resizer/v2/BV24V7OPRFFLDG6KLGPIE4A24I.jpg?auth=3ec43f55c62b714232f625f94bcce0ad81bf64c3da54b1c4a82e5e725b5fbf54&smart=true&width=900&height=599",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:00",
+     "autor": "Ricardo Quesada",
+     "titulo_original": "Una cadena global de oficinas flexibles corpo invertirá u$s 120 millones para llegar a 100 sedes y desembarcar en Vaca Muerta"
+    },
+    {
+     "id": "AM-09",
+     "titulo": "Mercosur y la Unión Europea ratificaron su alianza comercial pero persisten reclamos por barreras europeas",
+     "resumen": "El bloque sudamericano expresó su preocupación por medidas europeas que afectan al acero y al agro, en el marco de la cumbre de mandatarios en Montevideo. Ambas partes se comprometieron a respetar lo pactado en el acuerdo comercial.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/mercosur-y-ue-ratificaron-su-alianza-comercial-pero-persisten-los-reclamos-barreras-europeas-n6352421",
+     "imagen": "https://media.ambito.com/p/127f9aedca673a0505a6a017b46c2977/adjuntos/239/imagenes/043/088/0043088053/1200x675/smart/mercosur-union-europea.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "22:17",
+     "autor": "",
+     "titulo_original": "Mercosur y UE ratificaron su alianza comercial, pero persisten los reclamos por barreras europeas"
+    },
+    {
+     "id": "AM-21",
+     "titulo": "Argentina y Corea del Sur buscan una alianza en litio, energía e inteligencia artificial",
+     "resumen": "En la apertura del Foro de Comercio e Innovación Corea-ALC 2026, el titular del BID, Ilan Goldfajn, dijo que el organismo prevé destinar 18.000 millones de dólares a la Argentina entre 2025 y 2027. El vice de Economía, José Luis Daza, reivindicó el modelo de desarrollo coreano y lo comparó con el programa económico de Milei.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/litio-energia-e-inteligencia-artificial-argentina-y-corea-del-sur-buscan-sellar-una-nueva-alianza-estrategica-n6352375",
+     "imagen": "https://media.ambito.com/p/8ae42b9f05cffe6cd873369a6ee26951/adjuntos/239/imagenes/043/814/0043814826/1200x675/smart/dsc06295jpg-1.jpeg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "20:26",
+     "autor": "",
+     "titulo_original": "Litio, energía e inteligencia artificial: Argentina y Corea del Sur buscan sellar una nueva alianza estratégica"
+    },
+    {
+     "id": "CR-11",
+     "titulo": "tres obligaciones negociables reabren el interés por el mercado de deuda corporativa",
+     "resumen": "Grupo Mitre, empresa de demoliciones e infraestructura, colocó la primera emisión de ON sustentables del sector de la construcción en el país por 1.000 millones de pesos, con una demanda 85% superior al monto ofrecido. En paralelo, VALO colocó deuda por 30 millones de dólares a tasas de entre 4,49% y 5,5% para financiar su cartera de crédito corporativo.",
+     "relacionadas": [
+      {
+       "id": "AM-20",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "VALO colocó deuda por u$s30 millones a tasas de entre 4,49% y 5,5%",
+       "url": "https://www.ambito.com/negocios/valo-coloco-deuda-us30-millones-tasas-449-y-55-n6352401"
+      }
+     ],
+     "url": "https://www.cronista.com/finanzas-mercados/tres-on-salen-a-la-cancha-se-reabre-el-mercado-de-emisiones-de-deuda-corporativa/",
+     "imagen": "https://www.cronista.com/resizer/v2/66S2RGXB4FGSNNVKSRFMS7SYOI.jpg?auth=d58de67e7ad87e82a0ba2e145f1af84a373b1cb3cdb9cf76a47a02c1ea5956c2&smart=true&width=900&height=598",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "20:36",
+     "autor": "Equipo Finanzas",
+     "titulo_original": "Tres ON salen a la cancha ¿Se reabre el mercado de emisiones de deuda corporativa?"
+    },
+    {
+     "id": "IP-24",
+     "titulo": "el colapso de Punto Fans dejó a 400 corredores varados y oficinas cerradas",
+     "resumen": "La sociedad que organiza la travesía ciclística \"El Cruce\" acumula 35 cheques impagos por 387 millones de pesos, además de deudas bancarias con atrasos de 215 días. El caso expone las dificultades financieras de una empresa de eventos deportivos frente al deterioro del consumo.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/470985-agencia-punto-fans-dejo-a-400-corredores-varados-y-cerro-sus-oficinas",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631305.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "16:39",
+     "autor": "",
+     "titulo_original": "Dejó a 400 corredores varados y cerró oficinas: la verdad sobre el colapso de Punto Fans"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Impuestos, laboral y normativa",
+   "notas": [
+    {
+     "id": "CR-03",
+     "titulo": "ARCA avanza con una medida que permitirá a las pymes usar el 100% de sus saldos a favor",
+     "resumen": "El ministro Luis Caputo había anunciado a principios de noviembre que el Gobierno habilitará a las pymes a utilizar el 100% del saldo a favor por IVA de exportación o reintegros para cancelar deudas aduaneras; para las grandes empresas, el beneficio se aplicará por porcentaje. Todavía no hay fecha de entrada en vigencia, aunque ARCA ya trabaja en las modificaciones normativas necesarias. Para una empresa: el cambio libera caja al permitir compensar deudas con créditos fiscales acumulados.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/saldos-a-favor-arca-avanza-con-una-medida-clave-para-pymes-anunciada-por-caputo/",
+     "imagen": "https://www.cronista.com/resizer/v2/GZLBVKAYKFBXPD7VNZYV5WM6SU.png?auth=907ad2c3d7546719cc63e490a7114d63ca9e1a20e652a413c2dc6ea025b41b82&smart=true&width=900&height=509",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:00",
+     "autor": "Matías Rufino",
+     "titulo_original": "Saldos a favor: ARCA avanza con una medida clave para pymes anunciada por Caputo"
+    },
+    {
+     "id": "IP-19",
+     "titulo": "la Corte Suprema volvió a rechazar el impuesto a las Ganancias sobre las jubilaciones",
+     "resumen": "Un nuevo fallo del máximo tribunal reiteró la doctrina de protección a los jubilados en estado de vulnerabilidad frente al cobro del impuesto a las Ganancias. La decisión se suma a antecedentes previos de la Corte en la misma dirección.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/impuestos/470993-la-corte-suprema-volvio-a-rechazar-el-impuesto-a-las-ganancias-a-las-jubilaciones",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/02/611811.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "17:40",
+     "autor": "",
+     "titulo_original": "La Corte Suprema volvió a rechazar el impuesto a las Ganancias a las jubilaciones"
+    },
+    {
+     "id": "IP-11",
+     "titulo": "denuncian un hackeo en ARCA que desvió aportes laborales de varias empresas",
+     "resumen": "Un hackeo de las claves fiscales de presidentes de importantes compañías en ARCA puso en alerta a los contribuyentes y ya derivó en una denuncia penal. El hecho reabre el debate sobre la seguridad de las claves y credenciales digitales que administran obligaciones impositivas y laborales. Para una empresa: refuerza la necesidad de controles adicionales sobre el acceso a claves fiscales y de la seguridad social.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/impuestos/471004-denuncia-penal-en-arca-por-hackeo-y-desvio-de-aportes-laborales",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpeg/2026/12/631326.jpeg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "19:20",
+     "autor": "",
+     "titulo_original": "Denuncian que hubo un hackeo en ARCA y se desviaron aportes laborales"
+    },
+    {
+     "id": "IP-08",
+     "titulo": "un fallo ordenó indemnizar con 20.500 dólares a una compradora por una cochera demasiado angosta",
+     "resumen": "La Justicia reconoció el reclamo de una vecina de La Lucila tras constatar que el espacio de estacionamiento de su departamento tenía dimensiones ilegales. El fallo marca un antecedente para desarrolladores sobre el cumplimiento de las normas de habitabilidad en las unidades de cochera.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/legales/471010-compro-un-departamento-con-una-cochera-muy-angosta-y-deben-indemnizarla-con-us20500",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631332.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "19:48",
+     "autor": "",
+     "titulo_original": "Compró un departamento con una cochera muy angosta y deben indemnizarla con u$s20.500"
+    },
+    {
+     "id": "CR-26",
+     "titulo": "la Legislatura porteña aprobó el Presupuesto 2027 con baja de Patentes, ABL e Ingresos Brutos",
+     "resumen": "Con 38 votos a favor y 22 en contra, la Ciudad aprobó un esquema que reduce impuestos para propietarios de vehículos e inmuebles y otorga beneficios fiscales a pymes y sectores estratégicos. A partir de enero, seis de cada diez vehículos pagarán menos de Patentes, mientras que una bonificación del 5,5% en el ABL alcanzará al 75% del padrón, unas 1,5 millón de viviendas. Para una empresa: la baja en Ingresos Brutos y patentes porteñas puede aliviar costos fijos de operación en la Ciudad.",
+     "relacionadas": [
+      {
+       "id": "IP-12",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "En 2027 bajan las patentes en CABA: cuánto pagará un Volskwagen Gol o un Fiat Cronos",
+       "url": "https://www.iprofesional.com/economia/471005-bajan-las-patentes-en-caba-cuanto-pagara-un-volskwagen-gol-o-un-fiat-cronos"
+      },
+      {
+       "id": "IP-14",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "La Legislatura porteña aprobó el Presupuesto 2027 con rebajas en ABL y patentes",
+       "url": "https://www.iprofesional.com/impuestos/471001-la-legislatura-portena-aprobo-el-presupuesto-2027-con-rebajas-en-abl-y-patentes"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/la-ciudad-aprobo-el-presupuesto-2027-con-baja-de-patentes-abl-e-ingresos-brutos-quienes-pagaran-menos/",
+     "imagen": "https://www.cronista.com/resizer/v2/7CHWBEIR6JAO5PPRSERVP4DW2Q.JPG?auth=470a9accd13d5402a4c889f81b873606f0b31ef4cb4145342c36bbba0448369d&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "18:25",
+     "autor": "Equipo Economía",
+     "titulo_original": "Ciudad aprobó el Presupuesto 2027 con baja de Patentes, ABL e Ingresos Brutos: quiénes pagarán menos"
+    },
+    {
+     "id": "IP-03",
+     "titulo": "Farmacity y Correo Argentino, bajo presión sindical por reclamos salariales",
+     "resumen": "Los gremios exigen mejoras urgentes ante la fuerte caída del poder de compra y la falta de respuestas en la negociación de condiciones laborales en ambas compañías. El reclamo se suma a un clima de tensión salarial que atraviesa a distintos sectores de servicios.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/management/471018-farmacity-y-correo-argentino-bajo-presion-sindical-por-los-reclamos-salariales",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/09/603765.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "20:59",
+     "autor": "",
+     "titulo_original": "Farmacity y Correo Argentino, bajo presión sindical por los reclamos salariales"
+    }
+   ],
+   "id": "impuestos-laboral-y-normativa"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "notas": [
+    {
+     "id": "CR-06",
+     "titulo": "construir un edificio en CABA: los costos suben más rápido que los precios de venta",
+     "resumen": "El costo de construcción medido en dólares subió 1,4% en octubre y acumula un alza de 21,4% en 2026, según el índice de Zonaprop, mientras el precio medio de los departamentos en la Ciudad aumentó 1,8% en el año hasta los 2.493 dólares por metro cuadrado. El Observatorio Federal de Acceso a la Vivienda calculó que construir un metro cuadrado en CABA llegó en septiembre a 1.100 dólares, el valor más alto desde 2015. Para una empresa: la brecha entre costos y precios de venta ajusta los márgenes de los desarrolladores y puede frenar el ritmo de nuevos proyectos.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/construir-un-edificio-en-caba-cuanto-hay-que-invertir-y-que-cuentas-hay-que-hacer-para-saber-si-es-negocio/",
+     "imagen": "https://www.cronista.com/resizer/v2/YEK7EDNO7ZDFDBJUDW5YO2V75Q.jpg?auth=4cdeff2a1f2d332fc548c43dae382f0db9297840d94be7c5941899e18572871e&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:00",
+     "autor": "Alejandro Di Russo",
+     "titulo_original": "Construir un edificio en CABA: cuánto hay que invertir y qué cuentas hay que hacer para saber si es negocio"
+    },
+    {
+     "id": "IP-16",
+     "titulo": "los créditos hipotecarios volvieron a subir y acumulan un alza de casi 25% en un año",
+     "resumen": "En términos reales, los créditos hipotecarios crecieron más de 3% mensual en noviembre, en un contexto en el que también aumentó el uso de las tarjetas de crédito. La tendencia sostiene la demanda de financiamiento para la compra de vivienda pese a las tasas elevadas.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/economia/471000-los-creditos-hipotecarios-volvieron-a-subir-y-acumulan-un-alza-de-casi-el-25-en-un-ano",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/05/616406.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "18:08",
+     "autor": "",
+     "titulo_original": "Los créditos hipotecarios volvieron a subir y acumulan un alza de casi el 25% en un año"
+    },
+    {
+     "id": "AM-03",
+     "titulo": "alquilar en el Gran Buenos Aires ya exige entre 650.000 y 830.000 pesos para un dos ambientes",
+     "resumen": "Los valores promedio muestran diferencias entre los principales corredores del conurbano, con la escasez de oferta y el margen de negociación como factores que marcan la dinámica del mercado. El dato confirma la presión sobre los precios de alquiler pese a la mayor oferta de créditos hipotecarios.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/real-estate/alquilar-el-gran-buenos-aires-ya-exige-650000-y-830000-un-departamento-dos-ambientes-n6352312",
+     "imagen": "https://media.ambito.com/p/d7c2c8692a776b677a8987dc699835e1/adjuntos/239/imagenes/043/814/0043814286/1200x675/648x650:668x670/ituzaingo-gba-propiedades.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "07:00",
+     "autor": "",
+     "titulo_original": "Alquilar en el Gran Buenos Aires ya exige entre $650.000 y $830.000 para un departamento de dos ambientes"
+    },
+    {
+     "id": "LN-07",
+     "titulo": "a la Argentina le faltan un millón de propietarios por el deterioro en el acceso a la vivienda",
+     "resumen": "Según un informe del Observatorio Federal de Acceso a la Vivienda Argentina, si el país hubiera mantenido la estructura habitacional de 2010, en 2022 habría tenido más de un millón de hogares propietarios adicionales a los registrados en el último Censo. Los adultos de entre 30 y 45 años fueron los más afectados por ese deterioro, en paralelo al crecimiento del universo de inquilinos.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/propiedades/casas-y-departamentos/la-generacion-que-no-logra-comprarse-una-casa-por-que-a-la-argentina-le-falta-un-millon-de-nid04122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/ECDYQLTW4FFSDLFTMSQVJXYJVU.png?auth=6e54052ca788f21fbb57dbaed604b2d0f613698595677ee2303d0b15cf048dd1&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "06:28",
+     "autor": "Candela Contreras",
+     "titulo_original": "La generación que no logra comprarse una casa: por qué a la Argentina le falta un millón de propietarios"
+    },
+    {
+     "id": "IP-17",
+     "titulo": "McDonald's abre su local más austral del país y suma más de 100 empleos",
+     "resumen": "La cadena desembarca por primera vez en Chubut con una sucursal en Comodoro Rivadavia que abre al público este viernes y empleará a 100 jóvenes. La apertura se suma a la expansión de cadenas de consumo masivo hacia ciudades del sur del país.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/470999-mcdonalds-abre-este-viernes-su-local-mas-austral-de-argentina-y-suma-mas-de-100-empleos",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/12/608041.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "17:57",
+     "autor": "",
+     "titulo_original": "McDonald's abre este viernes su local más austral de Argentina y suma más de 100 empleos"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Management y finanzas corporativas",
+   "notas": [
+    {
+     "id": "IP-23",
+     "titulo": "las cinco enseñanzas clave que dejó Warren Buffett antes de morir",
+     "resumen": "El fundador de Berkshire Hathaway, fallecido a los 96 años, dejó pautas sobre cómo cuidar ahorros, tomar mejores decisiones de inversión y construir patrimonio a largo plazo. Sus principios siguen siendo referencia para la gestión financiera personal y corporativa.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/actualidad/470990-las-5-ensenanzas-claves-que-dejo-warren-buffet-antes-de-morir",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2022/01/529646.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "16:56",
+     "autor": "",
+     "titulo_original": "Las 5 enseñanzas claves que dejó Warren Buffet antes de morir"
+    },
+    {
+     "id": "CR-17",
+     "titulo": "la capacidad de aprender se vuelve una ventaja competitiva para las organizaciones",
+     "resumen": "En el Encuentro de Líderes de El Cronista y la revista Apertura, ejecutivos de los sectores aeroportuario, académico y digital coincidieron en que la apertura comercial y la disrupción tecnológica obligan a priorizar el talento y la eficiencia operativa hacia 2027. Participaron Daniel Ketchibachian, de Aeropuertos Argentina; Ana Vainman, de AFARTE, y Carola Pessino, rectora de la UCEMA, entre otros.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/la-capacidad-de-aprender-se-vuelve-una-ventaja-competitiva/",
+     "imagen": "https://www.cronista.com/resizer/v2/3GC4NHLN7ZHNZDGSQ7VHS6HLCQ.JPG?auth=8f4424de0a49e5abee12f50535eaabbd9b79e712943a7696d24276f7ff110e7a&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "19:00",
+     "autor": "Redacción El Cronista",
+     "titulo_original": "La capacidad de aprender se vuelve una ventaja competitiva"
+    },
+    {
+     "id": "CR-21",
+     "titulo": "eficiencia e innovación centrada en el cliente marcan la agenda corporativa hacia 2027",
+     "resumen": "Ejecutivos de los sectores financiero y agropecuario analizaron en el mismo encuentro el equilibrio entre la gestión cotidiana y las apuestas estratégicas de mediano plazo. Participaron Gustavo Manríquez, CEO de Supervielle, y Julián Sudera, presidente de Corteva, entre otros referentes.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/eficiencia-e-innovacion-centrada-en-el-cliente-marcan-la-agenda-corporativa/",
+     "imagen": "https://www.cronista.com/resizer/v2/7HDC3NXMLVHXHMKZWLG5RQFDMA.JPG?auth=ee6dc89282a5eb66970130ea5dd9783b61f5dc052a171b50e98ef5d4211891d4&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "19:00",
+     "autor": "Redacción El Cronista",
+     "titulo_original": "Eficiencia e innovación centrada en el cliente marcan la agenda corporativa"
+    }
+   ],
+   "id": "management-y-finanzas-corporativas"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "LN-16",
+     "titulo": "Edmundo González Urrutia volvió a Venezuela tras 27 meses de exilio en España",
+     "resumen": "El dirigente opositor abordó un vuelo comercial desde Madrid y llegó por la noche al aeropuerto de Maiquetía, donde fue recibido por María Corina Machado entre banderas y pedidos de libertad. Su regreso se produce en un escenario distinto al que dejó en 2024, ya que Nicolás Maduro ya no está en el poder.",
+     "relacionadas": [
+      {
+       "id": "CL-13",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Edmundo González Urrutia volvió a Venezuela tras más de dos años de exilio y lo recibió María Corina Machado",
+       "url": "https://www.clarin.com/mundo/edmundo-gonzalez-urrutia-volvio-venezuela-anos-exilio-recibio-maria-corina-machado_0_HEgEANADO0.html"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/el-mundo/edmundo-gonzalez-urrutia-vuelve-a-una-venezuela-sin-maduro-y-con-una-incognita-sobre-su-papel-en-la-nid03122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/H5YA3PL2PRAGVIA2JYZZS7C42A.jpg?auth=09300d62f1a86c62c672a2bd6dae5d2c918d8cb5211bdcb64e398621ac5dd2dd&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "19:36",
+     "autor": "",
+     "titulo_original": "Edmundo González Urrutia vuelve a una Venezuela sin Maduro y con una incógnita sobre su papel en la transición"
+    },
+    {
+     "id": "CL-24",
+     "titulo": "un supuesto diálogo filtrado entre Gran Bretaña y Francia sobre castigar a Rusia dispara una crisis con Moscú",
+     "resumen": "El Kremlin citó a los embajadores de ambos países para pedir explicaciones por la conversación difundida, que habría discutido cómo castigar a Rusia por la guerra en Ucrania. Londres y París afirman que el diálogo es un invento y sugieren que forma parte de una maniobra del régimen ruso.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/mundo/supuesto-dialogo-gran-bretana-francia-castigar-rusia-guerra-dispara-crisis-moscu_0_aiXQLx2MlD.html",
+     "imagen": "https://www.clarin.com/img/2026/09/03/Mc8PJMo5X_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "18:09",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Un supuesto diálogo entre Gran Bretaña y Francia sobre cómo castigar a Rusia por la guerra dispara una crisis con Moscú"
+    },
+    {
+     "id": "LN-21",
+     "titulo": "el Ejército de Estados Unidos prepara el fusilamiento del psiquiatra que mató a 13 personas en Fort Hood",
+     "resumen": "Nidal Malik Hasan, condenado por el ataque de 2009 en la base militar de Texas, será fusilado el sábado tras una sucesión de decisiones judiciales que postergaron la ejecución. De concretarse, será la primera ejecución militar desde 1961 y el primer fusilamiento desde 1945 en Estados Unidos.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/estados-unidos/el-ejercito-de-eeuu-prepara-el-fusilamiento-del-psiquiatra-que-mato-a-13-personas-en-fort-hood-nid03122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/YD46EUMREVCTFOOFP2X5IFM7XQ.jpg?auth=87ba4cf59cf763dc65decb8a3296a68fcd84ec7c2200d4b37362fd18fb0992ac&smart=true&width=637&height=358",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "18:57",
+     "autor": "",
+     "titulo_original": "El Ejército de EE.UU. prepara el fusilamiento del psiquiatra que mató a 13 personas en Fort Hood"
+    },
+    {
+     "id": "LN-24",
+     "titulo": "China propone límites al vínculo emocional entre humanos y robots",
+     "resumen": "El Ministerio de Industria y Tecnología de la Información presentó normas éticas para evitar que los usuarios de robots humanoides desarrollen una dependencia afectiva excesiva. La propuesta prevé un botón para desactivar las funciones de compañía y exige autorización expresa para cualquier contacto físico íntimo.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/el-mundo/la-propuesta-china-para-poner-limites-al-vinculo-emocional-entre-los-humanos-y-los-robots-nid03122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/OUGIAPGMU5GNNOS5RF22HEYJEQ.JPG?auth=a5fb9323d1b28f7e49c8b8898522817d169bf99dce38d49fbfab23272f65fa78&smart=true&width=900&height=575",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:57",
+     "autor": "",
+     "titulo_original": "La propuesta china para poner límites al vínculo emocional entre los humanos y los robots"
+    },
+    {
+     "id": "CL-23",
+     "titulo": "Chile celebró la multa contra atletas franceses que alteraron sitios restringidos del desierto de Atacama",
+     "resumen": "La Justicia chilena ordenó la salida inmediata de 14 infractores tras constatar huellas y alteraciones en sectores protegidos del desierto. El Gobierno chileno remarcó que la sanción busca sentar un precedente, pese al pedido de disculpas públicas de los corredores.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/mundo/gratis-gobierno-chile-celebro-multa-atletas-franceses-dijo-gastara-dinero_0_5fjA54FhOH.html",
+     "imagen": "https://www.clarin.com/img/2026/11/30/SeQweYzWV_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "19:21",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "“Esto no es gratis”: el Gobierno de Chile celebró la multa contra los atletas franceses y dijo en qué se gastará el dinero"
+    },
+    {
+     "id": "IB-04",
+     "titulo": "detuvieron al hacker Alcasec y a un colaborador de El Hormiguero por una trama de blanqueo vinculada al narcotráfico",
+     "resumen": "La Policía Nacional española investiga un presunto entramado de lavado de capitales y detuvo al empresario Anas Andaloussi, colaborador del programa El Hormiguero, y al hacker madrileño José Luis Huertas, conocido como Alcasec. Los investigadores sospechan que el empresario habría usado varias sociedades para canalizar dinero de origen ilícito.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/espana/2026/12/04/detienen-al-hacker-alcasec-y-anas-andaloussi-colaborador-de-el-hormiguero-en-una-operacion-contra-el-blanqueo-de-dinero-y-narcotrafico/",
+     "imagen": "https://www.infobae.com/resizer/v2/GAEN2MH4ZRHXJDU4ES3AEIGA7U.jpg?auth=9d6333b540cfa059fd2757b9e9b18201d55504f4fdbeff1a856aa8fff02d4c87&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "07:02",
+     "autor": "Miguel Moreno Mena",
+     "titulo_original": "Detienen al hacker Alcasec y Anas Andaloussi, colaborador de ‘El Hormiguero’, en una operación contra el blanqueo de dinero y narcotráfico"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "IB-01",
+     "titulo": "Franco Colapinto largó el fin de semana de Abu Dabi con autocrítica y la última carrera del año por delante",
+     "resumen": "El piloto de Alpine marcó un tiempo de un minuto, veintisiete segundos y setecientos cincuenta milésimas en la primera práctica libre y quedó undécimo, mientras Max Verstappen lideró con neumáticos medios. Colapinto, que viene de ser decimotercero en Qatar, busca superar a Arvid Lindblad y quedar undécimo en el campeonato de pilotos, a solo tres puntos de diferencia. Antes de la última carrera de la temporada hizo una autocrítica: \"Estoy muy lejos de mi máximo potencial\", aunque reconoció que fue un buen año. La carrera, a 58 vueltas, se corre el domingo a las diez de la mañana hora argentina.",
+     "relacionadas": [
+      {
+       "id": "CL-11",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "F1 GP de Abu Dhabi con Franco Colapinto, EN VIVO: a qué hora es la FP1 y FP2 y cómo ver la Fórmula 1",
+       "url": "https://www.clarin.com/deportes/f1-gp-abu-dhabi-franco-colapinto-vivo-hora-fp1-fp2-ver-formula-1_0_vR8wYCqRTU.html"
+      },
+      {
+       "id": "AM-19",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Franco Colapinto y una fuerte autocrítica antes de terminar la temporada: \"Estoy muy lejos de mi máximo potencial\"",
+       "url": "https://www.ambito.com/deportes/franco-colapinto-y-una-fuerte-autocritica-antes-terminar-la-temporada-estoy-muy-lejos-mi-maximo-potencial-n6352376"
+      }
+     ],
+     "url": "https://www.infobae.com/deportes/2026/12/04/franco-colapinto-afrontara-la-primera-practica-libres-del-gp-de-abu-dhabi-hora-tv-y-todo-lo-que-hay-que-saber/",
+     "imagen": "https://www.infobae.com/resizer/v2/RYLM2Y3EVZDYROAWFFD267EIUQ.JPG?auth=fb081479008c2f67b5aa8f7dcd8b4ed2b903854902f5b40fe80e3fb7f42ccfe9&smart=true&width=900&height=574",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "07:06",
+     "autor": "",
+     "titulo_original": "Franco Colapinto afronta la primera práctica libres del GP de Abu Dhabi"
+    },
+    {
+     "id": "CL-06",
+     "titulo": "Boca y River, ante la chance de una final que puede ser el paraíso o el infierno",
+     "resumen": "Boca llega de ganarle la Copa Argentina a Platense y acumula tres títulos en 25 días, además de tres superclásicos consecutivos sin perder. River necesita ganar el Torneo Clausura para salvar un año difícil y clasificarse a la Copa Libertadores 2027. Antes deberán superar a Rosario Central e Independiente, respectivamente, en semifinales.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/boca-river-chance-final-puede-paraiso-infierno_0_lsaLkuQp0t.html",
+     "imagen": "https://www.clarin.com/img/2026/12/03/-1mvNoFxG_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "06:01",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Boca y River, ante la chance de una final que puede ser el paraíso o el infierno"
+    },
+    {
+     "id": "CL-07",
+     "titulo": "el Turismo Carretera define su campeón en La Plata con quince pilotos con chances de festejar",
+     "resumen": "Julián Santero, Agustín Canapino, Otto Fritzler y Matías Rossi están separados por apenas 23 puntos y lideran la pelea por la Copa de Oro en el circuito Roberto Mouras. La definición llega con antecedentes de desenlaces agónicos en años anteriores de la categoría.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/tc-define-campeon-plata-15-pilotos-chances-festejar-circuito-historia-desenlaces-infartantes_0_QeiGZdMwad.html",
+     "imagen": "https://www.clarin.com/img/2025/12/07/HITAcjz9u_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "06:01",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El TC define su campeón en La Plata: 15 pilotos con chances de festejar y un circuito con historia de desenlaces infartantes"
+    },
+    {
+     "id": "CL-09",
+     "titulo": "Maxi Meza vuelve al Monumental como figura de Independiente en una semifinal contra su hermano",
+     "resumen": "El mediocampista rescindió su contrato en River tras ser apartado del plantel y hoy atraviesa un buen presente en Independiente, dirigido por Jadson Viera. El cruce de semifinales del Torneo Clausura podría sumar un condimento especial si en el Millonario juega su hermano menor, Juan Cruz Meza.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/maxi-meza-vuelve-monumental-figura-independiente-container-river-semifinal-picante-hermano-juan-cruz_0_GyJSkkm0YL.html",
+     "imagen": "https://www.clarin.com/img/2026/11/22/XomM4KH9q_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "06:01",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Maxi Meza vuelve al Monumental como figura de Independiente: del container en River a una semifinal picante contra su hermano Juan Cruz"
+    },
+    {
+     "id": "LN-19",
+     "titulo": "hay malestar en Atlético de Madrid por declaraciones de Diego Simeone tras perder con Barcelona",
+     "resumen": "El Cholo dijo que el equipo \"no está tan cerca\" de pelear el título después de la derrota 2 a 1 ante Barcelona, lo que generó enfado en la dirigencia rojiblanca. La liga española queda encabezada por Barcelona con 42 puntos, seguido por Real Madrid con 36 y Atlético con 34.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/hay-malestar-y-enfado-en-atletico-de-madrid-por-diego-simeone-que-habia-dicho-no-estamos-tan-cerca-nid03122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/NIBCCTU6NJDRJAE5L4PK26VNTY.JPG?auth=600508f8a6e3961e0d225a423528191116e602efdfdde09007c949a0fa4e078f&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "19:16",
+     "autor": "",
+     "titulo_original": "Hay “malestar” y “enfado” en Atlético de Madrid por Diego Simeone, que había dicho “no estamos tan cerca”"
+    },
+    {
+     "id": "LN-26",
+     "titulo": "el descenso en Brasil deja en crisis a Botafogo e Inter y en vilo el futuro de varios argentinos",
+     "resumen": "El campeón de la Libertadores 2024 y el campeón del mundo de 2006 perdieron la categoría en medio de disputas empresariales y deudas millonarias. El futuro de futbolistas argentinos como Álvaro Montoro, Cristian Medina y Gabriel Mercado quedó en duda, ya que varios no seguirían en los clubes para jugar la Serie B.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/el-precio-de-descender-en-brasil-el-desastre-de-la-sad-de-botafogo-la-crisis-de-inter-y-el-futuro-nid03122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/3WCXJVRFDFCKZGJR4C3IH5QWE4.JPG?auth=8d519417d3f90cafcc6037fe763fd44b04e425416c9d0295d062a821c8f49ea9&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:45",
+     "autor": "Federico Cornali",
+     "titulo_original": "El precio de descender en Brasil: el desastre de la SAD de Botafogo, la crisis de Inter y el futuro incierto de los argentinos"
+    },
+    {
+     "id": "IB-26",
+     "titulo": "Boca goleó a Independiente y River cayó ante Talleres en las semifinales del Torneo de Reserva",
+     "resumen": "El Xeneize venció 3 a 0 como visitante en el estadio de Independiente, con goles de Rodrigo Bacigalupe y Joaquín Ruiz, entre otros. River, en tanto, sufrió una dura derrota por 4 a 1 ante Talleres en Córdoba, lo que evitó un superclásico en la definición. La final se jugará el martes en Banfield.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2026/12/04/boca-juniors-goleo-a-independiente-y-river-plate-sufrio-una-dura-derrota-ante-talleres-por-las-semifinales-del-torneo-de-reserva/",
+     "imagen": "https://www.infobae.com/resizer/v2/UCRLW2VDRBDUDFCGRWQVYEX24Q.png?auth=4d1b81a6b5e8cc32303bc5e506505eb1c01577c030ea4177d0742159844dac53&smart=true&width=900&height=502",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "00:12",
+     "autor": "",
+     "titulo_original": "Boca Juniors goleó a Independiente y River Plate sufrió una dura derrota ante Talleres por las semifinales del Torneo de Reserva"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "IP-18",
+     "titulo": "Hilton busca que los viajeros de negocios se queden una noche más en Mendoza",
+     "resumen": "El hotel cinco estrellas apuesta a transformar los viajes corporativos en una escapada de placer, combinando la propuesta de vinos y gastronomía local con espacios de descanso. La estrategia busca aprovechar la infraestructura hotelera de alta gama para extender la estadía promedio de los visitantes de negocios en la provincia.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/actualidad/470996-hilton-busca-que-los-viajeros-de-negocios-se-queden-una-noche-mas-en-mendoza",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631316.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "17:45",
+     "autor": "",
+     "titulo_original": "Hilton busca que los viajeros de negocios se queden una noche más en Mendoza"
+    },
+    {
+     "id": "LN-25",
+     "titulo": "Matera, la ciudad italiana que pasó de ser la \"vergüenza de Italia\" a joya turística mundial",
+     "resumen": "La ciudad de Basilicata, en el sur de Italia, se puso en el mapa turístico hace 20 años con la puesta en valor de los Sassi, sus antiguas viviendas rupestres. El programa \"Turismo delle Origini\" impulsa además los viajes de descendientes de italianos, una comunidad que en la Argentina reúne a unos 28.750.000 ítalo-descendientes, según estimaciones del ENIT.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/salud/matera-el-destino-que-paso-de-ser-la-verguenza-de-italia-a-convertirse-en-una-joya-de-fama-mundial-nid03122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/ORSTJKFSE5AZJNVMERBOPSAOY4.jpg?auth=f44e8b9944d8d4fa709787edfb39ed4f868de4f7d64ab68944a4210adf58b2aa&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:49",
+     "autor": "Jorge Martínez Carricart",
+     "titulo_original": "Matera: el destino que pasó de ser la “vergüenza de Italia” a convertirse en una joya de fama mundial"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "CL-16",
+     "titulo": "una explosión en una planta química de Comodoro Rivadavia contaminó el mar y motivará una denuncia",
+     "resumen": "El municipio confirmó que dos playas chubutenses quedaron contaminadas tras el incidente y sigue midiendo el daño ambiental. Ya se prepara una presentación contra la empresa PECOM por el episodio.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/sociedad/explosion-planta-quimica-comodoro-rivadavia-residuos-llegaron-mar-haran-denuncia-empresa_0_UO44kWjynk.html",
+     "imagen": "https://www.clarin.com/img/2026/12/04/r5b2h22U-_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "22:41",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Explosión en una planta química de Comodoro Rivadavia: los residuos llegaron al mar y harán una denuncia contra la empresa"
+    },
+    {
+     "id": "LN-23",
+     "titulo": "un accidente en Ezeiza dejó tres muertos cuando dos policías y un automovilista asistían otro choque",
+     "resumen": "Dos sargentos y un hombre de 38 años habían detenido su marcha para ayudar en un choque previo cuando fueron embestidos por un camión en la autopista Presidente Perón, a la altura de Canning. Se conoció un audio del desesperado pedido de auxilio de uno de los policías tras el impacto.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/sociedad/el-desesperado-pedido-de-auxilio-de-la-policia-tras-el-accidente-en-ezeiza-que-dejo-tres-muertos-nid03122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/LGVJEV4CQBB37FYQY6RFM4AWEI.jpeg?auth=98f25ff8b3ba73c40b8972b055733bb096e82c02466c00cf129d8045455881bd&smart=true&width=500&height=375",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "18:27",
+     "autor": "",
+     "titulo_original": "El desesperado pedido de auxilio de la Policía tras el accidente en Ezeiza que dejó tres muertos"
+    },
+    {
+     "id": "IB-15",
+     "titulo": "el fin de semana largo XXL llega con calor intenso y riesgo de tormentas en el centro y el noreste",
+     "resumen": "Según el Servicio Meteorológico Nacional, el lunes y el martes serían los días de mayor calor del año en la Ciudad de Buenos Aires, con máximas por encima de los 30 grados y mínimas que se sostendrán en los 22 grados. El panorama combina calor intenso en la Patagonia con chance de lluvias y tormentas en otras regiones del país.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/2026/12/03/altas-temperaturas-y-un-dia-de-lluvia-que-dice-el-pronostico-del-tiempo-para-el-fin-de-semana-xxl/",
+     "imagen": "https://www.infobae.com/resizer/v2/YUG5XW5525ERBFORNO4DB47GTE.png?auth=22af89735d3a25d48a9289fe9f188d9e2c373715e1db5d2c98db33e40afc2cf2&smart=true&width=900&height=502",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "05:11",
+     "autor": "",
+     "titulo_original": "Altas temperaturas y un día de lluvia: qué dice el pronóstico del tiempo para el fin de semana XXL"
+    },
+    {
+     "id": "IB-23",
+     "titulo": "comenzó Janucá, la fiesta judía de las luces que se celebra durante ocho días",
+     "resumen": "La celebración, conocida como la \"fiesta de las luminarias\", se extiende este año desde el viernes 4 hasta el viernes 12 de diciembre con el encendido nocturno de la Menorá. Según el rabino Tzvi Grunblatt, de Jabad Argentina, la fecha representa el mensaje de \"los pocos que con fe y convicción lucharon contra los muchos y los fuertes\".",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/2026/12/04/cuando-los-pocos-vencieron-a-los-muchos-el-mensaje-universal-de-januca-la-fiesta-judia-que-se-celebra-durante-ocho-dias/",
+     "imagen": "https://www.infobae.com/resizer/v2/UNVFOMBL5VHDXEXQYDRSGANUGE.jpg?auth=70ac119cde2b623c4a318dfc1ee35beca785316dfa7d1dc0e8c344609008d80b&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "02:16",
+     "autor": "",
+     "titulo_original": "Cuando los pocos vencieron a los muchos: el mensaje universal de Janucá, la fiesta judía que se celebra durante ocho días"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buen día. Este es el resumen de la mañana del viernes cuatro de diciembre. El dólar oficial cerró ayer en mil seiscientos cuarenta y cinco pesos y el dólar blue en mil seiscientos sesenta y cinco, mientras el riesgo país volvió a ubicarse por debajo de los mil puntos. El oro cotiza cerca de los tres mil seiscientos sesenta dólares la onza y la inflación de octubre, último dato disponible, fue del dos coma dos por ciento mensual. El panorama del día combina una negociación política por el Presupuesto universitario, un Gobierno que empezó a usar parte de sus herramientas para contener el dólar, y el arranque del fin de semana de Fórmula 1 en Abu Dabi con Franco Colapinto en pista.\n\nEn política, el jefe de Gabinete Diego Santilli y la jefa del bloque libertario en el Senado, Patricia Bullrich, negocian con los bloques dialoguistas una salida para destrabar los fondos universitarios del Presupuesto dos mil veintisiete, luego de la derrota del Gobierno en Diputados. Los senadores piden que los rectores avalen la propuesta y que el Ejecutivo se comprometa a cumplirla, con la amenaza de un veto presidencial de fondo. La propia Bullrich, además, cuestionó el video hecho con inteligencia artificial que compartió el presidente Milei, donde se lo ve golpear a periodistas, y dijo que eso no tiene que pasar. El Senado comenzó a tratar el acuerdo comercial con Estados Unidos, que amplía la cuota de exportación de carne vacuna y que, según el Gobierno, generaría ingresos adicionales por hasta mil doscientos millones de dólares. La jueza María Servini citó a indagatoria a un oficial de Gendarmería por el disparo que hirió gravemente al fotógrafo Pablo Grillo en la protesta de marzo de dos mil veinticinco. El Registro Nacional de Armas reglamentó un nuevo mecanismo para regularizar armas de fuego no inscriptas. Y el presidente Milei viaja hoy a Uruguay para la cumbre del Mercosur, donde traspasará la presidencia del bloque, sin reunión prevista con Lula da Silva.\n\nEn economía y mercados, el Gobierno confirmó que empezó a desplegar parte de su esquema de ciento veinticinco mil millones de dólares para contener el dólar y la brecha cambiaria, que llegó a superar el ocho por ciento en noviembre y hoy está por debajo del uno por ciento. El riesgo país cedió por debajo de los mil puntos, aunque las acciones argentinas en Wall Street cayeron hasta un seis por ciento en la misma jornada. El dólar mayorista, de todos modos, volvió a subir pese a la intervención oficial, y el Banco Central siguió comprando reservas. Los bancos anticipan poco margen para bajar las tasas el año próximo por la incertidumbre electoral. La mora de las familias bajó al once coma siete por ciento en octubre, aunque buena parte de la mejora se explica porque los bancos dieron de baja préstamos irrecuperables; la mora de las empresas, en cambio, siguió subiendo. Para una empresa, ese deterioro puede traducirse en condiciones más exigentes para financiar capital de trabajo. Además, el temor a que la inteligencia artificial rompa los sistemas de cifrado golpeó al bitcoin, que cayó casi catorce por ciento, mientras Google, Apple y Open AI piden acelerar el cambio hacia nuevos estándares de seguridad digital.\n\nEn negocios y empresas, la producción automotriz cayó diecisiete coma ocho por ciento en noviembre y acumula una baja de quince coma siete por ciento en el año, según la cámara que agrupa a las terminales. Una cadena global de oficinas flexibles, dueña de las marcas Regus y Spaces, invertirá ciento veinte millones de dólares para multiplicar su presencia en el país, con desembarco incluido en Vaca Muerta. El Mercosur y la Unión Europea ratificaron su alianza comercial, aunque persisten reclamos por barreras que afectan al acero y al agro. Argentina y Corea del Sur avanzan en una alianza vinculada al litio, la energía y la inteligencia artificial. Y el mercado de deuda corporativa mostró señales de reactivación, con dos emisiones de obligaciones negociables que superaron ampliamente lo ofrecido.\n\nEn impuestos, lo laboral y la normativa, la agencia de recaudación avanza con una medida que permitirá a las pequeñas y medianas empresas usar el cien por ciento de sus saldos a favor por impuesto al valor agregado de exportación para cancelar deudas aduaneras. Para una empresa, el cambio libera caja al compensar deudas con créditos fiscales ya acumulados. La Corte Suprema volvió a fallar en contra del impuesto a las Ganancias sobre las jubilaciones de personas vulnerables. Se denunció un hackeo en la agencia de recaudación que desvió aportes laborales de varias empresas, ya con causa penal. Y la Legislatura porteña aprobó el Presupuesto dos mil veintisiete con rebajas en patentes, inmobiliario e ingresos brutos, que alcanzarán a buena parte de los vehículos y las viviendas de la Ciudad a partir de enero.\n\nEn consumo, construcción y retail, el costo de construir en la Ciudad de Buenos Aires subió uno coma cuatro por ciento en octubre y acumula un alza de veintiuno coma cuatro por ciento en el año, mientras los precios de venta de los departamentos crecen más lento. Para una empresa del sector, esa brecha entre costos y precios ajusta los márgenes de los desarrolladores. Los créditos hipotecarios acumulan un alza de casi veinticinco por ciento en el último año. Alquilar un dos ambientes en el Gran Buenos Aires ya exige entre seiscientos cincuenta mil y ochocientos treinta mil pesos por mes. Un nuevo informe calculó que a la Argentina le faltan un millón de propietarios por el deterioro en el acceso a la vivienda. Y McDonald's abrió su local más austral del país, en Comodoro Rivadavia, con más de cien nuevos empleos.\n\nEn management y finanzas corporativas, circularon las enseñanzas clave que dejó Warren Buffett, fundador de Berkshire Hathaway fallecido este año, sobre el cuidado de los ahorros y la construcción de patrimonio a largo plazo. En el Encuentro de Líderes de El Cronista y la revista Apertura, ejecutivos de distintos sectores coincidieron en que la capacidad de aprender se volvió una ventaja competitiva frente a la apertura comercial y la disrupción tecnológica.\n\nEn el mundo, Edmundo González Urrutia regresó a Venezuela después de veintisiete meses de exilio en España y fue recibido en el aeropuerto de Maiquetía por María Corina Machado. Un supuesto diálogo filtrado entre Gran Bretaña y Francia sobre cómo castigar a Rusia por la guerra en Ucrania generó una crisis diplomática con Moscú, que citó a los embajadores de ambos países. El Ejército de Estados Unidos prepara para el sábado el fusilamiento de Nidal Hasan, el psiquiatra que mató a trece personas en una base militar de Texas en dos mil nueve. China presentó normas éticas para limitar el vínculo emocional entre las personas y los robots humanoides. Chile celebró una multa contra catorce atletas franceses que alteraron zonas restringidas del desierto de Atacama. Y la policía española detuvo al hacker conocido como Alcasec y a un colaborador del programa El Hormiguero por una trama de blanqueo vinculada al narcotráfico.\n\nEn deportes, Franco Colapinto corrió la primera práctica libre del Gran Premio de Abu Dabi y quedó undécimo, antes de la última carrera de la temporada, el domingo. El piloto argentino hizo una fuerte autocrítica al reconocer que está lejos de su máximo potencial, aunque dijo que fue un buen año. Boca y River se ilusionan con llegar a una nueva final del Clausura, aunque antes deberán superar a Rosario Central e Independiente en semifinales. El Turismo Carretera define a su campeón este fin de semana en La Plata, con cuatro pilotos separados por apenas veintitrés puntos. Maxi Meza volverá al Monumental como figura de Independiente, en una semifinal que podría enfrentarlo con su propio hermano si juega en River. En España hay malestar en el Atlético de Madrid por declaraciones de Diego Simeone tras perder con Barcelona. Y en Brasil, el descenso de Botafogo e Inter dejó en vilo el futuro de varios argentinos.\n\nEn turismo, un hotel cinco estrellas de Mendoza busca que los viajeros de negocios extiendan su estadía una noche más para disfrutar de los vinos y la gastronomía de la región. Y la ciudad italiana de Matera, que supo ser considerada la vergüenza de Italia, hoy es una joya turística gracias a la puesta en valor de sus antiguas viviendas rupestres, un destino que atrae especialmente a los descendientes de italianos en la Argentina.\n\nEso fue todo por ahora. La próxima edición sale al mediodía.",
+ "notas_del_editor": "Le Grand Continent no publicó notas en esta corrida, por lo que se omitió la sección Europa y geopolítica. En deportes no apareció ninguna novedad sobre Club Atlético Tigre en el material de esta edición.",
+ "slug": "2026-12-04-manana",
+ "generado_ba": "04/12/2026 10:13"
+}
