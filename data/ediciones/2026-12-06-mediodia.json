@@ -1,0 +1,745 @@
+{
+ "fecha": "2026-12-06",
+ "edicion": "mediodia",
+ "titulo": "Colapinto cierra su temporada en Abu Dabi y estalla un escándalo en la AFA",
+ "apertura": "Franco Colapinto cerró su primera temporada completa en la Fórmula 1 en el Gran Premio de Abu Dabi, mientras una investigación reveló que la AFA giró 2.200 millones de pesos a una empresa vinculada a presuntos testaferros de su conducción. En el plano económico, las consultoras privadas proyectan una inflación de noviembre por debajo del 2% y las ventas minoristas pyme siguen en terreno negativo, en momentos en que el mercado discute si el dólar superará los 2.000 pesos en el año electoral de 2027. Afuera del país, Israel enfrenta una jornada clave para la formación de un nuevo gobierno y Pakistán acusó a India de estar detrás de un ataque a una mina de oro.",
+ "claves": [
+  "Franco Colapinto terminó su primera temporada completa de Fórmula 1 en el Gran Premio de Abu Dabi, que ganó Max Verstappen.",
+  "Una investigación reveló que la AFA giró 2.200 millones de pesos a Real Central, una empresa vinculada a presuntos testaferros de Claudio Tapia y Pablo Toviggino.",
+  "Las consultoras privadas proyectan que la inflación de noviembre se ubicó por debajo del 2%; el INDEC difunde el dato oficial el 15 de diciembre.",
+  "Las ventas minoristas pyme cayeron 1,2% interanual en noviembre y acumulan una baja de 1,9% en once meses, según CAME.",
+  "El mercado proyecta que el dólar podría superar los 2.000 pesos en 2027, aunque Juan Carlos de Pablo descartó que haga falta una devaluación.",
+  "Luis Caputo deberá afrontar vencimientos por 24.900 millones de dólares en diciembre, un mes clave para el financiamiento de 2027.",
+  "Israel vivió una jornada decisiva: Gadi Eisenkot debía anunciar si reúne los votos para desplazar a Netanyahu, mientras el Ejército israelí mató al jefe militar de Hamás en Gaza.",
+  "River-Independiente y Rosario Central-Boca definieron este domingo las semifinales del Clausura, con Paredes y Di María enfrentados."
+ ],
+ "cifras": [
+  {
+   "nombre": "Vencimientos de deuda que debe afrontar el Tesoro en diciembre",
+   "valor": "US$ 24.900 millones",
+   "fuente": "IP-10"
+  },
+  {
+   "nombre": "Inflación de noviembre (proyección de consultoras privadas)",
+   "valor": "por debajo de 2%",
+   "fuente": "CR-08"
+  },
+  {
+   "nombre": "Ventas minoristas pyme, noviembre (interanual)",
+   "valor": "-1,2%",
+   "variacion": "+0,8% mensual vs. octubre",
+   "fuente": "IB-17"
+  },
+  {
+   "nombre": "Canasta navideña de 12 productos",
+   "valor": "$ 115.853",
+   "variacion": "+21% interanual",
+   "fuente": "CR-05"
+  },
+  {
+   "nombre": "Proyección de exportaciones agrícolas para 2027",
+   "valor": "US$ 36.500 millones",
+   "fuente": "CL-18"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "CL-19",
+     "titulo": "un ex jefe de la Armada chilena reclama escoltar el buque que hará Punta Arenas-Malvinas",
+     "resumen": "Un grupo de ex marinos chilenos, encabezado por el ex jefe de la Armada Edmundo González, reclamó escoltar militarmente al buque Danstar que cubrirá la ruta entre Punta Arenas y las islas Malvinas, según Clarín. El debate de fondo es si la naviera Easter Island debe pedir permiso a la Argentina para que la embarcación navegue por aguas argentinas, lo que reabre un frente de fricción diplomática entre ambos países.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/tension-chile-ahora-buque-hara-punta-arenas-malvinas-ex-jefe-armada-reclama-escoltarlo_0_02j8wbBrXG.html",
+     "imagen": "https://www.clarin.com/img/2026/09/03/GHjejrCOZ_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "07:00",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Tensión con Chile ahora por el buque que hará Punta Arenas-Malvinas: un ex jefe de la Armada reclama escoltarlo"
+    },
+    {
+     "id": "CR-01",
+     "titulo": "el Gobierno evitó los festejos de fin de año de China y Estados Unidos en Buenos Aires",
+     "resumen": "El Gobierno evitó enviar a sus principales funcionarios a los cócteles de fin de año organizados por las embajadas de China y Estados Unidos en Buenos Aires, en un gesto de equilibrio geopolítico frente a ambas potencias, según El Cronista. La Cámara Argentino-China recibió igualmente al embajador Wang Wei con la diputada oficialista Juliana Santillán como enlace, en un contexto de presiones crecientes de Washington.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/columnistas/el-coqueteo-libertario-la-scaloneta-yankee-y-una-incomoda-recorrida/",
+     "imagen": "https://www.cronista.com/resizer/v2/34QRGGDH7ZFZ7EPOKFEFRD5ZYQ.jpg?auth=f207ee8edbcd07ab174fd9b9e6cde7718cc24a18c96bc8841086335375a6fc4f&smart=true&width=900&height=503",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:03",
+     "autor": "Nicolás Gallardo",
+     "titulo_original": "El coqueteo libertario, la Scaloneta yankee y una incómoda recorrida"
+    },
+    {
+     "id": "CR-07",
+     "titulo": "una encuesta bonaerense muestra un clima dividido de cara a la sucesión de Kicillof",
+     "resumen": "Una encuesta de DC Consultores citada por El Cronista muestra que el 42,5% de los bonaerenses se despide con alivio de la gestión de Axel Kicillof, mientras que el 39,2% le agradece su paso por la gobernación. El sondeo anticipa un escenario dividido de cara a la sucesión de 2027 en la provincia de Buenos Aires, el distrito más poblado del país.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/lla-o-peronismo-que-fuerza-creen-los-bonaerenses-que-ganara-en-2027-y-la-paradoja-que-divide-al-tablero-electoral/",
+     "imagen": "https://www.cronista.com/resizer/v2/7R7LTE77UVG6PN5XD7X7SUEOW4.jpg?auth=a410e1796487406f9d8cad993b909798d737cfb84ac8e4b967f98f93139c5894&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:49",
+     "autor": "Fernando Garcia",
+     "titulo_original": "¿LLA o peronismo? Qué fuerza creen los bonaerenses que ganará en 2027 y la paradoja que divide al tablero electoral"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "CR-08",
+     "titulo": "las consultoras privadas proyectan una inflación de noviembre por debajo del 2%",
+     "resumen": "Las principales consultoras privadas proyectan que la inflación de noviembre se habría ubicado por debajo del 2%, hasta medio punto porcentual menos que el 2,2% de octubre, según El Cronista. El INDEC difundirá el dato oficial el martes 15 de diciembre, en momentos en que el Gobierno busca retomar una trayectoria de desaceleración de precios.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/inflacion-de-noviembre-las-principales-consultoras-adelantaron-sus-pronosticos-que-paso-con-los-precios/",
+     "imagen": "https://www.cronista.com/resizer/v2/3GFW2L5NWJGNRESKBL46WXIVU4.jpg?auth=e29a3b3f4576fcf60d9035b7176cf428ea3bf8285c5a8200ec79aa85df14bb91&smart=true&width=567&height=377",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:48",
+     "autor": "Nicolás Montenegro",
+     "titulo_original": "Inflación de noviembre: las principales consultoras adelantaron sus pronósticos, ¿qué pasó con los precios?"
+    },
+    {
+     "id": "IB-25",
+     "titulo": "se adelantó la dolarización preelectoral de cara a 2027",
+     "resumen": "Creció la demanda de futuros de dólar y de bonos atados al tipo de cambio oficial de cara a las elecciones de 2027, aunque la compra de divisas sigue lejos del pico registrado en 2025, según Infobae. Bancos y fondos de inversión, locales y extranjeros, optaron por reducir su exposición al riesgo argentino en esta etapa preelectoral. Para una empresa: una mayor cobertura cambiaria del mercado puede anticipar presión sobre la brecha en los próximos meses.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/12/06/se-adelanto-la-dolarizacion-preelectoral-y-el-gobierno-se-prepara-para-un-verano-mas-caliente-de-lo-esperado/",
+     "imagen": "https://www.infobae.com/resizer/v2/AAAPEH4X2JHHPOUPYO474JWLP4.jpg?auth=d6a3395adcb229c9b18ab0db16ae75ac367ebab455600b3b16e14a167b990656&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "06:46",
+     "autor": "Pablo Wende",
+     "titulo_original": "Se adelantó la dolarización preelectoral y el Gobierno se prepara para un verano más caliente de lo esperado"
+    },
+    {
+     "id": "AM-12",
+     "titulo": "los gurúes de la city ven el dólar por encima de $2.000 en 2027, pero de Pablo descarta una devaluación",
+     "resumen": "Analistas de la city proyectan que el dólar podría superar los 2.000 pesos en 2027, el año en que Javier Milei buscará la reelección, según Ámbito. El economista Juan Carlos de Pablo, consultado por iProfesional y El Cronista, descartó en cambio que una devaluación resuelva los problemas de la economía y recomendó tomar distancia de los reclamos por el atraso cambiario. Para una empresa: la dispersión de pronósticos entre una suba fuerte y la continuidad del esquema actual complica la planificación de precios a mediano plazo.",
+     "relacionadas": [
+      {
+       "id": "IP-01",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Juan Carlos de Pablo habló del dólar 2027 y lanzó una recomendación a los empresarios",
+       "url": "https://www.iprofesional.com/economia/471203-dolar-2027-que-espera-juan-carlos-de-pablo-y-que-recomendo-a-los-empresarios"
+      },
+      {
+       "id": "CR-02",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "Dólar 2027: qué va a pasar con el tipo de cambio en los próximos meses, según Juan Carlos de Pablo",
+       "url": "https://www.cronista.com/finanzas-mercados/dolar-2027-que-va-a-pasar-con-el-tipo-de-cambio-en-los-proximos-meses-segun-juan-carlos-de-pablo/"
+      }
+     ],
+     "url": "https://www.ambito.com/economia/dolar-2027-los-gurues-la-city-ya-lo-ven-encima-los-2000-el-ano-electoral-n6353034",
+     "imagen": "https://media.ambito.com/p/d33f391111f12aa32b04b62be177ca0d/adjuntos/239/imagenes/043/818/0043818438/1200x675/smart/dolar-elecciones-rem.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "09:08",
+     "autor": "",
+     "titulo_original": "Dólar 2027: los gurúes de la city ya lo ven por encima de los $2.000 en el año electoral"
+    },
+    {
+     "id": "IP-10",
+     "titulo": "Caputo necesita 24.900 millones de dólares en diciembre y el mes será una prueba de fuego",
+     "resumen": "El ministro Luis Caputo deberá afrontar vencimientos por 24.900 millones de dólares en diciembre, un calendario que preocupa a los operadores financieros y genera dudas sobre el margen de maniobra del Gobierno, según iProfesional. El mes será clave para despejar las especulaciones sobre los recursos disponibles para 2027.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/finanzas/470852-caputo-necesita-us24900-millones-de-dolares-para-2027-y-estas-son-las-dudas-de-la-city",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/07/598978.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "06:47",
+     "autor": "",
+     "titulo_original": "Caputo necesita u$s24.900 millones y diciembre dejará en claro con qué margen cuenta"
+    },
+    {
+     "id": "CR-06",
+     "titulo": "qué falta para que la estabilización de Milei se convierta en crecimiento",
+     "resumen": "Un informe de la consultora Qualy, citado por El Cronista, advierte que la volatilidad de las últimas semanas reabrió el debate sobre la sostenibilidad del programa económico de Javier Milei. En noviembre el riesgo país llegó a superar los 1.000 puntos y se amplió la brecha cambiaria, aunque el Tesoro logró un rollover cercano al 105% en la última licitación. El Gobierno logró reducir la inflación y sostener el superávit fiscal, pero persisten dudas sobre cómo se financiará 2027.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/la-tierra-prometida-de-milei-que-falta-para-que-la-estabilizacion-se-convierta-en-crecimiento/",
+     "imagen": "https://www.cronista.com/resizer/v2/PWKAQS55J5H3TALKUGONOPMMEU.png?auth=7429ba6eaaa7306e6466952922edc6d8a3281ddfd14512c1f644449af3411fa1&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:49",
+     "autor": "Roxana Toral Reyes",
+     "titulo_original": "La “tierra prometida” de Milei: qué falta para que la estabilización se convierta en crecimiento"
+    },
+    {
+     "id": "CL-18",
+     "titulo": "proyectan exportaciones agrícolas por US$ 36.500 millones para 2027, pero el empleo preocupa",
+     "resumen": "Las proyecciones privadas estiman exportaciones agrícolas por unos 36.500 millones de dólares para el año próximo, mientras las exportaciones netas combinadas de energía y minería alcanzarían los 24.000 millones de dólares, según Clarín. El informe advierte que, pese a la mejora en el frente externo, el nivel de empleo sigue siendo una de las principales preocupaciones.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/economia/dolares-entran-empleo-preocupa_0_ZcRyJW37P9.html",
+     "imagen": "https://www.clarin.com/img/2023/05/02/DB22AyaRP_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "07:01",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Los dólares que entran y el empleo que preocupa"
+    },
+    {
+     "id": "IP-12",
+     "titulo": "qué empresas pagan dividendos en dólares por CEDEARs durante diciembre",
+     "resumen": "Costco, Goldman Sachs, Garmin y Coca-Cola integran el calendario de empresas que pagan dividendos en dólares a través de CEDEARs durante diciembre, según iProfesional. El medio detalló los montos que corresponden a cada certificado para los inversores locales que acceden a estos instrumentos sin girar divisas al exterior.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/finanzas/470424-cedears-que-empresas-pagaran-dividendos-en-dolares-en-diciembre",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/08/583234.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "06:35",
+     "autor": "",
+     "titulo_original": "Cedears: qué empresas pagan dividendos en dólares y cuánto se cobra por certificado"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "IB-16",
+     "titulo": "Toyota arrancó la producción de la Hilux en Zárate, la mayor inversión automotriz en tres décadas",
+     "resumen": "Javier Milei participó del inicio de producción de la nueva pickup Toyota Hilux en la planta de Zárate, la mayor inversión de la industria automotriz local en tres décadas, según Infobae y El Cronista. El presidente atribuyó el impulso a la baja de impuestos y la normalización de importaciones, mientras el CEO de Toyota, Gustavo Salinas, destacó la importancia del régimen RIGI para el sector. Para una empresa: una inversión de esta escala en la cadena automotriz puede derivar en mejores condiciones de abastecimiento para la industria conexa.",
+     "relacionadas": [
+      {
+       "id": "CR-04",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "Toyota lo hizo de nuevo",
+       "url": "https://www.cronista.com/negocios/toyota-lo-hizo-de-nuevo/"
+      }
+     ],
+     "url": "https://www.infobae.com/economia/2026/12/06/de-tesla-a-toyota-milei-se-sigue-acercando-al-mercado-automotor-y-capitaliza-grandes-inversiones-en-el-sector/",
+     "imagen": "https://www.infobae.com/resizer/v2/2VVLOPUWYJCR5AG2OW35PWZ6RU.jpg?auth=e64d76734417cdc087fe28e251e81078475e6c8cdb430da9b89d48d2a72b29b1&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:42",
+     "autor": "Diego Zorrero",
+     "titulo_original": "De Tesla a Toyota: Milei se sigue acercando al mercado automotor y capitaliza grandes inversiones en el sector"
+    },
+    {
+     "id": "CR-10",
+     "titulo": "Camuzzi se diversifica y avanza en proyectos de gas natural licuado e hidrógeno",
+     "resumen": "Camuzzi, la mayor distribuidora de gas natural del país, constituyó una nueva sociedad para ofrecer servicios de gas natural licuado e hidrógeno, según El Cronista. La compañía, que abastece a más de 2 millones de usuarios en siete provincias, ya había anunciado una inversión de 12 millones de dólares para proveer gas natural comprimido a petroleras de Vaca Muerta.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/camuzzi-se-diversifica-y-prepara-su-desembarco-en-el-sector-de-energia-con-proyectos-en-gnl-e-hidrogeno/",
+     "imagen": "https://www.cronista.com/resizer/v2/WFUKGWXSCVABND6UFOXDCCTGUU.jpg?auth=7a20bc99cf6cd17ad072a6fbe35dea21d986d5a83cc3d87aa2099a23c0584249&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:00",
+     "autor": "Equipo Negocios",
+     "titulo_original": "Camuzzi se diversifica y prepara su desembarco en proyectos de GNL e hidrógeno"
+    },
+    {
+     "id": "CR-12",
+     "titulo": "el CEO de YPF proyecta que la Argentina puede ser una potencia petrolera comparable a Kuwait",
+     "resumen": "Horacio Marín, presidente y CEO de YPF, afirmó que la Argentina podría ubicarse entre los diez principales exportadores de petróleo del mundo a principios de la próxima década, en una escala comparable a la de Kuwait, según El Cronista. Marín proyectó ventas externas del sector por 55.000 millones de dólares anuales en base a las inversiones en marcha.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/de-vaca-muerta-a-kuwait-similitudes-diferencias-y-lecciones-de-una-potencia-petrolera/",
+     "imagen": "https://www.cronista.com/resizer/v2/KLJCQBYCOZEING5HL2T636QB6I.jpg?auth=f469ec163c2c6b6b23f584562618bb03bc53276eff35e7ce1e8c81cf6b27adc9&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:00",
+     "autor": "Florencia Barragan",
+     "titulo_original": "De Vaca Muerta a Kuwait: similitudes, diferencias y lecciones de una potencia petrolera"
+    },
+    {
+     "id": "LN-18",
+     "titulo": "un empresario argentino quiere traer al país el formato de \"retail park\" que probó en Uruguay",
+     "resumen": "El empresario argentino Manuel Antelo, radicado en Uruguay, inauguró en Punta del Este su segundo centro comercial a cielo abierto bajo el formato retail park, con una inversión de 70 millones de dólares, y ya apunta a replicarlo en la Argentina, según La Nación. El modelo reúne en un mismo predio locales de indumentaria, supermercados, concesionarias y gastronomía, alejado de los shoppings tradicionales.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/economia/negocios/la-apuesta-de-manuel-antelo-por-un-nuevo-negocio-que-quiere-traer-a-la-argentina-nid06122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/I7FSHDWLR5FXNF4ZWCCIUGURQI.jpg?auth=6aa2b69fca2bf906ef9d7358b5d9727f03fd6c8cd0faeb545da3c482b985168d&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "10:48",
+     "autor": "Alfredo Sainz",
+     "titulo_original": "La apuesta de Manuel Antelo por un nuevo negocio que quiere traer a la Argentina"
+    },
+    {
+     "id": "IP-09",
+     "titulo": "Georgalos probó una golosina en China y decidió dejar de fabricarla",
+     "resumen": "La empresa creadora de Mantecol encargó en Asia una variedad de caramelos para evaluar su aceptación en el mercado local, pero decidió discontinuar el producto tras la prueba por su fracaso comercial, según iProfesional.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/470423-georgalos-probo-una-golosina-en-china-y-decidio-dejar-de-fabricarla",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/630843.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "06:55",
+     "autor": "",
+     "titulo_original": "Georgalos probó una golosina en China y decidió dejar de fabricarla"
+    },
+    {
+     "id": "CL-17",
+     "titulo": "un economista sostiene que la Argentina es bastante más que un puñado de materias primas",
+     "resumen": "El sociólogo Daniel Schteingart sostuvo que la Argentina es \"bastante más que un puñado de commodities\" al analizar la canasta exportadora del país, según Clarín. El especialista argumentó que los países exitosos en recursos naturales, a diferencia de la Argentina, construyeron ecosistemas industriales y de servicios en torno a esos recursos.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/economia/argentina-bastante-punado-commodities_0_RpK1jTltgg.html",
+     "imagen": "https://www.clarin.com/img/2026/12/06/aRKngv6K7_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "08:45",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "\"Argentina es bastante más que un puñado de commodities”"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Impuestos, laboral y normativa",
+   "notas": [
+    {
+     "id": "LN-05",
+     "titulo": "el pago de las prestaciones de ANSES de la segunda semana de diciembre arranca recién el miércoles 9",
+     "resumen": "El pago de las prestaciones sociales de la segunda semana de diciembre comenzará recién el miércoles 9, porque el lunes 7 es no laborable y el martes 8 es feriado por la Inmaculada Concepción, según La Nación. Jubilaciones, AUH, pensiones no contributivas y SUAF tienen en diciembre un aumento del 2,17% por movilidad, además del pago de la segunda cuota del aguinaldo.",
+     "relacionadas": [
+      {
+       "id": "LN-21",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Anses: cuándo cobro en diciembre 2026 según el número de DNI",
+       "url": "https://www.lanacion.com.ar/economia/anses-cuando-cobro-en-diciembre-2026-segun-el-numero-de-dni-nid04122026/"
+      },
+      {
+       "id": "LN-22",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Calendario AUH de Anses: cuándo se cobra la Asignación Universal por Hijo en diciembre 2026",
+       "url": "https://www.lanacion.com.ar/economia/calendario-auh-de-anses-cuando-se-cobra-la-asignacion-universal-por-hijo-en-diciembre-2026-nid02122026/"
+      },
+      {
+       "id": "LN-23",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Pensiones no Contributivas: cuándo se cobra en diciembre de 2026 según el calendario de pagos de la Anses",
+       "url": "https://www.lanacion.com.ar/economia/pensiones-no-contributivas-cuando-se-cobra-en-diciembre-de-2026-segun-el-calendario-de-pagos-de-la-nid01122026/"
+      },
+      {
+       "id": "LN-24",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en diciembre 2026 con el bono extra",
+       "url": "https://www.lanacion.com.ar/economia/de-cuanto-es-la-tarjeta-alimentar-en-diciembre-2026-con-el-bono-extra-nid30112026/"
+      },
+      {
+       "id": "LN-25",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "A cuánto llega la jubilación mínima en diciembre de 2026",
+       "url": "https://www.lanacion.com.ar/economia/a-cuanto-llega-la-jubilacion-minima-en-diciembre-de-2026-nid26112026/"
+      },
+      {
+       "id": "LN-26",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "SUAF de Anses: el monto de las asignaciones familiares en diciembre de 2026",
+       "url": "https://www.lanacion.com.ar/economia/suaf-de-anses-el-monto-de-las-asignaciones-familiares-en-diciembre-de-2026-nid24112026/"
+      },
+      {
+       "id": "IP-06",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "AUH de ANSES: cuánto se cobra en diciembre con el acumulado de la libreta",
+       "url": "https://www.iprofesional.com/economia/470210-auh-de-anses-quienes-cobran-mas-de-477000-en-diciembre"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/economia/calendario-anses-comienza-el-pago-de-las-prestaciones-sociales-que-se-cobran-en-la-semana-del-7-al-nid06122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/DEIQTQBHWRBZXJZ3IS3A2L2C54.jpg?auth=c29fefcea089971ac432856bb5acf6745677e7ba69469001c5e5924d911bb2f4&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "11:51",
+     "autor": "",
+     "titulo_original": "Calendario Anses: comienza el pago de las prestaciones sociales que se cobran en la semana del 7 al 11 de diciembre"
+    },
+    {
+     "id": "IP-07",
+     "titulo": "los cajeros de Coto y Carrefour cobrarán en diciembre con bono y aguinaldo",
+     "resumen": "Los cajeros de supermercados como Coto y Carrefour cobrarán en diciembre el sueldo de noviembre, la segunda cuota del bono y el aguinaldo, y recién en enero percibirán el último aumento paritario acordado, según iProfesional. Para una empresa: el cronograma de pagos del sector de comercio puede servir de referencia para coordinar los propios desembolsos de fin de año.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/management/470484-cajeros-de-coto-y-carrefour-cuanto-cobraran-en-diciembre-con-bono-y-aguinaldo",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/07/620702.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "07:06",
+     "autor": "",
+     "titulo_original": "Cajeros de Coto y Carrefour: cuánto cobrarán en diciembre con bono y aguinaldo"
+    },
+    {
+     "id": "AM-10",
+     "titulo": "más detalles de la Ley de Competitividad Financiera: pagarés indexados y garantías con activos digitales",
+     "resumen": "El proyecto de Ley de Competitividad Financiera que el Gobierno reenvió al Congreso contempla pagarés indexados, la venta anticipada de cobros con tarjetas de crédito, garantías con activos digitales y nuevos parámetros para plazos fijos negociables, según Ámbito. La iniciativa, que también habilita un título valor electrónico para la compra y venta de cupones de tarjetas, era la última propuesta pendiente del temario de extraordinarias.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/ley-competitividad-financiera-que-cambia-las-empresas-los-ahorristas-y-los-inversores-el-proyecto-javier-milei-n6353042",
+     "imagen": "https://media.ambito.com/p/dff2d44638d2e3beeec41caacecf812b/adjuntos/239/imagenes/043/818/0043818468/1200x675/873x347:893x367/ley-competitividad-financiera-mercados-finanzas.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "09:46",
+     "autor": "",
+     "titulo_original": "Ley de Competitividad Financiera: qué cambia para las empresas, los ahorristas y los inversores el proyecto de Javier Milei"
+    },
+    {
+     "id": "CR-03",
+     "titulo": "qué derechos tienen los herederos cuando uno de ellos ocupa en exclusividad la casa familiar",
+     "resumen": "El Código Civil y Comercial establece que, cuando un heredero ocupa en exclusividad la vivienda familiar, los demás herederos conservan derechos sobre el bien y pueden reclamar una compensación económica por el uso exclusivo, según El Cronista. La nota detalla los mecanismos legales para resolver estos conflictos, frecuentes en los procesos sucesorios.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/uno-de-los-herederos-se-adueno-de-la-casa-familiar-que-derechos-tienen-los-demas-y-quien-debe-pagar-los-gastos/",
+     "imagen": "https://www.cronista.com/resizer/v2/MVSYQOUEFVEKLL3GLR7LW6PSVY.jpg?auth=664c8c901b92d3291ea13bb377c39b8f3c89c93933991d9a0831f27906582013&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "09:15",
+     "autor": "Rosario Sabato",
+     "titulo_original": "Uno de los herederos se adueñó de la casa familiar: qué derechos tienen los demás y quién debe pagar los gastos"
+    }
+   ],
+   "id": "impuestos-laboral-y-normativa"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "notas": [
+    {
+     "id": "IB-17",
+     "titulo": "las ventas minoristas pyme cayeron 1,2% en noviembre pero mejoraron frente a octubre",
+     "resumen": "Las ventas minoristas pyme cayeron 1,2% interanual en noviembre, aunque mostraron una mejora mensual del 0,8% frente a octubre, según la encuesta de la Confederación Argentina de la Mediana Empresa difundida por Infobae y Ámbito. El acumulado de once meses muestra una caída del 1,9% y el rubro de alimentos y bebidas registró la mayor retracción sectorial, mientras las ventas online de comercios con local a la calle crecieron 7,5% interanual. Para una empresa: la combinación de caída interanual con mejora mensual sugiere un consumo que toca piso pero todavía no repunta con fuerza.",
+     "relacionadas": [
+      {
+       "id": "AM-09",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Las ventas minoristas pyme cayeron 1,2% interanual en noviembre y el consumo profundiza su caída",
+       "url": "https://www.ambito.com/economia/las-ventas-minoristas-pyme-cayeron-12-interanual-noviembre-y-el-consumo-sigue-repuntar-n6353043"
+      }
+     ],
+     "url": "https://www.infobae.com/economia/2026/12/06/las-ventas-minoristas-pyme-cayeron-12-anual-en-noviembre-y-acumulan-una-caida-del-19-en-los-primeros-once-meses/",
+     "imagen": "https://www.infobae.com/resizer/v2/GCNTMORW5VDT3FEH7YWPBOGPHI.png?auth=4bd36797a92c30e6c8b1b99a864bb5f9cb3a5d834c38ed4ce679a46cdecf146f&smart=true&width=900&height=502",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:39",
+     "autor": "",
+     "titulo_original": "Las ventas minoristas pyme cayeron 1,2% anual en noviembre y acumulan una caída del 1,9% en los primeros once meses"
+    },
+    {
+     "id": "CR-05",
+     "titulo": "la canasta navideña subió 21% en un año, con los espumantes a la cabeza de las subas",
+     "resumen": "La canasta navideña de doce productos pasó de 95.401 a 115.853 pesos en un año, un alza del 21%, según un relevamiento de Focus Market para Naranja X citado por El Cronista. Los espumantes lideraron las subas con 55%, seguidos por el champagne con 52% y los budines con 42%. Para una empresa: el encarecimiento de los productos típicos de las fiestas puede empujar a los consumidores a buscar descuentos y financiación en diciembre.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/navidad-bajo-presion-como-los-hogares-argentinos-organizan-sus-gastos-entre-aumentos-descuentos-y-aguinaldo/",
+     "imagen": "https://www.cronista.com/resizer/v2/EY32PZZBYZGPDD3NRGLCXDE2QU.jpg?auth=beaf74dcadaaaa042a6dc0145fa5050a8ef0228df30420de4bb52aaf684b3972&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:49",
+     "autor": "Equipo Mesa Web",
+     "titulo_original": "Navidad bajo presión: cómo los hogares argentinos organizan sus gastos entre aumentos, descuentos y aguinaldo"
+    },
+    {
+     "id": "IP-05",
+     "titulo": "una startup argentina conecta vecinos y comercios con timbres con código QR",
+     "resumen": "Una startup argentina desarrolló Vecigo, una red social con timbres con código QR que permite a los vecinos comunicarse entre sí y conectarse con comercios de cercanía, según iProfesional. La plataforma busca sumar servicios de proximidad y fortalecer el vínculo entre comercios barriales y su clientela.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/470822-vecigo-como-funciona-la-red-social-barrial-que-incorpora-timbres-qr",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpeg/2026/12/631123.jpeg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "07:15",
+     "autor": "",
+     "titulo_original": "Cómo funciona Vecigo, la red social con timbres QR que conecta a vecinos y comercios"
+    },
+    {
+     "id": "IP-11",
+     "titulo": "la histórica casa que Roca mandó construir para sus hijas en el Microcentro sale a la venta",
+     "resumen": "La histórica casona que el expresidente Julio Argentino Roca mandó construir en 1908 para sus hijas, ubicada en pleno Microcentro porteño con un jardín de 292 metros cuadrados, salió a la venta por 2 millones de dólares a través de la inmobiliaria Miranda Bosch, según iProfesional.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/realestate/470268-con-un-jardin-de-casi-300-m2-la-historica-casa-de-roca-sale-a-la-venta-cuanto-cuesta",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/630718.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "06:43",
+     "autor": "",
+     "titulo_original": "Con un jardín de casi 300 m2, la histórica casa de Roca sale a la venta: cuánto cuesta"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "CL-12",
+     "titulo": "Israel mató al jefe militar de Hamás en Gaza",
+     "resumen": "Israel informó que mató a Nafiz Sobahe, jefe militar de Hamás en Gaza, en un ataque que también dejó otras cinco muertes, entre ellas dos niños, según Clarín y Ámbito. Sobahe había asumido el cargo en mayo y es el quinto líder militar de Hamás que Israel mata desde octubre de 2023.",
+     "relacionadas": [
+      {
+       "id": "AM-14",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Israel anunció que mató a Nafez Sabih, jefe militar de Hamas en Gaza",
+       "url": "https://www.ambito.com/mundo/israel-anuncio-que-mato-nafez-sabih-jefe-militar-hamas-gaza-n6353027"
+      }
+     ],
+     "url": "https://www.clarin.com/mundo/israel-mato-jefe-militar-hamas-gaza-asumido-cargo-mayo_0_ymxFxBPfk6.html",
+     "imagen": "https://www.clarin.com/img/2026/12/06/sxyKFSw_z_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "09:27",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Israel mató al jefe militar de Hamás en Gaza: había asumido su cargo en mayo"
+    },
+    {
+     "id": "IB-21",
+     "titulo": "Israel vive una jornada decisiva por la formación de un nuevo gobierno que desplace a Netanyahu",
+     "resumen": "El ex jefe del Estado Mayor israelí Gadi Eisenkot debía anunciar este domingo a medianoche si logró reunir los votos necesarios en el Parlamento para formar gobierno y desplazar a Benjamin Netanyahu, según Infobae. Ninguno de los dos candidatos obtuvo mayoría clara en las elecciones del 27 de octubre, y la decisión final podría depender de un partido ultraortodoxo.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2026/12/06/expectativa-en-israel-eisenkot-anuncia-hoy-si-puede-formar-gobierno-y-desplazar-a-netanyahu/",
+     "imagen": "https://www.infobae.com/resizer/v2/AJGBN45OFJH6XL3OKNQAZOUVKU.JPG?auth=63671555775f054633c494a090ee54c38a106e4ee3aa6986a9ba716e54d1e82f&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:02",
+     "autor": "Shaun Tandon",
+     "titulo_original": "Expectativa en Israel: Eisenkot anuncia hoy si puede formar gobierno y desplazar a Netanyahu"
+    },
+    {
+     "id": "IB-15",
+     "titulo": "Pakistán acusó a India de estar detrás del ataque a una mina de oro que dejó nueve muertos",
+     "resumen": "Pakistán acusó a India de estar detrás del asalto contra la mina de oro y cobre de Reko Diq, en la provincia de Baluchistán, donde murieron nueve trabajadores, tres de ellos extranjeros, según Infobae. El ministro del Interior paquistaní, Mohsin Naqvi, afirmó contar con pruebas de la participación de los servicios de inteligencia indios, mientras India no se había pronunciado.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2026/12/06/pakistan-acuso-a-india-de-estar-detras-del-asalto-contra-una-mina-de-oro-en-el-que-fueron-asesinados-nueve-trabajadores/",
+     "imagen": "https://www.infobae.com/resizer/v2/FWRBOKOCXJEAFGKOXYTMQW6WGQ.JPG?auth=5e6bbb49bfc58a6ab7329a45afbda31b757cd518996ec2879f8942e89992d358&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "11:00",
+     "autor": "",
+     "titulo_original": "Pakistán acusó a India de estar detrás del asalto contra una mina de oro en el que fueron asesinados nueve trabajadores"
+    },
+    {
+     "id": "IB-14",
+     "titulo": "Alemania organizará una cumbre de ocho países por los conflictos de Irán y Ucrania",
+     "resumen": "Alemania organizará el 18 de diciembre en Berlín una cumbre de ocho países para buscar una salida diplomática a los conflictos de Irán y Ucrania, con la participación de Francia, Italia, Reino Unido, Pakistán, Arabia Saudita, Egipto y Turquía, según Infobae. Será el segundo encuentro bajo el formato conjunto que agrupa a los bloques E4 y R4, cuya primera cita se realizó en octubre.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2026/12/06/alemania-celebrara-una-cumbre-de-ocho-paises-en-berlin-para-buscar-una-salida-diplomatica-a-los-conflictos-en-iran-y-ucrania/",
+     "imagen": "https://www.infobae.com/resizer/v2/WVHTGZC6SJARBFWUSIGLBJ23YE.JPG?auth=2ac01bb1f5b6c23f0a902dd2ad073c387045f6cead8ce5040ef06b6211fc2ba4&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:01",
+     "autor": "",
+     "titulo_original": "Alemania celebrará una cumbre de ocho países en Berlín para buscar una salida diplomática a los conflictos en Irán y Ucrania"
+    },
+    {
+     "id": "IB-07",
+     "titulo": "el socialismo francés respaldó a Glucksmann ante la amenaza de una candidatura de Hollande",
+     "resumen": "Los principales dirigentes del Partido Socialista francés respaldaron este domingo en París a Raphaël Glucksmann, candidato del campo socialdemócrata para las presidenciales de 2027, ante la amenaza de que el expresidente François Hollande se presente si el eurodiputado sigue bajo en las encuestas, según Infobae.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/agencias/2026/12/06/los-barones-socialistas-arropan-a-glucksmann-en-un-mitin-bajo-la-amenaza-de-hollande/",
+     "imagen": null,
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:02",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "Los barones socialistas arropan a Glucksmann en un mitin bajo la amenaza de Hollande"
+    },
+    {
+     "id": "IB-19",
+     "titulo": "un inversor de Anthropic advirtió que la inteligencia artificial puede llevar a la extinción",
+     "resumen": "Jaan Tallinn, uno de los primeros inversores de Anthropic, la empresa que desarrolla el asistente Claude, advirtió que espera \"la extinción en los próximos años\" si no se frena el avance descontrolado de la inteligencia artificial, según Infobae. El empresario estonio, cofundador de Skype, pidió detener el entrenamiento de nuevos modelos y sostuvo que ningún gobierno comprende cabalmente lo que viene.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2026/12/06/un-inversor-de-anthropic-advirtio-que-la-ia-puede-llevar-a-la-extincion-si-no-se-controla-ningun-gobierno-se-da-cuenta-de-lo-que-viene/",
+     "imagen": "https://www.infobae.com/resizer/v2/FBMR5VM3CNH3ZK25QHD6DPDQMU.jpg?auth=4e5972137aab3e2496891207595ad580a1f15f5e7ccb0913e70c71fe630795b4&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:11",
+     "autor": "",
+     "titulo_original": "Un inversor de Anthropic advirtió que la IA puede llevar a la extinción si no se controla: “Ningún gobierno se da cuenta de lo que viene”"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "IB-10",
+     "titulo": "Colapinto cerró su primera temporada completa de Fórmula 1 remontando en Abu Dabi",
+     "resumen": "Franco Colapinto cerró la temporada 2026 de la Fórmula 1 en el Gran Premio de Abu Dabi tras remontar desde una mala largada que lo hizo caer al puesto 17; Infobae lo ubicó 11° y Ámbito, 12°. Max Verstappen ganó la carrera en Yas Marina con una gran recuperación, mientras Pierre Gasly, compañero de Colapinto en Alpine, terminó noveno.",
+     "relacionadas": [
+      {
+       "id": "AM-03",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Fórmula 1: Max Verstappen ganó el Gran Premio de Abu Dhabi y Franco Colapinto terminó en la 12° posición",
+       "url": "https://www.ambito.com/deportes/formula-1-max-verstappen-gano-el-gran-premio-abu-dhabi-y-franco-colapinto-termino-la-12-posicion-n6353061"
+      }
+     ],
+     "url": "https://www.infobae.com/deportes/2026/12/06/franco-colapinto-largara-desde-el-puesto-13-el-gran-premio-de-abu-dhabi-de-la-formula-1-todo-lo-que-hay-que-saber/",
+     "imagen": "https://www.infobae.com/resizer/v2/D5MN7WFNVBADTCNEHVZEPEN3Z4.JPG?auth=d7e1111d7169aa2934fdb460ca2e6662f616797a647a93093a75f5895bcd5438&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:01",
+     "autor": "",
+     "titulo_original": "Franco Colapinto terminó la temporada de la F1 con un 11° lugar en el Gran Premio de Abu Dhabi: Verstappen logró una gran victoria"
+    },
+    {
+     "id": "CL-02",
+     "titulo": "revelan que la AFA giró 2.200 millones de pesos a una empresa vinculada a Tapia y Toviggino",
+     "resumen": "Una investigación de La Nación reveló que la AFA giró 2.200 millones de pesos a Real Central, una empresa vinculada a presuntos testaferros del presidente Claudio Tapia y del tesorero Pablo Toviggino, según Clarín. La sociedad, inscripta para servicios de gastronomía, facturó a la AFA por \"logística y traslados\" pese a no contar con vehículos propios ni subcontratistas desde 2024.",
+     "relacionadas": [
+      {
+       "id": "LN-11",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "¿Qué se sabe de la empresa creada por un monotributista y una jubilada que es la clave del caso AFA?",
+       "url": "https://www.lanacion.com.ar/politica/una-empresa-creada-por-un-monotributista-y-una-jubilada-que-compro-dos-mansiones-una-casa-en-un-nid06122026/"
+      }
+     ],
+     "url": "https://www.clarin.com/politica/revelan-afa-giro-2200-millones-real-central-empresa-presuntos-testaferros-tapia-toviggino_0_OdINUkTpe4.html",
+     "imagen": "https://www.clarin.com/img/2026/12/01/9y-axWwWA_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "10:52",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Revelan que la AFA giró $ 2.200 millones a Real Central, la empresa de los presuntos testaferros de Tapia y Toviggino"
+    },
+    {
+     "id": "LN-17",
+     "titulo": "River-Independiente y Rosario Central-Boca definieron las semifinales del Clausura",
+     "resumen": "River recibió a Independiente y Rosario Central a Boca este domingo por las semifinales del Torneo Clausura, con el ganador de cada cruce avanzando a la final, según Clarín y La Nación. El duelo entre Central y Boca reeditó el cruce entre los amigos y excompañeros de selección Leandro Paredes y Ángel Di María.",
+     "relacionadas": [
+      {
+       "id": "CL-15",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "River vs Independiente, EN VIVO: a qué hora juegan, formaciones y cómo ver la semifinal del Torneo Clausura 2026",
+       "url": "https://www.clarin.com/deportes/river-vs-independiente-vivo-hora-juegan-formaciones-ver-semifinal-torneo-clausura-2026_0_48OcH4uZDX.html"
+      },
+      {
+       "id": "CL-16",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Rosario Central vs Boca, EN VIVO: a qué hora juegan, formaciones y cómo ver la semifinal del Torneo Clausura 2026",
+       "url": "https://www.clarin.com/deportes/rosario-central-vs-boca-vivo-hora-juegan-formaciones-ver-semifinal-torneo-clausura-2026_0_Oom1Jz58d8.html"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/leandro-paredes-y-angel-di-maria-una-amistad-que-trascendio-el-futbol-y-un-central-boca-eliminatorio-nid06122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/6XFBDNBA7BDA5MTGFG3HOC22YY.JPG?auth=7727199925e544fe7e6332806de2537bb3c577d89ee504a57a7513e480669adc&smart=true&width=900&height=639",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "10:49",
+     "autor": "Leandro Contento",
+     "titulo_original": "Leandro Paredes y Ángel Di María: una amistad que trascendió el fútbol y un Central - Boca eliminatorio"
+    },
+    {
+     "id": "IB-04",
+     "titulo": "Cruz Azul remontó ante Toluca y avanzó a la final del fútbol mexicano",
+     "resumen": "Cruz Azul remontó la serie ante Toluca, dirigido por el argentino Antonio Mohamed, y avanzó a la final del Apertura 2026 del fútbol mexicano tras ganar 2-0 en la vuelta y 3-2 en el global, según Infobae. Mohamed atribuyó la eliminación a la falta de contundencia de su equipo pese a dominar tramos del partido.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/mexico/2026/12/06/turco-mohamed-reconoce-dolor-por-no-llevar-a-toluca-a-la-final-y-descarta-arrepentimiento-por-priorizar-la-copa-intercontinental/",
+     "imagen": "https://www.infobae.com/resizer/v2/7CRFKFND7NBQBOLL3BJGB2BNZY.jpg?auth=4fdebf91a768caa18f1aa340c8915e84ceefe1451d76208306c69b0f4ddd8299&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:03",
+     "autor": "César Márquez",
+     "titulo_original": "Turco Mohamed reconoce dolor por no llevar a Toluca a la final y descarta arrepentimiento por priorizar la Copa Intercontinental"
+    },
+    {
+     "id": "LN-06",
+     "titulo": "Roger Federer visitó Brasil por primera vez en siete años junto a João Fonseca",
+     "resumen": "Roger Federer visitó Brasil por primera vez en siete años y compartió distintas actividades en San Pablo junto al tenista local João Fonseca, de 20 años y actual 46° del ranking, según La Nación. El suizo, socio inversor de una marca que patrocina a Fonseca, no jugaba en el país desde sus exhibiciones sudamericanas de 2019.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/tenis/roger-federer-jugo-en-brasil-y-demostro-curiosas-limitaciones-para-sacar-con-su-mano-menos-habil-nid06122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/BU6T6WW4SFGA5CTPNB74VVPBUY.png?auth=c149f3430d3c0d4b4a515e3840ffa714aac4e9f13ff58dd9421b30348c5f6eea&smart=true&width=900&height=561",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "11:46",
+     "autor": "",
+     "titulo_original": "Roger Federer jugó en Brasil y demostró curiosas limitaciones para sacar con su mano menos hábil"
+    },
+    {
+     "id": "CL-04",
+     "titulo": "Agostina Hein ayudó a la Argentina a ganar el bronce en el Mundial de natación en pileta corta",
+     "resumen": "La nadadora Agostina Hein, de 18 años, cerró su participación en el Mundial de natación en pileta corta tras ayudar a lograr el bronce en la posta 4x100 combinado junto a Ceballos, Dieleke y Santillán, según Clarín. Fue la sexta medalla argentina en la historia de la competencia, la primera en veinte años.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/agostina-hein-despues-inolvidable-mundial-natacion-pileta-corta-pocos-saben-costo-aca_0_Q4OMXt7qkm.html",
+     "imagen": "https://www.clarin.com/img/2026/12/02/IcxxI7Zwg_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "10:46",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Agostina Hein, después de su inolvidable Mundial de natación en pileta corta: \"Pocos saben cuánto costó estar acá\""
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "IP-02",
+     "titulo": "cuánto cuesta alquilar en las playas más famosas de Río de Janeiro",
+     "resumen": "Río de Janeiro es uno de los destinos más buscados por los argentinos para las vacaciones de verano, y los precios de alquiler varían según el barrio y la distancia al mar en playas como Copacabana, Ipanema y Leblon, según iProfesional. El medio detalló rangos de precios de referencia para quienes planean el viaje con anticipación.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/actualidad/471200-vacaciones-en-brasil-cuanto-cuesta-alquilar-en-las-playas-mas-famosas-de-rio-de-janeiro",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2023/08/558575.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "09:43",
+     "autor": "",
+     "titulo_original": "Precios de alquiler para pasar las vacaciones en las playas más famosas de Río de Janeiro"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "IB-18",
+     "titulo": "la provincia de Buenos Aires deberá garantizar trámites presenciales para los mayores de 60 años",
+     "resumen": "La Legislatura de la provincia de Buenos Aires aprobó una ley que obliga a los organismos públicos y a las empresas de servicios con participación estatal a garantizar trámites presenciales con asistencia humana para las personas mayores de 60 años, según Infobae. La norma busca atender a quienes encuentran dificultades con la digitalización de las gestiones cotidianas.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/2026/12/06/atencion-humana-la-provincia-de-buenos-aires-debera-garantizar-los-tramites-presenciales-para-los-mayores-de-60-anos/",
+     "imagen": "https://www.infobae.com/resizer/v2/I35IOOWD5RAOBJZRNGU7ECN5JI.png?auth=11ddd6b4f5ca4574f9071949f06d53d114af4149e3b9e58e3514b6eb9deaf980&smart=true&width=900&height=502",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:30",
+     "autor": "",
+     "titulo_original": "Atención humana: la provincia de Buenos Aires deberá garantizar los trámites presenciales para los mayores de 60 años"
+    },
+    {
+     "id": "AM-05",
+     "titulo": "el Súper Niño enciende alarmas por el riesgo de una nueva expansión del dengue",
+     "resumen": "Especialistas advirtieron que el fenómeno de El Niño podría multiplicar los criaderos del mosquito transmisor del dengue y complicar el escenario sanitario durante 2027, según Ámbito. Las lluvias extremas alternadas con sequías favorecen la proliferación del vector en distintas regiones del país.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/el-super-nino-enciende-las-alarmas-el-riesgo-una-nueva-expansion-del-dengue-argentina-n6353055",
+     "imagen": "https://media.ambito.com/p/e9c0b9b8b61ed2ee2f57924d08f7a036/adjuntos/239/imagenes/043/793/0043793693/1200x675/638x510:658x530/dengue-1500-x-1000.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "11:11",
+     "autor": "",
+     "titulo_original": "El Súper Niño enciende las alarmas por el riesgo de una nueva expansión del dengue en Argentina"
+    },
+    {
+     "id": "IB-24",
+     "titulo": "murió Roberto Salvarezza, ex ministro de Ciencia y expresidente del Conicet",
+     "resumen": "Murió a los 74 años Roberto Salvarezza, quien fue ministro de Ciencia, Tecnología e Innovación entre 2019 y 2021 y presidió el Conicet entre 2012 y 2015, según Infobae. Su fallecimiento generó mensajes de despedida de referentes de la comunidad académica y política.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/12/05/murio-roberto-salvarezza-exministro-de-ciencia-y-extitular-del-conicet/",
+     "imagen": "https://www.infobae.com/resizer/v2/GAULKXRWMVBK7JQK3D37MQRNAA.jpeg?auth=6b85eb7b9187c974dbfcc36973f46c803c644f9eee91e167c499209bd7259243&smart=true&width=800&height=500",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "07:29",
+     "autor": "",
+     "titulo_original": "Murió a los 74 años Roberto Salvarezza, ex ministro de Ciencia y ex titular del Conicet"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buen día. Este es el resumen del mediodía del domingo seis de diciembre. Franco Colapinto cerró su primera temporada completa en la Fórmula uno este domingo en el Gran Premio de Abu Dabi, mientras una investigación periodística reveló que la AFA giró dos mil doscientos millones de pesos a una empresa vinculada a presuntos testaferros de su conducción. En el plano económico, las consultoras privadas proyectan que la inflación de noviembre quedó por debajo del dos por ciento y las ventas minoristas de las pequeñas y medianas empresas siguen cayendo, mientras el mercado discute si el dólar va a superar los dos mil pesos en el año electoral de dos mil veintisiete. Afuera del país, Israel vive una jornada clave para la formación de un nuevo gobierno y Pakistán acusó a India de estar detrás de un ataque a una mina de oro.\n\nEn política, un grupo de ex marinos chilenos, encabezados por el ex jefe de la Armada Edmundo González, reclamó escoltar militarmente a un buque que hará la ruta entre Punta Arenas y las islas Malvinas, en medio de un debate sobre si la naviera debe pedir permiso a la Argentina para navegar por sus aguas. El Gobierno, por su parte, evitó enviar a sus principales funcionarios a los festejos de fin de año organizados por las embajadas de China y Estados Unidos en Buenos Aires, en un gesto de equilibrio frente a ambas potencias, según contó El Cronista. Y una encuesta de la consultora D C Consultores mostró que cuatro de cada diez bonaerenses se despiden con alivio de la gestión de Axel Kicillof, mientras una proporción similar le agradece su paso por la gobernación, en un clima dividido de cara a la sucesión de dos mil veintisiete.\n\nEn economía, las consultoras privadas anticipan que la inflación de noviembre se ubicó por debajo del dos por ciento, hasta medio punto menos que en octubre, y el INDEC va a difundir el dato oficial el martes quince de diciembre. También creció la demanda de futuros de dólar y de bonos atados al tipo de cambio oficial de cara a las elecciones, aunque la compra de divisas sigue lejos del pico de dos mil veinticinco. Los analistas de la city proyectan que el dólar podría superar los dos mil pesos en dos mil veintisiete, pero el economista Juan Carlos de Pablo descartó que haga falta una devaluación y recomendó tomar distancia de ese reclamo. El ministro Luis Caputo deberá afrontar vencimientos por veinticuatro mil novecientos millones de dólares en diciembre, un calendario que preocupa a los operadores financieros. Un informe de la consultora Qualy advirtió que, pese a la reducción de la inflación y el superávit fiscal, persisten dudas sobre cómo se financiará el año próximo, después de que en noviembre el riesgo país llegara a superar los mil puntos. Y las proyecciones privadas estiman exportaciones agrícolas por unos treinta y seis mil quinientos millones de dólares para el año que viene, con las exportaciones de energía y minería sumando otros veinticuatro mil millones.\n\nEn negocios, Javier Milei participó del inicio de producción de la nueva pickup Toyota Hilux en la planta de Zárate, la mayor inversión de la industria automotriz del país en tres décadas, impulsada según el Gobierno por la baja de impuestos y la normalización de importaciones. Camuzzi, la mayor distribuidora de gas natural del país, constituyó una nueva sociedad para ofrecer servicios de gas natural licuado e hidrógeno. El presidente de YPF, Horacio Marín, afirmó que la Argentina podría ubicarse entre los diez principales exportadores de petróleo del mundo a principios de la próxima década, en una escala comparable a la de Kuwait. El empresario Manuel Antelo inauguró en Punta del Este su segundo centro comercial a cielo abierto, con una inversión de setenta millones de dólares, y ya apunta a traer ese formato a la Argentina. Y el sociólogo Daniel Schteingart sostuvo que la Argentina es bastante más que un puñado de materias primas, y que el desafío pendiente es construir ecosistemas industriales en torno a sus recursos naturales.\n\nEn impuestos y normativa, el pago de las prestaciones sociales de la segunda semana de diciembre va a comenzar recién el miércoles nueve, porque el lunes es no laborable y el martes es feriado por la Inmaculada Concepción. Jubilaciones, la Asignación Universal por Hijo y otras prestaciones tienen en diciembre un aumento del dos coma diecisiete por ciento, además del pago de la segunda cuota del aguinaldo. Los cajeros de supermercados como Coto y Carrefour van a cobrar en diciembre el sueldo de noviembre, la segunda cuota del bono y el aguinaldo, y recién en enero el último aumento paritario. Y el proyecto de Ley de Competitividad Financiera que el Gobierno reenvió al Congreso contempla pagarés indexados, la venta anticipada de cobros con tarjetas de crédito y garantías con activos digitales.\n\nEn consumo y construcción, las ventas minoristas de las pequeñas y medianas empresas cayeron uno coma dos por ciento interanual en noviembre, aunque mostraron una mejora mensual de ocho décimas frente a octubre, con una caída acumulada de uno coma nueve por ciento en once meses. Para una empresa del sector, esa combinación de caída interanual con mejora mensual sugiere un consumo que toca piso pero todavía no repunta con fuerza. La canasta navideña de doce productos subió un veintiuno por ciento en el último año, con los espumantes liderando las subas con un cincuenta y cinco por ciento. Y una startup argentina desarrolló Vecigo, una red social con timbres con código Q R que conecta a vecinos con comercios de cercanía.\n\nEn el mundo, Israel informó que mató a Nafiz Sobahe, jefe militar de Hamás en Gaza, el quinto líder de ese rango que las fuerzas israelíes eliminan desde octubre de dos mil veintitrés. El ex jefe del Estado Mayor israelí Gadi Eisenkot debía anunciar este domingo si logró los votos para desplazar a Benjamin Netanyahu y formar gobierno. Pakistán acusó a India de estar detrás de un ataque a una mina de oro y cobre en la provincia de Baluchistán, donde murieron nueve trabajadores. Alemania va a organizar el dieciocho de diciembre en Berlín una cumbre de ocho países para buscar una salida diplomática a los conflictos de Irán y Ucrania. En Francia, los principales dirigentes del Partido Socialista respaldaron a Raphaël Glucksmann como candidato a las presidenciales de dos mil veintisiete. Y Jaan Tallinn, uno de los primeros inversores de la empresa Anthropic, que desarrolla el asistente Claude, advirtió que la inteligencia artificial podría llevar a la extinción si no se frena su avance descontrolado.\n\nEn deportes, Franco Colapinto cerró su primera temporada completa de Fórmula uno en el Gran Premio de Abu Dabi: tras una mala largada que lo hizo caer al puesto diecisiete, remontó hasta terminar entre el puesto once y el doce según la fuente, mientras Max Verstappen se quedó con la victoria en Yas Marina. Una investigación de La Nación reveló que la AFA giró dos mil doscientos millones de pesos a una empresa vinculada a presuntos testaferros del presidente Claudio Tapia y del tesorero Pablo Toviggino. Este domingo se definieron las semifinales del Torneo Clausura: River recibió a Independiente y Rosario Central a Boca, en un cruce que reeditó la amistad entre Leandro Paredes y Ángel Di María. Cruz Azul, con el técnico argentino Antonio Mohamed del otro lado, eliminó a Toluca y avanzó a la final del fútbol mexicano. Roger Federer visitó Brasil por primera vez en siete años y compartió actividades en San Pablo junto al joven tenista João Fonseca. Y la nadadora Agostina Hein, de dieciocho años, ayudó a la Argentina a ganar el bronce en la posta combinada del Mundial de natación en pileta corta, la sexta medalla argentina en la historia de esa competencia.\n\nEn turismo, Río de Janeiro sigue siendo uno de los destinos preferidos de los argentinos para el verano, con alquileres que varían según el barrio y la cercanía al mar en playas como Copacabana, Ipanema y Leblon.\n\nY en sociedad, la Legislatura bonaerense aprobó una ley que obliga a garantizar trámites presenciales con asistencia humana para los mayores de sesenta años. Especialistas advirtieron que el fenómeno de El Niño podría multiplicar los criaderos del mosquito del dengue durante dos mil veintisiete. Y murió a los setenta y cuatro años Roberto Salvarezza, quien fue ministro de Ciencia y presidió el Conicet.\n\nEso fue todo por ahora. La próxima edición sale a las seis de la tarde.",
+ "notas_del_editor": "Le Grand Continent no publicó notas en esta corrida, por lo que se omitió la sección Europa y geopolítica. En Turismo no apareció ningún destino argentino nuevo entre el material de esta edición (el de Mar del Plata ya se había publicado en la edición de la mañana); se usó Río de Janeiro como mejor alternativa disponible. No hubo fallas de descarga en ninguna fuente.",
+ "slug": "2026-12-06-mediodia",
+ "generado_ba": "06/12/2026 15:18"
+}
