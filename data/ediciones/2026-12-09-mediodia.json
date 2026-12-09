@@ -1,0 +1,722 @@
+{
+ "fecha": "2026-12-09",
+ "edicion": "mediodia",
+ "titulo": "Caputo enfrenta el test de deuda del viernes con la Fed en la mira",
+ "apertura": "El Gobierno afronta este viernes un vencimiento de deuda en pesos por $ 14,9 billones, en momentos en que el riesgo país volvió a superar los 900 puntos y el mercado espera la decisión de tasas de la Reserva Federal de Estados Unidos, presionada por un mail de Donald Trump a sus directores. En el plano político, la disputa entre Javier Milei y el Observatorio de la UCA por la medición de pobreza sumó nuevos actores, mientras avanza el juicio por los hoteles de los Kirchner y crecen las inversiones corporativas en energía y minería, con YPF y Vicuña a la cabeza.",
+ "claves": [
+  "El Gobierno enfrenta el viernes un vencimiento de deuda en pesos por $ 14,9 billones, con el equipo económico dividido entre absorber pesos o devolver liquidez al mercado.",
+  "Javier Milei calificó de \"delincuente\" a Agustín Salvia, del Observatorio de la UCA, mientras el economista Orlando Ferreres se arrepintió de haber firmado la carta en su contra y el vicerrector de la UBA salió a respaldarlo.",
+  "El riesgo país volvió a superar los 900 puntos y el Merval sube, mientras Donald Trump presionó por mail a la Reserva Federal para que baje las tasas antes del anuncio de esta tarde.",
+  "YPF obtuvo un préstamo sindicado de US$ 1.700 millones, el mayor financiamiento corporativo de una empresa argentina, y Vicuña avanza con la construcción a gran escala del proyecto de cobre Josemaría en San Juan.",
+  "El Senado bonaerense debate un proyecto de Ingresos Brutos al 0% para pymes y vence el 1° de enero el plazo para cobrar reintegros de exportación de 2021.",
+  "Tierra del Fuego perdió 2.478 empleos industriales en un año y la Expectativa Neta de Empleo para el primer trimestre de 2027 bajó a 14%.",
+  "La Justicia rechazó el pedido de quiebra de la forestal de Celulosa Argentina, mientras un fondo inversor avanza para reactivarla.",
+  "El fiscal del juicio Hotesur-Los Sauces acusó a los hoteles de los Kirchner de haber sido la plataforma de un \"reciclado\" de fondos de la obra pública vial."
+ ],
+ "cifras": [
+  {
+   "nombre": "Vencimiento de deuda en pesos (viernes 11/12)",
+   "valor": "$ 14,9 billones",
+   "fuente": "CL-09"
+  },
+  {
+   "nombre": "Crédito bancario al agro (septiembre)",
+   "valor": "US$ 17.600 millones",
+   "variacion": "+54% interanual",
+   "fuente": "AM-25"
+  },
+  {
+   "nombre": "Expectativa Neta de Empleo (1er trim. 2027)",
+   "valor": "14%",
+   "variacion": "-2 p.p. vs. trimestre anterior",
+   "fuente": "IB-16"
+  },
+  {
+   "nombre": "Empleo industrial en Tierra del Fuego (interanual)",
+   "valor": "-2.478 puestos",
+   "fuente": "IP-13"
+  },
+  {
+   "nombre": "Dólar mayorista proyectado para diciembre 2027",
+   "valor": "Presupuesto $ 1.848 vs. mercado $ 1.994",
+   "fuente": "IP-18"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "LN-18",
+     "titulo": "Milei calificó de \"delincuente\" a Agustín Salvia por la medición de pobreza de la UCA",
+     "resumen": "El presidente Javier Milei volvió a atacar a Agustín Salvia, titular del Observatorio de la Deuda Social de la UCA, luego de que el organismo midiera una pobreza del 43% para el tercer trimestre. En su cuenta de X, el mandatario calificó de \"masterclass\" las críticas del economista Juan Carlos de Pablo al informe y cuestionó la seriedad de la presentación de los datos.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/milei-volvio-a-atacar-a-salvia-por-la-pobreza-lo-llamo-delincuente-y-se-pregunto-quien-esta-detras-nid09122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/XEJEDW2FBNGGFFW5IYYJXE76C4.jpg?auth=949421d055602a32ce18dca0cbb993e45848172cd1f564d3cea1f55d2b07ff18&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "11:42",
+     "autor": "",
+     "titulo_original": "Milei volvió a atacar a Salvia por la pobreza: lo llamó “delincuente” y se preguntó quién está detrás en términos políticos"
+    },
+    {
+     "id": "IB-01",
+     "titulo": "Orlando Ferreres se arrepintió de haber firmado la carta contra Agustín Salvia",
+     "resumen": "El economista dijo que pensó estar respaldando una reunión de diálogo metodológico entre el investigador y las autoridades de la UCA, no un conflicto político, y lamentó el uso que se le dio a su firma. También analizó la brecha entre las mediciones de pobreza del INDEC y el ODSA y proyectó una baja del crecimiento y la inflación para 2027.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/12/09/un-conocido-economista-se-arrepintio-de-haber-firmado-la-carta-contra-agustin-salvia-de-la-uca-pense-que-no-era-para-eso/",
+     "imagen": "https://www.infobae.com/resizer/v2/UQULQQHJ7NAHJPMTDCF3J4DYGU.jpg?auth=bd957b3606d83769dd906bc1927a2d573320a41985c1d66e962b89dfdde4f967&smart=true&width=900&height=586",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:06",
+     "autor": "",
+     "titulo_original": "Un conocido economista se arrepintió de haber firmado la carta contra Agustín Salvia, de la UCA: \"Pensé que no era para eso\""
+    },
+    {
+     "id": "IB-18",
+     "titulo": "El vicerrector de la UBA respaldó a Agustín Salvia tras las críticas de Milei",
+     "resumen": "Emiliano Yacobitti expresó su apoyo al sociólogo y recordó que accedió a sus cargos de investigación y docencia mediante concursos de antecedentes y oposición. El dirigente universitario dijo sumarse a la \"inmensa mayoría\" de docentes e investigadores que repudian las agresiones del Presidente.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/12/09/el-vicerrector-de-la-uba-apoyo-a-agustin-salvia-tras-las-criticas-de-milei-me-sumo-a-la-inmensa-mayoria-de-docentes-que-repudia-las-agresiones/",
+     "imagen": "https://www.infobae.com/resizer/v2/YEAXIS6T6REKXDGIHYAAKBFJMI.png?auth=6759d416412c9d79473e6f48c48aef2b0b5f0fcbf0b0d4310c93425ccd3cdd0c&smart=true&width=900&height=485",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "11:01",
+     "autor": "",
+     "titulo_original": "El vicerrector de la UBA apoyó a Agustín Salvia tras las críticas de Milei: “Me sumo a la inmensa mayoría de docentes que repudia las agresiones”"
+    },
+    {
+     "id": "LN-07",
+     "titulo": "El fiscal del juicio Hotesur-Los Sauces acusó a los hoteles de los Kirchner de un \"reciclado\" de fondos ilícitos",
+     "resumen": "Según la acusación, que se lee ante el Tribunal Oral Federal N° 5, el circuito del dinero comenzaba en la obra pública vial de Santa Cruz, pasaba por Austral Construcciones y llegaba a Valle Mitre, la firma que administraba los hoteles alquilados por la familia Kirchner a empresas de Lázaro Báez. La fiscalía sostiene que la asociación ilícita operó entre mayo de 2003 y diciembre de 2016.",
+     "relacionadas": [
+      {
+       "id": "IB-02",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Juicio Hotesur - Los Sauces, en vivo: el rol de Valle Mitre, la “empresa pantalla”",
+       "url": "https://www.infobae.com/judiciales/2026/12/09/juicio-hotesur-los-sauces-en-vivo-el-tribunal-retoma-la-lectura-de-la-acusacion-contra-cristina-y-maximo-kirchner/"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/politica/juicio-hotesur-los-sauces-para-el-fiscal-los-hoteles-de-los-kirchner-fueron-la-plataforma-de-un-nid09122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/GL24N6WLFJHB3C53EYAAXC5AWQ.JPG?auth=6d4da8cd20c84af0bd90a3afc50502552fb529bc223476760fb623a566205bcd&smart=true&width=690&height=518",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "11:56",
+     "autor": "Federico González del Solar",
+     "titulo_original": "Juicio Hotesur-Los Sauces: para el fiscal, los hoteles de los Kirchner fueron la plataforma de un “proceso de reciclado” de fondos ilícitos"
+    },
+    {
+     "id": "CL-11",
+     "titulo": "El ministro de Defensa de Chile acusó a militares argentinos de ejercicios ilegales en su territorio",
+     "resumen": "Fernando Barros denunció ante el Congreso chileno el ingreso de tropas argentinas e italianas a zonas de Chile y también incursiones de turistas argentinos sin autorización. Las tensiones entre ambos países se amplificaron tras la denuncia.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/ministro-defensa-chile-acuso-militares-argentinos-hacer-ejercicios-territorio-denuncio-incursiones-ilegales-turistas_0_oqALVkSwXX.html",
+     "imagen": "https://www.clarin.com/img/2026/09/27/9zEQyvQkz_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "09:26",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El ministro de Defensa de Chile acusó a militares argentinos de hacer ejercicios en su territorio y denunció incursiones ilegales de turistas"
+    },
+    {
+     "id": "AM-24",
+     "titulo": "Causa ANDIS: Miguel Ángel Calvete vuelve a declarar por los pagos a Diego Spagnuolo",
+     "resumen": "El empresario deberá explicar ante la Justicia los pagos realizados a Spagnuolo, presuntos sobornos y su vínculo con la droguería Suizo Argentina. Los fiscales Franco Picardi y Sergio Rodríguez incorporaron nuevas pruebas sobre el vínculo del empresario con funcionarios de la Agencia Nacional de Discapacidad.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/politica/caso-andis-miguel-angel-calvete-vuelve-declarar-y-debera-explicar-los-pagos-diego-spagnuolo-los-sobornos-y-su-vinculo-la-suizo-argentina-n6353918",
+     "imagen": "https://media.ambito.com/p/69e1be5c54d4e6f9a38202190d965128/adjuntos/239/imagenes/042/957/0042957943/spagnuolo-y-calvete-2.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "09:56",
+     "autor": "",
+     "titulo_original": "Causa ANDIS: Miguel Ángel Calvete vuelve a declarar y deberá explicar los pagos a Diego Spagnuolo, los sobornos y su vínculo con la Suizo Argentina"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "CL-09",
+     "titulo": "Caputo enfrenta un dilema entre bajar tasas o contener al dólar en el último test de deuda del año",
+     "resumen": "Este viernes vencen $ 14,9 billones en el mercado de deuda y el equipo económico deberá decidir si absorbe pesos para contener eventuales presiones sobre el dólar o devuelve liquidez al mercado para evitar una nueva escalada de tasas. La City sigue de cerca la estrategia a horas de la decisión de la Reserva Federal.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/economia/evitar-presion-dolar-bajar-tasas-dilema-enfrenta-caputo-ultimo-test-ano-mercado-deuda_0_yVHEhegSVj.html",
+     "imagen": "https://www.clarin.com/img/2026/11/21/NFD_zLkL0_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "10:59",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Evitar presión sobre el dólar o bajar las tasas: el dilema que enfrenta Caputo en su último test del año en el mercado de deuda"
+    },
+    {
+     "id": "IB-12",
+     "titulo": "El riesgo país volvió a superar los 900 puntos mientras el Merval sube a la espera de la Fed",
+     "resumen": "El índice líder de acciones argentinas avanzaba 0,9% pasadas las 11 de la mañana, hasta los 82.595 puntos de BYMA, mientras los títulos Globales operaban en baja y el riesgo país se mantenía por encima de los 900 puntos. Wall Street anticipaba una apertura bajista ante la expectativa por la decisión de tasas de la Reserva Federal de Estados Unidos.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/12/09/suben-el-riesgo-pais-de-argentina-y-las-acciones-locales-mientras-el-mercado-espera-por-la-fed/",
+     "imagen": "https://www.infobae.com/resizer/v2/FZRO2A44Z5EXJPWRW7KRWIGPS4.JPG?auth=3df1abe707d71153c00bd2c533b803d55f2e8f17657ab5aaa4310606cf36f5dd&smart=true&width=900&height=571",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "11:27",
+     "autor": "",
+     "titulo_original": "Suben el riesgo país de Argentina y las acciones locales mientras el mercado espera por la Fed"
+    },
+    {
+     "id": "CL-23",
+     "titulo": "Trump presionó a la Reserva Federal por mail para exigir una baja de tasas",
+     "resumen": "A través de su asesora Natalie Harp, el presidente estadounidense envió un mensaje a la junta de gobernadores para reclamar una reducción del costo de los préstamos, horas antes de que el organismo liderado por Kevin Warsh anuncie una suba de un cuarto de punto.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/mundo/inedita-presion-trump-reserva-federal-mando-mail-directores-exigir-bajen-tasas_0_oFDTqoAzWM.html",
+     "imagen": "https://www.clarin.com/img/2026/09/17/YU2dzrs8t_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "08:05",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Inédita presión de Trump a la Reserva Federal: les mandó un mail a los directores para exigir que bajen las tasas"
+    },
+    {
+     "id": "CR-22",
+     "titulo": "JP Morgan advierte sobre dos factores externos que complicarían al mercado argentino en 2027",
+     "resumen": "El banco proyecta tres subas de tasas de la Reserva Federal entre diciembre de 2026 y marzo de 2027 y espera que los excedentes de oferta lleven al barril de petróleo Brent a niveles más bajos el próximo año. Para los bonos, el punto clave será cuánto rendimiento exigirán los inversores para financiar al país; para las acciones, en especial las petroleras, estará en juego la capacidad de sostener ganancias con un barril más barato.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/bonos-acciones-y-dolares-los-dos-pronosticos-de-jp-morgan-que-complicarian-al-mercado-argentino/",
+     "imagen": "https://www.cronista.com/resizer/v2/KHGMF45HWJBTZG32CXLL7B7LFU.png?auth=89b707f2148549b7d81bd4c0491f76992e2bc9032a55925ca4cb42caffbbf311&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:26",
+     "autor": "Santiago Escobar",
+     "titulo_original": "Bonos, acciones y dólares: los dos pronósticos de JP Morgan que complicarían al mercado argentino"
+    },
+    {
+     "id": "IP-18",
+     "titulo": "Dólar 2027: la brecha entre la previsión oficial y la del mercado",
+     "resumen": "El Presupuesto prevé un dólar mayorista de $ 1.848 para diciembre de 2027, mientras el mercado espera casi $ 1.994 para esa fecha. El banco UBS advierte sobre la volatilidad que podría generar el año electoral.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/finanzas/470592-dolar-2027-que-espera-el-mercado-y-que-alerta-ubs",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/11/606829.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "09:52",
+     "autor": "",
+     "titulo_original": "Dólar 2027: la brecha entre la previsión oficial y la del mercado"
+    },
+    {
+     "id": "AM-25",
+     "titulo": "El crédito al agro alcanzó un récord histórico y creció 54% interanual",
+     "resumen": "Los préstamos bancarios al sector agropecuario superaron los US$ 17.600 millones en septiembre, impulsados por la producción de granos y la industria alimenticia. El 65% del financiamiento está denominado en moneda extranjera, mientras las tasas en pesos registraron una fuerte caída. Para una empresa: la mayor disponibilidad de crédito en dólares para el agro puede traducirse en más demanda de insumos y maquinaria vinculados al sector.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/el-credito-al-agro-alcanzo-un-record-historico-crecio-54-interanual-y-se-consolido-el-financiamiento-dolares-n6353871",
+     "imagen": null,
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "09:01",
+     "autor": "",
+     "titulo_original": "El crédito al agro alcanzó un récord histórico: creció 54% interanual y se consolidó el financiamiento en dólares"
+    },
+    {
+     "id": "IP-06",
+     "titulo": "Swap con China: el Gobierno negocia usar US$ 5.000 millones del acuerdo con Beijing",
+     "resumen": "El Ejecutivo evalúa disponer de esa porción del swap para afrontar vencimientos de deuda. El material describe cómo funciona el mecanismo, cómo se devuelve y cuántos acuerdos de este tipo firmó la Argentina.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/finanzas/471412-swap-con-china-que-es-como-se-devuelve-y-cuantos-acuerdos-firmo-la-argentina",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/06/619859.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "10:35",
+     "autor": "",
+     "titulo_original": "Swap con China: qué es, cómo se devuelve y cuántos acuerdos firmó la Argentina"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "AM-07",
+     "titulo": "YPF obtuvo un préstamo sindicado internacional por US$ 1.700 millones",
+     "resumen": "Se trata del financiamiento corporativo de mayor tamaño realizado por una empresa argentina, otorgado por un consorcio de 12 bancos internacionales de primera línea.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/negocios/ypf-obtiene-un-prestamo-sindicado-internacional-corporativo-us-1700-millones-n6352345",
+     "imagen": "https://media.ambito.com/p/17e7405d352d4ca92be12c48be6e014b/adjuntos/239/imagenes/043/814/0043814440/1200x675/smart/barco-ypf.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "11:53",
+     "autor": "",
+     "titulo_original": "YPF obtiene un préstamo sindicado internacional corporativo por u$s1.700 millones"
+    },
+    {
+     "id": "AM-19",
+     "titulo": "El CEO de Vicuña dice que la inversión en el proyecto de cobre de San Juan \"cambiará la historia\" del país",
+     "resumen": "Ron Hochstein destacó el alcance de la aprobación de la primera etapa de Josemaría, el proyecto de cobre, oro y plata que recibió el RIGI. La inversión de US$ 8.700 millones abre el camino hacia la construcción a gran escala, con la compañía avanzando en ingeniería, compra de equipos y permisos.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/energia/ron-hochstein-ceo-vicuna-la-decision-invertir-cambiara-la-historia-la-argentina-siempre-n6353930",
+     "imagen": "https://media.ambito.com/p/7230bcb3f79a9740364fd5b5aa10408c/adjuntos/239/imagenes/043/823/0043823738/ron-hochstein-vicuna-corp-mineria-cobre.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "10:38",
+     "autor": "",
+     "titulo_original": "Ron Hochstein, CEO de Vicuña: \"La decisión de invertir cambiará la historia de la Argentina para siempre\""
+    },
+    {
+     "id": "CR-17",
+     "titulo": "Vista firmó un acuerdo con una firma surgida del MIT para convertir gas de Vaca Muerta en metanol",
+     "resumen": "Vista Energy y la estadounidense Emvolon acordaron estudiar proyectos de conversión de gas natural en metanol en la Argentina. El convenio no obliga a construir una planta: Vista podría abastecer el gas que requieran los futuros proyectos, mientras la división de inversiones de la petrolera y Emvolon colaborarían en su desarrollo.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/vista-firmo-un-acuerdo-con-un-unicornio-del-mit-que-le-permitiria-convertir-gas-natural-de-vaca-muerta-en-metanol/",
+     "imagen": "https://www.cronista.com/resizer/v2/SOZR5UE7IBB73EA7BI35QVGLIQ.jpeg?auth=180006d2938b08dc1406db8dde1e8d3c6fd1e805b8824edadb0479bba96f6317&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "09:39",
+     "autor": "Equipo Negocios",
+     "titulo_original": "Vista firmó un acuerdo con un “unicornio” del MIT que le permitiría convertir gas natural de Vaca Muerta en metanol"
+    },
+    {
+     "id": "AM-12",
+     "titulo": "Cayó la fusión entre Tesla y SpaceX",
+     "resumen": "Las acciones de ambas compañías de Elon Musk cayeron tras conocerse que la operación, que gran parte del mercado daba por hecha, no prosperó por divergencias entre ambas partes. Las dos empresas enfrentan además desafíos financieros y operativos propios.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/finanzas/cayo-la-fusion-tesla-y-spacex-las-causas-y-los-desafios-el-emporio-elon-musk-n6353977",
+     "imagen": "https://media.ambito.com/p/be94f507ea0fdb06eacb2512b2a8fe69/adjuntos/239/imagenes/043/816/0043816445/1200x675/1057x595:1077x615/spacex-tesla.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "11:32",
+     "autor": "",
+     "titulo_original": "Cayó la fusión entre Tesla y SpaceX: las causas y los desafíos para el emporio de Elon Musk"
+    },
+    {
+     "id": "AM-17",
+     "titulo": "Un consorcio saudí estudia comprar el Manchester United y dispara sus acciones hasta 14%",
+     "resumen": "Inversores privados y fondos de Arabia Saudita analizan quedarse con el club inglés, en una operación que podría valorar a la entidad entre 8.000 y 10.000 millones de dólares. Las conversaciones están en una fase preliminar y todavía no se presentó una oferta formal.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/deportes/un-consorcio-saudi-estudia-comprar-el-manchester-united-y-dispara-sus-acciones-un-14-bolsa-n6353945",
+     "imagen": null,
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "11:11",
+     "autor": "",
+     "titulo_original": "Un consorcio saudí estudia comprar el Manchester United y dispara sus acciones hasta un 14% en Bolsa"
+    },
+    {
+     "id": "CL-12",
+     "titulo": "La Justicia rechazó el pedido de quiebra de la forestal de Celulosa Argentina",
+     "resumen": "El Juzgado Nacional de Primera Instancia en lo Comercial N° 14 rechazó la solicitud de quiebra que había presentado Forestadora Tapebicuá, que atraviesa un concurso de acreedores. Grandis SA, otra empresa del sector forestal, ya presentó una propuesta de reactivación con una inversión de casi US$ 10 millones.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/rural/salvataje-justicia-rechazo-pedido-quiebra-forestal-celulosa-argentina-interesado-reactivar-compania_0_nkaDeD1jKj.html",
+     "imagen": "https://www.clarin.com/img/2026/12/04/hFpp7nPX8_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "09:24",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Salvataje: La justicia rechazó el pedido de quiebra de la forestal de Celulosa Argentina y ya hay un interesado para reactivar la compañía"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Impuestos, laboral y normativa",
+   "notas": [
+    {
+     "id": "CR-05",
+     "titulo": "Vence el 1° de enero el plazo para cobrar reintegros de exportación de 2021",
+     "resumen": "Las empresas exportadoras que todavía no percibieron los reintegros correspondientes a operaciones realizadas en 2021 están a tiempo de interrumpir la prescripción antes de esa fecha. El vencimiento suele pasar inadvertido porque coincide con el cierre de balances y la planificación del ejercicio siguiente.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/columnistas/el-costo-oculto-de-los-reintegros-de-exportacion-pendientes-y-como-evitar-su-prescripcion/",
+     "imagen": "https://www.cronista.com/resizer/v2/IKJN37X77FGQNI2PKY77NSPPLM.jpg?auth=55a3031c95e81fb8a446cd28ffb1003b0a683d4a4e4b9c166b7dbdbeb340e922&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:44",
+     "autor": "Leandro Pugliese",
+     "titulo_original": "El costo oculto de los reintegros de exportación pendientes y cómo evitar su prescripción"
+    },
+    {
+     "id": "CR-07",
+     "titulo": "Buenos Aires debate un proyecto de Ingresos Brutos al 0% para micro y pequeñas empresas",
+     "resumen": "El bloque de La Libertad Avanza presentó en el Senado bonaerense una iniciativa que fija una alícuota del 0% en Ingresos Brutos para empresas con facturación anual de hasta $ 2.400 millones. El proyecto establece que la provincia no podrá compensar el costo fiscal mediante la creación o el aumento de otros impuestos, tasas o contribuciones.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/ingresos-brutos-al-0-como-es-el-proyecto-que-beneficiaria-a-las-empresas-bonaerenses/",
+     "imagen": "https://www.cronista.com/resizer/v2/JNX7KVIGLBGFTGPHPFEL2GFU3Y.jpg?auth=995fefeec8c555708b6f62f1043631ef30e9a3e4a3b38ca0b59b97d7d5cfb996&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:14",
+     "autor": "Matías Rufino",
+     "titulo_original": "Ingresos Brutos al 0%: cómo es el proyecto que beneficiaría a las empresas bonaerenses"
+    },
+    {
+     "id": "CR-11",
+     "titulo": "Qué pasa con las acciones de una empresa cuando un socio fallece y los herederos no se ponen de acuerdo",
+     "resumen": "Cuando una persona fallece y tenía participación en una sociedad, los herederos reciben las acciones o cuotas sociales, no una parte directa de los inmuebles, vehículos o cuentas de la empresa, porque la sociedad tiene patrimonio propio y separado. El material explica qué ocurre durante la sucesión y qué pasa si la familia no logra un acuerdo.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/herede-una-empresa-que-pasa-con-las-acciones-como-se-reparten-y-que-ocurre-si-los-herederos-no-se-ponen-de-acuerdo/",
+     "imagen": "https://www.cronista.com/resizer/v2/IZXZS5KWMFCGBLOXCLJYPJ5BJI.jpg?auth=ef0df1db884ece9bad33fa7e71ece1dc33dd8232bd98b70a9e9ca4ba253121d6&smart=true&width=900&height=566",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:30",
+     "autor": "Audiencias Member",
+     "titulo_original": "Heredé una empresa: qué pasa con las acciones, cómo se reparten y qué ocurre si los herederos no se ponen de acuerdo"
+    },
+    {
+     "id": "IB-14",
+     "titulo": "Cómo funcionará la nueva ley bonaerense contra la \"tiranía digital\" en la atención al público",
+     "resumen": "La senadora Natalia Quintana explicó que la norma, aprobada por unanimidad y aún pendiente de promulgación y reglamentación, obligará a preservar vías de atención humana para mayores de 60 años en gestiones dentro de la provincia de Buenos Aires. La legisladora aclaró que la iniciativa no apunta a rechazar el avance de la tecnología.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/2026/12/09/como-funcionara-la-nueva-ley-contra-la-tirania-digital-que-obliga-a-las-empresas-a-garantizar-atencion-humana/",
+     "imagen": "https://www.infobae.com/resizer/v2/LTGKZOWS2NCZ5F45UOEVGSFUVM.png?auth=9f553615844e47a8aa4452f2f0d312416ed5909b2d80b7d2f13afc77d9a810d9&smart=true&width=900&height=502",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "11:14",
+     "autor": "",
+     "titulo_original": "Cómo funcionará la nueva ley contra la “tiranía digital” que obliga a las empresas a garantizar atención humana"
+    },
+    {
+     "id": "IP-13",
+     "titulo": "Tierra del Fuego perdió 2.478 empleos en un año y agrava la crisis laboral en Río Grande",
+     "resumen": "La industria fueguina perdió esa cantidad de puestos de trabajo en doce meses, con la electrónica y los textiles liderando la caída, mientras las empresas de la zona buscan reconvertirse.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/economia/471488-tierra-del-fuego-perdio-2478-empleos-y-crece-la-crisis-en-rio-grande",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/01/610390.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "10:00",
+     "autor": "",
+     "titulo_original": "Tierra del Fuego perdió 2.478 empleos en un año y agrava la crisis laboral en Río Grande"
+    },
+    {
+     "id": "IB-16",
+     "titulo": "El mercado laboral argentino muestra un comienzo de 2027 a dos velocidades",
+     "resumen": "La Expectativa Neta de Empleo de ManpowerGroup para el primer trimestre de 2027 llegó al 14%, dos puntos menos que el trimestre anterior, con recursos naturales, infraestructura y servicios financieros ampliando sus plantillas mientras la industria automotriz no muestra señales de expansión. Una encuesta entre empleadores, en paralelo, encontró que el 24,1% de las empresas espera reducir su producción y el 16,4% anticipa una baja de personal, con la demanda interna como principal freno.",
+     "relacionadas": [
+      {
+       "id": "IP-19",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Las fábricas prevén menos producción y empleo para los próximos meses",
+       "url": "https://www.iprofesional.com/economia/470596-industria-preven-menos-produccion-y-empleo"
+      }
+     ],
+     "url": "https://www.infobae.com/economia/2026/12/09/un-mercado-laboral-a-dos-velocidades-que-sectores-lideran-los-planes-de-contratacion-para-2027-y-cuales-siguen-estancados/",
+     "imagen": "https://www.infobae.com/resizer/v2/UJIXCFEGYFHOHIYT4Y5W2PSCXM.png?auth=ff903a4a7e210acb03abe320113577bc92813bd98612df714bef0cbc0c32b301&smart=true&width=900&height=570",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "11:11",
+     "autor": "Natalia Donato",
+     "titulo_original": "Un mercado laboral a dos velocidades: qué sectores lideran los planes de contratación para 2027 y cuáles siguen estancados"
+    }
+   ],
+   "id": "impuestos-laboral-y-normativa"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "notas": [
+    {
+     "id": "CR-14",
+     "titulo": "Un fondo de inversión busca comprar entre 40 y 50 departamentos usados en Buenos Aires",
+     "resumen": "El vehículo, impulsado por BlackToro Asset Management y la inmobiliaria Toribio Achával, busca captar entre US$ 10 y 15 millones para adquirir propiedades en el corredor norte porteño, con una estrategia de ingresos por alquileres y una rentabilidad proyectada de 6,6% anual. La iniciativa está en proceso de presentación ante la Comisión Nacional de Valores.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/departamentos-usados-el-rendimiento-del-66-anual-que-atrae-a-los-inversores/",
+     "imagen": "https://www.cronista.com/resizer/v2/CI22Z5D7DNAORM5GQ35LV6JV6E.jpg?auth=17c24b2e916fade7d2c0e2810501ce957e7fd4754ec4447fbdd0ebeac0777e61&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:01",
+     "autor": "Equipo Audiencias Argentina",
+     "titulo_original": "Departamentos usados: el rendimiento del 6,6% anual que atrae a los inversores"
+    },
+    {
+     "id": "CL-05",
+     "titulo": "El Gobierno llamó a licitación para buscarle un nuevo dueño a la terminal de micros de Retiro",
+     "resumen": "La concesión actual está vencida y fue otorgada hace 33 años; ya hubo varios intentos fallidos de renovación. El plan oficial busca modernizar la terminal y sumar un hotel.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/ciudades/gobierno-llamo-licitacion-buscarle-nuevo-dueno-terminal-micros-retiro-quuieren-modernizarla-sumar-hotel_0_5QFAXgLNXJ.html",
+     "imagen": "https://www.clarin.com/img/2024/10/06/s-h0zAOG1_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "11:04",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El Gobierno llamó a licitación para buscarle un nuevo dueño a la terminal de micros de Retiro: quuieren modernizarla y sumar un hotel"
+    },
+    {
+     "id": "IP-04",
+     "titulo": "Temu y Shein: qué pasa si una compra no gusta y cómo recuperar el dinero",
+     "resumen": "Las plataformas chinas ofrecen devoluciones y reintegros a los compradores, pero con plazos, condiciones y costos que varían entre una y otra.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/finanzas/471409-temu-y-shein-que-pasa-si-compro-algo-y-no-me-gusta-como-devolverlo-y-recuperar-el-dinero",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/04/615695.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "10:40",
+     "autor": "",
+     "titulo_original": "Temu y Shein: qué pasa si compro algo y no me gusta, cómo devolverlo y recuperar el dinero"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Management y finanzas corporativas",
+   "notas": [
+    {
+     "id": "CR-23",
+     "titulo": "Las estrategias que funcionaban con alta inflación hoy pueden destruir la rentabilidad de una empresa",
+     "resumen": "En un escenario de menor inflación y mayor competencia, prácticas habituales como constituir stock anticipando subas de precios, buscar financiamiento con tasas negativas contra la inflación o no tener dinero líquido dejaron de ser efectivas. El análisis plantea que las compañías deben replantear sus estrategias de stock, financiamiento y costos para sostener la rentabilidad en el nuevo contexto.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/columnistas/de-la-inflacion-a-la-desinflacion-o-deflacion-como-gestionar/",
+     "imagen": "https://www.cronista.com/resizer/v2/IOZ2R53MAZAPLO4MNUWGHY65UM.jpg?auth=7f3cca0b0ff301f10130f9d1d443bac15aa1a2fd763de425aa902001ee035ac7&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "07:58",
+     "autor": "Salvador Di Stefano",
+     "titulo_original": "Las estrategias empresariales que funcionaban con la inflación y que hoy pueden destruir la rentabilidad"
+    },
+    {
+     "id": "CR-12",
+     "titulo": "El \"shock chino 2.0\": la nueva ofensiva exportadora de China golpea a los sectores manufactureros más sofisticados",
+     "resumen": "A diferencia del primer \"shock chino\" de comienzos de los 2000, que afectó a la manufactura de menor sofisticación, el análisis describe cómo la industria china avanzada transforma hoy el entorno competitivo global, con un impacto particularmente fuerte en la Unión Europea y en Alemania.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/financial-times/shock-chino-20-la-nueva-ofensiva-exportadora-que-sacude-a-la-economia-global/",
+     "imagen": "https://www.cronista.com/resizer/v2/5SDWQIQUYRDVJOTYBCNPHT36BM.jpg?auth=964180b7a9f3a94fa50cd6ac0c1d298f282a0ca501ff83680f0755bafcc7872f&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:19",
+     "autor": "Martin Wolf",
+     "titulo_original": "Shock chino 2.0: la nueva ofensiva exportadora que sacude a la economía global"
+    }
+   ],
+   "id": "management-y-finanzas-corporativas"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "CR-18",
+     "titulo": "Trump rompe una tradición del G20 y no invita a los titulares del FMI y el Banco Mundial a la cumbre de Miami",
+     "resumen": "El FMI confirmó que su directora gerente, Kristalina Georgieva, no asistirá a la cumbre de líderes del G20 que reunirá a 30 países en Miami la semana próxima; el Banco Mundial, por su parte, tampoco recibió invitación para su titular, Ajay Banga. Es la última cumbre del G20 con Estados Unidos como presidente rotatorio.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/trump-rompe-una-tradicion-del-g20-y-deja-a-milei-sin-dos-interlocutores-clave-detalles-de-una-cumbre-con-nuevas-reglas/",
+     "imagen": "https://www.cronista.com/resizer/v2/6E7I3JYVLFCEFEWWDODNPNOY7Y.jpg?auth=70e1cc5a51b54efe07cc571f7d77edb9a567ed52b48bd83dad48117e9f67b5d4&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "09:00",
+     "autor": "Natalí Risso",
+     "titulo_original": "Trump rompe una tradición del G20 y deja a Milei sin dos interlocutores clave: detalles de una cumbre con nuevas reglas"
+    },
+    {
+     "id": "IB-04",
+     "titulo": "El ministro de Defensa de Venezuela dijo que Estados Unidos ya no es \"enemigo\" sino \"una amenaza\"",
+     "resumen": "Gustavo González López reunió a unos 200 generales y almirantes y reveló que comenzó a negociar con Washington un día después de la extracción de Nicolás Maduro. También insinuó el retiro anticipado de promociones dentro de las fuerzas armadas.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/venezuela/2026/12/09/el-ministro-de-defensa-de-venezuela-le-dijo-a-la-cupula-militar-que-ya-no-deben-llamar-enemigo-a-eeuu-es-una-amenaza/",
+     "imagen": "https://www.infobae.com/resizer/v2/SU2ICV2WJVBGHGSCNGS3XJZXEE.jpg?auth=62d6a9330318f2918f9c7b9601b3c93b853a3598fa2a9166ece84ac628677a29&smart=true&width=900&height=621",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:05",
+     "autor": "Sebastiana Barráez",
+     "titulo_original": "El ministro de Defensa de Venezuela le dijo a la cúpula militar que ya no deben llamar “enemigo” a EEUU: “Ahora es una amenaza”"
+    },
+    {
+     "id": "CL-06",
+     "titulo": "La ONU advirtió que la política migratoria de Estados Unidos podría incurrir en \"graves violaciones\" del derecho internacional",
+     "resumen": "Volker Türk, alto comisionado de la ONU para los derechos humanos, alertó sobre la política de expulsión de migrantes de Estados Unidos y pidió un debate basado en hechos. Se examinan casos de deportaciones a terceros países.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/estados-unidos/politica-migratoria-de-eeuu-podria-incurrir-en-graves-violaciones-del-derecho-internacional-alerta-la-onu_0_IHNu8RNL8X.html",
+     "imagen": "https://www.clarin.com/img/2026/09/03/SdD3Jbupq_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "11:00",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Política migratoria de EEUU podría incurrir en \"graves violaciones\" del derecho internacional, alerta la ONU"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "CL-01",
+     "titulo": "Christian Eriksen anunció su retiro del fútbol a los 34 años",
+     "resumen": "El futbolista danés, sobreviviente de un paro cardíaco en la Eurocopa 2021 que volvió a jugar con un desfibrilador implantable, comunicó el final de su carrera seis meses después de sufrir un segundo episodio cardíaco en junio durante un amistoso con la selección de Dinamarca. Eriksen, que jugó en Ajax, Tottenham, Inter y Manchester United, se retira como el futbolista con más partidos en la historia de la selección danesa.",
+     "relacionadas": [
+      {
+       "id": "LN-15",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Christian Eriksen anunció su retiro del fútbol profesional a los 34 años",
+       "url": "https://www.lanacion.com.ar/deportes/futbol/christian-eriksen-anuncio-su-retiro-del-futbol-profesional-a-los-34-anos-nid09122026/"
+      }
+     ],
+     "url": "https://www.clarin.com/deportes/retira-christian-eriksen-futbolista-danes-paralizo-mundo-euro-2021-desafio-veces-muerte_0_iGpo5iu94k.html",
+     "imagen": "https://www.clarin.com/img/2026/12/09/OGRPQOfa-_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "11:21",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Se retira Christian Eriksen, el futbolista danés que paralizó al mundo en la Euro 2021 y desafió dos veces a la muerte"
+    },
+    {
+     "id": "AM-09",
+     "titulo": "Franco Colapinto conoció su posición en el ranking final de pilotos de la Fórmula 1 de 2026",
+     "resumen": "La categoría difundió las calificaciones de los jueces para el Gran Premio de Abu Dabi y el promedio acumulado de las 23 fechas de la temporada, que incluye la posición de Colapinto. Su compañero en Alpine, Pierre Gasly, se refirió a la buena relación entre ambos y a las expectativas del equipo para 2027, mientras Forbes ubicó al francés entre los diez pilotos mejor pagos del año, liderado por Max Verstappen con 72,5 millones de dólares entre salario y premios.",
+     "relacionadas": [
+      {
+       "id": "IB-20",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "La frase de Pierre Gasly sobre su relación con Franco Colapinto que genera ilusión en Alpine de cara a la temporada 2027 de la F1",
+       "url": "https://www.infobae.com/deportes/2026/12/09/la-frase-de-pierre-gasly-sobre-su-relacion-con-franco-colapinto-que-genera-ilusion-en-alpine-de-cara-a-la-temporada-2027-de-la-f1/"
+      },
+      {
+       "id": "IB-26",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Con Pierre Gasly en el top 10, el ranking de los pilotos con mayor salario de la Fórmula 1",
+       "url": "https://www.infobae.com/deportes/2026/12/09/con-pierre-gasly-en-el-top-10-el-ranking-de-los-pilotos-mejor-pagos-de-la-formula-1/"
+      }
+     ],
+     "url": "https://www.ambito.com/deportes/ultimo-ranking-pilotos-la-f1-2026-la-posicion-franco-colapinto-y-quien-lidero-el-ano-n6353995",
+     "imagen": null,
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "11:47",
+     "autor": "",
+     "titulo_original": "Último ranking de pilotos de la F1 en 2026: la posición de Franco Colapinto y quién lideró el año"
+    },
+    {
+     "id": "CL-16",
+     "titulo": "El Tribunal Supremo de España confirmó la absolución de Dani Alves por agresión sexual",
+     "resumen": "La máxima instancia judicial rechazó por unanimidad los recursos presentados por la denunciante y la Fiscalía. El exfutbolista brasileño había sido condenado inicialmente a cuatro años y medio de prisión.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/tribunal-supremo-espana-confirmo-absolucion-dani-alves-causa-agresion-sexual_0_P5ukazDZZn.html",
+     "imagen": "https://www.clarin.com/img/2025/03/28/0O1TH2jEf_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "08:54",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El Tribunal Supremo de España confirmó la absolución de Dani Alves en la causa por agresión sexual"
+    },
+    {
+     "id": "CL-20",
+     "titulo": "La Premier League reconoció dos errores arbitrales que favorecieron al Arsenal frente al Manchester City",
+     "resumen": "Un panel de expertos determinó que un gol de Jurrien Timber debió ser anulado y que hubo un penal no sancionado por una mano de Viktor Gyökeres. El equipo de Enzo Maresca había presentado una queja formal por cinco decisiones arbitrales.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/premier-league-dio-razon-manchester-city-reconocio-errores-arbitrales-favorecieron-arsenal_0_7BEsKiAT55.html",
+     "imagen": "https://www.clarin.com/img/2026/11/29/2oi8E45GD_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "08:29",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "La Premier League le dio la razón al Manchester City y reconoció dos errores arbitrales que favorecieron al Arsenal"
+    },
+    {
+     "id": "CL-13",
+     "titulo": "El 10 de Banfield jugará una liga regional por fuera del club y será multado",
+     "resumen": "Lautaro Gómez participó de una competencia sin autorización de la institución tras el final del Torneo Clausura, donde cobró $ 300.000 por partido. El futbolista reconoció el error y argumentó que lo hizo porque el club le debe dinero, en medio de la crisis económica del Taladro.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/10-banfield-jugo-liga-regional-ganar-300-mil-pesos-partido-multado-aseguro-hizo-club-debe-plata_0_VuUMDCCpRT.html",
+     "imagen": "https://www.clarin.com/img/2026/09/19/V2Rd9XfiQ_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "09:13",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El 10 de Banfield jugó una liga regional para ganar 300 mil pesos por partido y será multado: aseguró que lo hizo porque el club le debe plata"
+    },
+    {
+     "id": "CL-17",
+     "titulo": "Nasri salió en defensa de Cherki y apuntó contra el trato de Maresca hacia Enzo Fernández",
+     "resumen": "El exfutbolista francés denunció un supuesto favoritismo del técnico italiano hacia el mediocampista argentino en el Manchester City, a quien ya había dirigido en Chelsea.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/compite-hijo-entrenador-nasri-salio-defensa-cherki-apunto-enzo-fernandez-maresca-manchester-city_0_49HoU16uoD.html",
+     "imagen": "https://www.clarin.com/img/2026/12/09/S8WUEbMwI_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "08:47",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "\"Compite con el hijo del entrenador\": Nasri salió en defensa de Cherki y apuntó contra Enzo Fernández y Maresca en el Manchester City"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "IP-15",
+     "titulo": "Salta devuelve el 50% del gasto en vacaciones de verano",
+     "resumen": "El programa provincial reintegra la mitad de las compras anticipadas de alojamiento, paquetes y excursiones. Hay tiempo hasta el 13 de diciembre para inscribirse.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/turismo/470599-salta-reintegra-el-50-por-ciento-de-las-reservas-turisticas",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/630978.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "09:52",
+     "autor": "",
+     "titulo_original": "Salta devuelve el 50% del gasto en vacaciones de verano"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "CL-03",
+     "titulo": "Alerta por un posible ciclón entre Argentina y Uruguay tras el temporal que azotó Paraguay",
+     "resumen": "El Instituto Nacional de Meteorología de Brasil emitió una alerta naranja para Paraná, Santa Catarina y Rio Grande do Sul por tormentas eléctricas y granizo, y especialistas advierten sobre la posible formación de un ciclón extratropical con ráfagas de hasta 90 kilómetros por hora entre Argentina y Uruguay.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/mundo/temporal-paraguay-sur-brasil-esperan-fuertes-tormentas-incluso-ciclon_0_qtRsthEYPa.html",
+     "imagen": "https://www.clarin.com/img/2026/12/09/dABTZvaqs_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "11:11",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Temporal en Paraguay: en el sur de Brasil también esperan fuertes tormentas e incluso un ciclón"
+    },
+    {
+     "id": "LN-02",
+     "titulo": "Trasladaron 482 bovinos de cinco familias productoras en Formosa por la crecida del río Paraguay",
+     "resumen": "Los operativos, enmarcados en el plan de contingencia por El Niño, se realizaron en las islas Guayacantí y La Punta, en la zona de Banco Payaguá. Los equipos usaron bueyes señuelo y embarcaciones en los sectores anegados, y para este miércoles estaba prevista la salida de hacienda de otras dos familias.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/economia/campo/el-nino-trasladaron-482-bovinos-de-cinco-familias-productoras-en-formosa-nid09122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/THQKDR7DV5BELA535F6KBJSDPA.jpeg?auth=b5cfbf2f2f50bbbab48f123533742cae0c485418ad2d388868bec0a3d0aa7afa&smart=true&width=900&height=506",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "12:02",
+     "autor": "",
+     "titulo_original": "El Niño: trasladaron 482 bovinos de cinco familias productoras en Formosa"
+    },
+    {
+     "id": "LN-06",
+     "titulo": "La autopsia preliminar de la turista hallada muerta en el cerro Calafate confirmó un traumatismo de cráneo",
+     "resumen": "El examen al que accedió un medio local estableció que Romina Soledad Lezcano Díaz, de 38 años, sufrió múltiples fracturas por un severo traumatismo al caer, lo que le provocó la muerte en forma instantánea. El hallazgo del celular de la víctima en uno de los bolsillos de su vestimenta aporta un nuevo dato a la investigación.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/sociedad/que-dice-el-informe-preliminar-de-la-autopsia-al-cuerpo-de-romina-la-turista-encontrada-muerta-en-el-nid09122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/735ZALWQBZB5VNZO23UR54TS5E.jpg?auth=b1d5761d8c2ad5372f090b9ad83addba55ad6d8210b2b231a23711f642859881&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "11:59",
+     "autor": "",
+     "titulo_original": "Qué dice el informe preliminar de la autopsia al cuerpo de Romina, la turista encontrada muerta en el cerro Calafate"
+    },
+    {
+     "id": "LN-19",
+     "titulo": "Detuvieron en Cañuelas al autor intelectual de dos homicidios de narcos uruguayos en Recoleta y Pilar",
+     "resumen": "Matías Omar Ferreira Abilleira, de nacionalidad uruguaya, fue detenido tras 13 allanamientos y señalado como un \"importante capo narco\" que vivía en la Argentina y movía grandes cantidades de cocaína. Las víctimas, Fabián Sturm Jardon y Marcelo González Algerini, eran integrantes de su banda y fueron asesinados con dos meses de diferencia.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/seguridad/detuvieron-al-autor-intelectual-de-los-homicidios-de-dos-narcos-uruguayos-en-recoleta-y-pilar-nid09122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/ZRN2MKVSZVD73OEZERNMV275NY.jpeg?auth=ca074e2f0921c506c86817d30561df31447e407aa838df4d015d33b4632e8e98&smart=true&width=900&height=602",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "11:40",
+     "autor": "Gabriel Di Nicola",
+     "titulo_original": "Detuvieron al autor intelectual de los homicidios de dos narcos uruguayos asesinados en Recoleta y Pilar"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buen día. Este es el resumen del mediodía del miércoles nueve de diciembre.\n\nEl Gobierno enfrenta este viernes un vencimiento de deuda en pesos por catorce billones novecientos mil millones de pesos, y el equipo económico evalúa si conviene absorber pesos para contener al dólar o devolver liquidez al mercado para evitar una nueva suba de tasas. El riesgo país volvió a superar los novecientos puntos básicos y el Merval sube, en una jornada marcada por la expectativa ante la decisión de tasas de la Reserva Federal de Estados Unidos, que esta tarde define el rumbo de la política monetaria norteamericana. Como referencia, el dólar oficial cerró ayer en mil seiscientos cuarenta y cinco pesos, el dólar blue en mil seiscientos setenta pesos, y la inflación interanual se ubica en treinta y tres coma uno por ciento.\n\nEn política, Javier Milei profundizó su embestida contra Agustín Salvia, del Observatorio de la Deuda Social de la UCA, a quien calificó de delincuente luego de que el organismo midiera una pobreza del cuarenta y tres por ciento. El economista Orlando Ferreres se arrepintió de haber firmado la carta contra Salvia, dijo que creyó respaldar un diálogo metodológico y no un enfrentamiento político, y proyectó una baja del crecimiento y de la inflación para 2027. El vicerrector de la UBA, Emiliano Yacobitti, en cambio, salió a respaldar a Salvia. En el juicio Hotesur-Los Sauces, el fiscal acusó a la familia Kirchner de un circuito de reciclado de fondos que iba de la obra pública vial de Santa Cruz a Austral Construcciones y de ahí a Valle Mitre, la firma que administraba sus hoteles. El ministro de Defensa de Chile acusó a militares argentinos de ejercicios ilegales en su territorio, y en la causa ANDIS el empresario Miguel Ángel Calvete volvió a declarar por los pagos a Diego Spagnuolo y su vínculo con la droguería Suizo Argentina.\n\nEn economía y mercados, el dilema de Luis Caputo se da en una jornada en la que el Merval sube cerca de uno por ciento y el riesgo país se mantiene por encima de los novecientos puntos, mientras Wall Street anticipa una apertura en baja a la espera de la Fed. Trascendió además que Donald Trump presionó por mail a los directores de la Reserva Federal para exigir una baja de tasas, horas antes de que el organismo que conduce Kevin Warsh anuncie una suba de un cuarto de punto. El banco JP Morgan proyecta tres subas de tasas de la Fed hacia 2027 y espera un barril de petróleo más barato, lo que complicaría a los bonos y a las acciones petroleras argentinas. El Presupuesto nacional prevé un dólar mayorista de mil ochocientos cuarenta y ocho pesos para diciembre de 2027, mientras el mercado espera casi dos mil pesos, con el banco UBS advirtiendo sobre la volatilidad electoral. El crédito bancario al agro alcanzó un récord de diecisiete mil seiscientos millones de dólares en septiembre, con una suba de cincuenta y cuatro por ciento interanual. Y el Gobierno negocia disponer de cinco mil millones de dólares del swap con China para afrontar vencimientos de deuda.\n\nEn negocios y empresas, YPF obtuvo un préstamo sindicado de mil setecientos millones de dólares, el mayor financiamiento corporativo de una empresa argentina. El director ejecutivo de la minera Vicuña, Ron Hochstein, dijo que la inversión de ocho mil setecientos millones de dólares en el proyecto de cobre Josemaría, en San Juan, va a cambiar la historia del país. Vista Energy acordó con la estadounidense Emvolon estudiar la conversión de gas de Vaca Muerta en metanol. En el plano internacional, cayó la fusión entre Tesla y SpaceX, las dos empresas de Elon Musk, y un consorcio saudí estudia comprar el Manchester United en una operación que podría valuar al club en hasta diez mil millones de dólares. Y la Justicia rechazó el pedido de quiebra de la forestal de Celulosa Argentina, mientras la empresa Grandis insiste con reactivarla con una inversión de casi diez millones de dólares.\n\nEn impuestos, laboral y normativa, vence el primero de enero el plazo para que las empresas exportadoras cobren los reintegros de operaciones de 2021, antes de que prescriba ese derecho. En la provincia de Buenos Aires, el oficialismo presentó un proyecto para llevar a cero la alícuota de Ingresos Brutos de las micro y pequeñas empresas. Un análisis legal repasa qué ocurre con las acciones de una empresa cuando fallece un socio y los herederos no logran un acuerdo, y otra norma bonaerense, contra la llamada tiranía digital, obligará a preservar la atención humana para los mayores de sesenta años. En el plano laboral, Tierra del Fuego perdió dos mil cuatrocientos setenta y ocho empleos industriales en un año, y una encuesta de ManpowerGroup ubicó la expectativa neta de empleo para el primer trimestre de 2027 en catorce por ciento, dos puntos menos que el trimestre anterior, con casi uno de cada cuatro empleadores previendo reducir su producción.\n\nEn consumo, construcción y retail, un fondo impulsado por BlackToro Asset Management y la inmobiliaria Toribio Achával busca comprar entre cuarenta y cincuenta departamentos usados en Buenos Aires, con una rentabilidad proyectada de seis coma seis por ciento anual. El Gobierno llamó a licitación para modernizar la terminal de ómnibus de Retiro y sumarle un hotel. Y un informe repasa cómo funcionan las devoluciones en Temu y en Shein.\n\nEn management y finanzas corporativas, un análisis advierte que las estrategias que funcionaban con alta inflación, como acumular stock o evitar el dinero líquido, hoy pueden destruir la rentabilidad de una empresa en un contexto de menor inflación y mayor competencia. Otro análisis describe el llamado shock chino dos punto cero, la ofensiva exportadora de manufacturas sofisticadas que golpea con fuerza a la Unión Europea y a Alemania.\n\nEn el mundo, Estados Unidos rompió una tradición del Grupo de los Veinte y no invitó a los titulares del Fondo Monetario Internacional ni del Banco Mundial a la cumbre de Miami de la semana próxima. El ministro de Defensa de Venezuela le dijo a sus generales que Estados Unidos ya no es enemigo sino una amenaza, y reveló que las negociaciones con Washington comenzaron un día después de la extracción de Nicolás Maduro. Y la ONU advirtió que la política migratoria de Estados Unidos podría incurrir en graves violaciones del derecho internacional.\n\nEn deportes, el danés Christian Eriksen anunció su retiro a los treinta y cuatro años, seis meses después de un segundo episodio cardíaco durante un amistoso con su selección; se retira como el futbolista con más partidos en la historia de Dinamarca. La Fórmula uno difundió las calificaciones finales de los jueces del Gran Premio de Abu Dabi y el promedio acumulado de la temporada, que incluye la posición de Franco Colapinto; su compañero en Alpine, Pierre Gasly, habló de la buena relación entre ambos de cara a 2027, y la revista Forbes lo ubicó entre los diez pilotos mejor pagos del año, liderado por Max Verstappen con setenta y dos millones y medio de dólares. El Tribunal Supremo de España confirmó la absolución de Dani Alves en la causa por agresión sexual. La Premier League reconoció dos errores arbitrales que favorecieron al Arsenal frente al Manchester City. Y en el fútbol argentino, el mediocampista de Banfield Lautaro Gómez será multado por jugar una liga regional sin autorización del club, mientras el francés Samir Nasri acusó al técnico Enzo Maresca de favorecer a Enzo Fernández por sobre Rayan Cherki en el Manchester City. Esta edición no trajo novedades sobre Club Atlético Tigre.\n\nEn turismo, la provincia de Salta devuelve la mitad de lo gastado en reservas anticipadas de alojamiento, paquetes y excursiones para el verano, con inscripción hasta el día trece de diciembre.\n\nEn sociedad, especialistas advirtieron sobre la posible formación de un ciclón extratropical entre Argentina y Uruguay, tras el temporal que dejó muertos en Paraguay y la alerta naranja de Brasil por tormentas y granizo. En Formosa se trasladaron cuatrocientos ochenta y dos cabezas de ganado por la crecida del río Paraguay. La autopsia preliminar de la turista hallada muerta en el cerro Calafate confirmó un traumatismo de cráneo con fallecimiento instantáneo. Y la policía detuvo en Cañuelas al autor intelectual de dos homicidios de narcotraficantes uruguayos ocurridos en Recoleta y en Pilar.\n\nEso fue todo por ahora. La próxima edición sale a las seis de la tarde.",
+ "notas_del_editor": "Le Grand Continent no aportó notas en esta corrida de seis horas, por lo que se omitió la sección Europa y geopolítica. Todas las demás fuentes respondieron correctamente. No se registraron novedades sobre Club Atlético Tigre en el material de esta edición.",
+ "slug": "2026-12-09-mediodia",
+ "generado_ba": "09/12/2026 15:17"
+}
