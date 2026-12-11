@@ -1,0 +1,752 @@
+{
+ "fecha": "2026-12-11",
+ "edicion": "mediodia",
+ "titulo": "Milei inaugura en Mar del Plata, sube el riesgo país y cae el petróleo",
+ "apertura": "Javier Milei inauguró en Mar del Plata un centro de formación en oficios y anunció vouchers de capacitación para todo el país, en una jornada marcada por la suba del riesgo país hacia los 940 puntos básicos y el derrumbe de más de 5% en el precio del petróleo tras el giro político en Israel y el avance legislativo en Estados Unidos para poner fin a la guerra en Medio Oriente. En paralelo, un alto funcionario del PAMI de Santa Cruz investigado por corrupción apareció muerto en Río Gallegos, y Reino Unido evalúa represalias comerciales contra la Argentina por la disputa en torno a Malvinas.",
+ "claves": [
+  "Milei inauguró en Mar del Plata un centro de formación en oficios y anunció vouchers para todo el país, un día después de lanzar la campaña bonaerense en Pilar.",
+  "El riesgo país volvió a subir y se acercó a los 940 puntos básicos, mientras el petróleo se desplomó más de 5% por el giro político en Israel y el avance legislativo en Estados Unidos para terminar la guerra en Medio Oriente.",
+  "Un alto funcionario del PAMI de Santa Cruz investigado por coimas apareció muerto en Río Gallegos, en un hecho que la Justicia investiga como posible suicidio.",
+  "Reino Unido evalúa represalias comerciales y el embargo de activos argentinos por la disputa en torno a Malvinas, según The Telegraph.",
+  "El Gobierno licitó la venta de dos centrales termoeléctricas que generan el 8% de la electricidad del país, y EfectivoSí informó pérdidas por más de 30.000 millones de pesos.",
+  "Emiliano Yacobitti se perfila como favorito para asumir hoy como rector de la UBA.",
+  "El abogado argentino Germán Giuliani fue condenado a 30 años de prisión en Venezuela; su defensa apelará y buscará un indulto.",
+  "En Boca Juniors se confirmó la salida de Agustín Marchesín y sigue la reconfiguración del plantel para 2027; Matías Biscay asumió como entrenador de Huracán."
+ ],
+ "cifras": [
+  {
+   "nombre": "Petróleo Brent (futuro a febrero)",
+   "valor": "US$ 85 por barril",
+   "variacion": "-5%",
+   "fuente": "CL-09"
+  },
+  {
+   "nombre": "Pérdida de EfectivoSí",
+   "valor": "$ 30.428 millones",
+   "variacion": "147% del patrimonio neto",
+   "fuente": "IB-16"
+  },
+  {
+   "nombre": "Bono Global 2035 (GD35)",
+   "valor": "caída de 21% desde los máximos de mitad de año",
+   "fuente": "CR-17"
+  },
+  {
+   "nombre": "Proyectos captados por el RIMICABA porteño",
+   "valor": "US$ 220 millones",
+   "fuente": "CR-09"
+  },
+  {
+   "nombre": "Ventas reales de un shopping porteño",
+   "valor": "+12% interanual",
+   "fuente": "IP-17"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "AM-02",
+     "titulo": "Milei inauguró un centro de formación laboral en Mar del Plata y anunció vouchers de oficios para todo el país",
+     "resumen": "El Presidente encabezó la apertura del Centro de Formación de Capital Humano en el Espacio Unzué de Mar del Plata, junto a su ministra Sandra Pettovello, y cuestionó las políticas sociales del kirchnerismo. Milei anunció además la apertura de un nuevo centro similar en el barrio porteño de Devoto. Según La Nación, el Presidente afirmó que \"ganamos la batalla cultural\" al referirse al cambio de pedidos de planes sociales por capacitación laboral.",
+     "relacionadas": [
+      {
+       "id": "CL-16",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Javier Milei y sus medidas, EN VIVO: el Presidente viaja hoy a Mar del Plata para inaugurar un centro de formación laboral",
+       "url": "https://www.clarin.com/politica/javier-milei-medidas-vivo-presidente-viaja-hoy-mar-plata-inaugurar-centro-formacion-laboral_0_x5iF0JbGTp.html"
+      },
+      {
+       "id": "LN-14",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Javier Milei y sus medidas, en vivo: “Ganamos la batalla cultural”, dijo el Presidente en Mar del Plata",
+       "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-nos-estamos-preparando-para-sacar-a-la-provincia-de-cuatro-nid11122026/"
+      }
+     ],
+     "url": "https://www.ambito.com/politica/javier-milei-inauguro-un-centro-formacion-capital-humano-mar-del-plata-y-anuncio-vouchers-oficios-el-todo-el-pais-n6354883",
+     "imagen": "https://media.ambito.com/p/9a47c9ea4f678be236ba07c8c0973ad4/adjuntos/239/imagenes/043/828/0043828525/javier-milei-centro-formacion-captura.jpeg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "11:59",
+     "autor": "",
+     "titulo_original": "Javier Milei inauguró un Centro de Formación de Capital Humano en Mar del Plata y anunció vouchers de oficios para el todo el país"
+    },
+    {
+     "id": "CL-15",
+     "titulo": "El Gobierno le negó el ingreso al país al líder del Partido Comunista español",
+     "resumen": "Javier Milei impidió el ingreso a la Argentina de Enrique Santiago, exsecretario de Estado español y dirigente del Partido Comunista, cuando viajaba a La Rioja para una reunión del Grupo de Puebla. El Ministerio de Seguridad explicó a Clarín que se trató de \"un procedimiento de rechazo por falso turismo\", mientras el dirigente denunció en redes sociales que estaba siendo \"deportado\".",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/gobierno-milei-nego-ingreso-pais-lider-partido-comunista-espanol-viajaba-rioja-reunion-grupo-puebla_0_graGBIi0eN.html",
+     "imagen": "https://www.clarin.com/img/2026/12/11/2as-gRStr_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "08:46",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El gobierno de Milei le negó el ingreso al país al líder del Partido Comunista español: el diputado viajaba a La Rioja para una reunión del Grupo de Puebla"
+    },
+    {
+     "id": "IB-23",
+     "titulo": "Hallaron muerto a un funcionario del PAMI de Santa Cruz investigado por coimas",
+     "resumen": "Maximiliano Velázquez Kruger, jefe de Administración del PAMI en Santa Cruz, murió tras caer del sexto piso de un edificio en Río Gallegos, en un hecho que la Justicia investiga como posible suicidio. Horas antes había sido allanado y le habían secuestrado el celular en el marco de una causa por corrupción en la obra social. Según Infobae, La Libertad Avanza de Santa Cruz, partido en el que militaba, pidió \"reflexionar sobre las presiones y el hostigamiento\" tras su muerte.",
+     "relacionadas": [
+      {
+       "id": "LN-19",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "El comunicado de La Libertad Avanza Santa Cruz tras la muerte de Maximiliano Kruger, funcionario del PAMI",
+       "url": "https://www.lanacion.com.ar/politica/el-comunicado-de-la-libertad-avanza-santa-cruz-tras-la-muerte-de-maximiliano-kruger-funcionario-del-nid11122026/"
+      }
+     ],
+     "url": "https://www.infobae.com/politica/2026/12/10/hallaron-muerto-a-un-alto-funcionario-del-pami-de-santa-cruz-denunciado-por-coimas-en-el-organismo/",
+     "imagen": "https://www.infobae.com/resizer/v2/RRTASRA7TBEQZFOYIKQZVXB5DE.png?auth=5dcc2fe46b5318042a77c518be0df161f46f72390268285a4002007f381c0ad9&smart=true&width=542&height=305",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "09:51",
+     "autor": "Mariel Fitz Patrick",
+     "titulo_original": "Hallaron muerto a un alto funcionario del PAMI de Santa Cruz denunciado por coimas en el organismo"
+    },
+    {
+     "id": "CR-04",
+     "titulo": "Reino Unido evalúa represalias comerciales contra la Argentina por Malvinas",
+     "resumen": "El Reino Unido prepara una legislación para responder al proyecto de Javier Milei que busca endurecer las sanciones contra empresas que operan en el yacimiento Sea Lion, cerca de las Malvinas, según reveló el diario The Telegraph. Entre las medidas en estudio figura declarar ilegal que empresas británicas cumplan con esas sanciones y la posibilidad de embargar y vender activos argentinos en territorio británico.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/malvinas-el-reino-unido-analiza-represalias-comerciales-contra-la-argentina-y-podria-embargar-activos/",
+     "imagen": "https://www.cronista.com/resizer/v2/BHCAECNOPZDD5F3PZCZTVGWHM4.jpeg?auth=10f50e5382678a0efadaec21f7473df052ed5076e81461c06740cab8adb5697d&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:29",
+     "autor": "Zoe Braziulis",
+     "titulo_original": "Malvinas: el Reino Unido analiza represalias comerciales contra la Argentina y podría embargar activos"
+    },
+    {
+     "id": "IB-15",
+     "titulo": "Emiliano Yacobitti se perfila para asumir hoy como rector de la UBA",
+     "resumen": "La Universidad de Buenos Aires elige este viernes a su nuevo rector, con el actual vicerrector Emiliano Yacobitti como principal candidato para los próximos cuatro años. La asamblea universitaria, con 236 representantes, define la elección en medio de la negociación del Presupuesto 2027 y el reclamo universitario por financiamiento.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/12/11/la-uba-elegira-hoy-al-nuevo-rector-emiliano-yacobitti-llega-como-el-principal-candidato/",
+     "imagen": "https://www.infobae.com/resizer/v2/YYUC3SULTNDVTGCBUXIXGQGOE4.JPG?auth=861de0196b6894c7807fe20ad1b903be2a42305b5a63a9bfa84f79887e44e0ca&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "11:05",
+     "autor": "Juan Piscetta",
+     "titulo_original": "La UBA elegirá hoy al nuevo rector: Emiliano Yacobitti llega como el principal candidato"
+    },
+    {
+     "id": "CR-13",
+     "titulo": "El Senado avanza con el acuerdo comercial con Estados Unidos, pero un aliado no firmó",
+     "resumen": "La Libertad Avanza reunió diez firmas en la comisión de Relaciones Exteriores del Senado para dictaminar a favor del acuerdo comercial con Washington, que se tratará junto con otros seis tratados internacionales en la sesión del 17 de diciembre. El jefe de la bancada radical, Eduardo Vischi, no prestó su aval, lo que genera incertidumbre de cara al recinto, según El Cronista.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/avanzo-el-acuerdo-con-eeuu-pero-se-abren-dudas-para-la-sesion-tabacaleras-y-un-aliado-que-no-firmo/",
+     "imagen": "https://www.cronista.com/resizer/v2/KBAXQCKQX5CBBG5G6RRVC5DH7E.jpg?auth=f81ffa80d37e03686933c0f98ddfb6c0c69ccf1e2e2f94f695810828d2da0fdb&smart=true&width=900&height=634",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "09:35",
+     "autor": "Daniela Romero",
+     "titulo_original": "Avanzó el acuerdo con EE.UU. pero se abren dudas para la sesión: tabacaleras y un aliado que no firmó"
+    },
+    {
+     "id": "CL-11",
+     "titulo": "Condenaron a 30 años de prisión al abogado argentino Germán Giuliani en Venezuela",
+     "resumen": "La Justicia chavista condenó a 30 años de prisión al abogado argentino Germán Giuliani, detenido desde mayo de 2025, según denunció su hermana, quien calificó el fallo de carente de pruebas. Su defensa apelará la condena, mientras su esposa, Virginia Rivero, espera que la causa avance hasta un eventual indulto; dirigentes como Patricia Bullrich reclamaron su liberación.",
+     "relacionadas": [
+      {
+       "id": "IP-08",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "La defensa apelará la condena a Giuliani y su esposa espera que pueda recibir un indulto",
+       "url": "https://www.iprofesional.com/legales/471803-abogado-argentino-en-venezuela-recibio-30-anos-y-su-esposa-expuso-presiones-ineditas"
+      },
+      {
+       "id": "IP-14",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Bullrich y Nahuel Gallo reclamaron la liberación del abogado argentino condenado en Venezuela",
+       "url": "https://www.iprofesional.com/politica/471795-condena-a-german-giuliani-en-venezuela-que-dijeron-bullrich-y-otros-dirigentes"
+      }
+     ],
+     "url": "https://www.clarin.com/politica/condenaron-abogado-argentino-german-giuliani-venezuela-30-anos-prision_0_MbzbIlgF9w.html",
+     "imagen": "https://www.clarin.com/img/2026/01/13/hZlFg_qZI_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "09:23",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Condenaron al abogado argentino Germán Giuliani en Venezuela a 30 años de prisión"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "AM-04",
+     "titulo": "El riesgo país volvió a subir y se acerca a los 940 puntos básicos",
+     "resumen": "Los títulos soberanos argentinos en dólares retrocedieron 0,5% en la rueda previa y el riesgo país se acercó a los 940 puntos básicos, en línea con la tendencia negativa de los mercados emergentes, según Ámbito.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/finanzas/el-riesgo-pais-vuelve-subir-y-se-acerca-los-940-puntos-basicos-la-ultima-rueda-la-semana-n6354835",
+     "imagen": "https://media.ambito.com/p/bebf9670f167589a53709824ba3495e3/adjuntos/239/imagenes/043/560/0043560260/1200x675/3876x1743:3896x1763/mercados-finanzas-bolsas-acciones-inversiones-cedears-riesgo-pais-vivo.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "11:12",
+     "autor": "",
+     "titulo_original": "El riesgo país vuelve a subir y se acerca a los 940 puntos básicos en la última rueda de la semana"
+    },
+    {
+     "id": "CL-09",
+     "titulo": "El petróleo se desplomó más de 5% por el giro político en Israel y el Congreso de EE.UU.",
+     "resumen": "El crudo Brent, referencia para la Argentina, cae más de 5% este viernes y cotiza a 85 dólares por barril para entrega en febrero, impulsado por el recambio político en Israel y el avance legislativo en Estados Unidos para poner fin a la guerra en Medio Oriente. Ámbito agrega que ambas referencias petroleras encaminan su segundo descenso semanal consecutivo, con una caída acumulada del 7%.",
+     "relacionadas": [
+      {
+       "id": "AM-09",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El petróleo cae un 5% tras el voto estadounidense por poner fin a la guerra en Medio Oriente",
+       "url": "https://www.ambito.com/uruguay/economia/el-petroleo-cae-un-5-el-voto-estadounidense-poner-fin-la-guerra-medio-oriente-n6354782"
+      }
+     ],
+     "url": "https://www.clarin.com/mundo/desploman-vez-precios-petroleo-giro-politico-israel-avance-legislativo-eeuu-acabar-guerra-medio-oriente-animan-sector_0_rHXXw5Jbjr.html",
+     "imagen": "https://www.clarin.com/img/2026/10/02/wsf_pGPzh_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "10:05",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Se desploman otra vez los precios del petróleo: el giro político en Israel y el avance legislativo en EE.UU. para acabar la guerra en Medio Oriente animan al sector"
+    },
+    {
+     "id": "CR-05",
+     "titulo": "Bessent pierde influencia en los mercados y crecen las dudas sobre el respaldo a la Argentina",
+     "resumen": "El yen japonés perdió casi todas las ganancias logradas tras la intervención conjunta de Estados Unidos y Japón de julio, mientras los costos de endeudamiento estadounidenses siguen altos pese a las recompras del Tesoro. El Cronista señala que los inversores están poniendo a prueba al secretario del Tesoro, Scott Bessent, quien en septiembre había advertido que contaba con \"información asimétrica\" para sostener al yen.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/financial-times/bessent-pierde-influencia-en-los-mercados-y-crecen-las-dudas-sobre-el-respaldo-a-la-argentina/",
+     "imagen": "https://www.cronista.com/resizer/v2/LZCWLMVWVRGMRNEFJEP3XGVSSM.jpeg?auth=9d5b4fc546d3ac1c6a8410058682f1a5828524fbeb50aa8ec692680d5277c491&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:24",
+     "autor": "Ian Smith",
+     "titulo_original": "Bessent pierde influencia en los mercados y crecen las dudas sobre el respaldo a la Argentina"
+    },
+    {
+     "id": "CR-03",
+     "titulo": "Un nuevo monitor mide con 13 variables la presión cambiaria sobre el peso",
+     "resumen": "La fundación Fundar desarrolló el Termómetro Cambiario, un índice de 0 a 100 que combina 13 indicadores -futuros, reservas, brecha entre cotizaciones y depósitos en dólares, entre otros- para medir la demanda de cobertura cambiaria día a día. Según El Cronista, el precio del dólar es apenas una de las señales y suele reaccionar después de que otras variables ya mostraron tensión.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/cuanta-presion-hay-sobre-el-peso-las-13-variables-para-anticipar-tension-cambiaria/",
+     "imagen": "https://www.cronista.com/resizer/v2/LENS54CS7ZEJBNE3C6Z5ZLTKIU.jpg?auth=9c07be13faefb8d2c1614f73b763e4e522374150caef64f9f81dd0d5a4dbeec8&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:51",
+     "autor": "Lucas González Monte",
+     "titulo_original": "¿Cuánta presión hay sobre el peso? Las 13 variables para anticipar tensión cambiaria"
+    },
+    {
+     "id": "AM-10",
+     "titulo": "El dólar global encamina su séptima suba semanal en medio del escepticismo sobre la IA",
+     "resumen": "La divisa estadounidense se encamina a su séptima suba semanal consecutiva a nivel global, tras anotar la mayor ganancia porcentual diaria del año en la rueda previa, según Ámbito. Las bolsas de Asia y Europa cayeron con fuerza este viernes, lideradas por las acciones tecnológicas, mientras los futuros de Wall Street operan con volatilidad tras los fuertes desplomes del jueves.",
+     "relacionadas": [
+      {
+       "id": "AM-12",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Las bolsas de Asia y Europa caen con fuerza, mientras los futuros de Wall Street se mueven con volatilidad",
+       "url": "https://www.ambito.com/finanzas/las-bolsas-asia-y-europa-caen-fuerza-mientras-los-futuros-wall-street-se-mueven-volatilidad-n6354748"
+      }
+     ],
+     "url": "https://www.ambito.com/uruguay/economia/el-dolar-global-se-aproxima-su-septima-suba-semanal-un-mercado-escetpico-el-comercio-ia-n6354772",
+     "imagen": "https://media.ambito.com/p/93831345ffa595117a1d1a9afd632b3b/adjuntos/351/imagenes/042/234/0042234140/1200x675/smart/dolar-tipo-cambio-divisa.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "09:46",
+     "autor": "",
+     "titulo_original": "El dólar global se aproxima a su séptima suba semanal, con un mercado escétpico ante el comercio de IA"
+    },
+    {
+     "id": "IB-16",
+     "titulo": "EfectivoSí perdió más de 30.000 millones de pesos y dejó de operar como agente de Bolsa",
+     "resumen": "La financiera de préstamos al consumo EfectivoSí comunicó a la Comisión Nacional de Valores una pérdida de 30.428 millones de pesos, equivalente al 147% de su patrimonio neto, que ahora es negativo. Su controlante, Compañía Financiera Argentina, informó que dejará de operar como agente de Bolsa para sus clientes al no alcanzar los mínimos patrimoniales exigidos; en febrero ya había vendido parte de su negocio a Banco Columbia.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/12/11/efectivo-si-tuvo-perdidas-por-mas-de-30000-millones-y-dejo-de-operar-como-agente-de-bolsa/",
+     "imagen": "https://www.infobae.com/resizer/v2/6YMQE64SAZBLDNXTWA743NCPIE.jpg?auth=42ef460276ae672a1bef217300461c3911171635d2bcd08ea3a8fb198cd8adca&smart=true&width=900&height=625",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:59",
+     "autor": "Fernando Meaños",
+     "titulo_original": "Efectivo Sí tuvo pérdidas por más de $30.000 millones y dejó de operar como agente de Bolsa"
+    },
+    {
+     "id": "CR-17",
+     "titulo": "Los bonos argentinos en dólares caen hasta 21% desde sus máximos",
+     "resumen": "Los bonos soberanos en dólares muestran caídas de entre 10% y 21% desde los máximos de mitad de año, con los títulos más largos -como el Global 2035, que cae 21%- más golpeados que los cortos, como el GD29 y el GD30. El Cronista indica que algunos analistas ya ven oportunidades de entrada a estos precios, aunque los fondos internacionales consultados por Galicia Research en Londres prefieren esperar señales más claras de agotamiento de la presión vendedora antes de aumentar posiciones.",
+     "relacionadas": [
+      {
+       "id": "CR-19",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "El voto de confianza no significa más dólares: las tres señales que esperan los fondos para comprar",
+       "url": "https://www.cronista.com/finanzas-mercados/el-voto-de-confianza-no-significa-mas-dolares-las-tres-senales-que-esperan-los-fondos-para-comprar/"
+      }
+     ],
+     "url": "https://www.cronista.com/finanzas-mercados/bonos-en-dolares-cuales-son-los-que-mas-caen-y-que-el-mercado-ve-como-una-oportunidad/",
+     "imagen": "https://www.cronista.com/resizer/v2/KDYGTYSLCZEP5BEGGEBOBTU3PU.jpg?auth=e660854917aee906006bba3094a64e324e4ddc9262651250539362a0a4e62a65&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:47",
+     "autor": "Julián Yosovitch",
+     "titulo_original": "Bonos en dólares: cuáles son los que más caen y que el mercado ve como una oportunidad"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "CR-07",
+     "titulo": "Los Pérez Companc suman su sexta compra del año y se quedan con la licencia de Mumm",
+     "resumen": "Molinos Río de la Plata, la alimenticia del grupo Pérez Companc, acordó con la francesa Pernod Ricard la compra de la licencia de las marcas de espumantes Mumm para la Argentina y otros países de la región, además de parte de los activos de una bodega en San Rafael, Mendoza. Es la sexta adquisición que anuncia la compañía en poco más de seis meses, según El Cronista.",
+     "relacionadas": [
+      {
+       "id": "CR-16",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "Joven grupo agroalimentario reactiva una planta aceitera “dormida” de los Perez Companc con u$s 100 millones",
+       "url": "https://www.cronista.com/negocios/joven-grupo-agroalimentario-reactiva-una-planta-aceitera-dormida-de-los-perez-companc-con-us-100-millones/"
+      }
+     ],
+     "url": "https://www.cronista.com/negocios/los-perez-companc-cierran-el-ano-con-su-sexta-compra-y-suman-un-historico-espumante/",
+     "imagen": "https://www.cronista.com/resizer/v2/VSX3SVLPORE4HGQBMVXBL5DPRY.png?auth=cfa4df2a0e033e7e3e57fdc34864fc578e791dd3d55c545b5a80aecae97aac08&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:05",
+     "autor": "Micaela Mura",
+     "titulo_original": "Los Perez Companc cierran el año con su sexta compra y suman un histórico espumante"
+    },
+    {
+     "id": "IB-13",
+     "titulo": "El Gobierno licita la venta de dos centrales termoeléctricas que generan el 8% de la electricidad del país",
+     "resumen": "El Ejecutivo convocó a una licitación pública nacional e internacional para vender, a través de Energía Argentina, las participaciones estatales en las centrales Manuel Belgrano (Campana) y José de San Martín (Timbúes), que suman más de 1.600 megavatios de potencia instalada. La convocatoria se formalizó mediante la Resolución 1994/2026 del Ministerio de Economía, publicada en el Boletín Oficial.",
+     "relacionadas": [
+      {
+       "id": "CR-14",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "El Gobierno avanza con la venta de dos centrales que generan el 8% de la electricidad del país",
+       "url": "https://www.cronista.com/economia-politica/el-gobierno-avanza-con-la-venta-de-dos-centrales-que-generan-el-8-de-la-electricidad-del-pais/"
+      }
+     ],
+     "url": "https://www.infobae.com/economia/2026/12/11/el-gobierno-busca-nuevos-duenos-para-dos-centrales-que-aportan-el-8-de-la-generacion-electrica-del-pais/",
+     "imagen": "https://www.infobae.com/resizer/v2/AXB2W6QYPFGSFMG2GVVGIFAA24.jpg?auth=bdf4bb9cc1affb9f56bd078b929dddb4d81439fad592ddbc730a0ec59af9eae8&smart=true&width=900&height=464",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "11:13",
+     "autor": "",
+     "titulo_original": "El Gobierno busca nuevos dueños para dos centrales que aportan el 8% de la generación eléctrica del país"
+    },
+    {
+     "id": "CR-09",
+     "titulo": "El régimen de incentivo a inversiones de la Ciudad ya captó proyectos por más de 220 millones de dólares",
+     "resumen": "A solo tres semanas de su implementación, el Régimen de Incentivo para Medianas Inversiones porteño (RIMICABA) acumuló 35 presentaciones por más de 220 millones de dólares, además de 15 proyectos en seguimiento y 1.700 consultas. La hotelería, el turismo y la gastronomía encabezan los proyectos, que pueden computar el 25% de la inversión como pago a cuenta de Ingresos Brutos, según El Cronista.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/el-plan-de-jorge-macri-que-ya-capto-proyectos-por-mas-us-220-millones-que-sectores-lo-aprovechan/",
+     "imagen": "https://www.cronista.com/resizer/v2/DU5Y56KX6RBF3OITTSXBFOOXQA.JPG?auth=3b7666832836132564b1de3565b378e6cc4f661307bc39de7da665b204776353&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:55",
+     "autor": "Matías Rufino",
+     "titulo_original": "El plan de Jorge Macri que ya captó proyectos por más u$s 220 millones: qué sectores lo aprovechan"
+    },
+    {
+     "id": "CR-11",
+     "titulo": "Será más fácil importar autos desde Estados Unidos a partir de este sábado",
+     "resumen": "El Gobierno simplificó, mediante la Resolución 515/2026, los requisitos para que los vehículos fabricados en Estados Unidos circulen en la Argentina: los que ya pasaron los controles de seguridad de la NHTSA no deberán cumplir exigencias adicionales en el país desde el sábado 12 de diciembre. Para una empresa: la medida puede agilizar y abaratar la importación de unidades y repuestos de ese origen.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/importar-autos-desde-eeuu-ahora-es-mas-facil-la-flexibilizacion-del-gobierno-que-agiliza-el-tramite/",
+     "imagen": "https://www.cronista.com/resizer/v2/SJSUZFNRUBCCHI3GFBO7LUL664.jpg?auth=fba0752529f38eb29b855d87c05351ca828c704906cad324b6b0e46d98f96afc&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "09:46",
+     "autor": "Catalina Jordán",
+     "titulo_original": "Importar autos desde EE.UU. ahora es más fácil: la flexibilización del Gobierno que agiliza el trámite"
+    },
+    {
+     "id": "IP-10",
+     "titulo": "El río Paraná registra un caudal récord en Yacyretá y activa la alerta hídrica",
+     "resumen": "Los aportes al embalse de Yacyretá superaron en 83% el promedio histórico y marcaron el mayor registro para un mes de noviembre desde 1971, lo que llevó a la represa a proyectar picos de hasta 30.000 metros cúbicos por segundo, según iProfesional.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/energia/471809-yacyreta-el-rio-parana-registra-caudal-record-y-activa-alerta-hidrica",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632008.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "10:55",
+     "autor": "",
+     "titulo_original": "Yacyretá: el río Paraná registra caudal récord y activa alerta hídrica"
+    },
+    {
+     "id": "IP-19",
+     "titulo": "YPF negocia con Mercado Libre la venta de las zapatillas Converse que mostró Horacio Marín",
+     "resumen": "YPF avanza en una negociación con Mercado Libre para comercializar sus zapatillas de la línea Converse, aunque todavía no confirmó precio, fecha de lanzamiento ni quién las fabricará en el país, según iProfesional.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/471526-ypf-vendera-zapatillas-converse-propias-y-negocia-con-mercado-libre",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631773.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "10:19",
+     "autor": "",
+     "titulo_original": "YPF negocia con Mercado Libre para vender las zapatillas Converse que mostró Horacio Marín"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "notas": [
+    {
+     "id": "IP-17",
+     "titulo": "Un shopping porteño crece 12% en ventas reales y prepara una inversión millonaria",
+     "resumen": "Con ocupación plena y ventas reales en alza de 12%, el centro comercial proyecta sumar 6.000 metros cuadrados de locales para incorporar nuevas marcas y ampliar su oferta, según iProfesional. Para una empresa: confirma que el consumo en centros comerciales mantiene un ritmo de recuperación pese al contexto económico más general.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/471602-nuevocentro-amplia-su-shopping-en-cordoba-con-una-inversion-de-us13-millones",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/631849.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "10:21",
+     "autor": "",
+     "titulo_original": "Un shopping argentino crece 12% en ventas reales y prepara una inversión millonaria"
+    },
+    {
+     "id": "CR-10",
+     "titulo": "Un sistema inspirado en Bolivia promete la primera vivienda propia en diez meses",
+     "resumen": "Juan Manuel Tapiola, CEO de Spazios, ideó el \"tapiolaku\", un esquema en el que diez personas aportan desde 500 dólares mensuales para formar un fondo común y comprar propiedades de manera rotativa, de forma que el primer integrante accede a una vivienda a los diez meses. El Cronista señala que la propuesta busca sortear los requisitos de anticipo y las cuotas ajustadas por inflación de los créditos hipotecarios tradicionales.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/ser-propietario-con-us-500-por-mes-el-sistema-que-entrega-la-primera-vivienda-en-10-meses/",
+     "imagen": "https://www.cronista.com/resizer/v2/ZAMQGOLOVVDLPC5YNG4EKOCQIA.jpg?auth=c9c335ba65f43245dc0c7bc7eaaf3c141926ebfcccce3a6c4db837be3204cb72&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:45",
+     "autor": "Rosario Sabato",
+     "titulo_original": "Ser propietario con u$s 500 por mes: el sistema que entrega la primera vivienda en 10 meses"
+    },
+    {
+     "id": "AM-08",
+     "titulo": "Un taller familiar de La Plata se convirtió en el primero autorizado por Tesla en la Argentina",
+     "resumen": "Con más de cuatro décadas de trayectoria, una empresa familiar platense, propiedad de Gustavo Suárez, se incorporó a la red de reparación oficial de Tesla en el país, según Ámbito.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/autos/el-taller-la-plata-que-nacio-un-legado-familiar-y-se-convirtio-el-primero-ser-autorizado-tesla-la-argentina-n6354763",
+     "imagen": "https://media.ambito.com/p/f281b09ba19d660ce20a846d9d524057/adjuntos/239/imagenes/043/827/0043827818/tesla-taller.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "10:11",
+     "autor": "",
+     "titulo_original": "El taller de La Plata que nació de un legado familiar y se convirtió en el primero en ser autorizado por Tesla en la Argentina"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Management y finanzas corporativas",
+   "notas": [
+    {
+     "id": "IP-09",
+     "titulo": "La inteligencia artificial podría transformar el 44% del tiempo de trabajo en una década",
+     "resumen": "Un informe de Accenture y CIPPEC proyecta que la inteligencia artificial puede transformar el 44% del tiempo de trabajo y elevar 18% la productividad en los próximos diez años. El estudio identifica los principales déficits de talento de las empresas y los perfiles más buscados de cara a 2036, según iProfesional.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/management/471804-la-ia-puede-transformar-44-del-tiempo-de-trabajo-y-elevar-18-la-productividad-en-10-anos",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/09/625322.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "10:55",
+     "autor": "",
+     "titulo_original": "La IA puede transformar 44% del tiempo de trabajo y elevar 18% la productividad en 10 años"
+    },
+    {
+     "id": "CR-18",
+     "titulo": "Banco Nación apuesta a los créditos y a la cercanía física como nueva estrategia",
+     "resumen": "Gastón Álvarez, gerente general del Banco Nación, explicó que los intereses por préstamos pasaron de representar el 9,5% de los ingresos financieros de la entidad en 2023 al 33,9% en lo que va de 2026, en reemplazo del negocio tradicional de títulos públicos. El ejecutivo destacó que salir a prestar exige conocer al cliente, evaluar su capacidad de pago y acompañar sus proyectos, según El Cronista.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/creditos-cercania-fisica-y-emisiones-de-deuda-la-nueva-estrategia-de-banco-nacion/",
+     "imagen": "https://www.cronista.com/resizer/v2/AISERNWN2VBF3CAKPL6CLNVBJM.jpeg?auth=d21c3d102b54dc7b2baa323b9e4164041e8d6eb503b7f3c375851c80fa108e2a&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:39",
+     "autor": "Mariano Gorodisch",
+     "titulo_original": "Créditos, cercanía física y emisiones de deuda: la nueva estrategia de Banco Nación"
+    },
+    {
+     "id": "IP-02",
+     "titulo": "Crece la demanda de Forward Deployed Engineers, el perfil que buscan las startups de IA",
+     "resumen": "Las compañías tecnológicas necesitan cada vez más profesionales que trabajen directamente con sus clientes para integrar soluciones de inteligencia artificial en sus operaciones, un rol conocido como Forward Deployed Engineer, según iProfesional.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/management/471774-cuanto-gana-un-forward-deployed-engineer-y-los-principales-talentos-buscados-por-startups",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2022/10/544694.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "11:39",
+     "autor": "",
+     "titulo_original": "Cuánto gana un Forward Deployed Engineer y los principales talentos buscados por startups"
+    }
+   ],
+   "id": "management-y-finanzas-corporativas"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "IB-06",
+     "titulo": "Von der Leyen y Costa se reunirán con Xi Jinping el domingo en el G20 de Miami",
+     "resumen": "Los presidentes de la Comisión Europea, Ursula von der Leyen, y del Consejo Europeo, António Costa, se reunirán el domingo con el presidente chino en los márgenes de la cumbre del G20 en Miami. El encuentro llega pocos días después de que la Comisión presentara un paquete de medidas para reducir la dependencia europea de proveedores de alto riesgo, en particular de China, según Infobae.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/agencias/2026/12/11/von-der-leyen-y-costa-se-reuniran-con-xi-el-domingo-en-los-margenes-del-g20-de-miami/",
+     "imagen": null,
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:01",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "Von der Leyen y Costa se reunirán con Xi el domingo en los márgenes del G20 de Miami"
+    },
+    {
+     "id": "CL-13",
+     "titulo": "Eisenkot dio sus primeros pasos en Israel y Netanyahu llamó a protestar",
+     "resumen": "El flamante primer ministro israelí, Gadi Eisenkot, inició su mandato con la promesa de calmar las divisiones internas y reconstruir la imagen internacional del país. Benjamín Netanyahu, que pasó a liderar la oposición, convocó de inmediato a una protesta callejera en Tel Aviv para el sábado, según Clarín.",
+     "relacionadas": [
+      {
+       "id": "CL-12",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "El \"malvado gobierno\" de Israel ya no existe",
+       "url": "https://www.clarin.com/new-york-times-international-weekly/malvado-gobierno-israel-desaparecido_0_T6IlBmkItc.html"
+      }
+     ],
+     "url": "https://www.clarin.com/mundo/eisenkot-da-primeros-pasos-israel-netanyahu-llama-protestar-vengan-manifestarse-salvar-pais_0_Nh9WeMws0k.html",
+     "imagen": "https://www.clarin.com/img/2026/12/11/UoK_XkzKo_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "09:03",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Eisenkot da sus primeros pasos en Israel y Netanyahu ya llama a protestar: \"Vengan a manifestarse para salvar nuestro país\""
+    },
+    {
+     "id": "IB-08",
+     "titulo": "Un ataque ruso contra un minibús dejó al menos 20 muertos en Zaporiyia",
+     "resumen": "Al menos 20 personas murieron y once resultaron heridas tras un ataque ruso contra un minibús de transporte público en la ciudad ucraniana de Zaporiyia, según el gobernador de la región, Mijailo Semikin. El ataque se produjo horas después de que un dron ruso impactara un automóvil en la región de Sumi y matara a dos personas, informó Infobae.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/agencias/2026/12/11/suben-a-20-los-muertos-en-ataque-ruso-contra-un-minibus-de-transporte-publico-en-zaporiyia/",
+     "imagen": null,
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:01",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "Suben a 20 los muertos en ataque ruso contra un minibús de transporte público en Zaporiyia"
+    },
+    {
+     "id": "CL-14",
+     "titulo": "Estados Unidos intensifica la presión sobre Cuba: exilio o riesgo de invasión",
+     "resumen": "Washington endurece su presión sobre los líderes cubanos para que acepten el exilio, bajo la amenaza de una invasión, aunque el plan encuentra obstáculos porque en La Habana dudan de que Estados Unidos vaya a cumplir esa amenaza, según Clarín.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/new-york-times-international-weekly/eeuu-intensifica-presion-lideres-cubanos-acepten-exilio-arriesgan-invasion_0_lKnT89Tm3F.html",
+     "imagen": "https://www.clarin.com/img/2026/12/11/MLlu-n_27_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "08:50",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "EE.UU. intensifica la presión sobre los líderes cubanos: acepten el exilio o se arriesgan a una invasión"
+    },
+    {
+     "id": "IB-04",
+     "titulo": "Paraguay extendió la emergencia a dos departamentos más tras el temporal que dejó 13 muertos",
+     "resumen": "El Gobierno paraguayo amplió la declaración de emergencia nacional a los departamentos de Concepción y San Pedro, que se suman a Asunción, Central, Cordillera, Presidente Hayes, Boquerón y Alto Paraguay. El temporal ya dejó 13 muertos y miles de personas sin electricidad en todo el país, según Infobae.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/agencias/2026/12/11/paraguay-extiende-la-emergencia-a-otros-dos-departamentos-tras-la-muerte-de-trece-personas-por-el-temporal/",
+     "imagen": "https://www.infobae.com/resizer/v2/7KI7GQV3SZGEXI2SPDMVFLBL2U.jpg?auth=27f08e7f105561ce112ac3f3bb150e1d58384be1a88d768f446a165c0f6c6b7e&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:01",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "Paraguay extiende la emergencia a otros dos departamentos tras la muerte de trece personas por el temporal"
+    },
+    {
+     "id": "IB-11",
+     "titulo": "El comercio mundial de mercancías sigue en expansión gracias al impulso de la inteligencia artificial",
+     "resumen": "El Barómetro del Comercio de Mercancías de la Organización Mundial del Comercio se ubicó en 103,2 puntos, por encima de los 102 de octubre, en un contexto en que el aumento de los intercambios vinculados a la inteligencia artificial compensa el impacto negativo del conflicto en Medio Oriente. El crecimiento interanual del volumen del comercio mundial subió a 3,8% en el segundo trimestre de 2026, según la agencia EFE citada por Infobae.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/agencias/2026/12/11/el-barometro-de-la-omc-vuelve-a-mostrar-una-expansion-del-comercio-global-gracias-a-la-ia/",
+     "imagen": null,
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:01",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "El barómetro de la OMC vuelve a mostrar una expansión del comercio global, gracias a la IA"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "IB-17",
+     "titulo": "Maresca bromeó tras la polémica por llamar a Enzo Fernández \"el hijo del entrenador\"",
+     "resumen": "El técnico del Manchester City, Enzo Maresca, respondió con humor a los dichos de Samir Nasri, quien había definido a Enzo Fernández como \"el hijo del entrenador\", y respaldó al mediocampista argentino antes del partido ante el Chelsea, según Infobae.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2026/12/11/mi-esposa-no-esta-contenta-la-broma-de-maresca-luego-de-que-llamaran-a-enzo-fernandez-el-hijo-del-entrenador/",
+     "imagen": "https://www.infobae.com/resizer/v2/23E2UW2NM5CC7HUTNZSQD6ITAE.JPG?auth=a1edecff635d2d4aecafe40520f60e6adfe35560f65e0fc705a7f16c88b5b4fc&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:40",
+     "autor": "",
+     "titulo_original": "“Mi esposa no está contenta”: la broma de Maresca luego de que llamaran a Enzo Fernández “el hijo del entrenador”"
+    },
+    {
+     "id": "IB-19",
+     "titulo": "Boca confirmó la salida de Agustín Marchesín y reconfigura su arco para 2027",
+     "resumen": "El arquero Agustín Marchesín no renovará su contrato con Boca Juniors tras un año marcado por una lesión de ligamentos cruzados, mientras Álvaro Montero se consolida como titular tras ganar tres títulos en el segundo semestre. Según Infobae, Ángel Romero y Juan Ramírez también se despedirán del club, mientras Rodolfo Arruabarrena y Juan Román Riquelme negocian refuerzos para una temporada con al menos nueve competencias.",
+     "relacionadas": [
+      {
+       "id": "IB-20",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Los futbolistas de Boca Juniors que deberán buscarse club luego de confirmarse la salida de Agustín Marchesín",
+       "url": "https://www.infobae.com/deportes/2026/12/11/los-futbolistas-de-boca-juniors-que-deberan-buscarse-club-luego-de-confirmarse-la-salida-de-agustin-marchesin/"
+      },
+      {
+       "id": "AM-22",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Boca acelera el mercado de pases: negocia por dos refuerzos y prepara una depuración del plantel para 2027",
+       "url": "https://www.ambito.com/deportes/boca-acelera-el-mercado-pases-negocia-dos-refuerzos-y-prepara-una-depuracion-del-plantel-2027-n6354739"
+      }
+     ],
+     "url": "https://www.infobae.com/deportes/2026/12/10/como-quedara-reconfigurado-el-arco-de-boca-juniors-en-2027-tras-la-salida-de-agustin-marchesin/",
+     "imagen": "https://www.infobae.com/resizer/v2/3V5XVLNANRACPAPNJIJCHE77IA.jpg?auth=21200d6497f9e9cb60675b815805bf710cb4ca33ccc1c71b8da7933c117c6a13&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:36",
+     "autor": "Federico Cristofanelli",
+     "titulo_original": "Cómo quedará reconfigurado el arco de Boca Juniors en 2027 tras la salida de Agustín Marchesín"
+    },
+    {
+     "id": "AM-14",
+     "titulo": "Matías Biscay asumió en Huracán y explicó por qué dejó a Gallardo",
+     "resumen": "El exayudante de campo de Marcelo Gallardo firmó contrato con Huracán hasta diciembre de 2027 en su primera experiencia como entrenador principal, con Rodrigo Mora en su cuerpo técnico. Biscay dijo que la decisión de volver a la Argentina pesó más que continuar en Ecuador, según Ámbito.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/deportes/matias-biscay-asumio-huracan-y-explico-que-dejo-gallardo-la-familia-peso-mas-que-ecuador-n6354745",
+     "imagen": "https://media.ambito.com/p/ba4c0604b0cfe97c33464491da5005ff/adjuntos/239/imagenes/043/827/0043827644/1200x675/smart/matias-biscay.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "08:09",
+     "autor": "",
+     "titulo_original": "Matías Biscay asumió en Huracán y explicó por qué dejó a Gallardo: la familia pesó más que Ecuador"
+    },
+    {
+     "id": "IB-21",
+     "titulo": "Julián Santero, bicampeón del Turismo Carretera, pidió más libertad para los pilotos",
+     "resumen": "El mendocino, que le dio a BMW su primer título en la categoría, cuestionó la falta de unión entre los corredores y expresó su deseo de competir en el exterior, según Infobae.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2026/12/11/donald-trump-invito-a-gadi-eisenkot-a-la-casa-blanca-vamos-a-vernos-muy-pronto/",
+     "imagen": "https://www.infobae.com/resizer/v2/HO6TCHUMCVFH3DI35JM3S7OG5A.JPG?auth=941456a1295a66e1930a180f726722ad418b459ffe908c8e62b0ac1ef3f3cb04&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:11",
+     "autor": "",
+     "titulo_original": "Donald Trump invitó a Gadi Eisenkot a la Casa Blanca: “Vamos a vernos muy pronto”"
+    },
+    {
+     "id": "LN-18",
+     "titulo": "River y Rosario Central llegan a la final del Clausura con 179 antecedentes entre sí",
+     "resumen": "River y Rosario Central se enfrentan este sábado a las 19 en la final del Torneo Clausura 2026, en el estadio Único de La Plata, con arbitraje de Yael Falcón Pérez y televisación de ESPN Premium y TNT Sports. Será la cuarta vez que ambos equipos se disputen un título y la primera definición de liga de Primera División entre ellos, según La Nación.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/historial-de-river-vs-rosario-central-en-la-previa-de-la-final-del-torneo-clausura-2026-nid11122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/UKR3IYIM4BGB7BKHKG47BVYBHY.jpg?auth=179eee1dbb0fc3b176cf9338f771ecb3e4a75efd9a371b3df58d5f19db737024&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "11:48",
+     "autor": "",
+     "titulo_original": "Historial de River vs. Rosario Central, en la previa de la final del Torneo Clausura 2026"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "CR-08",
+     "titulo": "Buscan voluntarios para vivir en Bariloche este verano a cambio de alojamiento gratis",
+     "resumen": "Un hostel de Bariloche busca incorporar viajeros dispuestos a colaborar 28 horas semanales con la atención de huéspedes a cambio de hospedaje gratuito, internet, desayuno y dos días libres por semana. La convocatoria, publicada en la plataforma Worldpackers, apunta a quienes quieran conocer la Patagonia sin afrontar el costo del alojamiento durante varias semanas, según El Cronista.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/clase/break/buscan-voluntarios-para-vivir-en-bariloche-durante-el-verano-ofrecen-alojamiento-gratis-e-internet-a-cambio-de-28-horas-de-colaboracion-semanales/",
+     "imagen": "https://www.cronista.com/resizer/v2/UASNHA2NTBGTXNZ72IWOGRC6TI.png?auth=613ae13d593e8a34d63f4c2d537a87710af1d4bbd87377d3cbaf81f824c59ab6&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "11:01",
+     "autor": "Florencia Ojeda",
+     "titulo_original": "Buscan voluntarios para vivir en Bariloche durante el verano: ofrecen alojamiento gratis e internet a cambio de 28 horas de colaboración semanales"
+    },
+    {
+     "id": "IP-07",
+     "titulo": "Río de Janeiro cobrará desde 2027 una tasa diaria de 3,50 dólares a turistas extranjeros",
+     "resumen": "La tarifa será de 20 reales diarios, con un límite de siete jornadas, y los residentes brasileños estarán exentos o tendrán descuentos. La medida, informada por iProfesional, se suma a otras ciudades brasileñas que ya cobran tasas turísticas similares.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/turismo/471810-rio-de-janeiro-cobrara-us350-diarios-a-turistas-extranjeros-en-2027",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2023/02/549274.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "11:07",
+     "autor": "",
+     "titulo_original": "Río de Janeiro prevé cobrar una tasa diaria de u$s3,50 a turistas extranjeros desde 2027"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "IB-24",
+     "titulo": "Una asociación civil de Mendoza pide a la Justicia limitar el uso de redes sociales en menores",
+     "resumen": "Pacto Parental presentó un amparo contra Meta Platforms y Facebook Argentina ante el Juzgado Federal N°2 de Mendoza para que Instagram y Facebook apliquen protecciones reforzadas a los usuarios menores de 18 años. Según Infobae, la presentación incluye un pedido de medida cautelar para que las salvaguardas rijan antes de una sentencia definitiva.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/2026/12/11/una-asociacion-civil-de-mendoza-se-presento-ante-la-justicia-para-limitar-el-uso-de-redes-sociales-en-menores-de-edad/",
+     "imagen": "https://www.infobae.com/resizer/v2/PSPKOH2QWRASRH4I4EIGPM2D6I.png?auth=bed29ee166222a59b1a7450e9f6ff29f89ad240416da4be19daff22954de0556&smart=true&width=900&height=504",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "09:40",
+     "autor": "",
+     "titulo_original": "Una asociación civil de Mendoza se presentó ante la Justicia para limitar el uso de redes sociales en menores de edad"
+    },
+    {
+     "id": "IB-22",
+     "titulo": "Un chico de 11 años de Mendoza fue reconocido por la NASA y sueña con ir al espacio",
+     "resumen": "Roberto Bascuñan Garello, de 11 años, diseñó un videojuego con datos reales de la NASA y propuso un tributo para financiar infraestructura orbital, mientras rendía los exámenes integradores de quinto grado. Participó de manera remota en la hackatón del NASA Space Apps Challenge en Mendoza, según Infobae.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/2026/12/11/tiene-11-anos-es-de-mendoza-fue-reconocido-por-la-nasa-y-suena-con-ir-al-espacio-me-gustaria-conocer-otros-seres-distintos/",
+     "imagen": "https://www.infobae.com/resizer/v2/YMYSS7F5DZFMJBAJENVUR5RERQ.jpg?auth=a62a7606b24de63444fe589bb90234092daced7fcced0c1e0ecf7b6e41e92082&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:02",
+     "autor": "Mariano Jasovich",
+     "titulo_original": "Tiene 11 años, es de Mendoza, fue reconocido por la NASA Space Apps y por Argentina Space y sueña con ir al espacio"
+    },
+    {
+     "id": "LN-21",
+     "titulo": "El SMN prevé lluvias en Buenos Aires durante la mañana y la tarde de hoy",
+     "resumen": "El Servicio Meteorológico Nacional anticipa una probabilidad de precipitación de entre 10% y 40% para la mañana y la tarde de este viernes en la Ciudad de Buenos Aires, con una máxima de 27 grados. Hacia el sábado el panorama mejora, sin lluvias previstas, según La Nación.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/sociedad/a-que-hora-llegan-las-lluvias-a-buenos-aires-hoy-segun-el-smn-nid11122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/LWBHSEBC3NHJNAUJXCSL56NRBU.png?auth=0769e4a317344fbec97b138006c5a42fc75124f7847bbeced2ee81a026cba6ca&smart=true&width=818&height=478",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "11:42",
+     "autor": "",
+     "titulo_original": "A qué hora llegan las lluvias a Buenos Aires hoy, según el SMN"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buen día. Este es el resumen del mediodía del viernes 11 de diciembre. Desde la edición de la mañana, el panorama estuvo marcado por un nuevo acto de Javier Milei en Mar del Plata, una suba del riesgo país que lo acerca a los novecientos cuarenta puntos básicos, y un derrumbe de más del cinco por ciento en el precio del petróleo por el giro político en Israel y el avance legislativo en Estados Unidos para terminar la guerra en Medio Oriente. El dólar oficial se mantiene en mil seiscientos cincuenta y cinco pesos para la venta y el blue en mil seiscientos setenta pesos, mientras el oro cotiza en torno a los tres mil setecientos catorce dólares la onza, con una baja en las últimas ruedas. En política, el Presidente inauguró el Centro de Formación de Capital Humano en Mar del Plata, junto a la ministra Sandra Pettovello, y anunció vouchers de oficios para todo el país y un nuevo centro similar en el barrio porteño de Devoto. Milei afirmó que, con este giro hacia la capacitación laboral en lugar de los planes sociales, el Gobierno ganó la batalla cultural. En paralelo, el Ejecutivo le negó el ingreso al país a Enrique Santiago, dirigente del Partido Comunista español, cuando viajaba a La Rioja para una reunión del Grupo de Puebla; el Ministerio de Seguridad habló de un rechazo por falso turismo. Una noticia golpeó la política patagónica: Maximiliano Velázquez Kruger, jefe de Administración del PAMI de Santa Cruz e investigado por coimas, apareció muerto tras caer del sexto piso de un edificio en Río Gallegos, en un hecho que la Justicia investiga como posible suicidio. Por el lado de Malvinas, el Reino Unido evalúa represalias comerciales y hasta el embargo de activos argentinos, según reveló el diario The Telegraph, en respuesta al proyecto de Milei para endurecer las sanciones a empresas que operan en el yacimiento Sea Lion. En el Senado, La Libertad Avanza logró dictamen de mayoría para el acuerdo comercial con Estados Unidos, aunque el radical Eduardo Vischi no firmó, lo que genera incertidumbre de cara a la sesión del diecisiete de diciembre. Y en la Universidad de Buenos Aires, Emiliano Yacobitti se perfila como favorito para asumir hoy como rector. Fuera del ámbito oficial, la Justicia venezolana condenó a treinta años de prisión al abogado argentino Germán Giuliani, detenido desde mayo del año pasado; su defensa apelará y dirigentes como Patricia Bullrich reclamaron su liberación. En economía y mercados, además de la suba del riesgo país y la caída del petróleo, el yen japonés perdió casi todas las ganancias logradas tras la intervención conjunta de Estados Unidos y Japón, en momentos en que los inversores ponen a prueba al secretario del Tesoro estadounidense, Scott Bessent. La fundación Fundar presentó un nuevo índice, el Termómetro Cambiario, que combina trece variables para medir la presión sobre el peso más allá del precio del dólar. El dólar global encamina su séptima suba semanal consecutiva y las bolsas de Asia y Europa cayeron con fuerza este viernes, lideradas por las acciones tecnológicas. En el plano financiero local, la empresa de préstamos al consumo EfectivoSí informó una pérdida de treinta mil cuatrocientos veintiocho millones de pesos, equivalente al ciento cuarenta y siete por ciento de su patrimonio neto, y dejará de operar como agente de Bolsa. Los bonos soberanos en dólares, por su parte, acumulan caídas de entre diez y veintiuno por ciento desde sus máximos de mitad de año, aunque algunos fondos internacionales consultados en Londres prefieren esperar señales más claras antes de aumentar sus posiciones. En negocios y empresas, el grupo Pérez Companc, a través de Molinos Río de la Plata, sumó su sexta adquisición del año al comprarle a Pernod Ricard la licencia de los espumantes Mumm para la Argentina y la región. El Gobierno, por su parte, lanzó la licitación para vender dos centrales termoeléctricas, Manuel Belgrano y José de San Martín, que generan en conjunto el ocho por ciento de la electricidad del país. En la Ciudad de Buenos Aires, el nuevo régimen de incentivo a medianas inversiones ya captó proyectos por más de doscientos veinte millones de dólares, liderados por hotelería, turismo y gastronomía. Desde este sábado, además, será más fácil importar autos fabricados en Estados Unidos, gracias a una resolución que reconoce los controles de seguridad del regulador norteamericano; para una empresa, la medida puede agilizar y abaratar la importación de unidades y repuestos de ese origen. En Yacyretá, el caudal del río Paraná marcó un récord para un mes de noviembre y activó la alerta hídrica, mientras YPF negocia con Mercado Libre la venta de sus zapatillas de la línea Converse. En consumo, construcción y retail, un shopping porteño informó un crecimiento del doce por ciento en sus ventas reales y prepara una inversión para sumar seis mil metros cuadrados de locales; para una empresa, confirma que el consumo en centros comerciales sostiene su recuperación. Un desarrollador ideó un sistema inspirado en una práctica tradicional de Bolivia, llamado tapiolaku, en el que diez personas aportan desde quinientos dólares por mes para comprar viviendas de forma rotativa y acceder a la primera en apenas diez meses. Y un taller familiar de La Plata, con más de cuatro décadas de trayectoria, se convirtió en el primero autorizado por Tesla para reparaciones en la Argentina. En gestión y finanzas corporativas, un informe de Accenture y el CIPPEC proyectó que la inteligencia artificial puede transformar el cuarenta y cuatro por ciento del tiempo de trabajo y elevar un dieciocho por ciento la productividad en la próxima década. El gerente general del Banco Nación, Gastón Álvarez, explicó que los intereses por préstamos ya representan más de un tercio de los ingresos financieros de la entidad, frente a menos del diez por ciento de hace tres años. Y crece la demanda de los llamados Forward Deployed Engineers, los profesionales que las empresas de inteligencia artificial necesitan para trabajar directamente con sus clientes. En el mundo, Ursula von der Leyen y António Costa, presidentes de la Comisión y el Consejo Europeo, se reunirán el domingo con el presidente chino Xi Jinping en el marco del G20 de Miami. En Israel, el nuevo primer ministro Gadi Eisenkot dio sus primeros pasos de gestión, mientras Benjamín Netanyahu, ya en la oposición, convocó a una protesta callejera en Tel Aviv para mañana. Un ataque ruso contra un minibús de transporte público dejó al menos veinte muertos en la ciudad ucraniana de Zaporiyia. Estados Unidos intensifica además la presión sobre los líderes cubanos para que acepten el exilio, bajo la amenaza de una invasión. En Paraguay, el Gobierno extendió la emergencia nacional a dos departamentos más tras un temporal que ya dejó trece muertos y miles de personas sin electricidad. Y la Organización Mundial del Comercio informó que el comercio global de mercancías sigue en expansión, impulsado por el aumento de los intercambios vinculados a la inteligencia artificial, que compensa el impacto negativo del conflicto en Medio Oriente. En deportes, en Boca Juniors se confirmó que el arquero Agustín Marchesín no renovará su contrato, en una reconfiguración del plantel que también incluye las salidas de Ángel Romero y Juan Ramírez, mientras el club negocia refuerzos para una temporada con al menos nueve competencias. Matías Biscay, histórico ayudante de campo de Marcelo Gallardo, asumió como entrenador de Huracán en su primera experiencia como técnico principal. El piloto mendocino Julián Santero, bicampeón del Turismo Carretera, pidió más libertad para los corredores y expresó su deseo de competir en el exterior. River y Rosario Central llegan a la final del Torneo Clausura de mañana sábado con ciento setenta y nueve antecedentes entre sí, en un partido que se jugará en el estadio Único de La Plata. Y en Inglaterra, el técnico del Manchester City, Enzo Maresca, respondió con humor a la polémica generada por llamar a Enzo Fernández el hijo del entrenador. Para cerrar, dos datos de turismo: un hostel de Bariloche busca voluntarios dispuestos a colaborar durante el verano a cambio de alojamiento gratuito, y Río de Janeiro empezará a cobrar en 2027 una tasa diaria a los turistas extranjeros. En sociedad, una asociación civil de Mendoza presentó un amparo judicial para que Instagram y Facebook refuercen la protección de los menores de edad, un chico de once años de esa misma provincia fue reconocido por la NASA por un proyecto sobre infraestructura espacial, y el Servicio Meteorológico Nacional prevé lluvias en Buenos Aires durante la mañana y la tarde de hoy. Eso fue todo por ahora. La próxima edición sale a las seis de la tarde.",
+ "notas_del_editor": "Falló la descarga del feed de finanzas de Ámbito (XML inválido), aunque se pudo cubrir la agenda cambiaria con otras fuentes. Le Grand Continent no publicó notas nuevas en esta corrida, por lo que se omitió la sección Europa y geopolítica. No se encontró en el material de esta corrida ninguna novedad sobre Franco Colapinto ni sobre Club Atlético Tigre, por lo que no se incluyeron. Se omitió también la sección de Impuestos, laboral y normativa: las únicas novedades del rubro en esta ventana horaria ya habían sido cubiertas en la edición de la mañana.",
+ "slug": "2026-12-11-mediodia",
+ "generado_ba": "11/12/2026 15:16"
+}
