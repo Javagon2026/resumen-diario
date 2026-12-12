@@ -1,0 +1,713 @@
+{
+ "fecha": "2026-12-12",
+ "edicion": "tarde",
+ "titulo": "River define el Clausura, Kimi Antonelli es campeón y Milei reordena las candidaturas 2027",
+ "apertura": "Un sábado cargado de deporte -la final de River y Rosario Central, el Abierto de Polo y la coronación de Kimi Antonelli en la Fórmula 1- convive con movimientos políticos de cara a 2027: Karina Milei bajaría candidaturas propias en una docena de provincias y lanzó formalmente a Bornoroni en Córdoba. En el plano económico, un informe privado detalla el saldo laboral de los tres años de Milei, Bloomberg ve gangas en un Merval golpeado y Martín Redrado advierte sobre un faltante de financiamiento para 2027.",
+ "claves": [
+  "Karina Milei dispondría bajar los candidatos propios de La Libertad Avanza en 12 provincias para sostener la alianza con los gobernadores, según Clarín.",
+  "En Córdoba, Karina Milei lanzó formalmente a Gabriel Bornoroni como candidato a gobernador de La Libertad Avanza para 2027.",
+  "River Plate y Rosario Central definen esta noche la final del Torneo Clausura en La Plata, tras incidentes entre hinchas y la policía en los accesos al estadio.",
+  "En Palermo, La Natividad-La Dolfina domina 9 a 3 a La Zeta-Kazak en la final del Abierto Argentino de Polo, con Javier Milei en la tribuna.",
+  "La Fórmula 1 coronó a Kimi Antonelli como el campeón más joven de la historia en una gala en Shanghái.",
+  "Según Bloomberg, los inversores empiezan a ver \"gangas\" en el Merval tras una caída de 25% en dólares en el año.",
+  "Un informe privado mostró que en los primeros tres años de Milei los asalariados privados registrados cayeron en 270.000 mientras el empleo informal sumó 360.000 personas.",
+  "Un grupo de 18 argentinos deportados por el ICE, varado horas en Ecuador, llegaría esta noche a Buenos Aires tras una escala en Chile."
+ ],
+ "cifras": [
+  {
+   "nombre": "Merval (caída acumulada en dólares, 2026)",
+   "valor": "-25%",
+   "fuente": "IB-22"
+  },
+  {
+   "nombre": "Precios de alimentos (semana)",
+   "valor": "+0,5%",
+   "fuente": "AM-04"
+  },
+  {
+   "nombre": "Precio del asado (AMBA, interanual)",
+   "valor": "+45,4%",
+   "variacion": "-0,3% mensual",
+   "fuente": "AM-13"
+  },
+  {
+   "nombre": "Asalariados privados registrados (nov. 2023 a ago. 2026)",
+   "valor": "-270.000",
+   "fuente": "IB-18"
+  },
+  {
+   "nombre": "Bono ANSES por adopción (diciembre)",
+   "valor": "$ 568.287",
+   "fuente": "CR-04"
+  },
+  {
+   "nombre": "Faltante del programa financiero 2027 (según Redrado)",
+   "valor": "US$ 11.000 millones",
+   "fuente": "CR-06"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "CL-09",
+     "titulo": "Karina Milei bajaría candidaturas propias en 12 provincias para sostener alianzas con gobernadores",
+     "resumen": "Según pudo saber Clarín, Karina Milei dispondría bajar los candidatos propios de La Libertad Avanza en 12 provincias para la elección de 2027, replicando la fórmula ya aplicada en Neuquén, donde el espacio no competirá por la gobernación. El objetivo oficial es reducir el ruido político y las dudas del mercado, y apuntalar la reelección del Presidente. La decisión marca un giro respecto de 2025, cuando el discurso oficial hablaba de \"pintar el país de violeta\".",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/karina-milei-ordenaria-bajar-candidatos-propios-12-provincias-sostener-alianza-gobernadores_0_1w9zV36t5q.html",
+     "imagen": "https://www.clarin.com/img/2026/12/12/sB13pctg9_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "16:30",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Karina Milei ordenaría bajar candidatos propios en 12 provincias para sostener la alianza con los gobernadores"
+    },
+    {
+     "id": "CL-11",
+     "titulo": "Cornejo y Petri, de aliados a rivales por la gobernación de Mendoza",
+     "resumen": "El radicalismo mendocino acelera la suspensión de las PASO y evalúa desdoblar las elecciones de 2027, en medio de la disputa entre el gobernador Alfredo Cornejo y el diputado Luis Petri, que podría competir por fuera de la coalición gobernante. Cornejo aspira a un acuerdo con la Casa Rosada similar al anunciado en Neuquén, aunque la definición final quedaría en manos de Javier Milei.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/cornejo-petri-aliados-rivales-disputa-mendoza-debera-arbitrar-javier-milei_0_Qx78x9rZu2.html",
+     "imagen": "https://www.clarin.com/img/2026/12/12/NCf3oOKYs_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "15:43",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Cornejo y Petri, de aliados a rivales: la disputa por la gobernación de Mendoza que deberá arbitrar Javier Milei"
+    },
+    {
+     "id": "CL-15",
+     "titulo": "Martín Menem busca asegurar la suspensión de las PASO en medio de dudas sobre la Ley Malvinas",
+     "resumen": "El presidente de la Cámara de Diputados, Martín Menem, dijo estar confiado en contar con los votos para aprobar la suspensión de las PASO y la Ley de Defensa de la Soberanía Nacional, conocida como Ley Malvinas. Sin embargo, no se descartan cambios de último momento, ya que dos puntos del proyecto de soberanía son cuestionados por aliados del oficialismo.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/martin-menem-quiere-asegurar-suspension-paso-siguen-dudas-articulos-clave-ley-malvinas_0_RxKS3VgxE3.html",
+     "imagen": "https://www.clarin.com/img/2026/12/12/Gn9lUpez3_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "13:59",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Martín Menem quiere asegurar la suspensión de las PASO y siguen las dudas sobre artículos clave de la Ley Malvinas"
+    },
+    {
+     "id": "IB-01",
+     "titulo": "Milei se mostró confiado en su reelección y defendió la baja de la inflación",
+     "resumen": "Antes de ingresar a la final del Abierto Argentino de Polo, el presidente Javier Milei dijo no tener dudas sobre un nuevo triunfo electoral y vinculó esa expectativa con la evolución de la economía. Reconoció que el año fue \"complicado\" pero sostuvo que los argentinos \"son inteligentes\" y no votan \"mirando para atrás\".",
+     "relacionadas": [
+      {
+       "id": "AM-01",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "En la final del Abierto de Polo, Javier Milei habló sobre su compañero de fórmula y se entusiasmó: \"No tengo dudas que reelijo\"",
+       "url": "https://www.ambito.com/politica/en-la-final-del-abierto-polo-javier-milei-hablo-su-companero-formula-y-se-entusiasmo-no-tengo-dudas-que-reelijo-n6355249"
+      }
+     ],
+     "url": "https://www.infobae.com/politica/2026/12/12/no-tengo-dudas-milei-volvio-a-mostrarse-confiado-en-su-reeleccion-y-defendio-la-baja-de-la-inflacion/",
+     "imagen": "https://www.infobae.com/resizer/v2/K4Q44S6R7BD75OA2QXQWFGCHDU.jpg?auth=b046490187935fc87e060f5c044bf2dff614ebe2f111737c84dd30c6b3aa2601&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "18:06",
+     "autor": "",
+     "titulo_original": "“No tengo dudas”: Milei volvió a mostrarse confiado en su reelección y defendió la baja de la inflación"
+    },
+    {
+     "id": "LN-26",
+     "titulo": "Karina Milei lanzó a Bornoroni como candidato a gobernador de La Libertad Avanza en Córdoba",
+     "resumen": "En un acto partidario en la capital cordobesa, Karina Milei presentó formalmente a Gabriel Bornoroni, presidente del bloque libertario en Diputados, como candidato a gobernador de La Libertad Avanza para 2027. También participó Martín Menem, principal promotor de la postulación, mientras Luis Juez asistía como otro de los aspirantes a competir por la gobernación.",
+     "relacionadas": [
+      {
+       "id": "IB-19",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Karina Milei lanzó a Gabriel Bornoroni como candidato a gobernador de Córdoba",
+       "url": "https://www.infobae.com/politica/2026/12/12/karina-milei-lanzo-a-gabriel-bornoroni-como-candidato-a-gobernador-de-cordoba/"
+      },
+      {
+       "id": "IP-08",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Karina Milei aterrizó en Córdoba para el cierre de año de La Libertad Avanza",
+       "url": "https://www.iprofesional.com/politica/471911-karina-milei-aterrizo-en-cordoba-para-cierre-de-ano-de-la-libertad-avanza"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/politica/elecciones-2027-karina-milei-lanzo-a-gabriel-bornoroni-como-candidato-a-gobernador-de-la-libertad-nid12122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/O34IC2T4OBBTZEHRL653YG572I.jpeg?auth=50342aaa115f9d21a13fbd2f0418160315540864c91109a1b61b067a2cb5f8e0&smart=true&width=900&height=599",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "16:33",
+     "autor": "Gabriela Origlia",
+     "titulo_original": "Elecciones 2027: Karina Milei lanzó a Gabriel Bornoroni como candidato a gobernador de La Libertad Avanza en Córdoba"
+    },
+    {
+     "id": "LN-19",
+     "titulo": "La Iglesia alertó sobre la privatización del servicio de agua potable",
+     "resumen": "El Área de Ecología Integral de la Comisión Episcopal de Pastoral Social advirtió sobre la privatización del 90% del paquete accionario de Agua y Saneamientos Argentinos, que abastece a 15 millones de personas, y sostuvo que el servicio debe considerarse \"un derecho humano\". El organismo episcopal, presidido por el obispo de La Rioja, Dante Braida, suma así un nuevo cruce con el Gobierno tras la respuesta de la UCA a las críticas presidenciales contra su Observatorio de la Deuda Social.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/en-otro-choque-con-el-gobierno-la-iglesia-alerto-sobre-la-privatizacion-del-servicio-de-agua-potable-nid12122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/QQIH5ZGKVVCTFCTPARV3XNFD2I.jpg?auth=c0ce89b56401dc1769886b290a39eac8678bc3e2551b1d4a05ff43d90c157868&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:03",
+     "autor": "Mariano De Vedia",
+     "titulo_original": "En otro choque con el Gobierno, la Iglesia alertó sobre la privatización del servicio de agua potable"
+    },
+    {
+     "id": "AM-08",
+     "titulo": "Expresidentes y dirigentes latinoamericanos reclamaron a la ONU por los derechos políticos de Cristina Kirchner",
+     "resumen": "Un grupo de expresidentes, dirigentes políticos, juristas y organismos de derechos humanos de América Latina pidió a la ONU que se pronuncie en favor de los derechos políticos de la expresidenta Cristina Kirchner. El pedido tomó como antecedente el caso del expresidente ecuatoriano Rafael Correa.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/politica/expresidentes-y-dirigentes-america-latina-reclamaron-la-onu-que-se-pronuncie-los-derechos-politicos-cristina-kirchner-n6355211",
+     "imagen": "https://media.ambito.com/p/3fc33fa91b49b2a6d09b049ae310e8a6/adjuntos/239/imagenes/043/081/0043081955/1200x675/629x175:649x195/cristina-kirchner-san-jose-1111.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "15:45",
+     "autor": "",
+     "titulo_original": "Expresidentes y dirigentes de América Latina reclamaron a la ONU que se pronuncie sobre los derechos políticos de Cristina Kirchner"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "IB-18",
+     "titulo": "El empleo privado registrado cayó 270.000 puestos en los primeros tres años de Milei",
+     "resumen": "Según un informe del Ieral de la Fundación Mediterránea, entre noviembre de 2023 y agosto de 2026 el total de ocupados creció en 170.000 personas, pero los asalariados privados registrados bajaron en alrededor de 270.000 y el empleo público perdió cerca de 90.000 puestos. En paralelo, el trabajo informal incorporó a unas 360.000 personas y creció la cantidad de monotributistas. Para una empresa: la mayor informalidad y la caída del empleo registrado condicionan la masa salarial formal y, con ella, el poder de compra que llega al consumo.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/12/12/como-evoluciono-el-empleo-en-los-primeros-tres-anos-de-la-era-milei/",
+     "imagen": "https://www.infobae.com/resizer/v2/TCIJWPEOSJCT3H64WQYE2UT6ZQ.png?auth=d37d88365583fb00460d51c04f1464a5e8764a3fde25dd804658f04cb21b79c8&smart=true&width=900&height=502",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "16:06",
+     "autor": "Ludmila Di Grande",
+     "titulo_original": "Cómo evolucionó el empleo en los primeros tres años de la era Milei"
+    },
+    {
+     "id": "IB-22",
+     "titulo": "Según Bloomberg, los inversores empiezan a buscar \"gangas\" en el castigado mercado argentino",
+     "resumen": "El índice Merval acumula una caída de alrededor del 25% en dólares en el año, uno de los peores desempeños bursátiles del mundo, golpeado por el débil crecimiento, la mayor morosidad crediticia y la incertidumbre electoral. Pese a eso, Bloomberg reporta que fondos de inversión empiezan a ver valuaciones atractivas, apostando a una eventual reelección de Javier Milei.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/12/12/esta-muy-barata-segun-bloomberg-los-inversores-buscan-gangas-en-el-castigado-mercado-argentino/",
+     "imagen": "https://www.infobae.com/resizer/v2/K4Q44S6R7BD75OA2QXQWFGCHDU.jpg?auth=b046490187935fc87e060f5c044bf2dff614ebe2f111737c84dd30c6b3aa2601&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "14:53",
+     "autor": "",
+     "titulo_original": "\"Está muy barata\": según Bloomberg, los inversores buscan \"gangas\" en el castigado mercado argentino"
+    },
+    {
+     "id": "CR-06",
+     "titulo": "Redrado advirtió sobre un faltante de 11.000 millones de dólares en el programa financiero",
+     "resumen": "El expresidente del Banco Central Martín Redrado estimó que, de cara a 2027, faltan 11.000 millones de dólares respecto de lo prometido por el equipo económico en julio, y proyectó un crecimiento menor al 1% para el año próximo. El economista remarcó la paradoja de que, con equilibrio fiscal y superávit comercial de 30.000 millones de dólares, la actividad y el consumo no repuntan. Para una empresa: un programa financiero más ajustado de lo previsto añade presión sobre el tipo de cambio y las tasas en un año electoral.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/martin-redrado-advirtio-sobre-los-dos-riesgos-que-enfrenta-la-economia-de-milei-no-hay-que-volver/",
+     "imagen": "https://www.cronista.com/resizer/v2/N2AO5LIP4RC2LPMDYKFBO3DFBE.jpg?auth=4b74b9de5fe0615455ceee1e930d93fe725e77039862cbfcea9cb87c746209b7&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "14:00",
+     "autor": "Equipo Mesa Web",
+     "titulo_original": "Martín Redrado advirtió sobre los dos riesgos que enfrenta la economía de Milei: “No hay que volver...”"
+    },
+    {
+     "id": "AM-10",
+     "titulo": "Cuánto rinde invertir el aguinaldo en un plazo fijo a 30 días",
+     "resumen": "Con el cobro del medio aguinaldo, muchos trabajadores buscan proteger sus pesos de la inflación mediante un plazo fijo tradicional a 30 días. El relevamiento de Ámbito detalla cuánto se gana al colocar 700.000 pesos bajo las tasas vigentes en los bancos.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/plazo-fijo-diciembre-2026-cuanto-se-gana-al-invertir-700000-del-aguinaldo-30-dias-n6354815",
+     "imagen": null,
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "15:00",
+     "autor": "",
+     "titulo_original": "Plazo fijo en diciembre de 2026: cuánto se gana al invertir $700.000 del aguinaldo a 30 días"
+    },
+    {
+     "id": "CR-01",
+     "titulo": "Milei viaja al G20 en busca de una nueva foto con Trump",
+     "resumen": "El presidente Javier Milei llega este domingo a Miami para la cumbre de líderes del G20, que se realiza el lunes y el martes en un resort de Donald Trump, buscando una señal de respaldo del anfitrión que todavía no está garantizada. El canciller Pablo Quirno admitió que no hay definida ni una bilateral con Trump ni con Xi Jinping. El viaje llega en un momento sensible, con la actividad económica debilitada y los vencimientos de deuda de 2027 en el horizonte.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/milei-viaja-al-g20-por-que-importa-una-nueva-foto-con-trump-y-que-hay-en-juego-para-la-argentina/",
+     "imagen": "https://www.cronista.com/resizer/v2/2WKQPB7GPRG6LMHDIC5ZAY274Q.jpg?auth=1e8cb92839635de0fa55ebfaf2e20c79919e6251e524d1b881a8bf07ca187b98&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "17:16",
+     "autor": "Catalina Jordán",
+     "titulo_original": "Milei viaja al G20: por qué importa una nueva foto con Trump y qué hay en juego para la Argentina"
+    },
+    {
+     "id": "AM-12",
+     "titulo": "Argentina roza el millón de barriles diarios y escala en el ranking mundial de productores de petróleo",
+     "resumen": "En el almuerzo por el Día del Petróleo y del Gas, que reunió a más de 1.200 referentes del sector en el Sheraton de Retiro, directivos del sector destacaron el salto productivo de los últimos años, el avance de Vaca Muerta y la llegada de inversiones para exportar petróleo y gas natural licuado.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/energia/argentina-pais-petrolero-un-millon-barriles-y-nuevo-puesto-el-ranking-global-productores-n6355176",
+     "imagen": "https://media.ambito.com/p/5b0361e6b6e4327a944a2b74dfc2a718/adjuntos/239/imagenes/043/830/0043830691/dia-del-petroleo-y-el-gas-iapg-2026.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "14:05",
+     "autor": "",
+     "titulo_original": "Argentina, país petrolero: un millón de barriles y nuevo puesto en el ranking global de productores"
+    },
+    {
+     "id": "CR-04",
+     "titulo": "ANSES paga en diciembre un bono de 568.287 pesos por adopción",
+     "resumen": "La Administración Nacional de la Seguridad Social confirmó que en diciembre la Asignación de Pago Único por Adopción tendrá un monto de 568.287 pesos, tras el último aumento de 2,17% aplicado a jubilaciones, pensiones y asignaciones. El beneficio se paga por única vez a quienes adoptaron un hijo y cumplen con los requisitos del organismo.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/festejan-los-trabajadores-anses-paga-un-bono-de-568287-en-diciembre-a-las-personas-que-cumplan-un-requisito-clave/",
+     "imagen": "https://www.cronista.com/resizer/v2/OSG72NUTKVDERB4G6WHQIWXA4E.jpg?auth=4e6f221905f26aa389f65b58fc29e2405096410c12c0ba5abe6ad8c55496ab42&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "15:10",
+     "autor": "Equipo Audiencias Argentina",
+     "titulo_original": "Festejan los trabajadores: ANSES paga un bono de $ 568.287 en diciembre a las personas que cumplan un requisito clave"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "IP-05",
+     "titulo": "Una bodega histórica de espumantes argentinos suma una línea de aperitivos",
+     "resumen": "Una de las bodegas más antiguas del país, reconocida por haber ayudado a posicionar los espumantes argentinos en el mercado mundial, lanzó una nueva línea de aperitivos para ampliar su negocio. La apuesta busca diversificar ingresos por fuera del segmento tradicional de vinos.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/vinos/471915-bodega-famosa-por-sus-vinos-espumantes-entra-al-negocio-de-aperitivos",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632106.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "16:45",
+     "autor": "",
+     "titulo_original": "Una bodega argentina famosa por sus vinos espumantes entra en el negocio de los aperitivos"
+    },
+    {
+     "id": "IP-04",
+     "titulo": "Buquebus acumula demoras de hasta dos horas con su nuevo barco eléctrico",
+     "resumen": "La naviera reconoció dificultades operativas en el servicio con su flamante barco eléctrico y busca una solución junto a las autoridades uruguayas, en medio de una disputa comercial más amplia con Colonia Express.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/471912-buquebus-enfrenta-una-crisis-operativa-con-el-china-zorrilla-y-crecen-los-reclamos",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/10/628155.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "16:46",
+     "autor": "",
+     "titulo_original": "Buquebus acumula demoras de hasta dos horas con su nuevo barco eléctrico"
+    },
+    {
+     "id": "IP-02",
+     "titulo": "El fútbol argentino se queda sin los contratos millonarios de las casas de apuestas online",
+     "resumen": "El final de una etapa de contratos millonarios con casas de apuestas online obliga a clubes de Primera, a la AFA y a equipos del ascenso a buscar nuevas fuentes de ingresos publicitarios. El cambio de reglas impacta en un negocio que había crecido rápido en los últimos años.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/471913-el-futbol-despide-un-negocio-millonario-casas-de-apuestas-salen-de-camisetas",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/06/619239.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "16:50",
+     "autor": "",
+     "titulo_original": "Adiós a un negocio millonario: el fútbol busca reemplazo para las casas de juego onlline"
+    },
+    {
+     "id": "AM-11",
+     "titulo": "Netflix se quedó con los derechos para transmitir los Mundiales de 2030 y 2034 en Estados Unidos",
+     "resumen": "La plataforma de streaming le ganó la pulseada a Fox y desembolsaría hasta 4.000 millones de dólares por los derechos televisivos de los próximos dos Mundiales en el mercado estadounidense. La decisión de la FIFA generó críticas por las eventuales restricciones en el acceso a los partidos.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/deportes/netflix-le-gano-la-pulseada-fox-transmitira-los-mundiales-2030-y-2034-eeuu-n6355193",
+     "imagen": "https://media.ambito.com/p/a9d8e4bf52aebfde4b0c79bc5ccbb4eb/adjuntos/239/imagenes/043/830/0043830753/netflix-copa-del-mundo-mundial.jpeg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "14:57",
+     "autor": "",
+     "titulo_original": "Netflix le ganó la pulseada a Fox: transmitirá los Mundiales de 2030 y 2034 en EEUU"
+    },
+    {
+     "id": "CR-05",
+     "titulo": "Brasil avanza con un impuesto del 5% a Google, Meta y Amazon",
+     "resumen": "El Congreso de Brasil aprobó un gravamen del 5% a los ingresos locales de grandes grupos tecnológicos que facturen al menos 750 millones de euros a nivel global y 100 millones de reales (17 millones de dólares) en servicios digitales como marketplaces y redes sociales. El proyecto pasa ahora a consideración del presidente Luiz Inácio Lula da Silva y podría sumar tensión con Estados Unidos.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/financial-times/brasil-avanza-con-un-impuesto-del-5-a-google-meta-y-amazon-y-abre-un-nuevo-frente-de-tension-con-trump/",
+     "imagen": "https://www.cronista.com/resizer/v2/LTF4UPSENBBV5C5QX3OHPD24HU.jpg?auth=32418ac81f55f5445bddd1fea374a9b6c999a25bb68a8d0e000ab9e65a3c8099&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "14:02",
+     "autor": "Michael Pooler",
+     "titulo_original": "Brasil avanza con un impuesto del 5% a Google, Meta y Amazon y abre un nuevo frente de tensión con Trump"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Management y finanzas corporativas",
+   "notas": [
+    {
+     "id": "AM-07",
+     "titulo": "Nvidia pagará 20,25 millones de dólares a su CEO interina por apenas 11 días en el cargo",
+     "resumen": "Colette Kress, directora financiera de Nvidia, cobrará 20,25 millones de dólares por haber ocupado la gerencia general de forma interina durante 11 días, además de otros incentivos millonarios que la empresa le otorgó para asegurar su continuidad en el cargo de directora financiera.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/negocios/colette-kress-cobrara-us2025-millones-ser-ceo-interina-nvidia-11-dias-n6354843",
+     "imagen": "https://media.ambito.com/p/4a5334516c769118d8265923ea1ecc1f/adjuntos/239/imagenes/043/828/0043828141/1200x675/1185x548:1205x568/colette-kress.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "16:00",
+     "autor": "",
+     "titulo_original": "Colette Kress cobrará u$s20,25 millones por ser CEO interina de Nvidia durante 11 días"
+    },
+    {
+     "id": "IP-07",
+     "titulo": "Cuánto gana hoy un empleado petrolero de Vaca Muerta con el bono incluido",
+     "resumen": "Las empresas de Vaca Muerta compiten por los mismos técnicos, operadores e ingenieros en un mercado laboral tensionado por la expansión no convencional. El relevamiento detalla cuánto paga cada puesto en la Patagonia, desde el convenio colectivo hasta los cargos gerenciales.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/actualidad/471904-que-sueldo-gana-empleado-petrolero-de-vaca-muerta-con-bono-incluido-diciembre-2026",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/10/627682.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "12:48",
+     "autor": "",
+     "titulo_original": "El sueldo que gana un empleado petrolero de Vaca Muerta con bono incluido"
+    }
+   ],
+   "id": "management-y-finanzas-corporativas"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "notas": [
+    {
+     "id": "AM-04",
+     "titulo": "Los precios de los alimentos tuvieron la mayor suba semanal en un mes",
+     "resumen": "El relevamiento de la consultora LCG mostró un incremento de 0,5% en los precios de los alimentos durante la segunda semana de diciembre, la mayor suba semanal del último mes. Los aceites, las bebidas y los lácteos lideraron los aumentos. Para una empresa: la aceleración puntual de precios en plena temporada de fiestas conviene monitorearla para anticipar ajustes en listas y márgenes de diciembre.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/los-precios-los-alimentos-volvieron-acelerar-y-registraron-la-mayor-suba-semanal-un-mes-n6355232",
+     "imagen": "https://media.ambito.com/p/f4e1a1f4424370d2095115de4b433d0c/adjuntos/239/imagenes/043/489/0043489030/1200x675/smart/consumo.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "17:16",
+     "autor": "",
+     "titulo_original": "Los precios de los alimentos volvieron a acelerar y registraron la mayor suba semanal en un mes"
+    },
+    {
+     "id": "AM-13",
+     "titulo": "Bajó el precio de la carne en noviembre, pero acumula una suba interanual de 45%",
+     "resumen": "Los precios de la carne vacuna retrocedieron 0,3% en el AMBA durante noviembre, con una caída de 3,3% en el asado de tira, aunque acumulan un incremento interanual de 45,4%. El relevamiento detalla además cuáles son los cortes más baratos del momento.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/bajo-el-precio-la-carne-noviembre-cuanto-cuesta-el-kilo-asado-y-cuales-son-los-cortes-mas-baratos-n6355183",
+     "imagen": null,
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "13:24",
+     "autor": "",
+     "titulo_original": "Bajó el precio de la carne en noviembre: cuánto cuesta el kilo de asado y cuáles son los cortes más baratos"
+    },
+    {
+     "id": "IP-03",
+     "titulo": "Coto ofrece descuentos en su outlet de electrodomésticos",
+     "resumen": "Una de las sucursales de la cadena de supermercados Coto tiene una sección outlet con rebajas en microondas, aires acondicionados y freidoras, pensada para liquidar stock antes del verano.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/actualidad/471916-outlet-de-coto-liquida-electrodomesticos-con-hasta-40-por-ciento-descuento",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632107.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "16:46",
+     "autor": "",
+     "titulo_original": "Cómo son los descuentos en el outlet de electrodomésticos de Coto"
+    },
+    {
+     "id": "IP-01",
+     "titulo": "Cuánto cuesta comer una pizza en Güerrín para despedir el año",
+     "resumen": "La tradicional pizzería porteña actualizó para diciembre los precios de sus porciones al paso y de las pizzas para compartir en sus salones, un clásico elegido por muchos porteños para cerrar el año.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/actualidad/471841-cuanto-sale-comer-pizza-en-guerrin-con-bebida-incluida-en-diciembre-2026",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632029.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "16:50",
+     "autor": "",
+     "titulo_original": "Cuánto cuesta comer una pizza Güerrin con bebida incluida para despedir el año"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "LN-25",
+     "titulo": "La derecha nacionalista gana terreno en Europa, pero sus propias grietas frenan una alianza común",
+     "resumen": "De Alemania a España, Italia y Francia, la derecha nacionalista nunca estuvo tan cerca del poder en Europa, con la AfD de Alice Weidel, la Reunión Nacional de Marine Le Pen, Vox de Santiago Abascal y Hermanos de Italia de Giorgia Meloni en ascenso. Sin embargo, profundas diferencias sobre Rusia, el financiamiento de la Unión Europea, el islam y la historia dificultan una alianza que, de concretarse, podría poner en jaque el apoyo a Ucrania y redefinir el bloque de cara a 2027.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/el-mundo/la-derecha-se-fortalece-en-europa-pero-profundas-grietas-dificultan-una-alianza-de-consecuencias-nid12122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/3YFMLJS27RHD5GVDZGVE33WPLI.JPG?auth=5fccdc9191f5e0ae0a72b13112bc4d1df815291daea9dba1d6568c2f39ddac14&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "16:36",
+     "autor": "Luisa Corradini",
+     "titulo_original": "La derecha se fortalece en Europa, pero profundas grietas dificultan una alianza de consecuencias vertiginosas"
+    },
+    {
+     "id": "CL-13",
+     "titulo": "La derecha española complica la renovación de las sanciones europeas a Venezuela",
+     "resumen": "Las exigencias del Partido Popular de Alberto Núñez Feijóo, que se prepara para asumir el próximo gobierno español, obligarían a postergar una votación clave de la Unión Europea y dejarían en suspenso las sanciones vigentes contra 68 personas vinculadas al régimen chavista. La disputa se da justo cuando Carles Puigdemont regresó a Cataluña y complica el escenario político que deberá manejar Feijóo.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/mundo/derecha-espanola-pone-riesgo-renovacion-sanciones-europeas-venezuela_0_Fvn5RbBcth.html",
+     "imagen": "https://www.clarin.com/img/2026/12/12/4marUD8-__1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "15:04",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "La derecha española pone en riesgo la renovación de las sanciones europeas a Venezuela"
+    },
+    {
+     "id": "IB-20",
+     "titulo": "Trump dijo confiar en que Putin frenará la escalada de la guerra en Ucrania",
+     "resumen": "El presidente de Estados Unidos afirmó estar convencido de que su par ruso detendrá la ofensiva militar en Ucrania, pese a que horas antes ataques rusos dejaron al menos 25 civiles muertos en dos colectivos de la ciudad de Zaporiyia. La declaración se dio en la previa de la cumbre del G20 en Florida, donde la guerra figura entre los temas de agenda.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2026/12/12/donald-trump-dijo-que-confia-en-que-vladimir-putin-frenara-la-escalada-de-la-guerra-en-ucrania/",
+     "imagen": "https://www.infobae.com/resizer/v2/JLJJI7H4BVBVJB5W6YC2JNQJIA.JPG?auth=46d4584c184d3c31bfc1e3095f75716ba9972e4dcf35d01fe77f8c0e18f39bc7&smart=true&width=900&height=585",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "15:23",
+     "autor": "",
+     "titulo_original": "Donald Trump dijo que confía en que Vladimir Putin frenará la escalada de la guerra en Ucrania"
+    },
+    {
+     "id": "IB-07",
+     "titulo": "Los hutíes reivindicaron ataques contra el puerto de Yeda y el distrito financiero de Riad",
+     "resumen": "Los rebeldes chiíes hutíes de Yemen reivindicaron cinco nuevas operaciones militares contra Arabia Saudita, entre ellas ataques contra el puerto de Yeda, en el mar Rojo, y el Distrito Financiero Rey Abdalá, en la capital saudí. Las autoridades de Arabia Saudita no confirmaron estas acciones.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/agencias/2026/12/12/los-huties-reivindican-ataques-contra-el-puerto-de-yeda-y-el-distrito-financiero-de-riad/",
+     "imagen": null,
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "18:00",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "Los hutíes reivindican ataques contra el puerto de Yeda y el distrito financiero de Riad"
+    },
+    {
+     "id": "CL-06",
+     "titulo": "Un ataque en una mezquita de Milwaukee marcó un año de violencia antimusulmana en Estados Unidos",
+     "resumen": "Un ataque mortal en una mezquita de Milwaukee, cometido por un joven radicalizado, refleja el aumento de la violencia antimusulmana en Estados Unidos durante el último año, alimentada por discursos extremistas y teorías conspirativas en redes sociales. El hecho contrasta con el avance electoral de dirigentes musulmanes en ese país.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/estados-unidos/ataque-en-mezquita-de-milwaukee-cierra-un-ano-de-trauma-y-triunfo-para-musulmanes-de-eeuu_0_4qW7DWNnd4.html",
+     "imagen": "https://www.clarin.com/img/2026/07/31/037DG1iiM_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "16:40",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Ataque en mezquita de Milwaukee cierra un año de trauma y triunfo para musulmanes de EEUU"
+    },
+    {
+     "id": "LN-06",
+     "titulo": "Los 18 argentinos deportados por el ICE llegarían esta noche tras una escala forzada en Ecuador y Chile",
+     "resumen": "Un vuelo con 18 argentinos deportados por el Servicio de Inmigración y Control de Aduanas de Estados Unidos, que había partido el viernes desde Luisiana, quedó varado más de 18 horas en Guayaquil por un problema técnico en la aeronave. Tras una escala en Santiago de Chile, se espera que el grupo llegue a Buenos Aires alrededor de las 21.",
+     "relacionadas": [
+      {
+       "id": "IB-16",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Un grupo de argentinos deportados por el ICE estuvo varado en Ecuador por problemas técnicos: cuándo llegará al país",
+       "url": "https://www.infobae.com/politica/2026/12/12/un-grupo-de-argentinos-deportados-por-el-ice-estuvieron-varados-en-ecuador-y-luego-volaron-a-chile-cuando-llegan-al-pais/"
+      },
+      {
+       "id": "CL-16",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Un grupo de argentinos deportados por el ICE estuvo varado en Ecuador: qué pasó durante el vuelo",
+       "url": "https://www.clarin.com/sociedad/grupo-argentinos-deportados-ice-quedo-varado-ecuador-paso-vuelo_0_rV9n6ZG56m.html"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/estados-unidos/un-grupo-de-18-argentinos-deportados-por-ice-quedo-varado-en-guayaquil-nid12122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/SSWKNJ6BXBDFPPQQQHCVFQVVKU.jpg?auth=1e02ef1b4274df11f3faa937269578aa3ee7b23001eba76c691a419d5a41d02e&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:58",
+     "autor": "Guillermo Idiart",
+     "titulo_original": "Un grupo de 18 argentinos deportados por ICE estuvo varado 18 horas en Guayaquil, voló a Chile y esta noche llegaría al país"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "LN-03",
+     "titulo": "River y Rosario Central definen esta noche la final del Torneo Clausura en La Plata",
+     "resumen": "River Plate y Rosario Central juegan desde las 19 en el estadio Único Diego Armando Maradona, con arbitraje de Yael Falcón Pérez y televisación de ESPN Premium y TNT Sports. El Millonario llegó a la final tras golear 6 a 1 a Independiente, con cuatro goles de Ángel Correa, mientras el Canalla dejó en el camino a Boca. Antes del inicio se registraron incidentes entre un grupo de hinchas de River y un cordón policial en los accesos al estadio.",
+     "relacionadas": [
+      {
+       "id": "LN-16",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Por dónde pasan hoy la final del Torneo Clausura y qué canal lo transmite en vivo",
+       "url": "https://www.lanacion.com.ar/deportes/futbol/por-donde-pasan-hoy-la-final-del-torneo-clausura-y-que-canal-lo-transmite-en-vivo-nid12122026/"
+      },
+      {
+       "id": "LN-21",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "En qué canal pasan River vs. Rosario Central por la final del Torneo Clausura hoy",
+       "url": "https://www.lanacion.com.ar/deportes/futbol/en-que-canal-pasan-river-vs-rosario-central-por-la-final-del-torneo-clausura-hoy-nid12122026/"
+      },
+      {
+       "id": "IB-03",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "River Plate y Rosario Central definen al campeón del Torneo Clausura en La Plata: llegaron ambos planteles al estadio",
+       "url": "https://www.infobae.com/deportes/2026/12/12/river-plate-y-rosario-central-definen-al-campeon-del-torneo-clausura-en-la-plata-hora-tv-y-probables-formaciones/"
+      },
+      {
+       "id": "LN-14",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Incidentes entre los hinchas y la policía en la previa de la final entre River y Rosario Central",
+       "url": "https://www.lanacion.com.ar/deportes/futbol/incidentes-entre-los-hinchas-y-la-policia-en-la-previa-de-la-final-entre-river-y-rosario-central-nid12122026/"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/river-vs-rosario-central-en-vivo-nid12122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/45RGL7H7EREPNIJHNIXSAP5TFQ.JPG?auth=84df1126b969da70a9439477cb4baf44377abc235bfceed3fcb842e5c6a222fb&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "18:04",
+     "autor": "",
+     "titulo_original": "River vs. Rosario Central, EN VIVO por la final del Torneo Clausura: hora, TV y formaciones"
+    },
+    {
+     "id": "LN-01",
+     "titulo": "La Natividad-La Dolfina domina 9 a 3 a La Zeta-Kazak en la final del Abierto de Polo",
+     "resumen": "En la cancha número uno del Campo Argentino de Polo, La Natividad-La Dolfina, con los hermanos Cambiaso y Castagnola, le lleva una amplia ventaja a La Zeta-Kazak al cierre del cuarto período de la final del Abierto Argentino, por 9 a 3. El equipo de Nicolás Pieres y Guillermo Caset apenas descontó con penales. El presidente Javier Milei asistió al encuentro para alentar a Adolfo Cambiaso.",
+     "relacionadas": [
+      {
+       "id": "LN-07",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "En fotos. Todos los personajes, los looks de alto impacto y la emoción de la gran final del Abierto de Polo de Palermo",
+       "url": "https://www.lanacion.com.ar/revista-hola/en-fotos-todos-los-personajes-los-looks-de-alto-impacto-y-la-emocion-de-la-gran-final-del-abierto-de-nid12122026/"
+      },
+      {
+       "id": "LN-17",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Javier Milei llegó al Campo Argentino de Polo para alentar a Cambiaso: “Vine a ver al centauro”",
+       "url": "https://www.lanacion.com.ar/politica/javier-milei-llego-al-campo-argentino-de-polo-para-alentar-a-cambiaso-vine-a-ver-al-centauro-nid12122026/"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/deportes/polo/abierto-de-palermo-la-natividad-la-dolfina-vs-la-zeta-kazak-en-vivo-nid12122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/JGRPDKN5VZGVRLE6BAMDR7WHFY.JPG?auth=f1afb985cc9ccfc13a34d571c3d6d2575e4982eb132bfcd225d9ed589e85e916&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "18:04",
+     "autor": "Xavier Prieto Astigarraga",
+     "titulo_original": "Abierto de Palermo: La Natividad-La Dolfina vs. La Zeta-Kazak,la final, en vivo"
+    },
+    {
+     "id": "LN-12",
+     "titulo": "Velay se consagró campeón del \"Palermo B\" al vencer a La Dolfina",
+     "resumen": "Con Facundo Sola y Alfredo Cappella como principales figuras, el equipo Velay venció por 11 a 8 a La Dolfina y se quedó con la Copa Cámara de Diputados, considerada la antesala de la Triple Corona. El partido se jugó con una tribuna colmada, en la previa de la gran final del Abierto.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/polo/emocion-y-recuerdos-velay-vencio-a-la-dolfina-y-es-el-campeon-del-palermo-b-nid12122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/K6PQQBO2WBHOHHSII7FP73KXUA.JPG?auth=89dc467795bd707e213ea5a26881391673264bba00a868b4cdb4f9778a7a2f9b&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:29",
+     "autor": "Alejandro Panfil",
+     "titulo_original": "Emoción y recuerdos: Velay venció a La Dolfina y es el campeón del “Palermo B”"
+    },
+    {
+     "id": "CL-12",
+     "titulo": "Cristiano Ronaldo anotó su gol 989 y quedó a 11 de los mil",
+     "resumen": "El delantero portugués, de 41 años, marcó un gol y dio una asistencia en el triunfo de Al Nassr por 2 a 1 ante Al Shabab, resultado que llevó a su equipo a la cima de la liga saudí. Le restan apenas 11 goles para alcanzar la cifra de los mil, un hito que persigue desde hace tiempo.",
+     "relacionadas": [
+      {
+       "id": "IB-15",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Cristiano Ronaldo anotó un gol y quedó a 11 de los ansiados mil: el inesperado chispazo con un rival en el saludo de equipos",
+       "url": "https://www.infobae.com/deportes/2026/12/12/cristiano-ronaldo-anoto-un-gol-y-quedo-a-11-de-los-ansiados-mil-el-inesperado-chispazo-con-un-rival-en-el-saludo-de-equipos/"
+      }
+     ],
+     "url": "https://www.clarin.com/deportes/cristiano-ronaldo-vez-cerca-1000-goles-convirtio-989-llevo-nassr-cima-liga-arabia-saudita_0_QlEwCGj3TZ.html",
+     "imagen": "https://www.clarin.com/img/2026/12/12/nObDlRHQL_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "15:05",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Cristiano Ronaldo, cada vez más cerca de los 1.000 goles: convirtió el 989 y llevó a Al Nassr a la cima de la liga de Arabia Saudita"
+    },
+    {
+     "id": "CL-19",
+     "titulo": "Kimi Antonelli fue coronado campeón de la Fórmula 1 en una gala en Shanghái",
+     "resumen": "El piloto italiano, de apenas 19 años, recibió oficialmente su trofeo como el campeón más joven de la historia de la categoría. Max Verstappen, subcampeón, no asistió a la ceremonia por motivos personales. En la misma jornada, la FIA eliminó el límite de edad para ocupar cargos en el organismo y rechazó el pedido de revisión de McLaren por la sanción a Lando Norris en Abu Dabi.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/kimi-antonelli-recibio-trofeo-campeon-formula-1-shanghai-fia-tomo-decisiones-clave_0_YaCi2YLC18.html",
+     "imagen": "https://www.clarin.com/img/2026/12/12/z_nMOQN5k_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "12:27",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Kimi Antonelli recibió su trofeo de campeón de la Fórmula 1 en Shanghái, donde la FIA tomó dos decisiones clave"
+    },
+    {
+     "id": "LN-18",
+     "titulo": "Manchester City y Chelsea empataron 3 a 3 en un partidazo con Dibu Martínez como figura",
+     "resumen": "Manchester City y Chelsea empataron 3 a 3 en un partido con vaivenes en el marcador, en el que el arquero argentino Emiliano \"Dibu\" Martínez fue protagonista con atajadas decisivas pero también con un blooper que le costó a su equipo el triunfo que ya palpitaba. En el equipo de Manchester City, el mediocampista argentino Enzo Fernández fue titular.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/manchester-city-y-chelsea-igualaron-3-a-3-en-un-partidazo-con-dibu-martinez-como-protagonista-con-nid12122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/GO6JCEJ335GAXKMCBIVDUHZUJQ.JPG?auth=789d44fe535b3f162ad1a8ebcd625c6a0f256c33026fcb7496725dd76ad421ee&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:04",
+     "autor": "",
+     "titulo_original": "Manchester City y Chelsea igualaron 3 a 3 en un partidazo, con Dibu Martínez como protagonista con grandes atajadas y un blooper"
+    },
+    {
+     "id": "IB-10",
+     "titulo": "El tenista español Martín Landaluce avanzó a la final de las Next Gen ATP Finals",
+     "resumen": "Landaluce venció por 4-0, 3-4(4), 4-2 y 4-3(4) al japonés Rei Sakamoto y se metió en la final del torneo que reúne a los mejores jugadores sub 20 del circuito, disputado en Reggio Calabria, Italia. El español, que llegó esta temporada al puesto 55 del ranking, buscará ser el segundo campeón español de la categoría después de Carlos Alcaraz, campeón en 2021.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/agencias/2026/12/12/el-tenista-espanol-martin-landaluce-se-mete-en-la-final-de-las-next-gen-atp/",
+     "imagen": "https://www.infobae.com/resizer/v2/QJ53T6M3KRALTNHMZSJFDDDZTI.jpg?auth=69a92d7de0e719545f3bede911e946a977f874d1c19067586e3816b45583b4e4&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "18:00",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "El tenista español Martín Landaluce se mete en la final de las Next Gen ATP"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "CR-07",
+     "titulo": "Un hostel de Bariloche busca voluntarios que trabajen a cambio de alojamiento y desayuno",
+     "resumen": "El Hostel Trufa, de San Carlos de Bariloche, ofrece cama en habitación compartida y desayuno a cambio de 28 horas semanales de colaboración, con estadías de cuatro a ocho semanas entre diciembre y mayo. La convocatoria se publicó en la plataforma Worldpackers y busca personas responsables y con vocación de servicio, aunque algunos gastos quedan a cargo del viajero.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/clase/break/se-buscan-voluntarios-para-vivir-gratis-en-bariloche-a-cambio-de-28-horas-de-colaboracion-semanal-como-aplicar-paso-a-paso/",
+     "imagen": "https://www.cronista.com/resizer/v2/BRVJM43RSZH2LL4WZRDHWIPC74.jpg?auth=6a6e079c8728755a2aa9fe13618dc4fe33de7ae150a15b8153979f73bd8c5ecb&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "13:21",
+     "autor": "Gabriel Cuellar",
+     "titulo_original": "Se buscan voluntarios para vivir gratis en Bariloche a cambio de 28 horas de colaboración semanal: cómo aplicar paso a paso"
+    },
+    {
+     "id": "LN-23",
+     "titulo": "Verano en la Patagonia: cómo evitar sobresaltos en dos rutas con tramos deteriorados",
+     "resumen": "De cara a la temporada de verano, se recomienda planificar con tiempo el viaje por el Corredor Centro-Norte patagónico, que conecta con el Alto Valle, Neuquén, Bariloche, Villa La Angostura, San Martín de los Andes y El Bolsón. En varios tramos de las rutas nacionales 151 y 22 hay trabajos de reparación de calzadas y banquinas, con desvíos de tránsito previstos.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/sociedad/verano-en-la-patagonia-dos-rutas-deterioradas-y-una-guia-para-llegar-a-destino-sin-sobresaltos-nid12122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/E5EVO2OX6JBCLOYRMPGOEEO4L4.jpg?auth=e4584053f5099d2edc770b17102ab9c7eecb25d685629a7b0c8b32f9cfe136ae&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "16:39",
+     "autor": "Paz García Pastormerlo",
+     "titulo_original": "Verano en la Patagonia: dos rutas deterioradas y una guía para llegar a destino sin sobresaltos"
+    }
+   ],
+   "id": "turismo"
+  }
+ ],
+ "audio_guion": "Buenas tardes. Este es el resumen de la tarde del sábado 12 de diciembre.\n\nEl dólar oficial cerró en mil seiscientos cincuenta y cinco pesos, el dólar blue en mil seiscientos ochenta pesos, y el riesgo país se ubica en novecientos cuarenta puntos básicos. La inflación de octubre, último dato del INDEC, fue de dos coma dos por ciento mensual y treinta y tres coma uno por ciento interanual. Karina Milei avanza con una baja de candidaturas propias en varias provincias para sostener la alianza con los gobernadores, mientras la city empieza a ver al Merval como una oportunidad pese a la caída del año. Y esta noche River y Rosario Central juegan la final del Clausura, mientras en Palermo se define el Abierto de Polo y la Fórmula uno coronó a su campeón más joven.\n\nEn política, trascendió que Karina Milei dispondría bajar los candidatos propios de La Libertad Avanza en doce provincias para sostener la alianza con los gobernadores, repitiendo la fórmula ya aplicada en Neuquén. El objetivo es reducir el ruido político y las dudas del mercado, y apuntalar la reelección del Presidente, en un cambio de estrategia respecto del año pasado. En Mendoza, el radicalismo acelera la suspensión de las primarias y evalúa desdoblar las elecciones de dos mil veintisiete, en medio de la disputa entre el gobernador Alfredo Cornejo y el diputado Luis Petri, que podría competir por fuera de la coalición gobernante. En el Congreso, Martín Menem dijo estar confiado en contar con los votos para la suspensión de las PASO y para la Ley Malvinas, aunque dos artículos del proyecto de soberanía siguen generando dudas entre los aliados. En Córdoba, Karina Milei lanzó formalmente a Gabriel Bornoroni como candidato a gobernador de La Libertad Avanza para dos mil veintisiete. Antes de la final del Polo, Javier Milei se mostró confiado en su reelección y defendió la baja de la inflación. Por otro lado, la Iglesia volvió a chocar con el Gobierno al advertir sobre la privatización del noventa por ciento del paquete accionario de la empresa de agua Aysa, que sostiene debe considerarse un derecho humano. Y un grupo de expresidentes y dirigentes latinoamericanos pidió a la ONU que se pronuncie sobre los derechos políticos de la expresidenta Cristina Kirchner.\n\nEn economía, un informe privado mostró que en los primeros tres años de gestión de Milei el total de ocupados creció en ciento setenta mil personas, pero los asalariados privados registrados cayeron en unos doscientos setenta mil y el trabajo informal sumó trescientos sesenta mil personas. Según Bloomberg, inversores empiezan a ver gangas en el Merval, que acumula una caída de veinticinco por ciento en dólares este año, apostando a una eventual reelección presidencial. El exbanquero central Martín Redrado advirtió que falta financiamiento por once mil millones de dólares respecto de lo prometido en julio, y proyectó un crecimiento menor al uno por ciento para dos mil veintisiete. El presidente Milei viaja este domingo a Miami para la cumbre del Grupo de los Veinte, buscando una foto de respaldo con Donald Trump que todavía no está garantizada, en un momento sensible por los vencimientos de deuda de dos mil veintisiete. En el Día del Petróleo y del Gas, referentes del sector destacaron que la Argentina está cerca del millón de barriles diarios de producción y escala posiciones en el ranking mundial de productores. Y ANSES confirmó que en diciembre paga un bono de quinientos sesenta y ocho mil doscientos ochenta y siete pesos por adopción.\n\nEn negocios, una de las bodegas de espumantes más antiguas del país lanzó una línea de aperitivos para diversificar su negocio. Buquebus reconoció demoras de hasta dos horas con su nuevo barco eléctrico y busca una solución junto a las autoridades uruguayas. El fútbol argentino se queda sin los contratos millonarios que tenía con las casas de apuestas online, lo que obliga a clubes, a la AFA y al ascenso a buscar nuevas fuentes de ingresos. Netflix le ganó la pulseada a Fox y se quedó con los derechos para transmitir los Mundiales de fútbol de dos mil treinta y dos mil treinta y cuatro en Estados Unidos, por hasta cuatro mil millones de dólares. Y Brasil avanza con un impuesto del cinco por ciento a los ingresos locales de gigantes tecnológicos como Google, Meta y Amazon.\n\nEn management y finanzas corporativas, Nvidia le pagará veinte coma veinticinco millones de dólares a su directora financiera, Colette Kress, por haber sido directora ejecutiva interina durante apenas once días, además de otros incentivos para asegurar su continuidad en la empresa. Y en Vaca Muerta, las empresas petroleras compiten por los mismos técnicos, operadores e ingenieros, en un mercado laboral tensionado por la expansión de la actividad no convencional.\n\nEn consumo y construcción, los precios de los alimentos tuvieron la mayor suba semanal en un mes, con un incremento de cero coma cinco por ciento, impulsado por aceites, bebidas y lácteos. Para una empresa, esta aceleración puntual conviene monitorearla de cara a los ajustes de fin de año. En cambio, el precio de la carne vacuna bajó cero coma tres por ciento en noviembre en el conurbano, aunque acumula una suba interanual de cuarenta y cinco por ciento. Coto ofrece descuentos en su outlet de electrodomésticos, y la tradicional pizzería porteña Güerrín actualizó sus precios de fin de año.\n\nEn el mundo, un extenso análisis describe cómo la derecha nacionalista nunca estuvo tan cerca del poder en Europa, con la ultraderecha alemana, la Reunión Nacional francesa, Vox en España y Hermanos de Italia en ascenso, aunque profundas diferencias sobre Rusia, el financiamiento europeo, el islam y la historia dificultan una alianza común. Precisamente, las exigencias del Partido Popular español, que se prepara para asumir el próximo gobierno, obligarían a postergar una votación clave de la Unión Europea y dejarían en suspenso las sanciones contra sesenta y ocho personas vinculadas al régimen chavista de Venezuela. Donald Trump dijo confiar en que Vladimir Putin frenará la escalada de la guerra en Ucrania, pese a que ataques rusos dejaron al menos veinticinco civiles muertos horas antes en Zaporiyia. Los rebeldes hutíes de Yemen reivindicaron nuevos ataques contra el puerto de Yeda y el distrito financiero de Riad, en Arabia Saudita. En Estados Unidos, un ataque mortal en una mezquita de Milwaukee reflejó el aumento de la violencia antimusulmana durante el último año. Y los dieciocho argentinos deportados por las autoridades migratorias estadounidenses, varados horas en Guayaquil por un problema técnico en el avión, llegarían esta noche a Buenos Aires tras una escala en Chile.\n\nEn deportes, River Plate y Rosario Central juegan desde las diecinueve horas la final del Torneo Clausura en La Plata, luego de que el Millonario goleara seis a uno a Independiente y el Canalla eliminara a Boca; antes del partido hubo incidentes entre hinchas y la policía en los accesos al estadio. En Palermo, La Natividad La Dolfina le lleva una amplia ventaja a La Zeta Kazak, nueve a tres, en la final del Abierto Argentino de Polo, que sigue Javier Milei desde la tribuna; antes, el equipo Velay se consagró campeón del llamado Palermo B al vencer once a ocho a La Dolfina. Cristiano Ronaldo anotó su gol novecientos ochenta y nueve con la camiseta de Al Nassr y quedó a once tantos de los mil. En la Fórmula uno, el piloto italiano Kimi Antonelli fue coronado en Shanghái como el campeón más joven de la historia de la categoría, mientras la FIA eliminó el límite de edad para ocupar cargos en el organismo. Manchester City y Chelsea empataron tres a tres en Inglaterra, con el arquero argentino Emiliano Dibu Martínez entre atajadas decisivas y un blooper, y con Enzo Fernández como titular en el equipo Ciudadano. Y el tenista español Martín Landaluce avanzó a la final de las Next Gen ATP Finals en Italia.\n\nPara cerrar, en turismo, un hostel de Bariloche busca voluntarios que colaboren veintiocho horas semanales a cambio de alojamiento y desayuno, con estadías de cuatro a ocho semanas entre diciembre y mayo. Y de cara al verano, se recomienda planificar con tiempo el viaje por rutas patagónicas como la ciento cincuenta y uno y la veintidós, que tienen tramos en reparación hacia destinos como Bariloche, Villa La Angostura y San Martín de los Andes.\n\nEso fue todo por ahora. La próxima edición sale mañana a las siete.",
+ "notas_del_editor": "Le Grand Continent no publicó notas en esta ventana de 6 horas, por lo que se omite la sección Europa y geopolítica. Tampoco hubo material nuevo en impuestos, laboral y normativa en esta corrida, por lo que esa sección también se omite. El resto de las fuentes (Clarín, La Nación, Infobae, iProfesional, El Cronista y Ámbito) funcionaron correctamente.",
+ "slug": "2026-12-12-tarde",
+ "generado_ba": "12/12/2026 21:18"
+}
