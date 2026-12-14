@@ -1,0 +1,838 @@
+{
+ "fecha": "2026-12-14",
+ "edicion": "manana",
+ "titulo": "Milei llega al G20 en Miami mientras el Congreso cierra una semana clave",
+ "apertura": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada y encara en el Congreso una semana decisiva para la suspensión de las PASO, el presupuesto 2027 y el Súper RIGI, mientras Javier Milei llegó a Miami para la cumbre del G20 con la mira puesta en un encuentro bilateral con Donald Trump. En paralelo, el mercado espera el dato de inflación de noviembre que difundirá el Indec este martes y la llegada de dólares del FMI y de la venta de AySA para afrontar los vencimientos de enero. Un terremoto de magnitud 5,8 en el noroeste de China dejó al menos 61 muertos.",
+ "claves": [
+  "Milei llegó a Miami para la cumbre del G20 y busca un encuentro bilateral con Trump; Caputo espera reunirse con el secretario del Tesoro, Scott Bessent.",
+  "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada, que cambia las reglas de desalojos, expropiaciones y compra de tierras rurales por extranjeros.",
+  "El Congreso afronta una semana clave: Diputados tratará la suspensión de las PASO y la ley Malvinas, y el Senado buscará aprobar el presupuesto 2027 y el Súper RIGI.",
+  "Un terremoto de magnitud 5,8 en el noroeste de China dejó al menos 61 muertos y más de cien heridos.",
+  "El Indec difunde el martes la inflación de noviembre; las consultoras proyectan entre 1,6% y 1,8 por ciento, con el acumulado anual cerca del 30 por ciento.",
+  "El superávit fiscal primario de 2026 rondaría el 1,3% del PBI, apenas por debajo de la meta acordada con el FMI.",
+  "Independiente eligió nuevo presidente: Luciano Nakis se impuso a Gastón Gaudio en una elección con récord de participación.",
+  "Fred Vasseur renunció como jefe de equipo de Ferrari en la Fórmula 1 tras una temporada con tensión interna entre Leclerc y Hamilton."
+ ],
+ "cifras": [
+  {
+   "nombre": "Tasa TAMAR (plazos fijos)",
+   "valor": "23,9%",
+   "fuente": "CR-03"
+  },
+  {
+   "nombre": "Exportaciones mineras (enero-octubre)",
+   "valor": "US$ 7.455 millones",
+   "variacion": "+52,5%",
+   "fuente": "CR-06"
+  },
+  {
+   "nombre": "Superávit fiscal primario estimado 2026",
+   "valor": "1,3% del PBI",
+   "fuente": "CR-05"
+  },
+  {
+   "nombre": "Pobreza en la Ciudad de Buenos Aires",
+   "valor": "21%",
+   "fuente": "CL-26"
+  },
+  {
+   "nombre": "Aprobación presidencial (noviembre)",
+   "valor": "40,4%",
+   "fuente": "CR-14"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "CR-01",
+     "titulo": "el gobierno promulgó la ley de propiedad privada",
+     "resumen": "El Gobierno promulgó este lunes la Ley de Inviolabilidad de la Propiedad Privada mediante el Decreto 1495/2026, publicado en el Boletín Oficial. La norma modifica los procedimientos judiciales de desalojo, las condiciones para expropiaciones por parte del Estado y los trámites de registro de inmuebles, y restablece límites a la compra de tierras rurales por parte de extranjeros.",
+     "relacionadas": [
+      {
+       "id": "CL-12",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada: los principales cambios",
+       "url": "https://www.clarin.com/politica/gobierno-promulgo-ley-inviolabilidad-propiedad-privada-principales-cambios_0_essTtkKN7P.html"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/ya-es-ley-propiedad-privada-que-cambia-para-los-duenos-de-inmuebles-los-inquilinos-y-las-empresas/",
+     "imagen": "https://www.cronista.com/resizer/v2/LBWKU6USTVFIHAXUWFI3WN2HWU.png?auth=327dfc8e472ae6520be5f7c1f41497cc5c2b08d3758095e6ba0db27a338cc289&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "07:04",
+     "autor": "Zoe Braziulis",
+     "titulo_original": "Ya es ley Propiedad Privada: qué cambia para los dueños de inmuebles, los inquilinos y las empresas"
+    },
+    {
+     "id": "LN-06",
+     "titulo": "el gobierno apuesta a una semana clave en el congreso",
+     "resumen": "El oficialismo buscará en Diputados la media sanción de la reforma electoral, que incluye la suspensión de las PASO, un nuevo régimen de biocombustibles y la ley Malvinas. En el Senado intentará aprobar el presupuesto 2027 con los cambios pactados con las universidades y avanzar con el Súper RIGI, el régimen de incentivos para inversiones tecnológicas.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/el-gobierno-pone-en-juego-sus-proyectos-prioritarios-en-una-maraton-de-sesiones-en-el-congreso-nid14122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/JDZQONTJCZDXNPSFYV62MDU4SU.jpg?auth=446a5dec428517d2b50dc4795dd1e99889b06048a039cd78ddcc5b4cba698f8c&smart=true&width=497&height=331",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "06:19",
+     "autor": "Delfina Celichini",
+     "titulo_original": "El Gobierno pone en juego sus proyectos prioritarios en una maratón de sesiones en el Congreso"
+    },
+    {
+     "id": "IB-19",
+     "titulo": "súper rigi: los cambios que pide el senado antes de volver a diputados",
+     "resumen": "Tres senadores dialoguistas, Maximiliano Abad, Martín Goerling y Carlos Espínola, lograron modificar el proyecto para que los proveedores nacionales puedan importar bienes de capital a tasa cero, lo que refuerza el piso del 20% de insumos locales exigido. También se incrementan las multas por incumplimiento y se suma control sobre casos de dumping. El Senado tratará los cambios el jueves y el proyecto volverá a Diputados para una eventual sanción el 22 de diciembre.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/12/14/super-rigi-cuales-son-los-cambios-que-hara-el-senado-para-forzar-su-regreso-a-diputados/",
+     "imagen": "https://www.infobae.com/resizer/v2/GZX34ONO5ZEVRPXOBWXI6RSBDI.jpeg?auth=00c90d79416c594c8608db678887083515bff6943d50f41e6483160f21913b40&smart=true&width=800&height=511",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "03:51",
+     "autor": "Mariano Casal",
+     "titulo_original": "Súper RIGI: cuáles son los cambios que hará el Senado para forzar su regreso a Diputados"
+    },
+    {
+     "id": "LN-16",
+     "titulo": "mendoza avanza hacia la suspensión de las paso",
+     "resumen": "El gobernador radical Alfredo Cornejo, pese a haber defendido antes las primarias, se encamina a suspenderlas en Mendoza para forzar un candidato único de su alianza con La Libertad Avanza. El objetivo es cerrarle el camino al diputado libertario Luis Petri, que lidera los sondeos. La provincia esperará a que el Congreso nacional suspenda las PASO este miércoles para hacer lo propio en la Legislatura.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/la-puja-con-petri-cornejo-busca-dar-marcha-atras-con-las-paso-en-mendoza-y-avanzar-con-un-candidato-nid13122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/DQCWV2KTJBFQXNO2NFHZC2E434.jpg?auth=302bdd58f09dac5b2e72183fe4be74162ed5545ca1c05c5acde2882c429225f9&smart=true&width=900&height=602",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:56",
+     "autor": "Pablo Mannino",
+     "titulo_original": "La puja con Petri: Cornejo busca dar marcha atrás con las PASO en Mendoza y avanzar con un “candidato único”"
+    },
+    {
+     "id": "LN-21",
+     "titulo": "pocos aliados para habilitar reelecciones indefinidas de intendentes",
+     "resumen": "Kicillof y el kirchnerismo necesitan votos opositores en el Senado bonaerense para eliminar el límite a las reelecciones consecutivas de intendentes, pero los bloques radicales se oponen y los exaliados de Milei todavía no definieron postura. Una comisión reactivó un proyecto de la senadora Ayelén Durán, alineada con el gobernador, y el senador Mario Ishii presentó una iniciativa similar.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/kicillof-y-el-kirchnerismo-cuentan-con-pocos-aliados-opositores-dispuestos-a-darles-los-votos-para-nid13122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/3WWSIP4CU5C4VC3JFNSJNADLU4.jpg?auth=06e45d2ca1e88e0388ad8fcbd0c505562b1eb866ae76374342fa1d720c24a2d0&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:15",
+     "autor": "Javier Fuego Simondet",
+     "titulo_original": "Kicillof y el kirchnerismo cuentan con pocos aliados opositores dispuestos a darles los votos para las reelecciones indefinidas"
+    },
+    {
+     "id": "IB-18",
+     "titulo": "gerardo morales reaparece en jujuy y cuestiona a sadir",
+     "resumen": "Tras un período radicado en Shenzhen, China, donde instaló una consultora minera, el exgobernador Gerardo Morales volvió a la escena política jujeña y asumió como presidente de la convención radical. Criticó la gestión de su sucesor, Carlos Sadir, y descartó cualquier acuerdo con La Libertad Avanza.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/12/14/gerardo-morales-reaparecio-en-jujuy-con-criticas-al-gobernador-sadir-y-pidio-internas-sin-libertarios/",
+     "imagen": "https://www.infobae.com/resizer/v2/VFEVKLPRDFGJXG4VT5M75D3ZJY.jpg?auth=b7c531394312db5620a382c4c494e0be2ea3c1534b5a4c7ed7a8a29fe46948a3&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "03:56",
+     "autor": "Luis Cáceres",
+     "titulo_original": "Gerardo Morales reapareció en Jujuy con críticas al gobernador Sadir y pidió internas sin libertarios"
+    },
+    {
+     "id": "CL-17",
+     "titulo": "milei llegó a miami para la cumbre del g20",
+     "resumen": "El Presidente aterrizó en Miami y se alojó en un club de golf de Donald Trump en Doral para las reuniones de líderes globales de lunes y martes. Busca un encuentro bilateral con el jefe de la Casa Blanca para reforzar el vínculo y posicionar a la Argentina como polo energético, además de una cena en Mar-a-Lago. Regresará al país el viernes.",
+     "relacionadas": [
+      {
+       "id": "LN-02",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de seis días y una cena con Donald Trump",
+       "url": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-presidente-llego-a-miami-con-una-agenda-de-seis-dias-y-nid14122026/"
+      },
+      {
+       "id": "AM-11",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Javier Milei llegó a EEUU para el G20 y buscará una nueva foto con Donald Trump",
+       "url": "https://www.ambito.com/politica/javier-milei-viaja-eeuu-el-g20-expectativa-una-reunion-donald-trump-y-medio-la-tension-el-reino-unido-n6355292"
+      },
+      {
+       "id": "IP-09",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Milei vuelve a los Estados Unidos: cumbre del G20 y actividades con Donald Trump",
+       "url": "https://www.iprofesional.com/politica/471957-milei-vuelve-a-los-estados-unidos-cumbre-del-g20-y-actividades-con-donald-trump"
+      }
+     ],
+     "url": "https://www.clarin.com/politica/milei-llego-miami-cumbre-g20-afianzar-relacion-donald-trump_0_FjgZCtDeX2.html",
+     "imagen": "https://www.clarin.com/img/2026/10/30/iflfWOJru_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "21:09",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Milei llegó a Miami para la Cumbre del G20 y afianzar la relación con Donald Trump"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "IB-25",
+     "titulo": "el gobierno espera dólares del fmi y de aysa para enero",
+     "resumen": "El ministro de Economía, Luis Caputo, espera esta semana el ingreso de divisas para reforzar al Tesoro antes del pago de 4.400 millones de dólares previsto para enero. Los fondos llegarían por un desembolso pendiente del FMI, sujeto al tratamiento de la tercera revisión del acuerdo a mediados de diciembre, y por la venta del 90% de las acciones de AySA. Para una empresa: la definición de estos ingresos es clave para la estabilidad cambiaria de cara al primer trimestre.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/12/14/ansiedad-financiera-los-dolares-que-llegan-esta-semana-para-afrontar-los-vencimientos-de-enero/",
+     "imagen": "https://www.infobae.com/resizer/v2/4UUGCCC73RC47CPV3OW3QIAO4A.JPG?auth=7df745230ae427c4c7e97d0f21b335282e3f990f334ff420675955813467bbba&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "03:18",
+     "autor": "Lucrecia Eterovich",
+     "titulo_original": "Ansiedad financiera: los dólares que llegan esta semana para afrontar los vencimientos de enero"
+    },
+    {
+     "id": "IB-23",
+     "titulo": "el indec difunde el martes la inflación de noviembre",
+     "resumen": "Las consultoras privadas proyectan una desaceleración de entre 1,6% y 1,8% frente al 2,2% de octubre, aunque el año cerraría por encima del 30% acumulado. El IPC de la Ciudad de Buenos Aires, dato adelantado, marcó su menor avance en 15 meses por la caída de precios estacionales y la moderación de alimentos; en base a ese registro, algunas consultoras prevén un IPC nacional del 1,7%.",
+     "relacionadas": [
+      {
+       "id": "AM-16",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Inflación de noviembre: tras el dato de CABA, consultoras recalibran pronósticos y prevén un IPC del 1,7%",
+       "url": "https://www.ambito.com/economia/inflacion-noviembre-el-dato-caba-consultoras-recalibran-pronosticos-y-preven-un-ipc-del-17-n6355053"
+      }
+     ],
+     "url": "https://www.infobae.com/economia/2026/12/14/inflacion-de-noviembre-el-dato-que-se-conocera-esta-semana-y-que-se-proyecta-para-diciembre/",
+     "imagen": "https://www.infobae.com/resizer/v2/ZXX6R2MSNFDPBMZPEJHMFODBFI.JPG?auth=da3a0ab61f24c0f0ff6b3596a9eb183b16ca2ab0357d817e9087363e0231be9e&smart=true&width=900&height=621",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "03:19",
+     "autor": "Lucrecia Eterovich",
+     "titulo_original": "Inflación de noviembre: el dato que se conocerá esta semana y qué se proyecta para diciembre"
+    },
+    {
+     "id": "LN-17",
+     "titulo": "se frenó una fuente clave de dólares para el bcra",
+     "resumen": "En noviembre, por primera vez desde marzo, las empresas y provincias no emitieron deuda en dólares bajo ley extranjera, tras haber liquidado 19.200 millones de dólares en el último año según GMA Capital. El Banco Central apuesta ahora a la liquidación de la cosecha fina y al superávit energético récord para sumar reservas en los próximos meses.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/economia/se-freno-una-fuente-clave-de-dolares-y-el-bcra-apuesta-a-la-cosecha-fina-nid13122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/NGW3KLLVOVC4JLEBHSO2FNY47A.jpg?auth=d487f8aa426b75fc67434ecea2f47db5a870969919d1f2baa843df0d218479ce&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:51",
+     "autor": "Agustín Maza",
+     "titulo_original": "Se frenó una fuente clave de dólares y el BCRA apuesta a la cosecha fina"
+    },
+    {
+     "id": "CR-03",
+     "titulo": "cae el stock de plazos fijos del sector privado",
+     "resumen": "Los depósitos a plazo fijo del sector privado bajaron 0,3% real en noviembre, tras tres meses consecutivos de crecimiento, según el informe monetario del Banco Central. La caída se explica por menores tenencias de personas humanas. La tasa TAMAR se ubicó en 23,9% a fin de mes, con una leve baja.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/cae-el-stock-de-plazos-fijos-y-aparecen-opciones-mas-atractivas-para-los-pesos/",
+     "imagen": "https://www.cronista.com/resizer/v2/VTQUNECD4BCBHDMFHDWMCC5WYY.jpeg?auth=da4ba7129b5ac8eb1f24b9fd30623e4aefa0a2a09e63e1374b67ef670b706e17&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:00",
+     "autor": "Mariano Gorodisch",
+     "titulo_original": "Cae el stock de plazos fijos y aparecen opciones más atractivas para los pesos"
+    },
+    {
+     "id": "CR-05",
+     "titulo": "el superávit fiscal de 2027 exigirá más recortes",
+     "resumen": "El Gobierno encaminaría 2026 con un superávit primario del 1,3% del PBI, apenas debajo del 1,4% pactado con el FMI. Según el IERAL, sostener la meta en 2027 implicaría una caída del 2% anual real en el gasto primario, con un alza del 2% en las erogaciones indexadas (jubilaciones, AUH y pensiones) y un recorte del 6,4% en el gasto no automático, que incluye subsidios. Para una empresa: el ajuste fiscal seguirá condicionando la demanda y los plazos de pago del sector público.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/menos-margen-para-el-ajuste-los-puntos-criticos-para-sostener-el-superavit-fiscal-en-2027/",
+     "imagen": "https://www.cronista.com/resizer/v2/PN4B4WS6BZDV3OAPA2GDVVPIYA.jpg?auth=b6d8190116d747d00844e22a9f6cb06b77bd21f50acedae7b500abc39da9ba1f&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:00",
+     "autor": "Matías Rufino",
+     "titulo_original": "Menos margen para el ajuste: los puntos críticos para sostener el superávit fiscal en 2027"
+    },
+    {
+     "id": "CL-10",
+     "titulo": "el bcra impulsa un sistema de finanzas abiertas",
+     "resumen": "El Banco Central avanza con un esquema que permitirá compartir el historial financiero de los clientes entre entidades, facilitando la competencia de jugadores como Mercado Pago y Revolut. La apuesta oficial es bajar el costo de los préstamos y expandir el crédito. Para una empresa: mayor competencia bancaria podría traducirse en mejores condiciones de financiamiento de capital de trabajo.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/economia/banco-central-avanza-cambio-sistema-hara-facil-competencia-nuevos-jugadores-mercado-pago-revolut_0_ggIpYad2EX.html",
+     "imagen": "https://www.clarin.com/img/2026/12/10/sbFz90uYa_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "06:02",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El Banco Central avanza con un cambio de sistema que hará más fácil la competencia para los nuevos jugadores como Mercado Pago y Revolut"
+    },
+    {
+     "id": "CL-24",
+     "titulo": "caputo viajó al g20 con expectativa de reunirse con bessent",
+     "resumen": "El ministro de Economía acompaña a Milei en la cumbre de Miami, donde el secretario del Tesoro de Estados Unidos, Scott Bessent, encabeza la agenda económica. El Gobierno busca despejar dudas sobre el swap con Estados Unidos y sumar dólares a las reservas.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/economia/caputo-viajo-g20-expectativas-encuentro-bessent_0_4vEu5ZhNPI.html",
+     "imagen": "https://www.clarin.com/img/2026/12/04/ps0IHOgT3_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "19:08",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Caputo viajó al G20 y hay expectativas de un encuentro con Bessent"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "IP-10",
+     "titulo": "hyundai tomó el control de su filial argentina",
+     "resumen": "La casa matriz surcoreana adquirió la participación que tenían el grupo japonés Sojitz y socios locales en la operación argentina. La compañía anticipó que esto acelerará la llegada de más modelos híbridos y eléctricos al mercado local.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/autos/471956-hyundai-tomo-el-control-de-su-filial-argentina-y-traera-mas-autos-hibridos-y-electricos",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/12/589221.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "19:52",
+     "autor": "",
+     "titulo_original": "Hyundai tomó el control de su filial argentina y traerá más autos híbridos y eléctricos"
+    },
+    {
+     "id": "CR-04",
+     "titulo": "se cierra la ola de salida de multinacionales del país",
+     "resumen": "Diego Bleger, presidente de KPMG Argentina desde octubre, sostiene que la ventana de oportunidad para que las multinacionales abandonaran el país se cerró y que las que decidieron quedarse ya no tienen los mismos incentivos para irse. La incertidumbre electoral demoró desembolsos sin llegar a paralizarlos, aunque la Argentina recuperó protagonismo en las conversaciones de inversores.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/el-mapa-empresarial-que-viene-las-multis-que-se-quedan-extranjeros-que-relojean-y-companias-que-pusieron-segunda/",
+     "imagen": "https://www.cronista.com/resizer/v2/XGYQJGPBEBATJPRLDZEVZC7NEM.png?auth=640c25b8bd3b17a8e14b2ba687763dd92f0a1f77d533478e5025322f8e33e0b1&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:00",
+     "autor": "Ricardo Quesada",
+     "titulo_original": "El mapa empresarial que viene: las multis que se quedan, extranjeros que “relojean” y compañías que pusieron “segunda”"
+    },
+    {
+     "id": "CR-06",
+     "titulo": "la minería crece en exportaciones pero pierde empresas",
+     "resumen": "Las exportaciones mineras alcanzaron un récord de 7.455 millones de dólares entre enero y octubre, un alza de 52,5% interanual, según Aleph Energy. Sin embargo, el sector tiene 57 empresas menos que un año atrás, con cierres de establecimientos y reducción de turnos pese a las megainversiones del RIGI.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/un-sector-con-megainversiones-pierde-empresas-la-dualidad-de-la-nueva-estrella-argentina/",
+     "imagen": "https://www.cronista.com/resizer/v2/3BDFT6SOJ5E5LJ7MPTHB3RW7JY.jpg?auth=16ce73b51e94d4cbec799c430edcb6b5ff7c7e7b49785b57d442c938319b1efb&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:00",
+     "autor": "Belén Ehuletche",
+     "titulo_original": "Un sector con megainversiones pierde empresas: la dualidad de la nueva estrella argentina"
+    },
+    {
+     "id": "CR-15",
+     "titulo": "pae amplía sus inversiones petroleras en chubut",
+     "resumen": "El CEO de Pan American Energy, Marcos Bulgheroni, confirmó una inversión superior a 1.000 millones de dólares para recuperación terciaria de hidrocarburos convencionales en Chubut y otros 250 millones de dólares en un piloto no convencional en la formación D-129, en la Cuenca del Golfo San Jorge. Una primera cuadrilla de trabajadores petroleros de Comodoro Rivadavia viajará a Estados Unidos para capacitarse.",
+     "relacionadas": [
+      {
+       "id": "AM-12",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "PAE ratificó inversiones de u$s1.000 millones en Chubut y profundiza la exploración en la formación D-129",
+       "url": "https://www.ambito.com/energia/pae-ratifico-inversiones-us1000-millones-chubut-y-profundiza-la-exploracion-la-formacion-d-129-n6355427"
+      }
+     ],
+     "url": "https://www.cronista.com/negocios/pae-avanza-con-una-nueva-etapa-petrolera-para-sus-inversiones-en-chubut/",
+     "imagen": "https://www.cronista.com/resizer/v2/XQHIN6BFC5CALO7Y7AJGOP6FS4.jpeg?auth=20abc7f8f99f6d247f9a3997687a3cce62a0505cd4f21e75ed0093214d8e4bb7&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "17:15",
+     "autor": "Equipo Negocios",
+     "titulo_original": "PAE avanza con una nueva etapa petrolera para sus inversiones en Chubut"
+    },
+    {
+     "id": "IP-01",
+     "titulo": "empresas aprovechan valuaciones bajas para recomprar sus propias acciones",
+     "resumen": "En las últimas semanas se acumularon recompras de acciones de grandes compañías en el Merval, que buscan aprovechar valuaciones que, según los balances, no se condicen con los resultados. La tendencia acompaña los anuncios de recompra que viene impulsando el propio Gobierno.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/economia/471880-grandes-empresas-recompran-sus-propias-acciones-a-precio-de-liquidacion",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/11/607053.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "07:00",
+     "autor": "",
+     "titulo_original": "No solo Milei quiere recomprar: ahora grandes empresas adquieren sus propias acciones"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Impuestos, laboral y normativa",
+   "notas": [
+    {
+     "id": "IP-03",
+     "titulo": "aguinaldo de diciembre: los errores más frecuentes",
+     "resumen": "El medio aguinaldo (SAC) debe pagarse hasta el 18 de diciembre y representa el cierre más exigente del año para estudios contables y áreas de Recursos Humanos. La nota repasa los casos que más errores generan en su liquidación.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/impuestos/471971-aguinaldo-de-diciembre-los-casos-que-mas-errores-generan-y-como-controlarlos",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpeg/2026/12/631798.jpeg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "06:16",
+     "autor": "",
+     "titulo_original": "Aguinaldo de diciembre: los casos que más errores generan y cómo controlarlos"
+    },
+    {
+     "id": "IP-04",
+     "titulo": "ya se puede validar el id fal en arca",
+     "resumen": "Los empleadores que eligieron su fondo de cese laboral deben ingresar a Simplificación Registral de ARCA, revisar los datos del ID FAL y completar la aceptación correspondiente, según el paso a paso publicado.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/impuestos/471970-ya-se-puede-validar-el-id-fal-en-mplificacion-registral-de-arca-el-paso-a-paso",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/05/574960.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "06:04",
+     "autor": "",
+     "titulo_original": "Ya se puede validar el ID FAL en Simplificación Registral de ARCA: el paso a paso"
+    },
+    {
+     "id": "AM-14",
+     "titulo": "caba modifica las normas para responsables sustitutos de impuestos",
+     "resumen": "La Legislatura porteña sancionó cambios al Código Fiscal que regirán desde el período fiscal 2027, con nuevas disposiciones sobre la responsabilidad sustituta frente a servicios digitales prestados desde el exterior y por contribuyentes no residentes. Para una empresa: quienes contraten servicios digitales del exterior deberán revisar sus obligaciones de retención bajo el nuevo régimen.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/novedades-fiscales/caba-reformulo-la-normativa-quienes-deben-actuar-como-responsables-sustitutos-incluso-servicios-digitales-n6355421",
+     "imagen": "https://media.ambito.com/p/787aa490af0ef2f8c659825e00a19439/adjuntos/239/imagenes/043/727/0043727684/1200x675/2146x1043:2166x1063/impuestos-arca-ganancias-ingresos-brutos.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "17:42",
+     "autor": "",
+     "titulo_original": "CABA modificó las normas para los responsables sustitutos de impuestos: qué pasa con los servicios digitales"
+    },
+    {
+     "id": "IP-15",
+     "titulo": "empleadas domésticas: las claves de las vacaciones de verano",
+     "resumen": "Las trabajadoras de casas particulares tienen derecho a vacaciones pagas incluso si trabajan por hora, según establece la ley. La nota detalla cinco puntos sobre cuándo y cómo deben abonarse.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/actualidad/471947-empleadas-domesticas-las-5-claves-sobre-las-vacaciones-de-verano",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/10/627497.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "15:54",
+     "autor": "",
+     "titulo_original": "Empleadas domésticas: las 5 claves sobre las vacaciones de verano"
+    }
+   ],
+   "id": "impuestos-laboral-y-normativa"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "notas": [
+    {
+     "id": "IB-24",
+     "titulo": "cerró la última línea de aires acondicionados fabricada en tierra del fuego",
+     "resumen": "La planta de la ex Aires del Sur, en el parque industrial de Río Grande, cerró su línea de placas electrónicas, que la empresa reemplazará por importaciones desde China. La compañía reubicó a 33 trabajadores afectados por el cierre. Para una empresa: el caso anticipa cómo la apertura importadora presiona a la industria local de electrodomésticos y climatización, un insumo relevante para la construcción y el equipamiento del hogar.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/12/14/cerro-una-linea-de-produccion-de-acondicionadores-de-aire-polemica-por-la-ultima-placa-fabricada-en-tierra-del-fuego/",
+     "imagen": "https://www.infobae.com/resizer/v2/CDFG53UEMVG3HNVY4264NEHVRE.jpg?auth=d7e81d9e81a4da685999ca299be87a3b5a22f8692f4e67b7c4eaec69b75c1899&smart=true&width=900&height=473",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "03:19",
+     "autor": "",
+     "titulo_original": "Cerró una línea de producción de acondicionadores de aire: polémica por la última placa fabricada en Tierra del Fuego"
+    },
+    {
+     "id": "IP-07",
+     "titulo": "mostaza abrió un local frente al obelisco tras diez años de búsqueda",
+     "resumen": "La cadena de hamburguesas nacional inauguró un local en la esquina opuesta al Obelisco, un predio que buscaba desde hacía una década. La apertura se promocionó con una lona con la frase El Obelisco es argentino.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/471959-tras-10-anos-de-busqueda-mostaza-abre-un-local-en-iconica-esquina-de-argentina",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/05/616225.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "21:52",
+     "autor": "",
+     "titulo_original": "Tras 10 años de búsqueda, Mostaza abre un local en icónica esquina de Argentina"
+    },
+    {
+     "id": "IP-08",
+     "titulo": "argentina es el segundo país con más fraude virtual de américa latina",
+     "resumen": "Según un informe de Sumsub, aunque la tasa promedio de estafas cayó 29% en la región, Argentina lidera los ataques en validaciones sin DNI y crecen los fraudes que usan inteligencia artificial. Para una empresa: el dato es relevante para comercios que operan con validación de identidad en pagos y financiación al consumo.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/actualidad/471958-estafas-virtuales-argentina-es-el-segundo-pais-con-mas-fraude-de-america-latina",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/05/616922.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "21:19",
+     "autor": "",
+     "titulo_original": "Estafas virtuales: Argentina es el segundo país con más fraude de América Latina"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Management y finanzas corporativas",
+   "notas": [
+    {
+     "id": "CR-02",
+     "titulo": "jp morgan define su estrategia de inversión para 2027",
+     "resumen": "Nur Cristiani, responsable de Estrategia de Inversiones para América latina de JP Morgan Private Bank, anticipa que en 2027 habrá mayor competencia por el capital, con tasas de interés más altas a nivel global por la demanda de financiamiento de empresas de inteligencia artificial y de gobiernos con déficits crecientes. La ejecutiva mantiene una visión optimista sobre América latina y señaló qué le falta a la Argentina para captar más interés de los inversores.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/la-cartera-de-jp-morgan-para-los-grandes-patrimonios-que-cambia-con-la-ia-los-bonos-y-el-oro/",
+     "imagen": "https://www.cronista.com/resizer/v2/DEN6YXUCM5GS5CXZCC3UVMQ5UQ.png?auth=9ed137eadaee7fcf821db597185fcafc013dc7cca887aee0eb0a510a87636776&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:22",
+     "autor": "Ariel Cohen",
+     "titulo_original": "La cartera de J.P. Morgan para los grandes patrimonios: ¿qué cambia con la IA, los bonos y el oro?"
+    },
+    {
+     "id": "CL-25",
+     "titulo": "mercado banco busca ser la punta de lanza de la expansión en américa latina",
+     "resumen": "Con la autorización del Banco Central para operar como banco, la compañía de Marcos Galperin espera replicar en otros países de la región la experiencia argentina, apuntando a ocupar en la banca digital el lugar que tienen Santander o BBVA en la banca tradicional.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/economia/mercado-banco-argentina-punta-lanza-expansion-toda-america-latina_0_mw3MPsszs1.html",
+     "imagen": "https://www.clarin.com/img/2025/12/09/Z_Zzeb0w0_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "17:52",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Mercado Banco: Argentina será la punta de lanza para la expansión en toda América latina"
+    }
+   ],
+   "id": "management-y-finanzas-corporativas"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "IB-26",
+     "titulo": "un terremoto de magnitud 5,8 dejó al menos 61 muertos en china",
+     "resumen": "El sismo sacudió la provincia de Gansu, en el noroeste de China, a las 5.13 de la madrugada local, con epicentro en el condado montañoso de Huining a 10 kilómetros de profundidad. Dejó al menos 61 muertos y 121 heridos, según medios estatales, mientras continúan las tareas de rescate entre los escombros con nieve y bajas temperaturas.",
+     "relacionadas": [
+      {
+       "id": "CL-13",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Un terremoto de magnitud 5,8 sacudió el noroeste de China y hay al menos 61 muertos",
+       "url": "https://www.clarin.com/mundo/terremoto-magnitud-58-sacudio-noroeste-china-39-muertos_0_3BFVvKHX8E.html"
+      },
+      {
+       "id": "LN-04",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Un poderoso terremoto de magnitud 5,8 sacudió el norte de China: al menos 61 muertos y 121 heridos",
+       "url": "https://www.lanacion.com.ar/el-mundo/un-poderoso-terremoto-en-el-norte-de-china-deja-al-menos-61-muertos-y-88-heridos-nid14122026/"
+      }
+     ],
+     "url": "https://www.infobae.com/america/mundo/2026/12/14/un-terremoto-de-magnitud-58-dejo-al-menos-61-muertos-en-china-los-rescatistas-buscan-sobrevivientes-entre-los-escombros/",
+     "imagen": "https://www.infobae.com/resizer/v2/A7ZBPADTKJCW7NXDY5YNHRKJLE.jpg?auth=32f80279f16d115cfbcb5703417e012d31e1c57b6237f23915b7880445c8df54&smart=true&width=900&height=583",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "02:40",
+     "autor": "",
+     "titulo_original": "Un terremoto de magnitud 5,8 dejó al menos 61 muertos en China: los rescatistas buscan sobrevivientes entre los escombros"
+    },
+    {
+     "id": "IB-17",
+     "titulo": "trump reúne a los líderes del g20 en miami en medio de tensiones comerciales",
+     "resumen": "La cumbre, que se extiende hasta el martes en el complejo Trump National Doral, está marcada por las tensiones comerciales y la guerra de Rusia contra Ucrania, con pocas expectativas de acuerdos concretos. La eventual participación virtual de Vladimir Putin generó inquietud en capitales europeas, mientras que el líder chino Xi Jinping llegó a Florida el domingo.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2026/12/14/trump-reune-en-miami-a-los-lideres-del-g20-en-una-cumbre-marcada-por-las-tensiones-comerciales-y-la-guerra-en-ucrania/",
+     "imagen": "https://www.infobae.com/resizer/v2/SMQLOIYYBRAPHPYF5RJM6MO66A.jpg?auth=48318fdef043f84e1b5574ec9959c72da1b535fe9acdbdf5a56d75e898c7c04c&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "04:00",
+     "autor": "",
+     "titulo_original": "Trump reúne en Miami a los líderes del G20 en una cumbre marcada por las tensiones comerciales y la guerra en Ucrania"
+    },
+    {
+     "id": "LN-25",
+     "titulo": "seis militares murieron en un ataque con drones en colombia",
+     "resumen": "El atentado, atribuido preliminarmente al Ejército de Liberación Nacional, ocurrió en el municipio de Ábrego, departamento de Norte de Santander, zona fronteriza con Venezuela y parte de la región del Catatumbo. Otros cuatro militares resultaron heridos, en una jornada con múltiples ataques en distintas regiones de Colombia.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/el-mundo/colombia-seis-militares-murieron-en-un-ataque-con-drones-explosivos-en-una-region-fronteriza-con-nid13122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/NHRMHZPJR5ACFMX2FHRA5NBSU4.jpg?auth=e78e406ac79c3b641d0b54afd2c5006bd90be09b7629f428f515a546ea1be03b&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "16:01",
+     "autor": "",
+     "titulo_original": "Colombia: seis militares murieron en un ataque con drones explosivos en una región fronteriza con Venezuela"
+    },
+    {
+     "id": "CL-22",
+     "titulo": "a un año de la captura de maduro, ee.uu. consolida su control sobre venezuela",
+     "resumen": "Tras deponer al mandatario chavista el 3 de enero pasado, Donald Trump instaló a Delcy Rodríguez como líder interina de Venezuela. El canciller estadounidense Marco Rubio supervisa las decisiones centrales del país y los ingresos por la venta de crudo.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/mundo/ano-captura-nicolas-maduro-estados-unidos-consolida-control-politico-petrolero-venezuela_0_2iO3IOvUfh.html",
+     "imagen": "https://www.clarin.com/img/2026/12/09/kWaigD4wo_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "19:40",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "A un año de la captura de Nicolás Maduro, Estados Unidos consolida su control político y petrolero sobre Venezuela"
+    },
+    {
+     "id": "IB-02",
+     "titulo": "israel aprueba la comisión de investigación de los ataques del 7 de octubre",
+     "resumen": "El Gobierno del nuevo primer ministro israelí, Gadi Eisenkot, aprobó la creación de una comisión estatal de investigación sobre los ataques de Hamás del 7 de octubre de 2023. El Ejecutivo enmarcó la decisión en la necesidad de esclarecer errores de seguridad de la última década para que no se repita un hecho similar.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/agencias/2026/12/14/el-gobierno-de-eisenkot-aprueba-la-comision-de-investigacion-de-los-ataques-del-7-o/",
+     "imagen": "https://www.infobae.com/resizer/v2/LMCCB5OJWJGX7MZIUYDWBFMP54.jpg?auth=d920825931ea0d77c58e3c6282f2f81a7b000005d55d497fa867d508192440da&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "07:02",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "El Gobierno de Eisenkot aprueba la comisión de investigación de los ataques del 7-O"
+    },
+    {
+     "id": "IB-16",
+     "titulo": "el líbano enfrenta una escalada de hezbollah contra el estado",
+     "resumen": "Según el análisis, la organización proiraní lleva más de diez días de confrontación con el Estado libanés y movilizó efectivos para cercar Beirut y bloquear el puerto y el aeropuerto de la capital, en medio de causas judiciales en su contra. El texto sostiene que Hezbollah cometió un error estratégico al amenazar a la población civil libanesa.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/opinion/2026/12/14/quien-no-fue-capaz-de-defender-su-tierra-carece-de-autoridad-para-amenazar-a-su-propio-pueblo/",
+     "imagen": "https://www.infobae.com/resizer/v2/OEUO2DN3ANFWTHZUDNTRQNFFUM.JPG?auth=9b91966004f8ea01bfbb55aa6deebc99ef75b0ba576d53c6e62f289935c5772f&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "04:00",
+     "autor": "George Chaya",
+     "titulo_original": "Quien no fue capaz de defender su tierra carece de autoridad para amenazar a su propio pueblo"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Europa y geopolítica",
+   "notas": [
+    {
+     "id": "GC-01",
+     "titulo": "le grand continent llama a construir una europa de naciones encordadas",
+     "resumen": "El exprimer ministro francés que negoció la salida del Reino Unido de la Unión Europea propone, a partir de la experiencia del Brexit, pensar el poder europeo bajo la metáfora alpina de encordarse: ningún país debería avanzar solo frente a los grandes desafíos geopolíticos. El análisis plantea esa cohesión como condición para sostener la autonomía de Europa frente a las principales potencias globales.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/12/14/hay-que-construir-europa-de-naciones-libres-y-encordadas/",
+     "imagen": null,
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "03:56",
+     "autor": "Louis Puel",
+     "titulo_original": "Hay que construir una Europa de naciones libres y encordadas"
+    }
+   ],
+   "id": "europa-y-geopolitica"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "IB-01",
+     "titulo": "fred vasseur renunció como jefe de ferrari en fórmula 1",
+     "resumen": "El francés presentó su dimisión con efecto inmediato después de cuatro temporadas al frente de la Scuderia Ferrari, entre 2023 y 2026, en las que sumó ocho victorias de Grandes Premios, en medio de tensión interna entre Charles Leclerc y Lewis Hamilton. El CEO de Ferrari, Benedetto Vigna, asumirá de forma interina la conducción del equipo mientras se busca un sucesor antes del inicio de la temporada 2027.",
+     "relacionadas": [
+      {
+       "id": "LN-03",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Ferrari anunció la renuncia de Fred Vasseur como jefe de equipo de Fórmula 1",
+       "url": "https://www.lanacion.com.ar/deportes/ferrari-anuncio-la-renuncia-de-fred-vasseur-como-jefe-de-equipo-de-formula-1-nid14122026/"
+      },
+      {
+       "id": "IB-06",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Frédéric Vasseur renuncia como director de equipo y director general de Ferrari",
+       "url": "https://www.infobae.com/america/agencias/2026/12/14/frederic-vasseur-renuncia-como-director-de-equipo-y-director-general-de-ferrari/"
+      }
+     ],
+     "url": "https://www.infobae.com/deportes/2026/12/14/impacto-en-la-formula-1-el-director-de-ferrari-fred-vasseur-renuncio-a-su-cargo-tras-la-crisis-interna-que-se-desato-entra-leclerc-y-hamilton/",
+     "imagen": "https://www.infobae.com/resizer/v2/IGLA6BEZVNBZPCMWYFDCL2BXOI.jpg?auth=646ed9c0db4ae4c3b1faaa65f95aef439afc543be3139953d863b960b67e2353&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "07:02",
+     "autor": "",
+     "titulo_original": "Impacto en la Fórmula 1: el director de Ferrari Fred Vasseur renunció a su cargo tras la crisis interna que se desató entra Leclerc y Hamilton"
+    },
+    {
+     "id": "LN-12",
+     "titulo": "mastantuono falló un penal clave y fiorentina perdió en parma",
+     "resumen": "En un domingo caliente del fútbol italiano, el exjugador de River tuvo el empate en sus pies con un penal sobre el final, pero erró tanto la ejecución como el rebote. Fiorentina cayó 1 a 0 ante Parma, equipo que arrancaba el partido en zona de descenso. Además, Lazio le ganó el clásico a Roma en una jornada con el ambiente caldeado.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/serie-a-del-penal-y-rebote-que-fallo-mastantuono-al-golazo-de-soule-que-fue-anulado-via-var-por-una-nid13122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/QBSOMM4MWBFQDG57I6ONBGWCJ4.JPG?auth=b6446d06f8616730528c255198fcdc20bb1914cabfa4d934697d9c9b99819131&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "18:07",
+     "autor": "",
+     "titulo_original": "Serie A: del penal (y rebote) que falló Mastantuono al golazo de Soulé que fue anulado vía VAR por una mano de Dybala"
+    },
+    {
+     "id": "CL-14",
+     "titulo": "el estado del césped platense reavivó el debate por la gestión del estadio",
+     "resumen": "Un informe sobre el partido entre River y Rosario Central reveló errores de cálculo y malas decisiones agronómicas detrás del deterioro del campo de juego del estadio de La Plata, agravados por la negativa a trabajar en domingos y feriados. El contraste con el buen estado que mostró durante el Mundial Sub 20 expuso el impacto de la desidia organizativa.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/river-vs-rosario-central-informe-confidencial-cesped-estadio-plata-desastre-trasfondo-foto-tapia-kicillof_0_of5j0UhIiA.html",
+     "imagen": "https://www.clarin.com/img/2026/12/14/adj08hNqz_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "21:52",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "River vs. Rosario Central, informe confidencial: por qué el césped del estadio de La Plata fue un desastre y el trasfondo de la foto entre Tapia y Kicillof"
+    },
+    {
+     "id": "AM-09",
+     "titulo": "luciano nakis es el nuevo presidente de independiente",
+     "resumen": "El candidato de la Lista Roja se impuso a Gastón Gaudio en una elección pareja que marcó un récord de participación, con más de 21.000 socios votando. Nakis conducirá al club de Avellaneda en el período 2026-2030 junto a Federico Di Pace y Daniel Bertoni, y sumará a Sergio Agüero para los acuerdos comerciales e internacionales.",
+     "relacionadas": [
+      {
+       "id": "CL-15",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Elecciones en Independiente: Luciano Nakis, el secanucas de Tapia, superó a Gastón Gaudio y es el nuevo presidente del Rojo",
+       "url": "https://www.clarin.com/deportes/elecciones-independiente-luciano-nakis-secanucas-tapia-supero-gaston-gaudio-nuevo-presidente-rojo_0_LtRr6ivoya.html"
+      },
+      {
+       "id": "LN-14",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Enrique Sacco, sobre Independiente: “El club se quedó en el tiempo y hay que cambiarlo”",
+       "url": "https://www.lanacion.com.ar/deportes/enrique-sacco-sobre-independiente-el-club-se-quedo-en-el-tiempo-y-hay-que-cambiarlo-nid13122026/"
+      }
+     ],
+     "url": "https://www.ambito.com/deportes/elecciones-independiente-cinco-candidatos-disputan-la-presidencia-del-club-avellaneda-n6355375",
+     "imagen": "https://media.ambito.com/p/a7faf810bd07fe87d29957cae96860b7/adjuntos/239/imagenes/043/831/0043831799/1200x675/596x288:616x308/nakis-independiente.jpeg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "21:41",
+     "autor": "",
+     "titulo_original": "Luciano Nakis ganó las elecciones y es el nuevo presidente de Independiente"
+    },
+    {
+     "id": "AM-13",
+     "titulo": "italia se consagró campeón del mundial sub-17",
+     "resumen": "La selección italiana venció 3 a 1 a España en Qatar, cerró el torneo invicta y conquistó su primera corona mundial en la categoría, tras haberse quedado también con el Campeonato Europeo Sub-17.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/deportes/italia-vencio-espana-y-se-consagro-campeon-del-mundial-sub-17-primera-vez-su-historia-n6355425",
+     "imagen": "https://media.ambito.com/p/7bebc8d14aa62cea42f706f6992741f8/adjuntos/239/imagenes/043/831/0043831573/1200x675/smart/italia-campeon-mundial-sub-17.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "17:54",
+     "autor": "",
+     "titulo_original": "Italia venció a España y se consagró campeón del Mundial Sub-17 por primera vez en su historia"
+    },
+    {
+     "id": "IB-22",
+     "titulo": "river apunta a reforzar el plantel para la libertadores 2027",
+     "resumen": "Tras asegurar la clasificación a la Copa Libertadores 2027 con el título del Torneo Clausura ante Rosario Central, la dirigencia de River busca incorporar entre cuatro y cinco futbolistas para corregir necesidades puntuales del plantel. El presidente Stéfano Di Carlo descartó una renovación masiva como la de este año, que incluyó a Nicolás Otamendi, Thiago Almada y Ángel Correa.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2026/12/14/tras-ser-campeon-los-refuerzos-que-buscara-river-plate-para-afrontar-la-copa-libertadores-2027/",
+     "imagen": "https://www.infobae.com/resizer/v2/V7XHSORB2NAGHIHQHSNU4KOJIA.JPG?auth=6e33080f5563f24b19ed5c709fc4189f094adba567d6f3dab8a693871a6b7e96&smart=true&width=900&height=640",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "03:43",
+     "autor": "Juan Franco Gagliardi",
+     "titulo_original": "Tras ser campeón, los refuerzos que buscará River Plate para afrontar la Copa Libertadores 2027"
+    },
+    {
+     "id": "CL-19",
+     "titulo": "cipolletti ascendió a la primera nacional en el año de su centenario",
+     "resumen": "El club rionegrino venció 2 a 0 a Olimpo en La Visera de Cemento y cerró la final de la Reválida del Federal A con un global de 3 a 0. El ascenso llega en el año del centenario institucional, tras 25 años sin jugar en esa categoría.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/cipolletti-mejor-festejo-centenario-vencio-olimpo-vuelve-primera-nacional-despues-25-anos_0_rlYLHYZbyg.html",
+     "imagen": "https://www.clarin.com/img/2026/12/13/kUFTKbVa5_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "20:18",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Cipolletti y el mejor festejo por su centenario: venció a Olimpo y vuelve a la Primera Nacional después de 25 años"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "LN-18",
+     "titulo": "los pioneros del avistaje de ballenas en puerto pirámides",
+     "resumen": "Jorge Tito Bottazzi fue uno de los pioneros del avistaje de ballenas en Puerto Pirámides, en la península Valdés, Chubut, y hoy sus hijos Miguel y Romina continúan el legado familiar. La actividad, que atrae visitantes durante la temporada de avistaje, surgió del contacto cercano entre la familia y los ejemplares de ballena franca austral que se acercan a las costas de la zona.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/sociedad/los-hermanos-bottazzi-una-infancia-de-aventura-entre-los-gigantes-del-mar-que-marco-una-pasion-para-nid13122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/XZNMT67NTBBOROYIMKRXOAHDQQ.jpeg?auth=acf8ffd9338fcd6cd6740fc2e0c8c6df9abfc03f12ae620ca4fde46b44bf16c8&smart=true&width=900&height=659",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:46",
+     "autor": "Constanza Erika Garcia",
+     "titulo_original": "Los hermanos Bottazzi: una infancia de aventura entre los gigantes del mar que marcó una pasión para toda la vida"
+    },
+    {
+     "id": "IP-05",
+     "titulo": "río de janeiro cobrará un nuevo impuesto a los turistas",
+     "resumen": "La Cámara Municipal de Río de Janeiro votó un cargo de 20 reales por noche durante los primeros siete días de estadía, que regirá desde 2027 en hoteles y alquileres temporarios. La medida impactará directamente en los turistas argentinos que elijan ese destino brasileño.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/turismo/471962-rio-de-janeiro-cobrara-un-nuevo-impuesto-por-noche-que-deberan-pagar-turistas-argentinos",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/10/626978.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "00:10",
+     "autor": "",
+     "titulo_original": "Río de Janeiro cobrará un nuevo impuesto por noche que deberán pagar turistas argentinos"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "IB-13",
+     "titulo": "arrancó el trambus que une aeroparque con nueva pompeya",
+     "resumen": "La Ciudad de Buenos Aires estrenó su primer corredor de transporte público 100% eléctrico, que conecta Nueva Pompeya con Aeroparque a lo largo de 20 kilómetros y atraviesa ocho barrios porteños. Con una frecuencia de cuatro minutos en hora pico, promete reducir a menos de una hora trayectos que hoy superan los 90 minutos.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/2026/12/14/comienza-a-funcionar-hoy-el-trambus-que-conectara-aeroparque-con-nueva-pompeya/",
+     "imagen": "https://www.infobae.com/resizer/v2/AJDJGTYA3JEF7OA7RNFAUVIDZE.jpg?auth=e86780f008d5c77904a0e460717201ec4a2890c881af87a388bd3b5dc004cac6&smart=true&width=900&height=380",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "05:40",
+     "autor": "",
+     "titulo_original": "Comienza a funcionar hoy el TramBus que conectará Aeroparque con Nueva Pompeya"
+    },
+    {
+     "id": "CR-11",
+     "titulo": "un dnu habilita conocer los resultados de las pruebas aprender por escuela",
+     "resumen": "Un decreto publicado la semana pasada, impulsado por la ministra de Capital Humano, Sandra Pettovello, permite que las familias conozcan el resultado de las pruebas Aprender de la escuela de sus hijos, algo que la Ley de Educación Nacional prohibía desde hacía casi veinte años. La medida retoma un reclamo que Javier Milei ya había planteado en el proyecto de Ley Bases.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/columnistas/la-revolucion-silenciosa-que-se-viene-en-educacion-se-podra-ver-el-termometro-y-la-fiebre/",
+     "imagen": "https://www.cronista.com/resizer/v2/DRLECXXEAJBUJB5FGYE75FVJ5M.jpg?auth=ad9ea6c2f23f659723c3d92fea9d92fc71e7e8a0ee59ddeefd5d3be197830a32&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "19:53",
+     "autor": "Guillermo Laborda",
+     "titulo_original": "La revolución silenciosa que se viene en educación: se podrá ver el termómetro y la fiebre"
+    },
+    {
+     "id": "IB-14",
+     "titulo": "anmat prohibió un desinfectante por irregularidades",
+     "resumen": "El organismo prohibió en todo el país el alcohol etílico desinfectante de la marca Sanicol, de Laboratorio ALCOFRAC, tras detectar que la empresa no cuenta con habilitación nacional para elaborar productos domisanitarios y que su certificado bonaerense venció. La disposición 7787/2026, publicada en el Boletín Oficial, alcanza el uso, la venta, la publicidad y la distribución de todos los lotes hasta su regularización.",
+     "relacionadas": [
+      {
+       "id": "CL-11",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Prohibieron un alcohol desinfectante para uso doméstico: qué irregularidades detectó la ANMAT",
+       "url": "https://www.clarin.com/sociedad/prohibieron-alcohol-desinfectante-uso-domestico-irregularidades-detecto-anmat_0_k3uMsYW5DE.html"
+      }
+     ],
+     "url": "https://www.infobae.com/sociedad/2026/12/14/la-anmat-prohibio-un-desinfectante-de-superficie-por-graves-irregularidades/",
+     "imagen": "https://www.infobae.com/resizer/v2/V5NHW4SJQVCMDICJZH23YD3HPY.png?auth=84befe39601707cc0110e558739a301c4beea1b8176754b70f4bb8771072c7cb&smart=true&width=900&height=502",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "04:52",
+     "autor": "",
+     "titulo_original": "La ANMAT prohibió un desinfectante de superficie por graves irregularidades"
+    },
+    {
+     "id": "CL-23",
+     "titulo": "tormentas y destrozos en santa fe",
+     "resumen": "Una tormenta derribó una torre de telefonía y voló el techo de un club en la localidad de La Brava, cerca de San Javier, en el noreste de la provincia. La capital provincial y otras localidades de Santa Fe también sufrieron fuertes ráfagas de viento y lluvias intensas.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/sociedad/tormenta-destrozos-santa-fe-cayo-torre-telefonia-volo-techo-club-brava_0_VF0zVkgeCD.html",
+     "imagen": "https://www.clarin.com/img/2026/12/13/WDAWsHQJo_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "19:15",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Tormenta y destrozos en Santa Fe: se cayó una torre de telefonía y se voló el techo de un club en La Brava"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buen día. Este es el resumen de la mañana del lunes catorce de diciembre. El panorama del día está marcado por el Gobierno en dos frentes: afuera, con Javier Milei instalado en Miami para la cumbre del G20 y detrás de un encuentro bilateral con Donald Trump; y adentro, con una semana legislativa clave y la promulgación de la Ley de Inviolabilidad de la Propiedad Privada. En los mercados, el dólar oficial cerró el viernes en mil seiscientos cincuenta y cinco pesos la venta, el dólar blue cotiza en mil seiscientos ochenta pesos, y el riesgo país se mantiene en novecientos cuarenta puntos básicos. El oro sigue firme por encima de los tres mil setecientos dólares la onza. La inflación de octubre, último dato oficial conocido, fue de dos coma dos por ciento mensual y treinta y tres coma uno por ciento interanual, aunque esta semana el Indec difundirá el dato de noviembre.\n\nEn política, el Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada mediante un decreto que modifica las reglas de los desalojos judiciales, las condiciones para las expropiaciones del Estado y los trámites de registro de inmuebles, además de restablecer límites a la compra de tierras rurales por parte de extranjeros. El Congreso, por su parte, encara una semana con intensa actividad: Diputados buscará dar media sanción a la suspensión de las PASO, a un nuevo régimen de biocombustibles y a la llamada ley Malvinas, mientras el Senado intentará aprobar el presupuesto dos mil veintisiete y avanzar con el Súper RIGI, el régimen de incentivos para inversiones tecnológicas, que fue modificado por un grupo de senadores dialoguistas para favorecer la importación de bienes de capital a tasa cero por parte de proveedores nacionales. En Mendoza, el gobernador Alfredo Cornejo se encamina a suspender las primarias provinciales para forzar un candidato único que le cierre el paso al diputado libertario Luis Petri. En la provincia de Buenos Aires, Axel Kicillof y el kirchnerismo buscan votos para habilitar la reelección indefinida de intendentes, pero no logran reunir los apoyos necesarios. Y en Jujuy, el exgobernador Gerardo Morales reapareció en la escena política tras un período radicado en China y cuestionó con dureza la gestión de su sucesor, Carlos Sadir.\n\nEn economía, el ministro Luis Caputo espera esta semana el ingreso de dólares que reforzarán al Tesoro antes de un pago de cuatro mil cuatrocientos millones de dólares previsto para enero. Esos fondos llegarían por un desembolso pendiente del Fondo Monetario Internacional y por la venta del noventa por ciento de las acciones de Agua y Saneamientos Argentinos. En paralelo, se frenó una de las principales fuentes de dólares del último año: por primera vez desde marzo, las empresas y las provincias no emitieron deuda en el exterior, y el Banco Central apuesta ahora a la cosecha fina y al superávit energético para sumar reservas. Los depósitos a plazo fijo del sector privado cayeron levemente en noviembre, con una tasa que se ubicó en veintitrés coma nueve por ciento, y el superávit fiscal primario de este año rondaría el uno coma tres por ciento del producto bruto, apenas por debajo de la meta acordada con el Fondo. Sostener ese resultado en dos mil veintisiete exigirá nuevos recortes del gasto no automático. El Banco Central, además, avanza con un sistema de finanzas abiertas que permitirá compartir el historial financiero de los clientes entre entidades, para fomentar la competencia de jugadores como Mercado Pago y Revolut y bajar el costo del crédito.\n\nEn negocios y empresas, Hyundai tomó el control total de su filial argentina tras comprar la participación que tenían un socio japonés y socios locales, y anticipó más modelos híbridos y eléctricos. El presidente de KPMG Argentina sostiene que se cerró la ola de salida de multinacionales del país y que las que se quedaron ya no tienen los mismos incentivos para irse. La minería argentina exportó un récord de siete mil cuatrocientos cincuenta y cinco millones de dólares entre enero y octubre, una suba de más de cincuenta por ciento, aunque el sector perdió cincuenta y siete empresas en el último año. Y Pan American Energy confirmó inversiones por más de mil doscientos millones de dólares en Chubut para desarrollo petrolero convencional y no convencional.\n\nEn impuestos y normativa, recordamos que el medio aguinaldo debe pagarse hasta el dieciocho de diciembre, y que los empleadores que eligieron fondo de cese laboral ya pueden validar sus datos en Simplificación Registral de la agencia ARCA. La Ciudad de Buenos Aires, por su parte, modificó el Código Fiscal para el año que viene con nuevas obligaciones de retención sobre los servicios digitales contratados en el exterior.\n\nEn consumo y construcción, cerró en Tierra del Fuego la última línea de fabricación local de placas electrónicas para aires acondicionados, que la empresa reemplazará por importaciones desde China, con la reubicación de treinta y tres trabajadores. Para una empresa del sector de materiales para el hogar, el caso ilustra la presión que la apertura importadora ejerce sobre la industria local de electrodomésticos. También abrió un local de la cadena Mostaza frente al Obelisco, y un informe de la empresa Sumsub ubicó a la Argentina como el segundo país de América Latina con más fraude virtual, con un fuerte crecimiento de estafas que usan inteligencia artificial.\n\nEn management y finanzas corporativas, una ejecutiva de JP Morgan Private Bank anticipó que dos mil veintisiete será un año de mayor competencia por el capital a nivel global, con tasas de interés más altas por la demanda de financiamiento de las empresas de inteligencia artificial y de los gobiernos. Y la empresa de Marcos Galperin, ya autorizada para operar como banco, busca ser la punta de lanza de una expansión regional en la banca digital.\n\nEn el mundo, un terremoto de magnitud cinco coma ocho sacudió la provincia de Gansu, en el noroeste de China, y dejó al menos sesenta y un muertos y ciento veintiún heridos, con equipos de rescate trabajando entre la nieve y las bajas temperaturas. En Miami, Donald Trump reúne a los líderes del G20 en una cumbre marcada por las tensiones comerciales y la guerra de Rusia contra Ucrania, con la participación virtual de Vladimir Putin generando inquietud en Europa. En Colombia, seis militares murieron en un ataque con drones explosivos cerca de la frontera con Venezuela, atribuido al Ejército de Liberación Nacional. Y en Venezuela, Estados Unidos consolida su control político y petrolero a un año de la captura de Nicolás Maduro.\n\nLe Grand Continent analiza, a través de la mirada del negociador europeo del Brexit, la necesidad de que los países de Europa avancen encordados, como en una cordada de montaña, frente a los grandes desafíos geopolíticos, en lugar de actuar cada uno por su cuenta.\n\nEn deportes, el francés Fred Vasseur renunció como jefe de equipo de Ferrari en la Fórmula uno, después de cuatro temporadas marcadas por la tensión interna entre Charles Leclerc y Lewis Hamilton. En el fútbol italiano, el exjugador de River Franco Mastantuono falló un penal decisivo y Fiorentina perdió uno a cero ante Parma. En Avellaneda, Luciano Nakis se impuso a Gastón Gaudio y es el nuevo presidente de Independiente, en una elección con récord histórico de participación. River, ya campeón del Torneo Clausura y clasificado a la Copa Libertadores, buscará entre cuatro y cinco refuerzos para el próximo mercado de pases. Italia se consagró campeón del Mundial sub diecisiete tras vencer a España por tres a uno. Y Cipolletti, en el año de su centenario, ascendió a la Primera Nacional después de veinticinco años.\n\nPara cerrar, las vacaciones en Puerto Pirámides, en la península Valdés, Chubut, siguen siendo una gran opción para el avistaje de ballenas, una actividad con pioneros locales que hoy continúan sus hijos. Y si están pensando en Río de Janeiro, tengan en cuenta que desde el año que viene los turistas pagarán un nuevo impuesto por noche de hotel.\n\nEso fue todo por ahora. La próxima edición sale al mediodía.",
+ "slug": "2026-12-14-manana",
+ "generado_ba": "14/12/2026 10:14"
+}
