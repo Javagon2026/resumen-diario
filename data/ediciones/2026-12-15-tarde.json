@@ -1,0 +1,912 @@
+{
+ "fecha": "2026-12-15",
+ "edicion": "tarde",
+ "titulo": "La inflación de noviembre cae a 1,5% y cierra el G20 con Milei protagonista",
+ "apertura": "La inflación de noviembre fue de 1,5%, la más baja desde mayo de 2025, y el Gobierno la celebró como un triunfo en medio del cierre de la cumbre del G20 en Miami, donde Javier Milei rechazó regular la inteligencia artificial y firmó con Estados Unidos un acuerdo de cooperación espacial. La canasta básica alimentaria tuvo la mayor caída mensual desde que se mide el indicador, mientras el dólar blue encadenó su tercer aumento consecutivo y el Banco Central compró reservas que ya superan los 50.000 millones de dólares. En el plano judicial avanzaron las indagatorias por la mansión de Pilar vinculada al tesorero de la AFA y se conoció un audio clave en la causa por presuntas coimas en el PAMI de Santa Cruz.",
+ "claves": [
+  "La inflación de noviembre fue de 1,5%, la más baja desde mayo de 2025; en el año acumula 28,3% y en doce meses, 31,9%, según el INDEC.",
+  "La canasta básica alimentaria cayó 0,5% en noviembre, la mayor baja desde que se mide el indicador en 2016; una familia tipo necesitó $ 1.697.128 para no ser pobre.",
+  "El dólar blue encadenó su tercer aumento consecutivo pese a que el oficial y los financieros cedieron; el BCRA compró US$ 101 millones y las reservas superaron los US$ 50.000 millones.",
+  "Javier Milei cerró su paso por el G20 rechazando regular la inteligencia artificial y firmó con Estados Unidos un memorando de cooperación espacial.",
+  "El juez Daniel Rafecas citó a indagatoria a presuntos testaferros de Pablo Toviggino, tesorero de la AFA, por la mansión de Pilar.",
+  "Se conoció un audio clave de un proveedor que denuncia haber recibido un pedido de coima para cobrar en el PAMI de Santa Cruz.",
+  "Brasil y Canadá avanzaron en un acuerdo de libre comercio que desafía al Mercosur, en un nuevo gesto de Lula hacia Donald Trump.",
+  "En Diputados hubo un escándalo por cantos antisemitas durante una audiencia convocada por la izquierda en defensa de un docente investigado."
+ ],
+ "cifras": [
+  {
+   "nombre": "Canasta básica total (familia tipo)",
+   "valor": "$ 1.697.128",
+   "variacion": "+0,4% mensual",
+   "fuente": "CR-09"
+  },
+  {
+   "nombre": "Canasta básica alimentaria",
+   "valor": "$ 757.647",
+   "variacion": "-0,5%, mayor baja en una década",
+   "fuente": "IB-12"
+  },
+  {
+   "nombre": "Reservas del BCRA",
+   "valor": "US$ 50.133 millones",
+   "variacion": "+US$ 401 millones en el día",
+   "fuente": "CR-02"
+  },
+  {
+   "nombre": "Cobertura cambiaria en manos privadas",
+   "valor": "US$ 16.576 millones",
+   "variacion": "máximo desde octubre de 2025",
+   "fuente": "CR-19"
+  },
+  {
+   "nombre": "Salario mediano en dólares de argentinos para empresas del exterior",
+   "valor": "US$ 60.000 anuales",
+   "variacion": "+19,5% interanual",
+   "fuente": "CR-06"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "AM-19",
+     "titulo": "quién es Jorge O'Reilly, el empresario del Opus Dei elegido por Milei para la embajada en Chile",
+     "resumen": "El nuevo embajador en Santiago es fundador de la inmobiliaria Eidico, cercano al Presidente, fue asesor de Sergio Massa y respaldó a La Libertad Avanza en el balotaje de 2023. Reemplaza a Jorge Faurie, de 50 años de trayectoria diplomática, en medio de la tensión por las Islas Malvinas.",
+     "relacionadas": [
+      {
+       "id": "CR-22",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "Quién es Jorge O’ Reilly, el empresario del Opus Dei que reemplazaría a Faurie como nuevo embajador en Chile",
+       "url": "https://www.cronista.com/economia-politica/quien-es-jorge-o-reilly-el-empresario-del-opus-dei-que-reemplazaria-a-faurie-como-nuevo-embajador-en-chile/"
+      }
+     ],
+     "url": "https://www.ambito.com/politica/quien-es-jorge-oreilly-el-empresario-del-opus-dei-que-eligio-javier-milei-chile-n6356134",
+     "imagen": "https://media.ambito.com/p/1995f6ba48e3b5f612226003f5f627ee/adjuntos/239/imagenes/043/836/0043836074/1200x675/smart/jorge-o-reilly.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "15:38",
+     "autor": "",
+     "titulo_original": "Quién es Jorge O'Reilly, el empresario del Opus Dei que eligió Javier Milei para Chile"
+    },
+    {
+     "id": "CR-10",
+     "titulo": "Milei cerró su paso por el G20 rechazando regular la inteligencia artificial",
+     "resumen": "El Presidente ratificó que la Argentina no establecerá regulaciones preventivas sobre la inteligencia artificial y reivindicó la libertad económica como condición para el desarrollo tecnológico, en sintonía con Estados Unidos. \"Argentina decidió prender la luz\", dijo al cerrar su exposición en la Cumbre de Líderes.",
+     "relacionadas": [
+      {
+       "id": "AM-06",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "En el G20, Javier Milei rechazó regular la inteligencia artificial y pidió \"innovar en libertad\"",
+       "url": "https://www.ambito.com/politica/en-el-g20-javier-milei-rechazo-regular-la-inteligencia-artificial-y-pidio-innovar-libertad-n6356193"
+      },
+      {
+       "id": "IP-10",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Milei rechazó regular la IA y dijo a emprendedores: \"En Argentina los espera la libertad\"",
+       "url": "https://www.iprofesional.com/politica/472225-milei-rechazo-regular-la-ia-y-dijo-a-emprendedores-en-argentina-los-espera-la-libertad"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/milei-rechazo-regular-la-inteligencia-artificial-en-el-g20-y-lanzo-un-mensaje-a-los-emprendedores-del-mundo/",
+     "imagen": "https://www.cronista.com/resizer/v2/TPOGQB66V5DWDCAB3E2JGUZIKI.jpg?auth=690a4052baa70298086eea439f28eb3667c01c32f1a8cbc05e221ecc3ecef853&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "16:04",
+     "autor": "Equipo Mesa Web",
+     "titulo_original": "Milei rechazó regular la inteligencia artificial en el G20 y lanzó un mensaje a los emprendedores del mundo"
+    },
+    {
+     "id": "CR-14",
+     "titulo": "Milei y Rubio firmaron un acuerdo espacial con la NASA durante la segunda jornada del G20",
+     "resumen": "El Presidente participó junto al secretario de Estado estadounidense y el canciller Pablo Quirno de la firma de un memorando de entendimiento para ampliar la cooperación entre la Conae y la NASA. Quirno lo calificó como \"un hito histórico\" en la alianza estratégica entre ambos países.",
+     "relacionadas": [
+      {
+       "id": "CL-21",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Milei se ausentó del plenario del G20 para una foto con Marco Rubio en la firma de un acuerdo de cooperación espacial con Estados Unidos",
+       "url": "https://www.clarin.com/politica/milei-ausento-plenario-g20-sacarse-foto-marco-rubio-firma-acuerdo-cooperacion-espacial-estados-unidos_0_AA0xIDbDrI.html"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/g20-otro-memorando-con-estados-unidos-ahora-para-impulsar-la-industria-espacial/",
+     "imagen": "https://www.cronista.com/resizer/v2/O2AXDZC3YNDZPNICYFXI55YDEY.jpg?auth=25ddc49d90bd354f01fa2b055055b249b75a2c70edb5702744b9ac3fe837c4df&smart=true&width=900&height=675",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "15:04",
+     "autor": "Natalí Risso",
+     "titulo_original": "Una foto con Rubio y un acuerdo con la NASA: qué hizo Milei durante su ausencia de la sesión del G20"
+    },
+    {
+     "id": "CL-18",
+     "titulo": "escándalo en Diputados por cantos antisemitas en una audiencia convocada por la izquierda",
+     "resumen": "Durante una audiencia pública en defensa de un docente investigado por escraches contra un comerciante judío de Rosario, se escucharon cánticos que pedían la desaparición de Israel. Legisladores de la UCR, el PRO y La Libertad Avanza repudiaron el hecho, en el que participaron Nicolás del Caño, Romina Del Plá y Juan Carlos Giordano.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/escandalo-repudio-diputados-cantos-antisemitas-piden-desaparicion-israel-audiencia-convocada-izquierda-antijudios-gente-racista_0_shf87Kwrxd.html",
+     "imagen": "https://www.clarin.com/img/2026/12/15/Q8UtkkdE4_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "15:34",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Escándalo y repudio en Diputados por cantos antisemitas que piden la desaparición de Israel en una audiencia convocada por la izquierda: \"¡Antijudíos! ¡Gente racista!\""
+    },
+    {
+     "id": "CL-23",
+     "titulo": "citan a indagatoria a los presuntos testaferros de Pablo Toviggino por la mansión de Pilar",
+     "resumen": "El juez federal Daniel Rafecas convocó a seis imputados, entre ellos Nicolás Pantano, su madre y Darío Toviggino, hermano del tesorero de la AFA, a un año de la denuncia. La primera imputación abarca bienes por unos 12 millones de dólares; las declaraciones serán en febrero.",
+     "relacionadas": [
+      {
+       "id": "IP-24",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Rafecas citó a indagatoria a presuntos testaferros de AFA por la mansión de Pilar",
+       "url": "https://www.iprofesional.com/legales/472212-rafecas-cito-a-indagatoria-a-presuntos-testaferros-de-afa-por-mansion-pilar"
+      }
+     ],
+     "url": "https://www.clarin.com/politica/mansion-pilar-juez-rafecas-cito-indagatoria-presuntos-testaferros-pablo-toviggino-hermanos-lavado-dinero_0_dW9Xiks23r.html",
+     "imagen": "https://www.clarin.com/img/2026/08/13/BXu4KJOwY_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "14:49",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Mansión de Pilar: a un año de la denuncia, citan por primera vez a indagatoria a los presuntos testaferros de Pablo Toviggino"
+    },
+    {
+     "id": "AM-09",
+     "titulo": "un audio clave reveló que un proveedor denunció un pedido de coima para cobrar en el PAMI de Santa Cruz",
+     "resumen": "La grabación fue incorporada a una ampliación de la denuncia por el escándalo en la delegación de Río Gallegos y menciona transferencias millonarias a una cuenta vinculada a Maximiliano Velázquez Kruger, el funcionario que murió tras caer de un sexto piso en medio de la investigación.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/politica/pami-santa-cruz-el-audio-clave-un-proveedor-que-confeso-que-le-pidieron-una-coima-cobrar-n6356167",
+     "imagen": "https://media.ambito.com/p/24cf58ff266d6c3642eaf3b5b6019388/adjuntos/239/imagenes/043/827/0043827228/1200x675/1284x123:1304x143/pami-santa-cruz.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "16:15",
+     "autor": "",
+     "titulo_original": "PAMI Santa Cruz: el audio clave de un proveedor que confesó que le pidieron una coima para cobrar"
+    },
+    {
+     "id": "IB-18",
+     "titulo": "el incendio del trambús agitó la interna entre La Libertad Avanza y el PRO en plena negociación electoral",
+     "resumen": "El accidente en el debut de la nueva línea de transporte porteña se convirtió en motivo de disputa pública entre fuerzas que negocian candidaturas conjuntas para 2027. LLA pidió \"menos marketing y más seguridad\", mientras el Gobierno de Jorge Macri defendió la puesta en marcha del sistema y analiza tres hipótesis sobre el siniestro, incluido un posible sabotaje.",
+     "relacionadas": [
+      {
+       "id": "LN-24",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Qué pasó con el trambús en su debut: las explicaciones del incendio, las unidades paradas y los problemas de tránsito",
+       "url": "https://www.lanacion.com.ar/sociedad/que-paso-con-el-trambus-en-su-debut-las-explicaciones-del-incendio-las-unidades-paradas-y-los-nid15122026/"
+      }
+     ],
+     "url": "https://www.infobae.com/politica/2026/12/15/el-incendio-del-trambus-agito-la-interna-entre-lla-y-el-pro-en-plena-negociacion-de-un-acuerdo-electoral/",
+     "imagen": "https://www.infobae.com/resizer/v2/EJNNNAXCGNCVBIZUKQVGHTHK4E.jpeg?auth=732090473770c2545f5e50d4ec664971931dd9573e06ec9ccfd8af43f27bcb2f&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "16:54",
+     "autor": "Julián Alvez",
+     "titulo_original": "El incendio del Trambús agitó la interna entre LLA y el PRO en plena negociación de un acuerdo electoral"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "CR-05",
+     "titulo": "la inflación de noviembre fue de 1,5%, la más baja del año",
+     "resumen": "El INDEC informó que el Índice de Precios al Consumidor acumuló 28,3% en los primeros once meses de 2026 y 31,9% en los últimos doce. El dato iguala el registro mensual más bajo del Gobierno de Javier Milei, de mayo de 2025, y marca una fuerte desaceleración frente al 2,2% de octubre.",
+     "relacionadas": [
+      {
+       "id": "IP-21",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "La inflación se desaceleró fuerte al 1,5%, la más baja en 18 meses: cómo cerrará el año",
+       "url": "https://www.iprofesional.com/economia/472210-la-inflacion-se-desacelero-fuerte-al-15-la-mas-baja-en-18-meses-como-cerrara-el-ano"
+      },
+      {
+       "id": "AM-12",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "La inflación se desaceleró fuerte a 1,5% en noviembre y tocó mínimos de un año y medio",
+       "url": "https://www.ambito.com/economia/la-inflacion-se-desacelero-fuerte-15-noviembre-y-acumula-un-283-2026-n6356172"
+      },
+      {
+       "id": "IB-01",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Milei y Caputo celebraron el dato de inflación de noviembre: “Es la más baja desde mayo de 2020″",
+       "url": "https://www.infobae.com/economia/2026/12/15/milei-y-caputo-celebraron-el-dato-de-inflacion-de-noviembre-es-la-mas-baja-desde-mayo-de-2020/"
+      },
+      {
+       "id": "IB-15",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Entre la sorpresa y la desaceleración de un rubro clave: los economistas analizaron la inflación más baja de la gestión de Milei",
+       "url": "https://www.infobae.com/economia/2026/12/15/entre-la-sorpresa-y-la-desaceleracion-de-un-rubro-clave-los-economistas-analizaron-la-inflacion-mas-baja-de-la-gestion-de-milei/"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/el-indec-publica-la-inflacion-de-noviembre-que-numero-proyectan-las-consultoras/",
+     "imagen": "https://www.cronista.com/resizer/v2/W6DADKXPJFE3VCTBK4QMECJI5M.jpg?auth=c21ed0c5ad51bfbe87ef210e052fdd5a9084ae9ebb712d7c929753d536ff0ed6&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "16:54",
+     "autor": "Nicolás Montenegro",
+     "titulo_original": "La inflación fue de 1,5% en noviembre, la más baja del año: en lo que va del 2026 acumula 28,3%"
+    },
+    {
+     "id": "CR-09",
+     "titulo": "la canasta básica alimentaria tuvo la mayor caída en una década",
+     "resumen": "Una familia tipo necesitó $ 1.697.128 en noviembre para no ser pobre, con un alza de 0,4% en la canasta básica total, la menor desde mayo de 2025. La canasta alimentaria, que mide la indigencia, bajó 0,5%, la mayor caída desde que se retomó la medición en 2016.",
+     "relacionadas": [
+      {
+       "id": "AM-07",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El costo de la canasta básica alimentaria cayó 0,4% en noviembre, según el INDEC",
+       "url": "https://www.ambito.com/economia/el-costo-la-canasta-basica-alimentaria-cayo-04-noviembre-segun-el-indec-n6356178"
+      },
+      {
+       "id": "IP-14",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "La canasta básica aumentó 0,4% y una familia necesitó casi $1.700.000 para no ser pobre",
+       "url": "https://www.iprofesional.com/economia/472222-la-canasta-basica-aumento-04-y-una-familia-necesito-casi-1700000-para-no-ser-pobre"
+      },
+      {
+       "id": "IB-12",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Por la desaceleración precios, la canasta básica alimentaria registró la baja más importante de la última década",
+       "url": "https://www.infobae.com/economia/2026/12/15/por-la-desaceleracion-precios-la-canasta-basica-alimentaria-registro-la-baja-mas-importante-de-la-ultima-decada/"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/una-familia-necesito-1697128-para-no-ser-pobre-en-noviembre-cuanto-aumento-la-canasta-basica/",
+     "imagen": "https://www.cronista.com/resizer/v2/5FAW2Z2KQNHTZP4RL5QZPGQJBY.jpg?auth=8f6172779f96fab09701586e7b4c0f99509a2780c5b4d3e18c62bc97f7b5a916&smart=true&width=900&height=629",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "16:14",
+     "autor": "Equipo Mesa Web",
+     "titulo_original": "La canasta alimentaria registró la mayor caída en una década: cuánto necesitó una familia para no ser pobre"
+    },
+    {
+     "id": "AM-02",
+     "titulo": "el dólar blue encadenó su tercer aumento consecutivo, a contramano del oficial y los financieros",
+     "resumen": "La divisa informal acumula una suba de 25 pesos desde que arrancó diciembre, mientras el dólar mayorista registró su primera baja en seis jornadas y el oficial cedió en el Banco Nación. Para una empresa, la brecha cambiaria en ascenso vuelve a tensionar las referencias de precios de fin de año.",
+     "relacionadas": [
+      {
+       "id": "CR-04",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "Dólar blue hoy: a cuánto cotiza este miércoles 16 de diciembre con el MEP y el CCL",
+       "url": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-miercoles-16-de-diciembre-con-el-mep-y-el-ccl/"
+      },
+      {
+       "id": "IB-13",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "El dólar bajó por primera vez en casi dos semanas pese a la tendencia devaluatoria del real brasileño",
+       "url": "https://www.infobae.com/economia/2026/12/15/el-dolar-bajo-por-primera-vez-en-casi-dos-semanas-pese-a-la-tendencia-devaluatoria-del-real-brasileno/"
+      }
+     ],
+     "url": "https://www.ambito.com/finanzas/el-dolar-blue-encadeno-su-tercer-aumento-consecutivo-contramano-del-oficial-y-los-financieros-n6356228",
+     "imagen": "https://media.ambito.com/p/136394f82bd75150d2496967b86dd991/adjuntos/239/imagenes/043/560/0043560256/1200x675/2322x1480:2342x1500/dolar-blue.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "17:43",
+     "autor": "",
+     "titulo_original": "El dólar blue encadenó su tercer aumento consecutivo, a contramano del oficial y los financieros"
+    },
+    {
+     "id": "AM-03",
+     "titulo": "el BCRA compró US$ 101 millones y las reservas superaron los US$ 50.000 millones",
+     "resumen": "La autoridad monetaria retomó las compras de divisas tras tres ruedas sin intervención, impulsada en parte por el ingreso de un giro del Banco Interamericano de Desarrollo de US$ 250 millones. Las reservas brutas treparon más de US$ 400 millones en el día y alcanzaron su nivel más alto desde el 4 de noviembre.",
+     "relacionadas": [
+      {
+       "id": "CR-02",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "El BCRA volvió a comprar dólares y las reservas superaron los u$s 50.000 millones",
+       "url": "https://www.cronista.com/finanzas-mercados/el-bcra-volvio-a-comprar-dolares-y-las-reservas-superaron-los-us-50000-millones/"
+      }
+     ],
+     "url": "https://www.ambito.com/finanzas/el-bcra-compro-us101-millones-luego-tres-ruedas-pausa-y-las-reservas-superaron-los-us50000-millones-n6356221",
+     "imagen": "https://media.ambito.com/p/eaec9003fb8390f086c221b5d2015860/adjuntos/239/imagenes/043/597/0043597151/1200x675/smart/banco-central-bcra.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "17:12",
+     "autor": "",
+     "titulo_original": "El BCRA compró u$s101 millones luego de tres ruedas en pausa y las reservas superaron los u$s50.000 millones"
+    },
+    {
+     "id": "CR-03",
+     "titulo": "Microsoft le arrebató a Anthropic el primer puesto en la carrera por el gasto corporativo en inteligencia artificial",
+     "resumen": "Según una encuesta de Goldman Sachs a 100 ejecutivos de tecnología de compañías del Global 2000, el 74% ubicó a Microsoft como el proveedor mejor posicionado para captar presupuestos de inteligencia artificial en 2027. OpenAI fue el que más terreno ganó: pasó de estar a cinco puntos de Microsoft en mayo a 31 puntos de distancia.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/la-guerra-por-los-dolares-de-la-ia-tiene-un-nuevo-favorito-en-wall-street-cuales-son-los-ganadores/",
+     "imagen": "https://www.cronista.com/resizer/v2/WMWAZCZTOJAR7NOLFNOIPJYIKQ.jpg?auth=251e572e9adb16b03993c8064c164f53f45ca5426e2ccaa2542ebf56cc30c5cf&smart=true&width=900&height=613",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "18:00",
+     "autor": "Santiago Escobar",
+     "titulo_original": "La guerra por los dólares de la IA tiene un nuevo favorito en Wall Street: cuáles son los ganadores"
+    },
+    {
+     "id": "CR-19",
+     "titulo": "la dolarización de carteras avanza de cara al factor electoral",
+     "resumen": "La cobertura cambiaria en manos privadas trepó a US$ 16.576 millones en noviembre, el nivel más alto desde octubre de 2025, según datos de Portfolio Personal Inversiones. Los analistas ven sentido en la estrategia ante la llegada del aguinaldo, aunque recomiendan complementarla con bonos en pesos de plazos cortos.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/la-dolarizacion-avanza-que-activos-eligen-los-inversores-para-cubrirse/",
+     "imagen": "https://www.cronista.com/resizer/v2/ZPXMGKEX3ZBKVASFOVXUDPYAQQ.png?auth=960fed0b499bcbd18c0b6a08dc4fc25e00ab5fe1fd4ca19220c067583ed39cbf&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "14:04",
+     "autor": "Julián Yosovitch",
+     "titulo_original": "La dolarización avanza: qué activos eligen los inversores para cubrirse"
+    },
+    {
+     "id": "CR-12",
+     "titulo": "invertir será más difícil en 2027, según una de las mayores gestoras de activos del mundo",
+     "resumen": "KKR mantiene una visión constructiva sobre el crecimiento económico global, pero advierte una brecha cada vez mayor entre esa expansión y los retornos financieros. La gestora resume el cambio de escenario con una metáfora: \"del ascensor a la escalera\", donde ganar dinero exigirá más esfuerzo y selectividad que en los últimos años.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/por-que-invertir-sera-mas-dificil-en-2027-segun-una-de-las-mayores-gestoras-de-activos/",
+     "imagen": "https://www.cronista.com/resizer/v2/SFF2CRGOTBEELJAQZPP4W7RPKY.jpg?auth=b00d1e81887455aae86fc16fcadb06f84995c8b4172a2e19f2de23ecad57e904&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "15:39",
+     "autor": "Audiencias Member",
+     "titulo_original": "Por qué invertir será más difícil en 2027, según una de las mayores gestoras de activos"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "IP-15",
+     "titulo": "YPF rompió un nuevo récord en Vaca Muerta con un pozo de más de 8.600 metros",
+     "resumen": "El pozo LLL-2036(h) alcanzó 8.689 metros de longitud total, con una rama lateral de 5.264 metros, y superó las marcas previas de la petrolera en la formación neuquina.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/energia/472218-ypf-rompe-un-nuevo-record-en-vaca-muerta-al-completar-un-pozo-de-mas-de-8600-metros",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/03/593031.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "16:20",
+     "autor": "",
+     "titulo_original": "YPF rompe un nuevo récord en Vaca Muerta al completar un pozo de más de 8.600 metros"
+    },
+    {
+     "id": "IP-16",
+     "titulo": "cómo financiarán YPF y sus socios los US$ 51.000 millones de Argentina LNG",
+     "resumen": "El plan de 50.750 millones de dólares combina capital propio, garantías, un crédito puente y deuda de bancos y agencias de exportación como el Export-Import Bank de Estados Unidos, para el proyecto de gas natural licuado que busca posicionar a la Argentina como exportadora energética.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/energia/472205-como-financiaran-ypf-y-sus-socios-los-us51-000-m-de-argentina-lng",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/02/611665.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "16:19",
+     "autor": "",
+     "titulo_original": "Cómo financiarán YPF y sus socios los u$s51.000 M de Argentina LNG"
+    },
+    {
+     "id": "IP-01",
+     "titulo": "inédito en la historia: la Argentina ya le vende al mundo más petróleo que harina de soja",
+     "resumen": "El crecimiento sostenido de los envíos de crudo desde las provincias patagónicas está modificando la estructura del comercio exterior argentino y la participación relativa de las distintas regiones productivas.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/economia/472235-inedito-argentina-ya-le-vende-al-mundo-mas-petroleo-que-harina-de-soja",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/630562.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "17:48",
+     "autor": "",
+     "titulo_original": "Inédito en la historia: Argentina ya le vende al mundo más petróleo que harina de soja"
+    },
+    {
+     "id": "IP-13",
+     "titulo": "Decathlon abrió su local argentino más grande fuera de Buenos Aires",
+     "resumen": "La cadena francesa desembarcó en Portal Rosario con su cuarta sucursal en el país y avanza en un plan de inversión que apunta a llegar a 20 locales en el territorio nacional.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/472185-no-es-en-buenos-aires-donde-abrio-el-local-argentino-mas-grande-de-decathlon",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/11/606687.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "16:32",
+     "autor": "",
+     "titulo_original": "No es en Buenos Aires: dónde abrió el local argentino más grande de Decathlon y qué vende"
+    },
+    {
+     "id": "IP-23",
+     "titulo": "Mostaza le hace la competencia a McDonald's con un mega local frente al Obelisco",
+     "resumen": "La cadena nacional de hamburguesas anticipó la apertura de un local en la esquina opuesta al emblemático restaurante de la avenida Corrientes, con una lona que proclama \"el Obelisco es argentino\".",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/471959-tras-10-anos-de-busqueda-mostaza-abre-un-local-en-iconica-esquina-de-argentina",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/05/616225.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "15:52",
+     "autor": "",
+     "titulo_original": "Golpe de Mostaza a McDonald's frente al Obelisco: cómo será el nuevo mega local que abrirá"
+    },
+    {
+     "id": "AM-23",
+     "titulo": "Swiss Medical desembarcó en Avellaneda con un nuevo centro médico",
+     "resumen": "La empresa de medicina prepaga inauguró un centro con más de 40 especialidades dentro del shopping Alto Avellaneda, en la Zona Sur del Gran Buenos Aires, y prevé atender a más de 19.000 pacientes por mes.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/negocios/swiss-medical-desembarca-avellaneda-n6356124",
+     "imagen": "https://media.ambito.com/p/2c82dab5d6a7313cda67e3abad7a47d2/adjuntos/239/imagenes/043/836/0043836101/1200x675/828x496:848x516/swiss-medical-avellaneda.jpeg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "14:42",
+     "autor": "",
+     "titulo_original": "Swiss Medical desembarca en Avellaneda"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Impuestos, laboral y normativa",
+   "notas": [
+    {
+     "id": "CR-08",
+     "titulo": "la nueva Ley de Inviolabilidad de la Propiedad Privada cambia las reglas de los juicios de desalojo",
+     "resumen": "La Ley 27.831, publicada el lunes en el Boletín Oficial y vigente desde este martes, reduce los medios de prueba admitidos en los juicios de desalojo por falta de pago o vencimiento de contrato: solo se aceptarán pruebas documentales y periciales, y queda excluida la testimonial. Para una empresa propietaria de inmuebles, implica reforzar la documentación antes de iniciar cualquier reclamo judicial.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/desalojo-expres-los-4-documentos-que-el-propietario-debe-juntar-antes-de-ir-a-juicio/",
+     "imagen": "https://www.cronista.com/resizer/v2/NZKFBW2ATBBMFEJB62EESW44H4.jpg?auth=c499cf3225b8470bb873a68b282ec98e20fd68d83e47d728b0174e4412cbbcf3&smart=true&width=612&height=408",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "16:20",
+     "autor": "Audiencias Member",
+     "titulo_original": "Desalojo exprés: los 4 documentos que el propietario debe juntar antes de ir a juicio"
+    },
+    {
+     "id": "CR-21",
+     "titulo": "la misma reforma de propiedad privada digitaliza el sistema registral inmobiliario de todo el país",
+     "resumen": "Más allá de los cambios en los desalojos, la Ley 27.831 introduce en su Capítulo III una modernización del régimen de los registros de la propiedad inmueble, vigente desde 1968, con un nuevo sistema digital para escrituras y trámites.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/cambian-las-escrituras-y-los-tramites-de-propiedades-el-nuevo-sistema-digital-que-establece-la-ley/",
+     "imagen": "https://www.cronista.com/resizer/v2/DRAG6UCHIZFNVJ3CM2TTT5VCRU.jpg?auth=cb5fb0c7dfb49ce6172e97f86f665c6610a75b3950e4080107c8f288127f0623&smart=true&width=900&height=601",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "13:54",
+     "autor": "Equipo Mesa Web",
+     "titulo_original": "Cambian las escrituras y los trámites de propiedades: el nuevo sistema digital que establece la ley"
+    },
+    {
+     "id": "AM-21",
+     "titulo": "hasta qué monto el aguinaldo no paga el impuesto a las Ganancias este diciembre",
+     "resumen": "El Sueldo Anual Complementario de fin de año tiene un tratamiento específico dentro del esquema tributario, con un piso de ingresos por debajo del cual no corresponde la retención. Para una empresa, es un dato clave para liquidar correctamente los haberes de diciembre.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/hasta-que-monto-el-aguinaldo-no-paga-el-impuesto-las-ganancias-diciembre-2026-n6356142",
+     "imagen": "https://media.ambito.com/p/8ee693cc45f88beb4a2b19a9654c9134/adjuntos/239/imagenes/043/526/0043526968/arca-calculo-tramite-monotributo.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "15:22",
+     "autor": "",
+     "titulo_original": "Hasta qué monto el aguinaldo no paga el impuesto a las Ganancias en diciembre 2026"
+    },
+    {
+     "id": "CR-16",
+     "titulo": "aguinaldo para estatales bonaerenses: se cobra el lunes 21 de diciembre",
+     "resumen": "La Tesorería General de la provincia de Buenos Aires fijó esa fecha para la segunda cuota del Sueldo Anual Complementario 2026, con el mismo día para jubilados y pensionados a través del Instituto de Previsión Social. Quienes cobran por el Banco Provincia podrían ver el depósito reflejado antes, el sábado 19.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/aguinaldo-para-estatales-2026-cuando-cobro-en-diciembre-y-como-se-calcula-en-buenos-aires/",
+     "imagen": "https://www.cronista.com/resizer/v2/HS2IHX4XYJD7TJWSSNDX2RDSFY.jpg?auth=33ddda2fe9023e42833d432322801ed379c6f76c18e615db27d31c33ff0d8953&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "14:17",
+     "autor": "Equipo Mesa Web",
+     "titulo_original": "Aguinaldo para estatales 2026: cuándo cobro en diciembre y cómo se calcula en Buenos Aires"
+    }
+   ],
+   "id": "impuestos-laboral-y-normativa"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "notas": [
+    {
+     "id": "AM-22",
+     "titulo": "cuánto vale el metro cuadrado en Buenos Aires frente a las otras ciudades caras de América Latina",
+     "resumen": "Un relevamiento de Zonaprop y la Universidad Torcuato Di Tella comparó el valor del metro cuadrado en once localidades de seis países de la región. Para una empresa de materiales de construcción, el ranking es una referencia sobre dónde se sostiene la demanda de vivienda nueva en la región.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/real-estate/las-ciudades-mas-caras-america-latina-comprar-un-departamento-que-lugar-ocupa-buenos-aires-n6356094",
+     "imagen": "https://media.ambito.com/p/61ffe7817a2ab182475b70d51009ed66/adjuntos/239/imagenes/043/071/0043071354/1200x675/257x756:277x776/torre-rise-el-edificio-mas-alto-america-latina.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "14:58",
+     "autor": "",
+     "titulo_original": "Las ciudades más caras de América Latina para comprar un departamento: qué lugar ocupa Buenos Aires"
+    },
+    {
+     "id": "IP-26",
+     "titulo": "el metro cuadrado en Buenos Aires cuesta US$ 2.667, pero perdió 18,4% frente a la inflación",
+     "resumen": "El valor nominal del metro cuadrado porteño se sostiene, pero acumula una pérdida real de 18,4% frente a la inflación local. En Rosario y Córdoba también cayó el valor real de las propiedades, lo que marca una recomposición más lenta que la de los precios generales.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/realestate/472184-precio-del-m2-en-buenos-aires-cuanto-cuesta-y-cuanto-cayo",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/07/622360.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "12:15",
+     "autor": "",
+     "titulo_original": "El precio del m2 en Buenos Aires cuesta u$s2.667, pero perdió 18,4% frente a la inflación"
+    },
+    {
+     "id": "IP-25",
+     "titulo": "compras navideñas: qué días conviene usar Cuenta DNI y Modo para ahorrar hasta 35% en el súper",
+     "resumen": "Las cadenas de supermercados activaron promociones de hasta 35% de descuento con tarjetas y billeteras virtuales según el día de la semana, además de cajas navideñas desde $ 7.875, en la recta final de las compras de fin de año.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/actualidad/472206-compras-navidenas-que-dias-aplicar-cuenta-dni-y-modo-para-ahorrar-hasta-35-en-super",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/07/622248.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "15:10",
+     "autor": "",
+     "titulo_original": "Compras navideñas: qué días aplicar Cuenta DNI y MODO para ahorrar hasta 35% en súper"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Management y finanzas corporativas",
+   "notas": [
+    {
+     "id": "CR-06",
+     "titulo": "el mercado \"paralelo\" donde los argentinos consiguen aumentos de sueldo en dólares",
+     "resumen": "Los argentinos que trabajan en relación de dependencia para empresas del exterior registraron un aumento de 19,5% en sus remuneraciones en dólares en el último año: el salario mediano anual pasó de 50.200 a 60.000 dólares. La Argentina tiene la mayor brecha salarial asociada a nuevas contrataciones entre los países relevados por la plataforma Deel, lo que agrava la competencia por talento calificado.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/el-mercado-paralelo-donde-los-argentinos-consiguen-aumentos-de-sueldos-en-dolares/",
+     "imagen": "https://www.cronista.com/resizer/v2/RJE4LEP4TBEEDAN7SIXSEELJYA.jpg?auth=5a0d487e8e28d6b91bd390f217b759dce54b441d8c0534df1ea6b3232c23a79d&smart=true&width=900&height=472",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "16:52",
+     "autor": "Ricardo Quesada",
+     "titulo_original": "El mercado “paralelo” donde los argentinos consiguen aumentos de sueldos en dólares"
+    },
+    {
+     "id": "CR-25",
+     "titulo": "la señal que convierte un crédito pyme en una soga, y cómo detectarla a tiempo",
+     "resumen": "Tomar deuda puede ampliar la capacidad productiva de una empresa, pero usarla para cubrir desequilibrios que se repiten mes a mes puede convertirla en un problema difícil de revertir. Especialistas recomiendan diagnosticar antes de endeudarse cuánto puede afrontar el negocio sin poner en riesgo su funcionamiento, más allá de cuánto esté dispuesto a prestar un banco.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/deuda-pyme-la-senal-que-convierte-un-credito-en-una-soga-y-como-detectarla-a-tiempo/",
+     "imagen": "https://www.cronista.com/resizer/v2/LGYHDTRWPRH2DAJKRKMIBG6DVU.jpg?auth=426fe22ec137001b2c07f19f996d910fef039f9e69a6687ec2384b2f980e3e42&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "13:30",
+     "autor": "Rosario Sabato",
+     "titulo_original": "Deuda pyme: la señal que convierte un crédito en una soga y cómo detectarla a tiempo"
+    }
+   ],
+   "id": "management-y-finanzas-corporativas"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "IB-05",
+     "titulo": "Lula avanzó en un acuerdo de libre comercio con Canadá que desafía al Mercosur",
+     "resumen": "El presidente brasileño concretó, junto al primer ministro canadiense Mark Carney, el inicio de negociaciones para un tratado comercial bilateral, en el marco del G20 en Estados Unidos. La decisión marca un giro de Lula, histórico defensor de la unión aduanera sudamericana, y se justificó por la lentitud del bloque regional en sus propias tratativas.",
+     "relacionadas": [
+      {
+       "id": "CL-12",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Cumbre del G20: Brasil, Canadá y México arman un frente común ante los desafíos arancelarios de Donald Trump",
+       "url": "https://www.clarin.com/mundo/cumbre-g20-brasil-canada-mexico-arman-frente-comun-desafios-arancelarios-donald-trump_0_eDva9INWhX.html"
+      },
+      {
+       "id": "IP-11",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Lula desafía a Milei e inicia negociación para tener libre comercio con México y Canadá",
+       "url": "https://www.iprofesional.com/comex/472221-brasil-acuerdo-clave-canada-complica-estrategia-milei"
+      }
+     ],
+     "url": "https://www.infobae.com/america/agencias/2026/12/15/lula-materializa-con-canada-su-amenaza-de-negociar-acuerdos-al-margen-del-mercosur/",
+     "imagen": null,
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "18:03",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "Lula materializa con Canadá su amenaza de negociar acuerdos al margen del Mercosur"
+    },
+    {
+     "id": "IB-19",
+     "titulo": "una comisión de la ONU concluyó que Rusia cometió un crimen de lesa humanidad al adoctrinar niños ucranianos",
+     "resumen": "El informe responsabiliza a la cúpula del Estado ruso, incluido Vladimir Putin, de imponer el sistema educativo ruso en los territorios ocupados de Ucrania, con entrenamiento militar y manejo de armas desde los 14 años, con el objetivo de borrar la identidad ucraniana de los menores.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2026/12/15/una-comision-de-la-onu-concluyo-que-rusia-cometio-un-crimen-de-lesa-humanidad-al-adoctrinar-a-ninos-ucranianos/",
+     "imagen": "https://www.infobae.com/resizer/v2/XAZI72AKEVETJDS7ENMMNMVPD4.jpg?auth=c5fd63354e0c3b7aebccbd8dcd8d177acd1d2f956c9fe35b2e8d912f1332e5de&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "16:50",
+     "autor": "",
+     "titulo_original": "Una comisión de la ONU concluyó que Rusia cometió un crimen de lesa humanidad al adoctrinar a niños ucranianos"
+    },
+    {
+     "id": "IB-20",
+     "titulo": "Zelensky celebró el regreso de 500 militares ucranianos liberados en un canje con Rusia",
+     "resumen": "La operación, coordinada en Bielorrusia con mediación de Estados Unidos, incluyó a prisioneros con heridas graves y años de cautiverio desde el inicio de la invasión en 2022. El presidente ucraniano adelantó que nuevas etapas del intercambio deberían producirse en los próximos días.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2026/12/15/volodimir-zelensky-celebro-el-regreso-de-los-500-militares-ucranianos-liberados-tras-el-canje-con-rusia/",
+     "imagen": "https://www.infobae.com/resizer/v2/EZUXRJSKRRCRXKBSHGCSDLZ74Q.JPG?auth=080d7d710595960b4435a94cff6a08b2e1bcd68079b73e7ae60c1a2706f90b9d&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "16:48",
+     "autor": "",
+     "titulo_original": "Volodimir Zelensky celebró el regreso de los 500 militares ucranianos liberados tras el canje con Rusia"
+    },
+    {
+     "id": "LN-26",
+     "titulo": "nuevos videos complican al principal acusado por el crimen del chef chino en el subte de Nueva York",
+     "resumen": "Las imágenes de seguridad reconstruyeron los momentos previos al ataque que mató a Liang Jie Cai. Un juez determinó que el adolescente señalado como instigador, de 17 años, sea juzgado como adulto; se declaró inocente de los 13 cargos que enfrenta, entre ellos homicidio y podría recibir cadena perpetua.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/estados-unidos/nueva-york/crimen-del-chef-chino-en-el-subte-de-nueva-york-los-nuevos-videos-del-ataque-y-la-decision-que-nid15122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/2KEIFOJVXFFBTFO3Y4NSTJVR3A.jpg?auth=c3908d280aa1dcb8d4657ee95d2582a8ad9eba09aa658948add3b7123e00e7b0&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "12:57",
+     "autor": "",
+     "titulo_original": "Crimen del chef chino en el subte de Nueva York: los nuevos videos del ataque y la decisión que complica al principal acusado"
+    },
+    {
+     "id": "IB-10",
+     "titulo": "Feijóo dijo que no parará hasta conseguir elecciones libres en Venezuela",
+     "resumen": "El líder del Partido Popular español, ganador de las últimas elecciones, afirmó que ese objetivo no debería molestar a ningún venezolano que crea en la democracia. En España, el propio Feijóo enfrenta la presión de la \"remigración\" que propone Vox, el partido de extrema derecha cuyo apoyo necesita para formar gobierno.",
+     "relacionadas": [
+      {
+       "id": "CL-09",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Transición en España: la \"remigración\" que propone Vox pone a prueba a Alberto Núñez Feijóo",
+       "url": "https://www.clarin.com/mundo/transicion-espana-remigracion-propone-vox-pone-prueba-alberto-nunez-feijoo_0_w4U3bqQVFn.html"
+      }
+     ],
+     "url": "https://www.infobae.com/america/agencias/2026/12/15/feijoo-afirma-que-no-parara-hasta-conseguir-unas-elecciones-libres-en-venezuela/",
+     "imagen": null,
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "18:02",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "Feijóo afirma que no parará hasta conseguir unas elecciones libres en Venezuela"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Europa y geopolítica",
+   "intro": "Le Grand Continent analiza el rol de Europa frente a la carrera de inteligencia artificial que impulsan Estados Unidos y Rusia.",
+   "notas": [
+    {
+     "id": "GC-01",
+     "titulo": "los ahorros de los europeos financian cada vez más a la inteligencia artificial estadounidense",
+     "resumen": "Los préstamos de los grandes grupos tecnológicos de Estados Unidos en divisas europeas se multiplicaron casi por cuatro entre 2025 y 2026, hasta unos 60.000 millones de dólares, según Apollo Global Management. La revista advierte que la exposición europea a la inteligencia artificial estadounidense, hasta ahora mayormente pasiva a través de la suba de acciones, empieza a volverse también financiera y directa.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/12/15/ahorro-de-europeos-financia-ia-estadounidense/",
+     "imagen": null,
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "17:56",
+     "autor": "Ramona Bloj",
+     "titulo_original": "Los ahorros de los europeos financian cada vez más la IA estadounidense"
+    },
+    {
+     "id": "GC-02",
+     "titulo": "las nuevas fundiciones de la guerra: para la OTAN, Europa ya no tiene tiempo para dudar sobre la inteligencia artificial",
+     "resumen": "El comandante supremo aliado para la transformación de la OTAN advierte que la inteligencia artificial, impulsada por el aumento de la potencia de cálculo y el acceso masivo a datos, ya transforma la manera de preparar y librar la guerra. La revista plantea que el continente europeo corre el riesgo de quedar rezagado en una tecnología con consecuencias estratégicas directas para su defensa.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/12/15/las-nuevas-fundiciones-de-la-guerra/",
+     "imagen": "https://legrandcontinent.eu/es/wp-content/uploads/sites/2/2026/12/Image-2026-12-14-at-20.35.34-125x83.jpeg",
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "14:59",
+     "autor": "Ramona Bloj",
+     "titulo_original": "Las nuevas fundiciones de la guerra"
+    },
+    {
+     "id": "GC-03",
+     "titulo": "¿lanzará Trump una operación militar en Cuba antes de que termine el año?",
+     "resumen": "Varias fuentes al tanto de los preparativos señalan que Donald Trump podría autorizar antes de fin de año una operación destinada a provocar un cambio de régimen en Cuba, antes de que asuma el nuevo Congreso con mayoría demócrata el 3 de enero. La revista recuerda que, desde 2017, la mitad de las principales operaciones militares lanzadas por Trump se concretaron en invierno.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/12/15/trump-lanzara-una-operacion-a-cuba-este-ano/",
+     "imagen": null,
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "12:28",
+     "autor": "Marin Saillofest",
+     "titulo_original": "¿Lanzará Trump una operación en Cuba antes de que termine el año?"
+    }
+   ],
+   "id": "europa-y-geopolitica"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "AM-24",
+     "titulo": "Alpine cambiará de nombre y de colores en 2027, la temporada en la que Colapinto tendrá un objetivo más alto",
+     "resumen": "La escudería de Franco Colapinto y Pierre Gasly tendrá una nueva identidad visual tras cerrar una alianza comercial con Gucci, de cara a una temporada en la que el equipo buscará mejorar el sexto puesto obtenido este año en el campeonato de constructores.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/deportes/alpine-cambia-nombre-y-colores-la-temporada-2027-formula-1-n6356104",
+     "imagen": null,
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "13:49",
+     "autor": "",
+     "titulo_original": "Alpine cambia de nombre y colores para la temporada 2027 de Fórmula 1"
+    },
+    {
+     "id": "CL-13",
+     "titulo": "River le respondió al ministro bonaerense Bianco por los incidentes en la final de La Plata",
+     "resumen": "El club de Núñez rechazó las acusaciones de Carlos Bianco, que había responsabilizado a las peñas millonarias por trasladar simpulantes sin entrada durante los disturbios en el Estadio Único. Desde River remarcaron que organizan partidos para 85.000 personas todas las semanas sin haber registrado antes un episodio semejante.",
+     "relacionadas": [
+      {
+       "id": "LN-01",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "River le respondió a Bianco por sus dichos sobre los incidentes en la final del Clausura: “Jamás se vio algo parecido”",
+       "url": "https://www.lanacion.com.ar/deportes/futbol/river-le-respondio-a-bianco-por-sus-dichos-sobre-los-incidentes-en-la-final-del-clausura-jamas-se-nid15122026/"
+      }
+     ],
+     "url": "https://www.clarin.com/deportes/river-contesto-ministro-kicillof-responsabilizo-club-caos-plata-organizamos-partidos-85-mil-personas-todas-semanas_0_Q0Y1h5IvhQ.html",
+     "imagen": "https://www.clarin.com/img/2026/09/22/xSr3IPis5_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "16:08",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "River le contestó al ministro de Kicillof que responsabilizó al club por el caos en La Plata: \"Organizamos partidos para 85 mil personas todas las semanas...\""
+    },
+    {
+     "id": "CL-08",
+     "titulo": "Leonardo Ponzio no le teme al desafío de ser el entrenador de River: \"los cagones no hacen historia\"",
+     "resumen": "Tras consagrarse campeón del Torneo Clausura y ser confirmado en el cargo, el entrenador santafesino repasó su método de trabajo basado en la cercanía con el plantel y defendió la necesidad de sostener un proyecto a largo plazo más allá de los resultados inmediatos.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/leonardo-ponzio-miedo-desafio-dt-river-cagones-hacen-historia_0_lhlpab6E50.html",
+     "imagen": "https://www.clarin.com/img/2026/12/15/zHvBb4hbr_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "17:04",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Leonardo Ponzio, sin miedo al desafío de ser el DT de River: \"Los cagones no hacen historia\""
+    },
+    {
+     "id": "AM-13",
+     "titulo": "el campeón del mundo con el que sueña Independiente: \"estamos negociando para traerlo ahora\"",
+     "resumen": "El presidente de la institución de Avellaneda reconoció que ya comenzaron las gestiones para el mercado de pases de enero y anticipó un movimiento importante para devolverle la ilusión a los hinchas del Rojo.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/deportes/el-campeon-del-mundo-el-que-suena-independiente-estamos-negociando-traerlo-ahora-n6356161",
+     "imagen": null,
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "16:01",
+     "autor": "",
+     "titulo_original": "El campeón del mundo con el que sueña Independiente: \"Estamos negociando para traerlo ahora\""
+    },
+    {
+     "id": "AM-20",
+     "titulo": "Lionel Messi volvió a hacer historia: ganó por tercera vez consecutiva el premio al mejor jugador de la MLS",
+     "resumen": "El capitán de Inter Miami obtuvo el 79,11% de los votos y se convirtió en el primer futbolista en conquistar tres veces el galardón de la liga estadounidense.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/deportes/lionel-messi-volvio-hacer-historia-gano-tercera-vez-consecutiva-el-premio-al-mejor-jugador-la-mls-n6356127",
+     "imagen": "https://media.ambito.com/p/0421e777698512641a19842c91d68758/adjuntos/239/imagenes/043/836/0043836190/messi-mvp-mls.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "15:32",
+     "autor": "",
+     "titulo_original": "Lionel Messi volvió a hacer historia: ganó por tercera vez consecutiva el premio al mejor jugador de la MLS"
+    },
+    {
+     "id": "IB-21",
+     "titulo": "la AFA confirmó al árbitro para la final del Trofeo de Campeones entre River y Belgrano",
+     "resumen": "Sebastián Zunino dirigirá el partido del sábado en el estadio Mario Alberto Kempes de Córdoba, apenas días después de haber arbitrado la final del Mundial Sub 17 en Qatar. La designación llega en medio de la polémica por un error de tipeo de la Liga Profesional sobre la distancia del offside en el gol anulado a Rosario Central en la final del Clausura.",
+     "relacionadas": [
+      {
+       "id": "LN-16",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "La AFA corrigió el dato sobre el offside de Enzo Copetti en el gol anulado a Rosario Central en la final ante River",
+       "url": "https://www.lanacion.com.ar/deportes/futbol/la-afa-corrigio-el-dato-sobre-el-offside-de-enzo-copetti-en-el-gol-anulado-a-rosario-central-en-la-nid15122026/"
+      },
+      {
+       "id": "CL-15",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "De 8 milímetros a 8 centímetros: el error clave que corrigió la Liga Profesional por el gol anulado a Enzo Copetti",
+       "url": "https://www.clarin.com/deportes/8-milimetros-8-centimetros-insolita-fe-erratas-liga-profesional-gol-anulado-copetti_0_q6lke09F4w.html"
+      }
+     ],
+     "url": "https://www.infobae.com/deportes/2026/12/15/trofeo-de-campeones-entre-river-y-belgrano-la-afa-confirmo-el-equipo-arbitral-para-la-final-del-sabado-en-cordoba/",
+     "imagen": "https://www.infobae.com/resizer/v2/P6JWXWRWWNBDFJ5BTO4QNCPATM.JPG?auth=66d025e6832feda965a7e3f60cc3d29f1a2b5d798cf5a865d4d7c57cac7e6a2e&smart=true&width=900&height=615",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "16:45",
+     "autor": "",
+     "titulo_original": "Trofeo de Campeones entre River y Belgrano: la AFA confirmó el equipo arbitral para la final del sábado en Córdoba"
+    },
+    {
+     "id": "CL-24",
+     "titulo": "Facundo Medina, de juntar cartones en Fiorito a brillar en Alemania y la Selección",
+     "resumen": "El defensor zurdo contó cómo transita sus primeros meses en la Bundesliga y su proceso de adaptación cultural, y reflexionó sobre la etapa que afronta el plantel albiceleste tras el alejamiento definitivo de Lionel Messi de la selección.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/facundo-medina-juntar-cartones-fiorito-brillar-alemania-seleccion-veo-paso-va-venir-creo-buen-camino_0_YndSOb4ccb.html",
+     "imagen": "https://www.clarin.com/img/2026/12/15/-X2lYZIy__1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "14:37",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Facundo Medina, de juntar cartones en Fiorito a brillar en Alemania y la Selección: \"Cuando veo todo lo que pasó y lo que va a venir, creo que estoy en el buen camino\""
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "CR-13",
+     "titulo": "Río de Janeiro aprobó un nuevo impuesto a los turistas desde 2027",
+     "resumen": "La ciudad brasileña fijó una tasa de 20 reales por persona y por día para quienes se alojen en hoteles, departamentos temporarios y otros hospedajes, aprobada por la Cámara Municipal y a la espera de la firma del Ejecutivo local. La medida rige desde comienzos del año próximo, con descuentos y exenciones para determinados grupos de viajeros.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/rio-de-janeiro-busca-cobrar-un-nuevo-impuesto-a-los-turistas-desde-2027-cuanto-habra-que-pagar-por-noche/",
+     "imagen": "https://www.cronista.com/resizer/v2/Q254O3OZBZBE5FO4FZNPBRSJNM.jpg?auth=6ee3915d1f1ade642fb0be27faefa55102dcabc24ae01fa2c85c7e8d2dfd1cde&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "15:13",
+     "autor": "Equipo Audiencias Argentina",
+     "titulo_original": "Río de Janeiro busca cobrar un nuevo impuesto a los turistas desde 2027: cuánto habrá que pagar por noche"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "IB-22",
+     "titulo": "un camión del Ministerio de Salud bonaerense atropelló y mató a una mujer en La Plata",
+     "resumen": "El accidente ocurrió en Tolosa cuando la víctima, de 45 años, circulaba en moto y fue embestida por un camión Iveco de la flota sanitaria provincial. El conductor, de 33 años, quedó imputado por homicidio culposo.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/2026/12/15/accidente-fatal-en-la-plata-un-camion-del-ministerio-de-salud-atropello-y-mato-a-una-mujer-de-45-anos/",
+     "imagen": "https://www.infobae.com/resizer/v2/EGFCYJSLW5CTLO5VN6QANWWJEY.jpg?auth=29b117a48295c13a12485f2a1307375a5210bf2cc88173961a2884fbae88b3ee&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "16:41",
+     "autor": "",
+     "titulo_original": "Accidente fatal en La Plata: un camión del Ministerio de Salud atropelló y mató a una mujer de 45 años"
+    },
+    {
+     "id": "IB-24",
+     "titulo": "tragedia en una colonia menonita de Santiago del Estero: un hombre murió al caer sobre una máquina moledora",
+     "resumen": "David Martínez Braun, de 62 años, falleció tras caer accidentalmente sobre el equipo mientras cumplía sus tareas habituales en la localidad de Pampa de los Guanacos. La causa quedó en manos de la fiscalía local.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/2026/12/15/tragedia-en-una-colonia-menonita-de-santiago-del-estero-un-hombre-cayo-sobre-una-maquina-moledora-y-murio/",
+     "imagen": "https://www.infobae.com/resizer/v2/IZQAHT6TSRD4RAAPJAMMNMDHTU.jpg?auth=0169e44d8edeaeb2cb09fc22532db1fcb456360da4334b712d21918bc33f9898&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "16:36",
+     "autor": "",
+     "titulo_original": "Tragedia en una colonia menonita de Santiago del Estero: un hombre cayó sobre una máquina moledora y murió"
+    },
+    {
+     "id": "IB-16",
+     "titulo": "un hombre maltrató a un cachorro de puma y una fundación lo denunció en redes",
+     "resumen": "Un video viralizado mostró a un trabajador de un campo bonaerense tomando por la cola a la cría, que intentaba escapar mientras avanzaba la maquinaria agrícola. Organizaciones proteccionistas pidieron modificar la ley de fauna silvestre y endurecer las penas.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/2026/12/15/un-hombre-levanto-de-la-cola-a-un-cachorro-de-puma-lo-revoleo-por-el-aire-y-una-fundacion-lo-denuncio-en-redes/",
+     "imagen": "https://www.infobae.com/resizer/v2/VEMDZN5RAZCJNA3PDYIAB63CAI.jpg?auth=51756e03e55ede2e378c7d800f6458931c4c14d23837b4af7e2a8e4316ffa70b&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "17:07",
+     "autor": "",
+     "titulo_original": "Un hombre levantó de la cola a un cachorro de puma, lo revoleó por el aire y una fundación lo denunció en redes"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buenas tardes. Este es el resumen de la tarde del martes quince de diciembre. El Instituto Nacional de Estadística y Censos informó que la inflación de noviembre fue de uno coma cinco por ciento, la más baja desde mayo del año pasado, con lo que el índice de precios acumula veintiocho coma tres por ciento en el año y treinta y uno coma nueve por ciento en los últimos doce meses. El Gobierno celebró el dato como un triunfo, mientras la canasta básica alimentaria tuvo su mayor caída mensual desde que se mide el indicador, en dos mil dieciséis, y una familia tipo necesitó un millón seiscientos noventa y siete mil pesos para no ser pobre. En paralelo, cerró la cumbre del Grupo de los Veinte en Miami, donde el presidente Javier Milei rechazó regular la inteligencia artificial y firmó con Estados Unidos un acuerdo de cooperación espacial con la NASA. En los mercados, el dólar oficial cerró en mil seiscientos cincuenta pesos y el blue encadenó su tercer aumento consecutivo, en mil setecientos cinco pesos, mientras el oro cotiza cerca de los tres mil setecientos veinticinco dólares la onza y el riesgo país se mantiene por encima de los novecientos sesenta puntos. El Banco Central, de todos modos, compró ciento un millones de dólares y las reservas superaron los cincuenta mil millones. En política, se conoció quién es Jorge O'Reilly, el empresario del Opus Dei que Javier Milei eligió como nuevo embajador en Chile: es fundador de la inmobiliaria Eidico, fue asesor de Sergio Massa y respaldó a La Libertad Avanza en el balotaje de dos mil veintitrés. El juez Daniel Rafecas, por su parte, citó a indagatoria a seis personas, entre ellas el hermano del tesorero de la AFA, por la causa de la mansión de Pilar, con una primera imputación que abarca bienes por unos doce millones de dólares. También se conoció un audio clave de un proveedor que denunció haber recibido un pedido de coima para cobrar en el PAMI de Santa Cruz, con transferencias que señalan al funcionario que murió tras caer desde un sexto piso en Río Gallegos. Y el incendio del nuevo sistema de trambús porteño, en su día de debut, agitó la interna entre La Libertad Avanza y el PRO en plena negociación de un acuerdo electoral para el año próximo. En economía y mercados, Microsoft le arrebató a Anthropic el primer puesto en la carrera por el gasto corporativo en inteligencia artificial, según una encuesta de Goldman Sachs entre cien ejecutivos de tecnología, mientras OpenAI fue la empresa que más terreno ganó en los últimos seis meses. La dolarización de carteras sigue en aumento, con una cobertura cambiaria en manos privadas que llegó a dieciséis mil quinientos setenta y seis millones de dólares, su nivel más alto desde octubre del año pasado, de cara al factor electoral y a la llegada del aguinaldo. Y la gestora de inversiones KKR advirtió que invertir será más difícil en 2027, porque el crecimiento económico mundial ya no garantiza automáticamente mejores retornos financieros. En negocios y empresas, la Argentina le vende hoy al mundo más petróleo que harina de soja, un hecho inédito en la historia del comercio exterior del país, impulsado por el crecimiento de los envíos desde la Patagonia. YPF rompió además un nuevo récord en Vaca Muerta con un pozo de más de ocho mil seiscientos metros, mientras se conocieron los detalles de cómo se financiará el proyecto de gas natural licuado Argentina LNG, de cincuenta y un mil millones de dólares, con aportes del banco de exportaciones de Estados Unidos. La cadena francesa Decathlon abrió en Rosario su local más grande del país fuera de Buenos Aires, Mostaza le hace la competencia a McDonald's con un mega local frente al Obelisco, y Swiss Medical desembarcó en Avellaneda con un nuevo centro médico. En impuestos y normativa laboral, la nueva Ley de Inviolabilidad de la Propiedad Privada cambia las reglas de los juicios de desalojo, que ahora solo admitirán pruebas documentales y periciales, y además digitaliza el sistema de registros inmobiliarios de todo el país. También se conoció hasta qué monto el aguinaldo de diciembre no paga el impuesto a las Ganancias, y que los estatales bonaerenses cobrarán el aguinaldo el lunes veintiuno de diciembre. En consumo, construcción y retail, un relevamiento comparó el valor del metro cuadrado en Buenos Aires con otras ciudades caras de América Latina, mientras otro informe mostró que, pese a sostenerse en dólares, el metro cuadrado porteño perdió dieciocho coma cuatro por ciento de valor real frente a la inflación. Los supermercados, por su parte, ofrecen descuentos de hasta treinta y cinco por ciento con Cuenta DNI y Modo según el día de la semana, en la recta final de las compras navideñas. En management y finanzas corporativas, un informe de la plataforma Deel mostró que los argentinos que trabajan para empresas del exterior consiguieron el mayor aumento de sueldos en dólares entre los países relevados, con una suba del diecinueve coma cinco por ciento en el último año. Y especialistas advirtieron sobre la señal que convierte un crédito para una pyme en un problema, y cómo detectarla a tiempo antes de endeudarse. En el mundo, el presidente brasileño Lula da Silva avanzó junto al primer ministro canadiense Mark Carney en un acuerdo de libre comercio que desafía al Mercosur, un giro frente a su histórica defensa de la unión aduanera sudamericana. Una comisión de las Naciones Unidas concluyó que Rusia cometió un crimen de lesa humanidad al adoctrinar a niños ucranianos en los territorios que ocupa, responsabilizando directamente al presidente Vladimir Putin. El presidente ucraniano Volodímir Zelensky celebró el regreso de quinientos militares liberados en un canje coordinado en Bielorrusia con mediación de Estados Unidos. En Nueva York, nuevos videos complicaron al principal acusado por el crimen del cocinero chino en el subte, un adolescente de diecisiete años que será juzgado como adulto. Y en España, el líder del Partido Popular, Alberto Núñez Feijóo, dijo que no parará hasta conseguir elecciones libres en Venezuela, mientras enfrenta en su propio país la presión de la agenda de remigración que impulsa el partido de extrema derecha Vox. Le Grand Continent analiza cómo los ahorros de los europeos financian cada vez más a la inteligencia artificial estadounidense, a través de préstamos que se multiplicaron casi por cuatro en el último año, y advierte, de la mano de un alto mando de la OTAN, que Europa ya no tiene tiempo para dudar sobre su lugar en la carrera de la inteligencia artificial aplicada a la defensa. La revista también analiza si Donald Trump lanzará una operación militar en Cuba antes de que termine el año, en la ventana que se abre antes de que asuma el nuevo Congreso estadounidense en enero. En deportes, la escudería Alpine, de Franco Colapinto y Pierre Gasly, cambiará de nombre y de colores en la temporada dos mil veintisiete tras un acuerdo con la marca Gucci, en un año en el que el equipo buscará superar el sexto puesto obtenido en el campeonato de constructores. River le respondió al ministro bonaerense Carlos Bianco por los incidentes en la final de La Plata, y su nuevo entrenador, Leonardo Ponzio, dijo que no le teme al desafío del cargo. Independiente negocia la llegada de un campeón del mundo para el próximo mercado de pases, Lionel Messi ganó por tercera vez consecutiva el premio al mejor jugador de la MLS, y la AFA confirmó al árbitro Sebastián Zunino para la final del Trofeo de Campeones entre River y Belgrano, el sábado en Córdoba. Para cerrar, en turismo, Río de Janeiro aprobó un nuevo impuesto a los turistas que regirá desde el año próximo, con una tasa de veinte reales por persona y por día en hoteles y alojamientos. Eso fue todo por ahora. La próxima edición sale mañana a las siete.",
+ "notas_del_editor": "Todas las fuentes y el panel de mercados se actualizaron sin inconvenientes en esta corrida. En esta edición no apareció ningún destino turístico dentro de la Argentina en el material crudo relevado; se usó la mejor nota disponible, sobre un nuevo impuesto turístico en Río de Janeiro. No se encontró en el material de esta corrida ninguna novedad sobre Club Atlético Tigre.",
+ "slug": "2026-12-15-tarde",
+ "generado_ba": "15/12/2026 21:14"
+}
