@@ -1,0 +1,768 @@
+{
+ "fecha": "2026-12-19",
+ "edicion": "mediodia",
+ "titulo": "Mora récord de seis millones de argentinos y nuevas inversiones energéticas",
+ "apertura": "La jornada combina un dato preocupante sobre el consumo de los hogares -seis millones de argentinos no pueden pagar sus deudas- con una seguidilla de anuncios de inversión en energía, desde un reactor nuclear hasta un nuevo proyecto en Vaca Muerta. En paralelo, el país recuerda los 25 años del estallido de diciembre de 2001 y esta tarde se definen el Trofeo de Campeones y el segundo ascenso del año a la Primera División.",
+ "claves": [
+  "Un relevamiento ubicó en 6 millones a los argentinos que no pueden pagar sus deudas, mientras el crédito fuera del sistema bancario gana terreno a mayor costo.",
+  "El Gobierno licitará el lunes la construcción de un nuevo reactor nuclear por hasta US$ 1.200 millones, que podría crear unos 2.000 empleos.",
+  "Las petroleras Quintana Energy y TSB invertirán US$ 130 millones en un proyecto de gas en Vaca Muerta, Mendoza.",
+  "Por primera vez en la historia reciente, el petróleo crudo desplazó a la harina de soja como principal producto de exportación argentino.",
+  "La Justicia porteña ordenó a un banco readecuar la cuota de un crédito UVA para que no supere el 35% del salario.",
+  "Se cumplen 25 años de los saqueos y la represión de diciembre de 2001, que dejaron decenas de muertos en el país.",
+  "River y Belgrano definen esta noche el Trofeo de Campeones en el estadio Kempes de Córdoba, con un fuerte incentivo económico en juego.",
+  "Gildo Insfrán, con la reelección en jaque por un dictamen del procurador general, empezó a mostrar en actos públicos a su hija Yanina como posible sucesora en Formosa."
+ ],
+ "cifras": [
+  {
+   "nombre": "Argentinos que no pueden pagar sus deudas",
+   "valor": "6 millones",
+   "fuente": "CR-03"
+  },
+  {
+   "nombre": "Superávit de la balanza energética (noviembre)",
+   "valor": "US$ 1.779 millones",
+   "variacion": "acumula US$ 12.000 millones en el año",
+   "fuente": "AM-02"
+  },
+  {
+   "nombre": "Exportaciones de petróleo crudo (ene-oct 2026)",
+   "valor": "US$ 8.923 millones",
+   "variacion": "+64,7% interanual",
+   "fuente": "CR-08"
+  },
+  {
+   "nombre": "Inversión estimada en el nuevo reactor nuclear",
+   "valor": "US$ 1.200 millones",
+   "fuente": "LN-02"
+  },
+  {
+   "nombre": "Inversión de Quintana Energy y TSB en Vaca Muerta",
+   "valor": "US$ 130 millones",
+   "fuente": "IB-03"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "CL-14",
+     "titulo": "el oficialismo define en el Congreso su estrategia para cerrar el año legislativo",
+     "resumen": "El Gobierno trabaja este sábado en los últimos pasos para aprobar antes del 31 de diciembre el Presupuesto 2027, la Ley Malvinas, el acuerdo comercial con Estados Unidos y el Súper RIGI. Las cuatro iniciativas forman parte del paquete que el oficialismo busca sancionar en el Parlamento antes de fin de año.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/milei-vivo-oficialismo-define-estrategia-congreso-aprobar-varios-proyectos-fin-ano_0_g8GTV2u6zC.html",
+     "imagen": "https://www.clarin.com/img/2026/12/19/2ck0sUufR_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "08:33",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Milei, EN VIVO: el oficialismo define su estrategia en el Congreso para aprobar varios proyectos antes de fin de año"
+    },
+    {
+     "id": "LN-04",
+     "titulo": "Insfrán, con la reelección en jaque, prepara a su hija Yanina como sucesora en Formosa",
+     "resumen": "Tras el dictamen del procurador general Eduardo Casal, que recomendó declarar inconstitucional la cláusula que habilitaría a Gildo Insfrán a un último mandato desde 2027, el gobernador que conduce la provincia desde 1995 empezó a mostrar en actos públicos a su hija Yanina, diputada provincial y abogada de 44 años. En 2024 la Corte ya había declarado inconstitucional el artículo de la Constitución formoseña que permitía la reelección indefinida.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/al-ver-que-la-corte-no-le-dara-otra-reeleccion-insfran-prepara-un-plan-b-su-hija-yanina-nid19122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/KEVMG5ZW6BC5LAUGBN2D36CGTI.webp?auth=64c0245d3a5f9094172e85dd01d3d527d6257a0da8f694f11587a958ffaf84f8&smart=true&width=859&height=573",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "11:58",
+     "autor": "Martín Boerr",
+     "titulo_original": "Al ver que la Corte no le dará otra reelección, Insfrán prepara un plan B: su hija Yanina"
+    },
+    {
+     "id": "IB-20",
+     "titulo": "Karina Milei celebra un diciembre favorable para el Gobierno en el Congreso",
+     "resumen": "La secretaria general de la Presidencia destacó ante Infobae la sanción de la reforma electoral que permite suspender las PASO, la aprobación parcial de la Ley Malvinas y el aval del Senado al Presupuesto 2027 como los logros del mes. El oficialismo cierra así uno de sus mejores meses legislativos del año, aunque persisten interrogantes sobre el frente económico.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/12/19/un-diciembre-libertario-karina-gano-poder-milei-simplifico-piezas-y-un-interrogante-abierto/",
+     "imagen": "https://www.infobae.com/resizer/v2/TN5D5EW2ZRGHHG3XLLJ6SLVQWM.jpg?auth=ee69b48d873ef59ebfbdf0c6f0a603563b5c4a376fddc044f6c0eb9df24b9f64&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "09:51",
+     "autor": "Sofia Rojas",
+     "titulo_original": "Un diciembre libertario: Karina ganó poder, Milei simplificó piezas y un interrogante abierto"
+    },
+    {
+     "id": "IB-26",
+     "titulo": "Pettovello designó a una nueva funcionaria clave para la relación con los gremios",
+     "resumen": "La ministra de Capital Humano oficializó mediante la Resolución 481/2026 la designación de la abogada Marcela Nora Marino como directora de Asociaciones del Trabajo, un área con incidencia directa en la representación gremial de los sindicatos. Según registros públicos, Marino había participado antes en al menos cuatro audiencias tarifarias ante el ENARGAS como representante de Gas Natural BAN.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/12/19/el-gobierno-designo-una-nueva-funcionaria-en-la-secretaria-de-trabajo-que-sera-clave-para-la-relacion-con-los-gremios/",
+     "imagen": "https://www.infobae.com/resizer/v2/SUGFXTFU5BCKVNVJLOESOC3III.jpg?auth=7564e02df88e8dc21a88f05867486642e74e854cfff213dc21a80e3ac6b31276&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "07:20",
+     "autor": "Andrés Klipphan",
+     "titulo_original": "El Gobierno designó una nueva funcionaria en la Secretaría de Trabajo que será clave para la relación con los gremios"
+    },
+    {
+     "id": "AM-01",
+     "titulo": "la embajada británica protestó por la bandera rota en Diputados y Menem redobló el reclamo por Malvinas",
+     "resumen": "El embajador David Cairns envió una carta al presidente de la Cámara de Diputados para expresar su profunda preocupación por el episodio de la bandera británica dañada en el recinto. Martín Menem le respondió con un planteo sobre la soberanía de las islas Malvinas, en momentos en que el Senado debe tratar la ley recién aprobada en Diputados.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/politica/la-embajada-britanica-protesto-la-bandera-rota-diputados-y-martin-menem-le-respondio-un-reclamo-malvinas-n6357658",
+     "imagen": "https://media.ambito.com/p/fe05c755072469b721ebecc051431528/adjuntos/239/imagenes/043/844/0043844591/1200x675/smart/foto-dividida-embajada-menem.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "10:39",
+     "autor": "",
+     "titulo_original": "La embajada británica protestó por la bandera rota en Diputados y Martín Menem le respondió con un reclamo por Malvinas"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "CR-03",
+     "titulo": "seis millones de argentinos no pueden pagar sus deudas y crece el crédito fuera de los bancos",
+     "resumen": "Lo que en 2025 impulsó la recuperación del consumo se convirtió en uno de los principales problemas de las familias, porque los salarios no recuperaron el terreno perdido. Los bancos restringen el financiamiento ante el aumento de la morosidad, mientras el crédito no bancario, más caro, gana participación; según los informes citados, más de dos tercios de los morosos acumulan impagos de más de un año.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/mora-record-6-millones-de-argentinos-no-pueden-pagar-sus-deudas-y-las-billeteras-virtuales-ganan-terreno/",
+     "imagen": "https://www.cronista.com/resizer/v2/BPOH3THDRJFJRP4MHQRPRDV3E4.jpg?auth=47a3c3273c0b0a7e01ab4d5af05f461fcd36bb0b4279e7578872d02375d7cd4c&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:20",
+     "autor": "Guillermo Pereira Poizón",
+     "titulo_original": "Mora récord: 6 millones de argentinos no pueden pagar sus deudas y las billeteras virtuales ganan terreno"
+    },
+    {
+     "id": "AM-02",
+     "titulo": "la balanza energética tuvo su mejor mes del año, con superávit de US$ 1.779 millones en noviembre",
+     "resumen": "El rubro energético explicó más de la mitad del saldo comercial de noviembre y ya acumula más de US$ 12.000 millones en el año. En el resultado del crudo pesó más la suba de precios que el volumen exportado, mientras el petróleo Brent empezó a jugar en contra del superávit.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/la-balanza-energetica-tuvo-su-mejor-mes-2026-un-superavit-us1779-millones-noviembre-n6357672",
+     "imagen": "https://media.ambito.com/p/983d732b5acbe91ad6ea06d1d4bd983a/adjuntos/239/imagenes/043/555/0043555465/1200x675/601x370:621x390/petroleo-ormuz-argentina-asia.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "09:58",
+     "autor": "",
+     "titulo_original": "La balanza energética tuvo su mejor mes de 2026, con un superávit de u$s1.779 millones en noviembre"
+    },
+    {
+     "id": "CR-08",
+     "titulo": "el petróleo desplazó a la soja como principal producto de exportación argentino",
+     "resumen": "Con ventas por US$ 8.923 millones en los primeros diez meses de 2026, un salto de 64,7% frente al año anterior, el petróleo crudo superó por primera vez en la historia reciente a la harina de soja, que exportó US$ 8.817 millones en el mismo período. El dato surge de un informe de la Universidad Austral y el CARI, que advierte un cambio estructural en el mapa del poder económico argentino.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/del-campo-al-subsuelo-el-nuevo-mapa-del-poder-economico-argentino/",
+     "imagen": "https://www.cronista.com/resizer/v2/IKJN37X77FGQNI2PKY77NSPPLM.jpg?auth=55a3031c95e81fb8a446cd28ffb1003b0a683d4a4e4b9c166b7dbdbeb340e922&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:28",
+     "autor": "Belén Ehuletche",
+     "titulo_original": "Del campo al subsuelo: el nuevo mapa del poder económico argentino"
+    },
+    {
+     "id": "IP-19",
+     "titulo": "la dolarización de la economía ganará terreno en 2027 a medida que se achica el stock de pesos",
+     "resumen": "Según el análisis difundido por iProfesional, el Gobierno ya tiene cerrado el financiamiento para 2027 y recomprará deuda, lo que podría impulsar a los bonos y revaluar el peso frente al dólar. Para una empresa: un peso más apreciado reduce el costo en dólares de los insumos importados, aunque también puede presionar la competitividad de los precios locales.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/economia/472686-guru-de-la-city-advierte-que-la-dolarizacion-de-la-ecomomia-es-inevitable",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/04/614831.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "07:55",
+     "autor": "",
+     "titulo_original": "El stock de pesos se achica y la dolarización de la economía ganará terreno en 2027"
+    },
+    {
+     "id": "IP-12",
+     "titulo": "cuánto rinde un millón de pesos en un plazo fijo UVA o tradicional en diciembre",
+     "resumen": "Con tasas de hasta 24,15% anual y una inflación proyectada para los próximos meses, una simulación de iProfesional comparó el rendimiento de ambas opciones de ahorro. Para una empresa: la brecha entre ambas alternativas también sirve de referencia para decisiones de colocación de excedentes de caja de corto plazo.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/finanzas/472348-plazo-fijo-uva-o-tradicional-cual-rinde-mas-con-1-millon",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/05/572979.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "08:24",
+     "autor": "",
+     "titulo_original": "Plazo fijo UVA o tradicional, cuánto se gana con $1 millón en diciembre"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "LN-02",
+     "titulo": "el Gobierno licita el lunes la construcción de un nuevo reactor nuclear por hasta US$ 1.200 millones",
+     "resumen": "Nucleoeléctrica Argentina publicará el lunes en el Boletín Oficial el llamado a licitación para un proyecto que podría crear unos 2.000 empleos y que esperan adjudicar en mayo de 2027. La iniciativa, presentada a mediados de año por la firma estadounidense Meitner Energy, podría enmarcarse en el RIGI o el Súper RIGI.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/economia/dan-el-primer-paso-para-la-construccion-de-un-nuevo-reactor-nuclear-en-la-argentina-nid19122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/ZXHZD2DVSVHBLPFCXQ7COWVU7M.JPEG?auth=b224d539cc130e58e964bd5ac4071e5f484a1b52bee71c19fb3c851f76f67807&smart=true&width=900&height=506",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "12:00",
+     "autor": "Francisco Jueguen",
+     "titulo_original": "Dan el primer paso para la construcción de un nuevo reactor nuclear en la Argentina"
+    },
+    {
+     "id": "IB-03",
+     "titulo": "Quintana Energy y TSB invertirán US$ 130 millones en un proyecto de gas en Vaca Muerta",
+     "resumen": "Las petroleras de capitales argentinos anunciaron, en una reunión con el gobernador de Mendoza, Alfredo Cornejo, que invertirán en conjunto esa suma en infraestructura de gas natural y en bloques de hidrocarburos no convencionales dentro de la formación Vaca Muerta.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/agencias/2026/12/19/las-petroleras-quintana-energy-y-tsb-invertiran-130-millones-de-dolares-en-argentina/",
+     "imagen": null,
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:02",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "Las petroleras Quintana Energy y TSB invertirán 130 millones de dólares en Argentina"
+    },
+    {
+     "id": "CL-12",
+     "titulo": "el RIGI empieza a provocar fusiones en el mercado de servicios profesionales",
+     "resumen": "Más allá de la promesa de inversión, el régimen de incentivos está generando fusiones entre estudios de abogados que asesoran los grandes proyectos. El RIGI vence en junio próximo y se espera otro aluvión de presentaciones hasta esa fecha, entre ellas negocios de Techint en Estados Unidos.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/economia/impactos-rigi-alla-promesa-inversion_0_ZizCy2FPsH.html",
+     "imagen": "https://www.clarin.com/img/2026/12/19/9t3kLHKh2_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "09:10",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Los otros impactos del RIGI, más allá de la promesa de inversión"
+    },
+    {
+     "id": "CR-12",
+     "titulo": "una histórica fábrica de quesos santafesina volvió a parar la producción",
+     "resumen": "Sudamericana de Lácteos, en la localidad de Díaz, paralizó de nuevo su planta a menos de cuatro meses de haberla reactivado tras un cambio de dueños, luego de siete meses de parate previo. La empresa, que llegó a procesar 3 millones de litros de leche por mes, se quedó sin materia prima porque el banco Credicoop le cerró la cuenta que usaba para pagos y cobros, dado que la cuenta original tiene embargos de ARCA.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/una-compra-una-reapertura-y-otra-vez-la-crisis-el-dificil-camino-para-salvar-una-historica-fabrica-de-quesos/",
+     "imagen": "https://www.cronista.com/resizer/v2/MORVXEZYKFHYJEQBQ3JKY5OZTI.jpg?auth=5010d5560eaabee3a3467fdcba8dd26ee1b1869d73f60b3e26126640ed4a3535&smart=true&width=900&height=599",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:00",
+     "autor": "Juana Posbeyikian",
+     "titulo_original": "Una compra, una reapertura y otra vez la crisis: el difícil camino para salvar una histórica fábrica de quesos"
+    },
+    {
+     "id": "IP-15",
+     "titulo": "una juguetería emblemática de Buenos Aires resiste con un único local",
+     "resumen": "La cadena llegó a tener diez locales y una distribuidora que abastecía a 300 comercios de todo el país. Hoy sobrevive con una sola sucursal, en un relato que refleja la presión del comercio especializado frente a las grandes superficies y el canal online.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/472195-fue-una-jugueteria-portena-emblematica-y-hoy-resiste-con-un-unico-local",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632345.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "08:14",
+     "autor": "",
+     "titulo_original": "Fue una juguetería emblemática de Buenos Aires y hoy resiste con un único local"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Impuestos, laboral y normativa",
+   "notas": [
+    {
+     "id": "IP-01",
+     "titulo": "la Justicia ordenó a un banco readecuar la cuota de un crédito UVA para que no supere el 35% del salario",
+     "resumen": "La Justicia porteña dispuso que la entidad ajuste las cuotas de un préstamo UVA para proteger los ingresos básicos de una mujer en situación de vulnerabilidad económica. El fallo podría sentar precedente para otros casos de deudores UVA afectados por la suba de las cuotas.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/legales/472622-credito-prendario-uva-la-justicia-limito-las-cuotas-al-35-de-los-ingresos",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/04/615015.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "11:32",
+     "autor": "",
+     "titulo_original": "Ordenan a un banco readecuar la cuota de un crédito UVA para que no supere el 35% del salario"
+    },
+    {
+     "id": "CR-09",
+     "titulo": "la Corte definió en qué casos los jubilados pueden dejar de pagar Ganancias",
+     "resumen": "El máximo tribunal le dio la razón a un jubilado de 87 años con discapacidad y delicado estado de salud, que había pedido la inconstitucionalidad del impuesto a las Ganancias sobre su haber jubilatorio. La Corte aclaró que la edad por sí sola no alcanza para la exención: solo se exime a quienes demuestren una situación de vulnerabilidad acreditada.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/columnistas/ganancias-en-las-jubilaciones-el-fallo-de-la-corte-que-define-en-que-casos-se-puede-dejar-de-pagar-el-impuesto/",
+     "imagen": "https://www.cronista.com/resizer/v2/GIQUSI4EDFB6RFNEQW5ZRTP3QQ.png?auth=3bc13e83cae5986c1a0214b3633704689bae45eabe7ec25c4a6dad216534882c&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:18",
+     "autor": "José Luis Ceteri",
+     "titulo_original": "Ganancias en las jubilaciones: el fallo de la Corte que define en qué casos se puede dejar de pagar el impuesto"
+    },
+    {
+     "id": "CL-25",
+     "titulo": "una petrolera entregará 800 millones de pesos al Garrahan como reparación por evadir impuestos",
+     "resumen": "La compañía pagó fuera de plazo los aportes de sus empleados y llegó a un acuerdo con la Fiscalía para reparar el daño mediante una donación al hospital pediátrico. El fiscal a cargo calificó la donación como una prestación adicional de contenido social suficiente para resolver la causa.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/petrolera-entregara-800-millones-pesos-hospital-garrahan-reparacion-evadir-impuestos_0_hxDUgknXyo.html",
+     "imagen": "https://www.clarin.com/img/2026/05/20/0N1vKnijh_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "07:01",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Una petrolera entregará 800 millones de pesos al hospital Garrahan como reparación por evadir impuestos"
+    },
+    {
+     "id": "IP-17",
+     "titulo": "una estafa con el CBU de un proveedor puede obligar a pagar dos veces la misma factura",
+     "resumen": "Un cambio fraudulento del CBU informado a nombre de un proveedor puede desviar el pago a la cuenta de un estafador sin que eso cancele la deuda original con la empresa. Para una empresa: verificar telefónicamente cualquier cambio de datos bancarios de un proveedor antes de transferir es la principal forma de prevenir esta modalidad de fraude.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/legales/472658-estafas-al-pagar-facturas-por-transferencia-que-pasa-con-la-deuda",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632767.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "08:06",
+     "autor": "",
+     "titulo_original": "La estafa con el CBU de un proveedor que puede obligar a pagar dos veces la misma factura"
+    },
+    {
+     "id": "CR-06",
+     "titulo": "cuánto cobrarían hoy los jubilados con las fórmulas de movilidad de Macri y de Alberto Fernández",
+     "resumen": "Una simulación de la consultora Focus Market calculó qué haber mínimo tendría un jubilado si se hubiera mantenido, desde 2018, cada una de las tres fórmulas de movilidad que tuvo el país. Con la fórmula de Milei, que ajusta mensualmente por inflación, el haber mínimo habría llegado a 724.695 pesos en noviembre, con diferencias de más de 200.000 pesos frente a las otras dos fórmulas.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/cuanto-cobrarian-hoy-los-jubilados-de-anses-con-las-formulas-de-macri-y-alberto-gana-milei/",
+     "imagen": "https://www.cronista.com/resizer/v2/UWB5JE7RF5EATBDJ5UXIGCBXSI.png?auth=956e04c0e12063103d2f8712691c3a5d64112396c1a682a80b09104b0f6de998&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:42",
+     "autor": "Catalina Jordán",
+     "titulo_original": "Cuánto cobrarían hoy los jubilados de ANSES con las fórmulas de Macri y Alberto: ¿gana Milei?"
+    },
+    {
+     "id": "IP-10",
+     "titulo": "ANSES actualiza en enero 2027 el haber de los jubilados con 30 años de aportes",
+     "resumen": "El organismo previsional actualizará en enero los haberes jubilatorios y la nota detalla cuánto cobrará un jubilado con 30 años de aportes, cómo se calcula el monto y qué extras podría recibir.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/impuestos/472278-anses-cuanto-cobra-un-jubilado-con-30-anos-de-aportes-en-enero-2027",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/02/591679.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "08:27",
+     "autor": "",
+     "titulo_original": "ANSES: ¿cuánto cobra un jubilado con 30 años de aportes en enero 2027?"
+    }
+   ],
+   "id": "impuestos-laboral-y-normativa"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "notas": [
+    {
+     "id": "IP-14",
+     "titulo": "Montagne abre una planta de 30.000 metros cuadrados y busca empleados en varias áreas",
+     "resumen": "La empresa de indumentaria, calzado y equipamiento outdoor y deportivo inauguró una nueva planta de producción y logística. La compañía busca cubrir puestos en distintas áreas para sostener la operación del nuevo establecimiento.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/472307-montagne-busca-empleados-tras-inaugurar-una-planta-de-30-000-m",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632433.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "08:19",
+     "autor": "",
+     "titulo_original": "Montagne abre una planta de 30.000 m² y busca empleados en varias áreas"
+    },
+    {
+     "id": "IP-11",
+     "titulo": "una cadena de ropa turca con más de 1.300 locales en el mundo desembarca en la Argentina",
+     "resumen": "La marca internacional abrirá su primer local en un shopping del país y proyecta sumar diez sucursales. La llegada se suma a una serie de aperturas de cadenas extranjeras de indumentaria en el mercado local.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/472674-una-famosa-marca-turca-de-ropa-desembarca-en-argentina-donde-abrira",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632774.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "08:25",
+     "autor": "",
+     "titulo_original": "Una famosa marca turca de ropa desembarca en Argentina: dónde abrirá"
+    },
+    {
+     "id": "IP-07",
+     "titulo": "abrió un nuevo paseo de compras con más de 60 marcas en la Costa",
+     "resumen": "El nuevo centro comercial cuenta con más de 30.000 productos, estacionamiento gratuito y descuentos del 10% para quienes compren en la zona durante la temporada de verano.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/472469-abre-un-nuevo-paseo-de-compras-con-mas-de-60-marcas-en-la-costa",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632580.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "08:55",
+     "autor": "",
+     "titulo_original": "Abre un nuevo paseo de compras con más de 60 marcas en la Costa"
+    },
+    {
+     "id": "CL-08",
+     "titulo": "Mostaza abrió su local número 223, en el Obelisco porteño",
+     "resumen": "La cadena de hamburgueserías de capitales argentinos desembarcó en uno de los puntos más emblemáticos de la Ciudad de Buenos Aires con su local número 223.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/brandstudio/obelisco-argentino-mostaza-desembarca-punto-emblematico-ciudad_0_p2aX7rXlKe.html",
+     "imagen": "https://www.clarin.com/img/2026/12/18/k3d6tQAYA_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "10:21",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El Obelisco es argentino: Mostaza desembarca en el punto más emblemático de la ciudad"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Management y finanzas corporativas",
+   "notas": [
+    {
+     "id": "CR-07",
+     "titulo": "qué empresas de inteligencia artificial incluye Cocos en su estrategia de inversión para 2027",
+     "resumen": "La inteligencia artificial se consolidó como uno de los principales motores de transformación de la economía mundial, desde los procesadores especializados hasta los centros de datos. La estrategia que describe El Cronista combina acciones de empresas tecnológicas con otros activos para posicionarse de cara al año próximo, aunque advierte sobre los riesgos de concentrar las inversiones en un solo sector.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/invertir-en-inteligencia-artificial-cuales-son-las-empresas-que-incluye-cocos-en-su-estrategia-para-aprovechar-el-crecimiento-tecnologico-en-2027/",
+     "imagen": "https://www.cronista.com/resizer/v2/SBPZWWNXSNBV3PABKDNWXUQY7Y.png?auth=cf4b7de7da838b03c8a436fdbf9550e44c1795b6fc2514d85218929785f234d7&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:35",
+     "autor": "Equipo de IA",
+     "titulo_original": "Invertir en inteligencia artificial: cuáles son las empresas que incluye Cocos en su estrategia para aprovechar el crecimiento tecnológico en 2027"
+    },
+    {
+     "id": "IP-09",
+     "titulo": "consejos para reinventar el perfil laboral después de los 40 años",
+     "resumen": "La nota reúne recomendaciones de especialistas para quienes deciden o deben iniciar un nuevo camino profesional pasados los 40 años, y cómo recibe el mercado laboral a este perfil de candidatos.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/management/472341-como-reinventar-tu-perfil-laboral-despues-de-los-40-anos",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2022/11/546225.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "08:46",
+     "autor": "",
+     "titulo_original": "Cómo reinventar tu perfil laboral después de los 40 años"
+    }
+   ],
+   "id": "management-y-finanzas-corporativas"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "IB-14",
+     "titulo": "Rumania acusó a Rusia por ataques con drones contra tres buques mercantes en el mar Negro",
+     "resumen": "El presidente rumano, Nicusor Dan, afirmó que la trayectoria y los restos de los drones prueban que fueron lanzados desde Crimea, en lo que calificó como una agresión rusa directa contra la navegación mercante internacional. Un capitán turco permanece desaparecido tras el impacto en su embarcación.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2026/12/19/rumania-acuso-a-moscu-por-los-ataques-contra-tres-buques-mercantes-en-el-mar-negro-se-trata-de-una-agresion-rusa/",
+     "imagen": "https://www.infobae.com/resizer/v2/XAGBQ7Y3TFC5VIIRZZU6UHGXIQ.jpg?auth=7590c7175aaa237316424b63074793d027c6071cefe41010ec6b738eac19f45f&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "11:06",
+     "autor": "",
+     "titulo_original": "Rumania acusó a Moscú por los ataques contra tres buques mercantes en el mar Negro: “Se trata de una agresión rusa”"
+    },
+    {
+     "id": "IB-07",
+     "titulo": "Ucrania aseguró haber atacado una de las mayores refinerías del sur de Rusia",
+     "resumen": "Según el Estado Mayor General ucraniano, las fuerzas armadas alcanzaron la refinería de Ilski, en la región de Krasnodar, que procesa unos 6,6 millones de toneladas de petróleo al año y abastece de combustible al Ejército ruso. Se registraron explosiones e incendios en la zona.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/agencias/2026/12/19/ucrania-asegura-haber-atacado-una-de-las-mayores-refinerias-en-el-sur-de-rusia/",
+     "imagen": null,
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:01",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "Ucrania asegura haber atacado una de las mayores refinerías en el sur de Rusia"
+    },
+    {
+     "id": "IB-17",
+     "titulo": "al menos siete soldados rusos murieron en un incendio en un hospital militar de Volgogrado",
+     "resumen": "El fuego, causado por un cortocircuito, arrasó una sala de tuberculosis en un edificio de madera durante la madrugada del sábado. Los militares fallecidos se encontraban en una unidad de aislamiento del hospital.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2026/12/19/al-menos-siete-soldados-rusos-murieron-por-un-incendio-en-un-hospital-militar-en-la-region-de-volgogrado/",
+     "imagen": "https://www.infobae.com/resizer/v2/7KWZOCTGDNA4VD3Q2C2RUQTZRM.jpg?auth=4f90b3360ffb34c8c19c3cdb1afcc724d1ea2921358614d0e34a6fe4b7992be3&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:48",
+     "autor": "",
+     "titulo_original": "Al menos siete soldados rusos murieron por un incendio en un hospital militar en la región de Volgogrado"
+    },
+    {
+     "id": "IB-16",
+     "titulo": "un vuelo de Air France con 309 personas aterrizó de emergencia en Islandia",
+     "resumen": "El Boeing 777 que cubría la ruta entre París y Miami se desvió a Keflavík la noche del viernes después de que se activara una alarma en la bodega de carga. Los bomberos inspeccionaron la aeronave y no hallaron fuego, aunque la causa de la alarma seguía sin establecerse.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2026/12/19/un-vuelo-de-air-france-con-309-personas-a-bordo-aterrizo-de-emergencia-en-islandia-tras-activarse-una-alarma-en-la-bodega-de-carga/",
+     "imagen": "https://www.infobae.com/resizer/v2/UBE54SE4CNBSPPZLCQVSLSSY5U.JPG?auth=fe03d457f30ec5e613de83738415bac51c34c5355834e42a20ba17a954b15208&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:59",
+     "autor": "Fausto Urriste",
+     "titulo_original": "Un vuelo de Air France con 309 personas a bordo aterrizó de emergencia en Islandia tras activarse una alarma en la bodega de carga"
+    },
+    {
+     "id": "AM-04",
+     "titulo": "Trump redobló la presión sobre Cuba y anticipó que pasará algo dramático antes de dos años",
+     "resumen": "El presidente de Estados Unidos evitó hablar de un derrocamiento directo, pero advirtió que algunos funcionarios cubanos van a caer. La Habana, afectada por el bloqueo petrolero, dijo estar dispuesta a pagar el máximo precio antes de ceder.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/mundo/donald-trump-redoblo-la-presion-cuba-y-aseguro-que-pasara-algo-muy-dramatico-y-positivo-antes-dos-anos-n6357660",
+     "imagen": "https://media.ambito.com/p/a982d6ec4846becc5b9089385c57f634/adjuntos/239/imagenes/043/381/0043381295/1200x675/291x233:311x253/trump-cuba.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "09:07",
+     "autor": "",
+     "titulo_original": "Donald Trump redobló la presión sobre Cuba y aseguró que \"pasará algo muy dramático y positivo\" antes de dos años"
+    },
+    {
+     "id": "LN-26",
+     "titulo": "la nueva alcaldesa de Los Ángeles presentó un plan de 12 medidas para frenar al ICE",
+     "resumen": "Nithya Raman, que asumió el cargo el 14 de diciembre, avanza con una propuesta que limita el uso de propiedades municipales, datos y personal de la ciudad para colaborar con el Servicio de Inmigración y Control de Aduanas. La ciudad no puede prohibir las detenciones federales, por lo que las medidas se apoyan en los recursos propios del municipio.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/estados-unidos/california/el-plan-de-nithya-raman-para-frenar-al-ice-y-reducir-los-operativos-migratorios-en-los-angeles-nid16122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/CHUE252T3NENVGISZVN4M3ESSY.JPG?auth=b2e9c36a8dd3ff8a2bc1fe8926219349cfe6a770efb89b4b8bad335b724bdbec&smart=true&width=900&height=650",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "09:40",
+     "autor": "",
+     "titulo_original": "El plan de Nithya Raman para frenar al ICE y reducir los operativos migratorios en Los Ángeles"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Europa y geopolítica",
+   "notas": [
+    {
+     "id": "GC-01",
+     "titulo": "China industrializó la ecología mientras Europa apostó por el precio del carbono",
+     "resumen": "Le Grand Continent analiza las estrategias opuestas de las dos principales potencias de la transición energética: la Unión Europea fijó límites de emisiones y un precio del carbono desde 2005, mientras Pekín apostó por la abundancia, con una producción masiva de energía renovable y vehículos eléctricos. La revista se pregunta cuál de los dos enfoques resultará más efectivo para alcanzar los objetivos climáticos.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/12/19/china-industrializo-ecologia-es-la-estrategia-correcta/",
+     "imagen": null,
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "09:17",
+     "autor": "Louis Puel",
+     "titulo_original": "China ha industrializado la ecología. ¿Es esta la estrategia correcta?"
+    },
+    {
+     "id": "GC-02",
+     "titulo": "la reorganización de las élites chinas bajo Xi Jinping debilita al régimen, según Le Grand Continent",
+     "resumen": "La publicación francesa sostiene que la caída de dirigentes como Chen Jining, Ma Xingrui y Zhang Youxia marca un punto de inflexión político, a menos de un año del Congreso del Partido que debería definir una reconfiguración del poder. Chen, secretario del Partido Comunista en Shanghái y considerado un posible sucesor de Xi, fue destituido sin que hubiera indicios previos de su caída.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/12/19/bajo-xi-la-reorganizacion-de-las-elites-chinas-debilita-al-regimen/",
+     "imagen": null,
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "08:34",
+     "autor": "anainesfernandez",
+     "titulo_original": "Bajo Xi, la reorganización de las élites chinas debilita al régimen"
+    }
+   ],
+   "id": "europa-y-geopolitica"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "LN-21",
+     "titulo": "Deportivo Madryn y Colón definen esta tarde el segundo ascenso a la Primera División",
+     "resumen": "Los equipos juegan desde las 17:30 en el estadio Abel Sastre la vuelta de la final del Reducido de la Primera Nacional, después de empatar 1 a 1 en la ida en Santa Fe. El ganador se sumará a Godoy Cruz como segundo equipo ascendido esta temporada.",
+     "relacionadas": [
+      {
+       "id": "CL-07",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Deportivo Madryn vs Colón, por la final del Reducido de la Primera Nacional: formaciones, hora y cómo ver",
+       "url": "https://www.clarin.com/deportes/deportivo-madryn-vs-colon-final-reducido-primera-nacional-formaciones-hora-ver_0_JKoQ7eKBoy.html"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/a-que-hora-juega-deportivo-madryn-vs-colon-y-por-donde-se-puede-ver-nid19122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/NFZ52KTBPNDNPIFU6SQIW7O77U.webp?auth=ee0c93e656154ac9ff0875991e3e91bf9ebc733013c1e5f2146438bd54b47bb2&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "10:00",
+     "autor": "",
+     "titulo_original": "A qué hora juega Deportivo Madryn vs. Colón y por dónde se puede ver"
+    },
+    {
+     "id": "IB-01",
+     "titulo": "River y Belgrano definen esta noche el Trofeo de Campeones, con premios y calendario 2027 en juego",
+     "resumen": "River y Belgrano juegan desde las 19:30 en el estadio Kempes de Córdoba, con Sebastián Zunino como árbitro. El ganador recibirá el 70% de la recaudación del partido y accederá a la Supercopa Argentina y a la Supercopa Internacional, ambas frente a Boca Juniors; River ya tiene asegurada su presencia en 2027 en cinco frentes: Copa Libertadores, Apertura, Clausura, Campeonato Anual y Copa Argentina.",
+     "relacionadas": [
+      {
+       "id": "IB-22",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "En la previa al Trofeo de Campeones, los millones que lleva recaudados River Plate en premios en 2026",
+       "url": "https://www.infobae.com/deportes/2026/12/19/en-la-previa-al-trofeo-de-campeones-los-millones-que-lleva-recaudados-river-plate-en-premios-en-2026/"
+      }
+     ],
+     "url": "https://www.infobae.com/deportes/2026/12/19/todas-las-competencias-que-jugara-river-plate-en-2027-si-gana-el-trofeo-de-campeones/",
+     "imagen": "https://www.infobae.com/resizer/v2/T2G536VR4VB5XBA4CTAZZ2BJZU.JPG?auth=136d6b5e66f62b93322dd8318ab0e739a78e016c37a7d40f034d9ad5d30ac26f&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:02",
+     "autor": "",
+     "titulo_original": "Todas las competencias que jugará River Plate en 2027 si gana el Trofeo de Campeones"
+    },
+    {
+     "id": "IB-15",
+     "titulo": "una tenista serbia fue suspendida 18 años por amañar sus propios partidos",
+     "resumen": "Nikol Palecek recibió una inhabilitación hasta diciembre de 2043 y una multa de 70.000 dólares de parte de la Agencia Internacional para la Integridad del Tenis, tras comprobarse que manipuló tres partidos propios e intentó facilitar el amaño de otros siete en un torneo disputado en Osijek, Croacia, en 2023.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2026/12/19/escandalo-en-el-tenis-una-serbia-fue-suspendida-18-anos-por-amano-de-sus-propios-partidos/",
+     "imagen": "https://www.infobae.com/resizer/v2/H6NGRSUDNNCMDGTRDER2CBLDSU.jpg?auth=6d7745bb74a4ab13c55b4ad7d736799d320e21ecac8e72703e522b254005a747&smart=true&width=569&height=300",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "11:01",
+     "autor": "",
+     "titulo_original": "Escándalo en el tenis: una serbia fue suspendida 18 años por amaño de sus propios partidos"
+    },
+    {
+     "id": "IB-21",
+     "titulo": "Carlo Ancelotti evalúa dejar la selección de Brasil",
+     "resumen": "El entrenador italiano analiza su futuro tras diferencias con la Confederación Brasileña de Fútbol sobre compromisos que, según él, no se cumplieron después del Mundial. Su contrato vence en 2030 e incluye una cláusula de rescisión de 5 millones de euros, mientras recibió consultas de clubes europeos.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2026/12/19/cimbronazo-en-brasil-carlo-ancelotti-evalua-dejar-su-cargo-de-entrenador-al-frente-de-la-seleccion/",
+     "imagen": "https://www.infobae.com/resizer/v2/ACW6OYX6AJDKNCHPBOR5IFVSHI.JPG?auth=3fdcf8e226a60caae9568c1ea456f4c0607902ba56c10cbbbc9b3160912d9df8&smart=true&width=900&height=619",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "09:39",
+     "autor": "",
+     "titulo_original": "Cimbronazo en Brasil: Carlo Ancelotti evalúa dejar su cargo de entrenador al frente de la selección"
+    },
+    {
+     "id": "CL-11",
+     "titulo": "una multitud en Fuerte Apache obligó a suspender un partido homenaje a Carlos Tevez",
+     "resumen": "El exdelantero visitó el club junto a figuras internacionales como Patrice Evra y Park Ji-sung antes de su partido despedida de este domingo en la Bombonera. La gran cantidad de vecinos que desbordó las instalaciones obligó al grupo a resguardarse en la casona y a suspender el encuentro que estaba pautado.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/locura-fuerte-apache-tevez-amigos-manchester-united-detras-escena-caos-mar-gente-recibio-retirada-jugar_0_08dnQuxsgx.html",
+     "imagen": "https://www.clarin.com/img/2026/12/19/s8dLwB0Kk_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "09:20",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Locura en Fuerte Apache por Tevez y sus amigos del Manchester United: el detrás de escena del caos entre el mar de gente que los recibió y retirada sin jugar"
+    },
+    {
+     "id": "IB-13",
+     "titulo": "el Newcastle goleó 4 a 1 al Brentford tras la expulsión temprana de Kelleher",
+     "resumen": "El equipo inglés se impuso con contundencia y le igualó los puntos al rival, que arrancaba la fecha en zona de clasificación a competencias europeas. El partido estuvo condicionado por la expulsión, en la primera parte, del arquero irlandés Caoimhín Kelleher.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/espana/agencias/2026/12/19/1-4-la-expulsion-temprana-de-kelleher-acerca-al-newcastle-al-brentford-y-aun-mas-a-europa/",
+     "imagen": null,
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:00",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "1-4: La expulsión temprana de Kelleher acerca al Newcastle al Brentford y aún más a Europa"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "CR-04",
+     "titulo": "un hotel boutique de El Calafate ofrece cenas especiales de fin de año frente al Lago Argentino",
+     "resumen": "Esplendor El Calafate by Wyndham organizará dos cenas para celebrar Navidad y recibir 2027, con menús de varios pasos inspirados en la gastronomía patagónica y vinos regionales. La cena del 24 de diciembre cuesta 120 dólares por persona y la del 31 de diciembre, 150 dólares, ambas con brindis a la medianoche.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/clase/break/fiestas-en-el-calafate-cuanto-cuesta-cenar-en-un-hotel-boutique-frente-al-lago-argentino/",
+     "imagen": "https://www.cronista.com/resizer/v2/MFMFPBADCVHTFII6Q63PJRYADE.jpg?auth=cba7fae6935f1780430ca1efcbc69da4574264d0a0484d22cd738f9ff9a60c7a&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "09:36",
+     "autor": "Ayelén Trujillo",
+     "titulo_original": "Fiestas en El Calafate: cuánto cuesta cenar en un hotel boutique frente al Lago Argentino"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "LN-22",
+     "titulo": "un choque entre un colectivo y un camión en Recoleta dejó más de una decena de heridos",
+     "resumen": "Un colectivo de la línea 102 y un camión de carga chocaron este sábado por la mañana en la esquina de Santa Fe y Paraná. Clarín y La Nación hablan de 17 heridos; Infobae, de 15, de los cuales once ambulancias del SAME trasladaron a distintos hospitales porteños, entre ellos el Ramos Mejía, el Rivadavia, el Durand y el Fernández.",
+     "relacionadas": [
+      {
+       "id": "IB-18",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Impactante choque entre un colectivo y un camión en el barrio de Recoleta: al menos 15 heridos y un amplio operativo del SAME",
+       "url": "https://www.infobae.com/sociedad/policiales/2026/12/19/impactante-choque-entre-un-colectivo-y-un-camion-en-el-barrio-de-recoleta-al-menos-15-heridos-y-un-amplio-operativo-del-same/"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/sociedad/fuerte-choque-entre-un-camion-y-un-colectivo-en-recoleta-al-menos-17-heridos-nid19122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/SSPNRRT54RDGNLXXEPHM7SR4KE.jpg?auth=6da523231567fea0208e3a26d32e1fdd3717f49fcb0f3490eacdbb81c62f5b59&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "09:55",
+     "autor": "",
+     "titulo_original": "Fuerte choque entre un camión y un colectivo en Recoleta: al menos 17 heridos"
+    },
+    {
+     "id": "LN-01",
+     "titulo": "apareció con vida en Bolivia una joven cordobesa que estaba desaparecida hace un año",
+     "resumen": "Delicia Mamani se presentó ante la División de Trata y Tráfico de Personas de Potosí después de 13 meses de búsqueda. La investigación apunta a un caso de trata y explotación laboral, y el principal sospechoso es su cuñado, que permanece prófugo.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/seguridad/aparecio-con-vida-a-delicia-mamani-la-joven-cordobesa-que-desaparecio-hace-un-ano-nid19122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/CU35APECP5DP3JJUVGNQSNAXOY.png?auth=af2d085ae81b22114283574344553eab59c2683b6c182c1892dc20042be1b567&smart=true&width=900&height=507",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "12:00",
+     "autor": "",
+     "titulo_original": "Apareció con vida a Delicia Mamani, la joven cordobesa que desapareció hace un año"
+    },
+    {
+     "id": "CL-06",
+     "titulo": "a 25 años del 19 y 20 de diciembre de 2001, Argentina recuerda los saqueos y la represión",
+     "resumen": "Este 19 y 20 de diciembre se cumplen 25 años del estallido social y político que terminó con el gobierno de Fernando de la Rúa, en medio de saqueos y una represión que dejó decenas de muertos en todo el país; en Tucumán hubo un muerto, unos 600 detenidos y 70 hospitalizados. Entre las víctimas estuvo Claudio Pocho Lepratti, auxiliar de cocina y referente barrial de Rosario, asesinado por la Policía mientras pedía que no dispararan contra los chicos que comían en la escuela donde trabajaba.",
+     "relacionadas": [
+      {
+       "id": "AM-05",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "A 25 años del diciembre en que Tucumán ardió de hambre",
+       "url": "https://www.ambito.com/ambito-nacional/a-25-anos-del-diciembre-que-tucuman-ardio-hambre-n6357331"
+      },
+      {
+       "id": "AM-06",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El 2001 no quedó atrás: las heridas abiertas, la memoria que resiste y el legado de una lucha colectiva",
+       "url": "https://www.ambito.com/politica/el-2001-no-quedo-atras-las-heridas-abiertas-la-memoria-que-resiste-y-el-legado-una-lucha-colectiva-n6356970"
+      },
+      {
+       "id": "AM-07",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Crisis de 2001: el día que la city se transformó en un set de \"The Walking Dead\"",
+       "url": "https://www.ambito.com/economia/crisis-2001-el-dia-que-la-city-se-transformo-un-set-the-walking-dead-n6357587"
+      },
+      {
+       "id": "IB-25",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "El asesinato más salvaje de diciembre de 2001: gritó “bajen las armas que hay solo pibes comiendo” y la Policía le baleó la garganta",
+       "url": "https://www.infobae.com/sociedad/2026/12/19/el-asesinato-mas-salvaje-de-diciembre-de-2001-grito-bajen-las-armas-que-hay-solo-pibes-comiendo-y-la-policia-le-baleo-la-garganta/"
+      }
+     ],
+     "url": "https://www.clarin.com/politica/soledad-respaldos-rua-llevo-pais-grande-desastre_0_n885htc08V.html",
+     "imagen": "https://www.clarin.com/img/2019/04/28/Ol0ryfKWj_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "10:32",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "En soledad y sin respaldos, De la Rúa llevó el país a su más grande desastre"
+    },
+    {
+     "id": "IB-23",
+     "titulo": "a dos meses de su apertura, así funciona la nueva cárcel de Marcos Paz",
+     "resumen": "El Complejo Penitenciario Federal VIII, de 60 hectáreas y 12 pabellones, tiene capacidad para 2.232 internos y ya aloja a 1.850 presos trasladados desde el histórico penal de Villa Devoto, que cerró este año tras 99 años de funcionamiento. La distancia de unos 80 kilómetros desde la Ciudad de Buenos Aires complica las visitas de los familiares.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/policiales/2026/12/19/recorrida-por-la-nueva-carcel-de-marcos-paz-como-es-y-cual-es-el-perfil-de-los-presos-que-estan-alojados/",
+     "imagen": "https://www.infobae.com/resizer/v2/EQXJHTNUORBDLBWPQHWU2CPMCQ.jpg?auth=09538566075a3d5dac50bc834293bedef21ccf87116fabeb34dc23b971d26e9d&smart=true&width=900&height=599",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "09:04",
+     "autor": "Bárbara Villar",
+     "titulo_original": "Recorrida por la nueva cárcel de Marcos Paz: cómo es y quiénes son los presos que están alojados"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buen día. Este es el resumen del mediodía del sábado diecinueve de diciembre.\n\nLa jornada combina un dato preocupante sobre el consumo de los hogares con una seguidilla de anuncios de inversión en energía. Un relevamiento ubicó en seis millones a los argentinos que no pueden pagar sus deudas, mientras el crédito fuera de los bancos gana terreno a mayor costo. En paralelo, el Gobierno licitará un nuevo reactor nuclear por hasta mil doscientos millones de dólares y dos petroleras anunciaron una inversión de ciento treinta millones de dólares en Vaca Muerta. El riesgo país cerró el viernes en ochocientos cinco puntos, el dólar oficial se ofrece a mil seiscientos cincuenta pesos y el blue, a mil seiscientos noventa; la inflación de noviembre fue de uno con cinco por ciento mensual, con una variación interanual de treinta y uno con nueve por ciento. Además, hoy se cumplen veinticinco años del estallido de diciembre de dos mil uno y esta tarde se definen el Trofeo de Campeones y el segundo ascenso del año a la Primera División.\n\nEn política, el oficialismo trabaja en el Congreso para aprobar antes de fin de año el Presupuesto dos mil veintisiete, la Ley Malvinas, el acuerdo comercial con Estados Unidos y el Súper RIGI. En Formosa, Gildo Insfrán, con su reelección en jaque tras un dictamen del procurador general que recomendó declarar inconstitucional la cláusula que lo habilitaría a un nuevo mandato, empezó a mostrar en actos públicos a su hija Yanina como posible sucesora. La secretaria general de la Presidencia, Karina Milei, celebró la sanción de la reforma electoral, la aprobación parcial de la Ley Malvinas y el aval del Senado al Presupuesto como los logros de diciembre. La ministra Sandra Pettovello designó a Marcela Nora Marino como directora de Asociaciones del Trabajo, un cargo clave para la relación con los gremios. Y la embajada británica protestó por la bandera rota en Diputados, lo que llevó a Martín Menem a redoblar el reclamo de soberanía por las islas Malvinas.\n\nEn economía y mercados, lo que en dos mil veinticinco impulsó la recuperación del consumo se convirtió en uno de los principales problemas de las familias: seis millones de argentinos no pueden pagar sus deudas, los bancos restringen el financiamiento y el crédito no bancario, más caro, gana participación. La balanza energética tuvo en noviembre su mejor mes del año, con un superávit de mil setecientos setenta y nueve millones de dólares que ya acumula más de doce mil millones en el año, aunque el petróleo Brent empezó a jugar en contra. Un informe de la Universidad Austral y el CARI mostró que, por primera vez en la historia reciente, el petróleo crudo desplazó a la harina de soja como principal producto de exportación argentino. Y un análisis difundido por iProfesional sostiene que la dolarización de la economía ganará terreno en 2027 a medida que se achica el stock de pesos.\n\nEn negocios y empresas, Nucleoeléctrica Argentina licitará el lunes la construcción de un nuevo reactor nuclear, un proyecto de hasta mil doscientos millones de dólares que podría crear dos mil empleos y que esperan adjudicar en mayo de 2027. Las petroleras Quintana Energy y TSB invertirán ciento treinta millones de dólares en un proyecto de gas en Vaca Muerta, Mendoza. El RIGI empieza a provocar fusiones entre estudios de abogados que asesoran los grandes proyectos de inversión. Y en Santa Fe, la fábrica de quesos Sudamericana de Lácteos volvió a parar la producción, esta vez por un problema bancario que la dejó sin materia prima.\n\nEn impuestos y normativa, la Justicia porteña ordenó a un banco readecuar la cuota de un crédito UVA para que no supere el treinta y cinco por ciento del salario del deudor. La Corte Suprema definió que la edad por sí sola no alcanza para eximir a un jubilado del impuesto a las Ganancias: solo se exime a quienes demuestren una situación de vulnerabilidad acreditada. Una petrolera entregará ochocientos millones de pesos al hospital Garrahan como reparación por haber pagado fuera de término los aportes de sus empleados. Y una modalidad de estafa que cambia el CBU informado por un proveedor puede obligar a una empresa a pagar dos veces la misma factura si no verifica telefónicamente el cambio de datos bancarios.\n\nEn consumo y construcción, Montagne abrió una planta de treinta mil metros cuadrados y busca empleados en varias áreas, mientras una cadena de ropa turca con más de mil trescientos locales en el mundo desembarca en el país con su primer local en un shopping. También abrió un nuevo paseo de compras con más de sesenta marcas en la Costa y Mostaza inauguró su local número doscientos veintitrés, en el Obelisco porteño.\n\nEn management, El Cronista detalla la estrategia de inversión en inteligencia artificial de la firma Cocos para 2027, que combina acciones de empresas tecnológicas con otros activos. Y una nota reúne consejos de especialistas para quienes deciden reinventar su perfil laboral después de los 40 años.\n\nEn el mundo, Rumania acusó a Rusia de lanzar ataques con drones contra tres buques mercantes en el mar Negro desde Crimea, con un capitán turco desaparecido. Ucrania aseguró haber atacado una de las mayores refinerías del sur de Rusia, en la región de Krasnodar. En Volgogrado, al menos siete soldados rusos murieron en un incendio originado por un cortocircuito en un hospital militar. Un vuelo de Air France con trescientos nueve personas a bordo aterrizó de emergencia en Islandia tras activarse una alarma en la bodega de carga, sin heridos. Donald Trump redobló la presión sobre Cuba y anticipó que pasará algo dramático antes de dos años. Y la nueva alcaldesa de Los Ángeles, Nithya Raman, presentó un plan de doce medidas para frenar los operativos del Servicio de Inmigración y Control de Aduanas.\n\nLe Grand Continent analiza dos estrategias opuestas frente al cambio climático: mientras Europa fijó un precio al carbono desde dos mil cinco, China apostó por la abundancia de energía renovable y vehículos eléctricos. La revista también sostiene que la reorganización de las élites chinas bajo Xi Jinping, con la caída de dirigentes como Chen Jining, debilita al régimen a menos de un año del próximo Congreso del Partido.\n\nEn deportes, Deportivo Madryn y Colón definen esta tarde, desde las diecisiete treinta, el segundo ascenso del año a la Primera División, después de haber empatado uno a uno en la ida. Por la noche, desde las diecinueve treinta en el estadio Kempes de Córdoba, River y Belgrano juegan el Trofeo de Campeones, con un premio económico importante y la chance de disputar la Supercopa Argentina y la Supercopa Internacional ante Boca Juniors. Una tenista serbia fue suspendida dieciocho años por amañar sus propios partidos en un torneo de Croacia. Carlo Ancelotti evalúa dejar la selección de Brasil tras diferencias con la confederación local. Una multitud desbordó las instalaciones de Fuerte Apache y obligó a suspender un partido homenaje a Carlos Tevez, que de todos modos jugará su despedida este domingo en la Bombonera. Y en Inglaterra, el Newcastle goleó cuatro a uno al Brentford en un partido marcado por una expulsión temprana.\n\nEn turismo, un hotel boutique de El Calafate ofrece cenas especiales para Nochebuena y Fin de Año frente al Lago Argentino, con menús de varios pasos inspirados en la gastronomía patagónica.\n\nEn sociedad, un choque entre un colectivo y un camión en el barrio porteño de Recoleta dejó más de una decena de heridos, trasladados a distintos hospitales de la ciudad. En Bolivia apareció con vida Delicia Mamani, una joven cordobesa que estaba desaparecida hace trece meses, en una causa que investiga un posible caso de trata. Hoy se cumplen veinticinco años de los saqueos y la represión de diciembre de dos mil uno, que terminaron con el gobierno de Fernando de la Rúa y dejaron decenas de muertos en el país, entre ellos Claudio Pocho Lepratti, asesinado en Rosario mientras pedía que no dispararan contra los chicos que comían en la escuela donde trabajaba. Y a dos meses de su apertura, la nueva cárcel de Marcos Paz ya aloja a mil ochocientos cincuenta presos trasladados desde el histórico penal de Villa Devoto.\n\nEso fue todo por ahora. La próxima edición sale a las seis de la tarde.",
+ "notas_del_editor": "Le Grand Continent volvió a aportar solo 2 notas en esta corrida (por debajo del mínimo de 3 sugerido para la sección), por lo que se incluyeron ambas igual en vez de omitir la sección. No se encontró en el material crudo de esta corrida ninguna novedad sobre Franco Colapinto ni sobre Club Atlético Tigre, por lo que no se los menciona. Se evitó repetir los temas ya cubiertos en la edición de la mañana (causa Adorni, paquete bomba en YPF, riesgo país, dólar, desocupación, superávit comercial acumulado, Biocombustibles, Presupuesto 2027, pensión a travestis y trans, inundaciones en Formosa, entre otros), salvo donde había información nueva. Ninguna fuente falló en la descarga de feeds.",
+ "slug": "2026-12-19-mediodia",
+ "generado_ba": "19/12/2026 15:15"
+}
