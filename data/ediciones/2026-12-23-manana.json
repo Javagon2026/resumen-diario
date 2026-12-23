@@ -1,0 +1,894 @@
+{
+ "fecha": "2026-12-23",
+ "edicion": "manana",
+ "titulo": "Milei hizo el balance de su gestión y el Congreso cerró el año legislativo",
+ "apertura": "En su mensaje de cadena nacional por los tres años de su gestión, Javier Milei defendió el ajuste fiscal, anunció un esquema de financiamiento de US$ 120.000 millones para 2027 y pronosticó un año de crecimiento económico. El Congreso convirtió en ley el Presupuesto 2027 y el Súper RIGI en una sesión con tensión en el recinto de Diputados, mientras avanza la investigación por el intento de atentado contra YPF. En paralelo, la confianza del consumidor mejoró en diciembre y el Banco Central sumó su sexta rueda consecutiva de compras de dólares.",
+ "claves": [
+  "Milei, en cadena nacional por los tres años de su gestión, anunció un \"muro\" financiero de US$ 120.000 millones para 2027 y pronosticó un año de crecimiento.",
+  "El Congreso convirtió en ley el Presupuesto 2027 y el Súper RIGI, en una sesión con incidentes y gritos en el recinto de Diputados.",
+  "La Policía allanó en Avellaneda la casa de un sospechoso de haber colocado el paquete bomba dirigido a la sede de YPF.",
+  "Milei puso en duda su viaje a Estados Unidos del 29 de diciembre, tras el traspié del acuerdo comercial en el Senado.",
+  "El Banco Central compró dólares por sexta jornada consecutiva y ya acumula US$ 17.123 millones en el año, por encima de la meta con el FMI.",
+  "La confianza del consumidor subió 4,8% en diciembre según la UTDT, impulsada por los hogares de mayores ingresos.",
+  "YPF presentó junto a Shell y Pluspetrol un nuevo proyecto RIGI de US$ 23.068 millones en Vaca Muerta.",
+  "ARCA actualizó el régimen de información de cuentas financieras y promueve el Régimen Simplificado de Ganancias como \"borrón y cuenta nueva\"."
+ ],
+ "cifras": [
+  {
+   "nombre": "Índice de Confianza del Consumidor (UTDT)",
+   "valor": "42,95 puntos",
+   "variacion": "+4,79% mensual",
+   "fuente": "LN-23"
+  },
+  {
+   "nombre": "Compras de dólares del BCRA en 2026",
+   "valor": "US$ 17.123 millones",
+   "fuente": "CR-19"
+  },
+  {
+   "nombre": "Tenencias en dólares de los argentinos",
+   "valor": "US$ 271.656 millones",
+   "variacion": "+4,3% interanual",
+   "fuente": "CL-23"
+  },
+  {
+   "nombre": "Vencimiento de enero del Tesoro",
+   "valor": "US$ 4.500 millones",
+   "fuente": "CR-03"
+  },
+  {
+   "nombre": "Pago neto al FMI en 2027",
+   "valor": "US$ 6.100 millones",
+   "fuente": "CL-19"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "CL-12",
+     "titulo": "Milei defendió en cadena nacional el rumbo económico y anunció un muro de 120.000 millones de dólares",
+     "resumen": "En un mensaje por cadena nacional de 16 minutos, el Presidente pronosticó un 2027 de crecimiento económico y descartó un shock cambiario por las elecciones presidenciales. Anunció que la Argentina contará con US$ 120.000 millones como esquema de defensa financiera y agradeció a los argentinos \"por soportar 18 meses difíciles\" que atribuyó a la crisis internacional.",
+     "relacionadas": [
+      {
+       "id": "AM-15",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Javier Milei anunció un \"muro\" de u$s120.000 millones para contener al dólar en 2027: los 6 pilares de la estrategia",
+       "url": "https://www.ambito.com/economia/javier-milei-argentina-contara-us120000-millones-2027-cualquier-intento-desestabilizacion-cambiaria-n6358880"
+      },
+      {
+       "id": "IP-06",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Las frases más fuertes de Milei sobre la economía, la oposición y el futuro del país",
+       "url": "https://www.iprofesional.com/actualidad/473122-las-frases-mas-fuertes-de-milei-sobre-la-economia-la-oposicion-y-el-futuro-del-pais"
+      },
+      {
+       "id": "CR-12",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "Javier Milei: “En 2027, contamos con un muro a prueba de desestabilizaciones cambiarias”",
+       "url": "https://www.cronista.com/economia-politica/javier-milei-en-cadena-nacional-en-2027-los-argentinos-contamos-con-un-muro-a-prueba-de-desestabilizaciones-cambiarias/"
+      },
+      {
+       "id": "LN-02",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”",
+       "url": "https://www.lanacion.com.ar/politica/las-medidas-de-javier-milei-en-vivo-el-presidente-dijo-que-2027-sera-un-ano-de-crecimiento-nid23122026/"
+      }
+     ],
+     "url": "https://www.clarin.com/politica/cadena-nacional-milei-busco-mostrar-solidez-financiera-ano-electoral-contamos-muro-prueba-desestabilizaciones-cambiarias_0_jDzCbObrZ9.html",
+     "imagen": "https://www.clarin.com/img/2026/12/23/WA37vjfy4_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "23:26",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Por cadena nacional, Milei buscó mostrar solidez financiera para el año electoral: \"Contamos con un muro a prueba de desestabilizaciones cambiarias\""
+    },
+    {
+     "id": "CL-13",
+     "titulo": "Allanaron en Avellaneda la casa de un sospechoso del paquete bomba contra YPF",
+     "resumen": "Agentes de la Policía de la Ciudad allanaron la sede de una organización anarquista en Avellaneda, en el marco de la investigación por el intento de atentado contra el presidente de la petrolera estatal. La medida se dispuso tras el hallazgo del explosivo dirigido a YPF y de otros dos paquetes similares.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/intento-atentado-ypf-allanan-avellaneda-casa-sospechoso-plantado-paquete-bomba_0_0DRfOTQYqN.html",
+     "imagen": "https://www.clarin.com/img/2026/12/23/3g1B1h2Bm_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "22:33",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Intento de atentado en YPF: allanan en Avellaneda la casa de un sospechoso de haber plantado el paquete bomba"
+    },
+    {
+     "id": "LN-12",
+     "titulo": "Tensión y gritos en Diputados durante la sesión que aprobó el Presupuesto 2027",
+     "resumen": "La sesión de la Cámara de Diputados, con la presencia de Javier Milei y su hermana Karina en un palco, derivó en escenas de tensión, gritos y el pedido de desalojo de un militante de Martín Menem. El conflicto estalló durante una cuestión de privilegio de la diputada Jimena López contra el Presidente, mientras se aprobaba el Presupuesto 2027.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/se-desbando-la-sesion-en-diputados-tras-la-mencion-a-una-campana-digital-contra-el-peronismo-nid22122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/ZCUASA4Z4JDBVDNOBKI7YXZWW4.jpeg?auth=7d0e2004daed742043f7a8fbef8fae82d9fc1f0865ee26cebf0c566afdee5bcc&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "20:21",
+     "autor": "",
+     "titulo_original": "Momentos de descontrol en Diputados, con Milei y su hermana en uno de los palcos"
+    },
+    {
+     "id": "LN-16",
+     "titulo": "El Congreso convirtió en ley el Súper RIGI, con beneficios ampliados por 30 años",
+     "resumen": "Diputados convalidó por 134 votos a favor, 96 en contra y 5 abstenciones las modificaciones del Senado al Súper RIGI, que amplía el régimen de promoción de inversiones a sectores productivos ya existentes con ventajas fiscales, aduaneras y cambiarias por 30 años. Acompañaron al oficialismo el Pro, la UCR y el MID, además de bloques de varios gobernadores provinciales.",
+     "relacionadas": [
+      {
+       "id": "IP-25",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Las claves del Súper RIGI, que busca captar inversiones de más de u$s1.000 millones",
+       "url": "https://www.iprofesional.com/economia/473079-las-claves-del-super-rigi-que-busca-captar-inversiones-de-mas-de-us1-000-millones"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/politica/el-congreso-sanciono-la-ley-del-super-rigi-que-amplia-los-beneficios-para-las-grandes-inversiones-nid22122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/VETIGRHQT5G3JJBHOXPQWDJGKI.jpg?auth=83d8918ad94f6901ae125911f8fe94455f711f8254c0d7e34171ef5cdb80eaf4&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "20:00",
+     "autor": "Delfina Celichini",
+     "titulo_original": "El Congreso sancionó la ley del Súper RIGI, que amplía los beneficios para las grandes inversiones"
+    },
+    {
+     "id": "AM-16",
+     "titulo": "El fallo contra Gildo Insfrán sacude a los peronismos de Tucumán, Salta y Catamarca",
+     "resumen": "Tras el fallo de la Corte Suprema que le cerró la puerta a un noveno mandato a Gildo Insfrán en Formosa, quedaron en guardia otros gobernadores dialoguistas. Osvaldo Jaldo, de Tucumán, ya elevó su defensa al máximo tribunal; Gustavo Sáenz, de Salta, demora la definición, y Raúl Jalil, de Catamarca, convive con una sucesión sin resolver.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/ambito-nacional/el-fallo-contra-gildo-insfran-sacude-los-peronismos-tucuman-salta-y-catamarca-n6358817",
+     "imagen": null,
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "21:01",
+     "autor": "",
+     "titulo_original": "El fallo contra Gildo Insfrán sacude a los peronismos de Tucumán, Salta y Catamarca"
+    },
+    {
+     "id": "IB-25",
+     "titulo": "El PJ celebró en el Senado la caída del acuerdo comercial con Estados Unidos",
+     "resumen": "La Casa Rosada forzó el tratamiento del acuerdo comercial con Estados Unidos en una sesión que terminó cayendo por falta de quórum, en lo que el bloque justicialista celebró como una victoria. Según fuentes del peronismo, el episodio podría reeditar el escenario de la ley de tierras y \"perder envión\" por no haber escuchado antes a Patricia Bullrich, que había sugerido no apurar el debate.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/12/23/senado-el-pj-celebro-el-error-libertario-con-el-acuerdo-con-eeuu-y-apuesta-al-efecto-ley-de-tierras/",
+     "imagen": "https://www.infobae.com/resizer/v2/WLRRGBGEXBGLFHUPVL5G2LZULA.jpg?auth=c3e46ef1952a1864f50e8f3e552a15b3634c9875a7f277806686a70b8d87b406&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "02:47",
+     "autor": "Mariano Casal",
+     "titulo_original": "Senado: el PJ celebró el error libertario con el acuerdo con EEUU y apuesta al “efecto Ley de Tierras”"
+    },
+    {
+     "id": "IP-09",
+     "titulo": "Milei puso en duda su viaje a Estados Unidos tras el revés del Senado",
+     "resumen": "El Presidente todavía no confirmó si viajará el 29 de diciembre a la reunión del Escudo de las Américas convocada por Donald Trump en Mar-a-Lago, luego de que el Senado no lograra quórum para tratar el acuerdo comercial con Estados Unidos.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/politica/473115-milei-perdio-arti-senado-peligra-negocio-carne-eeuu",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/10/605018.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "20:23",
+     "autor": "",
+     "titulo_original": "Tras el revés en el Congreso, Milei pone en duda su viaje a EE.UU. la semana próxima"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "CR-03",
+     "titulo": "El vencimiento de enero del Tesoro ya está prácticamente cubierto",
+     "resumen": "El Gobierno se acerca a la meta de US$ 4.500 millones que debe pagar en los próximos días gracias a la activación de US$ 1.788 millones del swap con China, desembolsos de organismos internacionales y los fondos de privatizaciones como la de AySA. El Banco Central había anunciado la semana pasada el uso del swap para \"respaldar la estabilidad financiera\" de cara a los pagos de enero.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/la-calculadora-de-caputo-esta-cubierto-el-vencimiento-de-enero/",
+     "imagen": "https://www.cronista.com/resizer/v2/6RLOWVCXIFHBDFIYZXALE2YU2Y.jpeg?auth=028b4dc0d967f20ad4884183b2e42104f129749b00d0769f5aa2658ba00b9941&smart=true&width=900&height=516",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:00",
+     "autor": "María Victoria Lippo",
+     "titulo_original": "La calculadora de Caputo: ¿está cubierto el vencimiento de enero?"
+    },
+    {
+     "id": "CL-19",
+     "titulo": "La Argentina deberá pagarle al FMI US$ 6.100 millones netos en 2027",
+     "resumen": "El Gobierno descansa cada vez más su financiamiento en acreedores privilegiados como el FMI, que en 2027 pasará a cobrar antes que los bonistas privados. En el mercado ya se habla de un nuevo acuerdo con el organismo para el año próximo.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/economia/bonistas-quieren-cobrar-adelante-fila-asoma-coronita-fmi_0_Nj9dKyS18l.html",
+     "imagen": "https://www.clarin.com/img/2026/07/27/NKSMfHmnq_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "20:27",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Los bonistas quieren cobrar y adelante de ellos, en la fila, asoma uno con coronita: el FMI"
+    },
+    {
+     "id": "CR-19",
+     "titulo": "El Banco Central compró dólares por sexta jornada consecutiva",
+     "resumen": "La autoridad monetaria sumó US$ 17 millones y acumula compras por US$ 630 millones en lo que va de diciembre, con un promedio diario de US$ 47 millones. En el año, las compras ya suman US$ 17.123 millones, por encima de la meta pactada con el FMI, en un contexto cambiario relativamente benigno: el dólar spot subió apenas 1,1% en el mes.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/el-banco-central-compra-dolares-por-sexta-jornada-consecutiva-y-cierra-2026-pisando-el-acelerador/",
+     "imagen": "https://www.cronista.com/resizer/v2/R3EWG4RV3FFPLFPO4RX543FOZE.jpg?auth=83cc9976cdc8097939c0ccf0ee9d3b979159d0ccf964eb0b091b1c7f0a348ca5&smart=true&width=900&height=520",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "19:20",
+     "autor": "Leandro Dario",
+     "titulo_original": "El Banco Central compró dólares por sexta jornada consecutiva y cierra 2026 pisando el acelerador"
+    },
+    {
+     "id": "CR-24",
+     "titulo": "El riesgo país rozó los 800 puntos en sintonía con una caída de Wall Street",
+     "resumen": "El indicador avanzó hasta los 793 puntos básicos, aunque acumula una baja de 19,5% en lo que va de diciembre. Los bonos globales retrocedieron hasta 0,48% y los ADR tuvieron comportamiento mixto: Loma Negra cayó 2,1% y Corporación América e IRSA bajaron, mientras las energéticas Central Puerto, YPF y Vista avanzaron. El Merval subió 0,8% medido en dólares.",
+     "relacionadas": [
+      {
+       "id": "IP-23",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "El riesgo país sube por primera vez en una semana y se acerca a los 800 puntos",
+       "url": "https://www.iprofesional.com/finanzas/473061-el-riesgo-pais-rebota-sube-por-primera-vez-en-una-semana-y-se-acerca-a-los-800-puntos"
+      }
+     ],
+     "url": "https://www.cronista.com/finanzas-mercados/bonos-y-acciones-caen-en-sintonia-con-un-wall-street-golpeado-por-la-ia/",
+     "imagen": "https://www.cronista.com/resizer/v2/GXXXXH5NHNH5NPZT3ZRLNRQMF4.png?auth=d2065fd01a34dabfefd4686250513ca7dcf5317edbf17c6f4cd74df71ad9819a&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "18:31",
+     "autor": "Leandro Dario",
+     "titulo_original": "Riesgo país subió y rozó los 800 puntos: cuáles son los factores que lo impulsaron"
+    },
+    {
+     "id": "CR-11",
+     "titulo": "La confianza del consumidor subió en diciembre, impulsada por los hogares de más ingresos",
+     "resumen": "El Índice de Confianza del Consumidor de la UTDT se ubicó en 42,95 puntos, con una suba de 4,79% respecto de noviembre, aunque retrocede 5,7% frente a diciembre de 2025. En el Gran Buenos Aires el repunte fue mayor, 9,68%, con una mejora de 18,95% en la evaluación de la situación personal; también creció la disposición a comprar electrodomésticos y autos.",
+     "relacionadas": [
+      {
+       "id": "LN-23",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "La confianza del consumidor subió en diciembre un 4,8%, potenciada por los hogares de ingresos altos",
+       "url": "https://www.lanacion.com.ar/politica/la-confianza-del-consumidor-subio-en-diciembre-un-48-potenciada-por-los-hogares-de-ingresos-altos-nid22122026/"
+      }
+     ],
+     "url": "https://www.cronista.com/columnistas/brote-verde-o-un-simple-veranito-en-gba-crece-la-confianza-del-consumidor/",
+     "imagen": "https://www.cronista.com/resizer/v2/ZU6NFNFSIVBIDAIXR4OHRDVAPY.jpeg?auth=87a9b3526ecbe4063b0d7004506f96bacd3f2ccfc83b1ed98389a071d64f6df9&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "21:29",
+     "autor": "Guillermo Laborda",
+     "titulo_original": "¿Brote verde o un simple veranito? En GBA crece la confianza del consumidor"
+    },
+    {
+     "id": "AM-18",
+     "titulo": "Los argentinos atesoraron US$ 11.435 millones más en dólares durante el año",
+     "resumen": "Según datos del INDEC, las tenencias de los argentinos en dólares, entre billetes y depósitos, treparon 4,3% en un año hasta los US$ 271.656 millones. La dolarización de los ahorros persiste pese a las iniciativas oficiales para incentivar el ingreso de esos fondos al sistema financiero local.",
+     "relacionadas": [
+      {
+       "id": "CL-23",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Las tenencias de los argentinos en dólares aumentaron 4,3% en un año",
+       "url": "https://www.clarin.com/economia/tenencias-argentinos-dolares-aumentaron-43-ano_0_jdg96kKX4u.html"
+      }
+     ],
+     "url": "https://www.ambito.com/economia/dolares-del-colchon-los-argentinos-atesoraron-us11435-millones-mas-un-ano-a-cuanto-asciende-el-stock-n6358839",
+     "imagen": "https://media.ambito.com/p/67a3ca35ee68814007714b551ce7cd9b/adjuntos/239/imagenes/043/690/0043690586/1200x675/869x396:889x416/dolares-el-colchon-mejorada.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "19:43",
+     "autor": "",
+     "titulo_original": "Dólares del colchón: los argentinos atesoraron u$s11.435 millones más en un año, ¿a cuánto asciende el stock total?"
+    },
+    {
+     "id": "AM-24",
+     "titulo": "La confianza de los industriales cayó a mínimos de 2026",
+     "resumen": "Volvieron a empeorar las expectativas de demanda y producción del sector fabril. El consumo interno insuficiente se mantuvo como el principal factor que limita la producción, aunque también creció la preocupación por la demanda externa y la incertidumbre económica. Para una empresa: el deterioro de las expectativas industriales es una señal de cautela para la demanda de insumos en el arranque de 2027.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/la-confianza-los-industriales-cayo-minimos-2026-volvieron-empeorar-expectativas-demanda-y-produccion-n6358800",
+     "imagen": "https://media.ambito.com/p/7735c13a9f1ae5a1b973cb0e64250c4e/adjuntos/239/imagenes/043/516/0043516492/1200x675/718x603:738x623/pymes-produccion-fabricas.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "18:26",
+     "autor": "",
+     "titulo_original": "La confianza de los industriales cayó a mínimos de 2026: volvieron a empeorar expectativas de demanda y producción"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "CR-17",
+     "titulo": "AySA volvió a manos privadas tras 20 años de gestión estatal",
+     "resumen": "El consorcio integrado por Rowing, de Walter Román, y Transclor, de Mauricio Filiberti, tomó posesión de la empresa de agua y cloacas del AMBA tras pagar US$ 340 millones por el 90% de las acciones, en una concesión por 30 años con opción a 10 más. La nueva operadora, Compañía Aguas del Plata (Capsa), asume con un compromiso de inversión de US$ 2.000 millones para el período 2027-2031 y estará encabezada por Emilio Basavilbaso como presidente.",
+     "relacionadas": [
+      {
+       "id": "LN-15",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Después de 20 años y US$13.400 millones de subsidios, AySA vuelve a manos privadas",
+       "url": "https://www.lanacion.com.ar/economia/despues-de-20-anos-y-us13400-millones-de-subsidios-aysa-vuelve-a-manos-privadas-nid22122026/"
+      },
+      {
+       "id": "CL-20",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "La privatización de AySA ya es un hecho: los nuevos dueños pagaron cash US$ 340 millones",
+       "url": "https://www.clarin.com/economia/privatizacion-aysa-hecho-nuevos-duenos-pagaron-cash-us-340-millones_0_RtGufyxcjB.html"
+      },
+      {
+       "id": "IP-08",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "El Gobierno concretó la privatización de AySA y recibirá u$s340 millones para pagar deuda",
+       "url": "https://www.iprofesional.com/economia/473118-privatizacion-aysa-dio-estado-340-millones-asi-usaran-fondos-diciembre-2026"
+      },
+      {
+       "id": "AM-09",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El Gobierno concretó la venta de AySA por u$s340 millones",
+       "url": "https://www.ambito.com/economia/el-gobierno-concreto-la-venta-aysa-us340-millones-n6358895"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/aysa-volvio-a-manos-privadas-y-caputo-sumo-dolares-como-es-el-plan-de-inversion-de-la-empresa/",
+     "imagen": "https://www.cronista.com/resizer/v2/SHOV5U7AIFGNBKW6JMZMSWK67Q.jpg?auth=13b19ed13d9d4df7bee23d5751795236e8f210a047c2820e3dafb4ef8f077dd3&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "19:55",
+     "autor": "María Victoria Lippo",
+     "titulo_original": "Aysa volvió a manos privadas y Caputo sumó dólares: cómo es el plan de inversión de la empresa"
+    },
+    {
+     "id": "CR-10",
+     "titulo": "YPF presentó con Shell y Pluspetrol un RIGI de US$ 23.068 millones en Vaca Muerta",
+     "resumen": "El consorcio solicitó la adhesión al régimen para desarrollar las áreas La Escalonada y Rincón la Ceniza, con una inversión proyectada hasta 2051 y la generación de 4.200 puestos de trabajo directos. Es el tercer proyecto que impulsa YPF bajo el RIGI en la zona norte de Vaca Muerta, que en conjunto suman unos US$ 44.000 millones.",
+     "relacionadas": [
+      {
+       "id": "IP-11",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "YPF presenta un RIGI con Shell y Pluspetrol por u$s23.068 millones en Vaca Muerta",
+       "url": "https://www.iprofesional.com/energia/473110-ypf-presenta-un-rigi-con-shell-y-pluspetrol-por-23068-millones-dolares-en-vaca-muerta"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/vaca-muerta-ypf-presento-otro-proyecto-multimillonario-al-rigi/",
+     "imagen": "https://www.cronista.com/resizer/v2/MK4AM64PDNGMXEZIDU6L6XLK7I.jpg?auth=5eb2bcf867b0594459b7ccbe5d9543c8b9cb241bf0e7dabbf9db351b41128d5d&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "22:26",
+     "autor": "Equipo Economía",
+     "titulo_original": "El nuevo sector estrella de Vaca Muerta: YPF presentó un proyecto multimillonario al RIGI"
+    },
+    {
+     "id": "IP-10",
+     "titulo": "Los nuevos dueños de IMPSA refinancian deuda y la postergan hasta 2044",
+     "resumen": "La histórica compañía mendocina concretó un canje obligatorio de bonos que extiende hasta 2044 el vencimiento final de esa deuda, en un paso clave para su reestructuración financiera.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/473113-impsa-reestructura-deuda-por-us75-millones-y-estira-los-plazos-de-pago-por-casi-20-anos",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/07/579050.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "20:05",
+     "autor": "",
+     "titulo_original": "Los nuevos dueños de IMPSA refinancian deuda y postergan el pago hasta el 2044"
+    },
+    {
+     "id": "CR-02",
+     "titulo": "Supermercados Toledo pide autorización para liquidar sus granjas y su planta panificadora",
+     "resumen": "La cadena marplatense, en plena crisis financiera, solicitó autorización judicial para vender por US$ 15 millones más IVA la totalidad de su negocio avícola y su planta panificadora, como parte de una reestructuración que también incluye negociaciones para ceder la explotación comercial de la mayoría de sus supermercados. La empresa busca desprenderse de 14 granjas avícolas, una planta faenadora de pollos y una fábrica de alimentos balanceados; la oferta de compra llegó de la firma entrerriana Yelisa.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/una-cadena-de-supermercados-liquida-hasta-sus-granjas-y-panificados-para-intentar-sobrevivir/",
+     "imagen": "https://www.cronista.com/resizer/v2/FP7L45TMDJAWZPKYWE5HOHW4H4.png?auth=201821affcb897a66c8d9dc055b713cbdf4884b4a37758ef93638982ce31b941&smart=true&width=900&height=517",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:00",
+     "autor": "Ricardo Quesada",
+     "titulo_original": "Una cadena de supermercados liquida hasta sus granjas y panificados para intentar sobrevivir"
+    },
+    {
+     "id": "IP-14",
+     "titulo": "Enel financiará a Edesur con $ 40.000 millones para gastos operativos",
+     "resumen": "El grupo italiano aprobó un nuevo crédito a su subsidiaria para cubrir gastos operativos y refinanciar deuda, en momentos en que miles de usuarios de la distribuidora sufren cortes de energía.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/473104-edesur-recibe-un-salvataje-financiero-de-sus-duenos-en-medio-de-los-cortes-de-luz",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2023/03/551329.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "19:30",
+     "autor": "",
+     "titulo_original": "Enel financiará a Edesur con $40.000M para cubrir gastos operativos y refinanciar deuda"
+    },
+    {
+     "id": "CR-23",
+     "titulo": "Una siderúrgica brasileña inauguró en Formosa la primera biosiderúrgica del país",
+     "resumen": "Modulax invirtió más de US$ 65 millones en una planta con capacidad para producir 144.000 toneladas anuales de arrabio verde, un insumo que hoy la Argentina importa para fabricar acero. La compañía proyecta exportaciones por US$ 155 millones anuales a mercados como Estados Unidos, Japón e India.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/una-siderurgica-brasilena-inauguro-en-el-norte-argentino-una-fabrica-inedita-en-el-pais/",
+     "imagen": "https://www.cronista.com/resizer/v2/2SWHRLTLQFDW5GT4HTML4NISSQ.jpg?auth=56deeb42e51d3f1658fe41cbaeaae08572f05406e5e3b9352a3da0ee3ff9568b&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "18:35",
+     "autor": "Equipo Negocios",
+     "titulo_original": "Una siderúrgica brasileña inauguró en el norte argentino una fábrica inusual en el país"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Impuestos, laboral y normativa",
+   "notas": [
+    {
+     "id": "IP-02",
+     "titulo": "ARCA actualizó el régimen de información de cuentas financieras",
+     "resumen": "A través de la Resolución General 5938/2026, el organismo sustituyó el régimen de información y debida diligencia de cuentas financieras que deben cumplir los sujetos obligados. Para una empresa: conviene revisar los nuevos requisitos de reporte antes de los próximos vencimientos del régimen.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/impuestos/473132-arca-actualiza-el-intercambio-automatico-de-cuentas-financieras-que-pautas-cambian",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/10/628049.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "06:52",
+     "autor": "",
+     "titulo_original": "ARCA actualiza el intercambio automático de cuentas financieras: qué pautas cambian"
+    },
+    {
+     "id": "CR-04",
+     "titulo": "ARCA promueve la Inocencia Fiscal como \"borrón y cuenta nueva\", pero persisten trabas",
+     "resumen": "El fisco difunde en redes el Régimen Simplificado de Ganancias (RSG) para que los contribuyentes exterioricen los dólares que guardan fuera del sistema, con el efecto liberatorio del pago sobre el período fiscal base y el \"tapón fiscal\" sobre los períodos no prescriptos. Pese al impulso oficial, especialistas consultados señalan que en la práctica todavía no se observa el resultado buscado.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/arca-promociona-la-inocencia-fiscal-como-borron-y-cuenta-nueva-quienes-entran-y-que-trabas-persisten/",
+     "imagen": "https://www.cronista.com/resizer/v2/FAQIW6WLZJAMLAVJUXHBB7NWKY.jpg?auth=0d906479ba8602530b95df0dfb7cf0f480d5cdc93d78e1342de57dc74ed08eee&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:00",
+     "autor": "Matías Rufino",
+     "titulo_original": "ARCA promociona la Inocencia Fiscal como “borrón y cuenta nueva”: quiénes entran y qué trabas persisten"
+    },
+    {
+     "id": "IP-20",
+     "titulo": "La Justicia imputó a Adorni y a su esposa por presunta evasión tributaria",
+     "resumen": "El proceso judicial investiga movimientos de dinero no declarados vinculados a monedas digitales, con intervención de organismos fiscales clave.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/impuestos/473093-la-justicia-imputo-a-adorni-y-a-su-esposa-por-presunta-evasion-tributaria",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/06/619336.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "17:47",
+     "autor": "",
+     "titulo_original": "La Justicia imputó a Adorni y a su esposa por presunta evasión tributaria"
+    },
+    {
+     "id": "AM-22",
+     "titulo": "Paritarias UTHGRA: nuevos acuerdos salariales para gastronómicos y hoteleros",
+     "resumen": "El gremio liderado por Luis Barrionuevo cerró aumentos escalonados y sumas no remunerativas para trabajadores hoteleros, gastronómicos y de comedores, con convenios que alcanzan hasta mayo de 2027. Para una empresa: el acuerdo fija un piso salarial de referencia para la negociación con otros gremios de servicios en el verano.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/paritarias-uthgra-luis-barrionuevo-cerro-nuevos-acuerdos-salariales-gastronomicos-n6358832",
+     "imagen": "https://media.ambito.com/p/d55bbdfab4efd2abca0e0b75e85dca3a/adjuntos/239/imagenes/043/850/0043850247/1200x675/smart/luis-barrionuevo.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "19:14",
+     "autor": "",
+     "titulo_original": "Paritarias UTHGRA: Luis Barrionuevo cerró nuevos acuerdos salariales para gastronómicos"
+    },
+    {
+     "id": "CR-25",
+     "titulo": "El seguro automotor entra en una nueva etapa con mayor libertad para las aseguradoras",
+     "resumen": "La Resolución 542/2026 de la Superintendencia de Seguros de la Nación incorporó al sistema de depósito y uso las coberturas de casco automotor, que protegen al vehículo ante daños, incendio, robo o hurto. Después de más de veinte años de condiciones prácticamente uniformes, las compañías podrán diseñar y lanzar productos con mayor rapidez y adaptados a necesidades más diversas.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/columnistas/el-seguro-automotor-entra-en-una-nueva-etapa-innovar-para-estar-mas-cerca-del-cliente/",
+     "imagen": "https://www.cronista.com/resizer/v2/77KMLJLFTNFJBHKKFPVZYFOP4E.jpg?auth=d0c5f0556b29f9e763d0b9ce168e762341e273d56f63ab02ae0e63266d40a456&smart=true&width=680&height=510",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "18:28",
+     "autor": "Gustavo Trías",
+     "titulo_original": "El seguro automotor entra en una nueva etapa: innovar para estar más cerca del cliente"
+    }
+   ],
+   "id": "impuestos-laboral-y-normativa"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "notas": [
+    {
+     "id": "AM-26",
+     "titulo": "La venta de inmuebles en CABA tuvo uno de los mejores noviembres de la historia",
+     "resumen": "El monto promedio escriturado alcanzó su nivel más elevado desde julio de 2022, impulsado por la recuperación del financiamiento bancario y la negociación entre compradores y propietarios. Para una empresa de materiales de construcción: la mejora del mercado inmobiliario porteño es una señal favorable para la demanda de insumos de remodelación en 2027.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/real-estate/la-venta-inmuebles-caba-tuvo-uno-los-mejores-noviembres-la-historia-que-puede-pasar-los-precios-2027-n6358638",
+     "imagen": "https://media.ambito.com/p/6587dd81ecb2442152882622c248d3be/adjuntos/239/imagenes/043/849/0043849131/1200x675/801x475:821x495/escrituras-compraventa-propiedades.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "16:59",
+     "autor": "",
+     "titulo_original": "La venta de inmuebles en CABA tuvo uno de los mejores noviembres de la historia: qué puede pasar con los precios en 2027"
+    },
+    {
+     "id": "AM-21",
+     "titulo": "Banco Provincia renovó su app de cobros con reintegros de hasta $ 200.000 por mes",
+     "resumen": "Cuenta DNI Cobros ofrece a comerciantes, emprendedores y trabajadores independientes bonificaciones del 2% sobre las ventas, comisiones competitivas y la posibilidad de ofrecer seis cuotas sin interés a sus clientes.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/negocios/cuenta-dni-cobrots-como-acceder-reintegros-200000-mes-y-ofrecer-seis-cuotas-interes-n6358818",
+     "imagen": "https://media.ambito.com/p/e1d2c32796c8da432b0b756838ece074/adjuntos/239/imagenes/043/850/0043850213/1200x675/smart/cuenta-dni-cobrots.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "19:16",
+     "autor": "",
+     "titulo_original": "Cuenta DNI Cobrots: cómo acceder a reintegros de hasta $200.000 por mes y ofrecer seis cuotas sin interés"
+    },
+    {
+     "id": "IP-21",
+     "titulo": "La diseñadora Anna Rossatti cierra su outlet de Villa Crespo con 80% de descuento",
+     "resumen": "La marca liquida stock con descuentos de hasta 80% antes de cerrar el local a fin de año, en el marco de un traslado para abrir un atelier en Recoleta.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/472887-disenadora-anna-rossatti-cierra-su-outlet-y-liquida-ropa-con-80-por-ciento-de-descuento",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633098.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "17:41",
+     "autor": "",
+     "titulo_original": "Diseñadora Anna Rossatti cierra su outlet y liquida ropa con 80% de descuento"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Management y finanzas corporativas",
+   "notas": [
+    {
+     "id": "IP-15",
+     "titulo": "El Banco Central busca hasta 100 profesionales y no pide experiencia",
+     "resumen": "La convocatoria está dirigida a graduados universitarios de los últimos años y comprende 11 especialidades distintas. Es una de las búsquedas de personal más grandes del organismo en los últimos tiempos.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/management/473105-el-banco-central-busca-hasta-100-profesionales-sin-experiencia-como-anotarse",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/07/600413.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "19:05",
+     "autor": "",
+     "titulo_original": "El Banco Central busca hasta 100 profesionales y no pide experiencia: cómo anotarse"
+    },
+    {
+     "id": "CR-26",
+     "titulo": "La inteligencia artificial ya no solo responde: también actúa en nombre de las empresas",
+     "resumen": "Los nuevos asistentes de IA no solo contestan consultas sino que ejecutan tareas de forma autónoma, como ordenar la agenda, responder correos o actualizar datos de clientes, lo que plantea riesgos si la herramienta interpreta mal una instrucción o un dato engañoso. Para una empresa: antes de delegar tareas operativas a estas herramientas conviene definir controles claros sobre qué acciones pueden ejecutar sin supervisión humana.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/columnistas/la-ia-ya-no-solo-responde-ahora-tambien-hace-cosas-por-nosotros-estamos-preparados/",
+     "imagen": "https://www.cronista.com/resizer/v2/KDLQ7N7HGJFRHEX5RUGLEC7EXU.jpg?auth=7b4d4191b1970af0331e23ad0015c8227acb255b657e1c36d7e3df1dd2493689&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "18:19",
+     "autor": "Maximiliano Ripani",
+     "titulo_original": "La IA ya no solo responde. Ahora también hace cosas por nosotros. ¿Estamos preparados?"
+    }
+   ],
+   "id": "management-y-finanzas-corporativas"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "LN-13",
+     "titulo": "Trump recibió a Eisenkot en su primer encuentro, con Irán como eje central",
+     "resumen": "El presidente estadounidense recibió en Mar-a-Lago al primer ministro israelí Gadi Eisenkot, en la primera reunión presencial entre ambos desde que Eisenkot asumió el poder el 10 de diciembre tras desplazar a Benjamin Netanyahu. La cuestión del programa nuclear iraní y la posibilidad de nuevas operaciones militares concentraron buena parte de las expectativas del encuentro.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/estados-unidos/trump-recibio-a-eisenkot-en-un-encuentro-que-puede-marcar-el-rumbo-de-la-relacion-entre-los-dos-nid22122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/YVVMYF4EBRFE7DIDDG6QIQRR4M.jpeg?auth=9bcc0bd04dab54e103d29989bacca4a2669bf71cf3a0eea8e155f6d597293ffc&smart=true&width=900&height=850",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "20:19",
+     "autor": "",
+     "titulo_original": "Trump y Eisenkot abren un nuevo capítulo en la relación entre ambos países: Irán, prioridad en la agenda"
+    },
+    {
+     "id": "CL-24",
+     "titulo": "Rusia atacó Kiev con misiles balísticos y bombardeó Zaporiyia",
+     "resumen": "El ataque ruso incluyó misiles balísticos contra la capital ucraniana y bombardeos sobre la región de Zaporiyia.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/mundo/rusia-ataca-kiev-misiles-balisticos-bombardea-zaporiyia_0_3HcHi2nTHo.html",
+     "imagen": "https://www.clarin.com/img/2026/12/22/4r81_MbgT_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "19:18",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Rusia ataca Kiev con misiles balísticos y bombardea Zaporiyia"
+    },
+    {
+     "id": "LN-24",
+     "titulo": "Un alud en Perú dejó al menos 31 muertos y 120 heridos",
+     "resumen": "El deslizamiento de lodo y piedras sepultó y arrastró vehículos sobre la vía Interoceánica, en la localidad de San Gabán, departamento de Puno, debido a intensas lluvias vinculadas al fenómeno de El Niño. Las autoridades reportaron desaparecidos y esperan que la cifra de víctimas aumente.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/el-mundo/impactante-alud-en-peru-hay-al-menos-23-muertos-y-120-heridos-nid22122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/U6UKDBVQLRG7BF6CKRTTLFX6HU.JPG?auth=60c804da6a8e7a3c7a1cbf8dce05c157eb70b61d40b4f7522ad3c9e0a4a983be&smart=true&width=900&height=675",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "18:29",
+     "autor": "",
+     "titulo_original": "Impactante alud en Perú: hay al menos 31 muertos y 120 heridos"
+    },
+    {
+     "id": "LN-22",
+     "titulo": "La Policía Federal de Brasil allanó el estudio de Flavio Bolsonaro en Brasilia",
+     "resumen": "El operativo, autorizado por el juez Alexandre de Moraes y bautizado Aposta Fugaz, incluyó 21 órdenes judiciales por una presunta red de lavado de dinero a través de casas de apuestas deportivas, la misma causa que precipitó la fuga del exsenador a Estados Unidos. La Corte Suprema brasileña también investiga a Flavio Bolsonaro, refugiado en EE.UU., por el mismo caso, que involucra a su amigo Willer Tomaz.",
+     "relacionadas": [
+      {
+       "id": "CL-25",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "La Corte Suprema de Brasil investiga a Flavio Bolsonaro por presunto lavado de dinero con apuestas deportivas",
+       "url": "https://www.clarin.com/mundo/corte-suprema-brasil-investiga-flavio-bolsonaro-presunto-lavado-dinero-apuestas-deportivas_0_K70hyLcVaY.html"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/el-mundo/allanan-el-estudio-de-flavio-bolsonaro-en-brasilia-por-la-causa-de-lavado-que-precipito-su-fuga-a-nid22122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/AKV2L65KBJGLPAXXHVDPGPNLRA.jpg?auth=ce53c31d06417550185d43a1a9dfc063ffca374c3f1fc71f3d0302f440bf9481&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "19:32",
+     "autor": "Marcelo Silva de Sousa",
+     "titulo_original": "Allanan el estudio de Flavio Bolsonaro en Brasilia por la causa de lavado que precipitó su fuga a EE.UU."
+    },
+    {
+     "id": "CL-22",
+     "titulo": "Escala en Chile la crisis por el derrame tóxico en el río Mapocho",
+     "resumen": "El gobierno chileno denunció a dos ejecutivos de la minera Anglo American tras registrarse al menos tres descargas contaminantes desde fines de noviembre. El director ejecutivo de la compañía viajó a Santiago para pedir disculpas públicas, mientras las autoridades acusan a la empresa de demoras en notificar las fallas de seguridad y de suministrar información incompleta.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/mundo/escala-chile-crisis-derrame-toxico-rio-mapocho-gobierno-denuncia-ejecutivos-anglo-american_0_hvs5Dil2nL.html",
+     "imagen": "https://www.clarin.com/img/2026/12/22/PR16ozrsd_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "19:49",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Escala en Chile la crisis por el derrame tóxico en el río Mapocho y el gobierno denuncia a dos ejecutivos de la Anglo American"
+    },
+    {
+     "id": "IB-14",
+     "titulo": "La ONU prepara a Catherine Pollard como secretaria general interina",
+     "resumen": "Ante la falta de acuerdo para elegir al sucesor de António Guterres, la Asamblea General de la ONU avanza en la designación de la guyanesa Catherine Pollard, quien sería la primera mujer en dirigir el organismo. Su mandato interino comenzaría el 1° de enero de 2027 y se extendería dos meses, sin posibilidad de competir luego por el cargo definitivo.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2026/12/23/la-onu-prepara-la-designacion-de-catherine-pollard-como-secretaria-general-interina-ante-la-falta-de-acuerdo-sobre-el-sucesor-de-guterres/",
+     "imagen": "https://www.infobae.com/resizer/v2/VJ732DXC3BCQJEZ4NX2MGSGDWE.jpg?auth=b587d86e57b89dc5c023e873f8d09f2221e76862f011487148c85fb6d57c6299&smart=true&width=900&height=643",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "05:03",
+     "autor": "",
+     "titulo_original": "La ONU prepara la designación de Catherine Pollard como secretaria general interina ante la falta de acuerdo sobre el sucesor de Guterres"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Europa y geopolítica",
+   "notas": [
+    {
+     "id": "GC-01",
+     "titulo": "¿Aguantará el puente de Crimea hasta 2027?",
+     "resumen": "El ejército ucraniano volvió a atacar el puente de Crimea en la noche del 19 al 20 de diciembre, con una combinación de señuelos y drones para saturar las defensas antiaéreas, además de drones de ataque y misiles de crucero Flamingo y Neptune de fabricación ucraniana. En total se lanzaron más de 200 drones y misiles; es el quinto ataque contra la estructura desde el inicio de la invasión a gran escala, tras el camión bomba de 2022, los drones navales de 2023 y los explosivos submarinos de 2025.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/12/22/el-puente-de-crimea-aguantara-hasta-2027/",
+     "imagen": "https://legrandcontinent.eu/es/wp-content/uploads/sites/2/2026/12/pont_crimee_degats_arche_annotee_fr-125x76.jpg",
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "16:20",
+     "autor": "Marin Saillofest",
+     "titulo_original": "¿Aguantará el puente de Crimea hasta 2027?"
+    }
+   ],
+   "id": "europa-y-geopolitica"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "LN-21",
+     "titulo": "Lautaro Martínez e Inter perdieron la final de la Supercopa de Italia ante Lazio",
+     "resumen": "Lazio venció 2-1 a Inter en San Siro con un doblete del danés Gustav Isaksen y una destacada actuación del arquero griego Christos Mandas. El equipo de Gennaro Gattuso extendió a 19 partidos su racha sin derrotas y conquistó su sexta Supercopa, la primera desde 2019; Lautaro no pudo sumar su décimo título desde su llegada al club.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/lautaro-martinez-se-quedo-sin-su-cuarta-supercopa-de-italia-lazio-vencio-a-inter-y-se-consagro-nid22122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/RJT3SZ535NHZPG35BC3IDFY3YU.JPG?auth=a20d2b07124e141d3b9b0613692ed5d72700f8bc160aeb6bb8855be19d408214&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "19:52",
+     "autor": "",
+     "titulo_original": "Lautaro Martínez se quedó sin su cuarta Supercopa de Italia: Lazio venció a Inter y se consagró campeón"
+    },
+    {
+     "id": "LN-17",
+     "titulo": "Leonardo Ponzio renovó su contrato con River hasta 2028",
+     "resumen": "El entrenador extendió su vínculo un año y medio más de lo pactado originalmente, hasta diciembre de 2028. En la conferencia también se presentó el predio de Cantilo para la pretemporada y se confirmó la reestructuración del cuerpo técnico: Ariel Rojas y Paulo Ferrari serán los nuevos ayudantes de campo, Marcelo Cardey asumirá la preparación física y Marcelo Barovero seguirá como entrenador de arqueros.",
+     "relacionadas": [
+      {
+       "id": "AM-23",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Confirmado: Leonardo Ponzio continuará como director técnico de River hasta 2028",
+       "url": "https://www.ambito.com/deportes/confirmado-leonardo-ponzio-continuara-como-director-tecnico-river-2028-n6358809"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/leonardo-ponzio-renovo-el-contrato-hasta-2028-y-en-river-habra-una-reestructuracion-nid22122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/EW54RIYH7JGTTHQ2A7Q4LGLDEA.JPG?auth=50ae3ddf86c7dfff4f5ada9f56e90bbfd803c3bddc8148242a93d2477085dfe6&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "19:59",
+     "autor": "Juan Patricio Balbi Vignolo",
+     "titulo_original": "Leonardo Ponzio renovó el contrato hasta 2028 y en River habrá una reestructuración"
+    },
+    {
+     "id": "CL-17",
+     "titulo": "Barros Schelotto dejó Vélez, negocia con Racing y Quinteros vuelve al Fortín",
+     "resumen": "El Mellizo rescindió su contrato con Vélez y el sábado 26 dirigirá su primera práctica en Racing, club en el que tiene vía libre para asumir. El mismo día regresará a Vélez el Profesor Quinteros, campeón con el club en 2024.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/guillermo-barros-schelotto-rescindio-velez-via-libre-arreglar-racing-quinteros-vuelve-fortin_0_Nn00iNGiFP.html",
+     "imagen": "https://www.clarin.com/img/2026/11/28/_ID_KfTd4_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "20:58",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Guillermo Barros Schelotto rescindió con Vélez, tiene vía libre para arreglar con Racing y Quinteros vuelve al Fortín"
+    },
+    {
+     "id": "CL-18",
+     "titulo": "Expulsaron a Campazzo y Real Madrid cayó en la Euroliga ante Virtus Bologna",
+     "resumen": "El base cordobés fue expulsado a los nueve minutos con una falta técnica tras un cruce con Wendell Moore, revisado por los árbitros en el video. El conjunto merengue perdió 113 a 105 y sumó su cuarto tropiezo consecutivo como visitante en el certamen europeo.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/euroliga-expulsaron-facundo-campazzo-minutos-real-madrid-cayo-virtus-bologna_0_CoDuDCAFci.html",
+     "imagen": "https://www.clarin.com/img/2026/12/22/kpFhCJl_2_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "20:35",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Euroliga: expulsaron a Facundo Campazzo a los nueve minutos y Real Madrid cayó ante Virtus Bologna"
+    },
+    {
+     "id": "AM-25",
+     "titulo": "La Liga Profesional 2027 tendrá 30 equipos y eliminará las zonas",
+     "resumen": "La AFA sorteó el fixture de la próxima temporada, que mantendrá los torneos Apertura y Clausura pero con formato de todos contra todos y una fecha adicional de clásicos. Boca y River se enfrentarán en la décima jornada de ambos certámenes, sin partidos entre semana ni durante las fechas FIFA.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/deportes/la-liga-profesional-2027-tendra-30-equipos-eliminara-las-zonas-y-definio-el-fixture-como-se-jugara-el-campeonato-n6358691",
+     "imagen": "https://media.ambito.com/p/a66dec10438798583f0f7dc5d430ffb4/adjuntos/239/imagenes/043/849/0043849451/1200x675/smart/liga-profesional.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "17:28",
+     "autor": "",
+     "titulo_original": "La Liga Profesional 2027 tendrá 30 equipos, eliminará las zonas y definió el fixture: cómo se jugará el campeonato"
+    },
+    {
+     "id": "IB-19",
+     "titulo": "Sancionaron a siete hinchas de Boca por amenazar a un chofer en la final de la Copa Argentina",
+     "resumen": "El Ministerio de Seguridad Nacional les prohibió por 24 meses asistir a eventos deportivos, tras las amenazas denunciadas por el chofer del micro que los trasladaba hacia la final ante Platense en Santiago del Estero. El episodio había ocurrido en la Terminal de Ómnibus de Rosario.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2026/12/23/sancionaron-a-siete-hinchas-de-boca-juniors-por-amenazar-a-un-chofer-de-un-micro-en-la-final-de-la-copa-argentina/",
+     "imagen": "https://www.infobae.com/resizer/v2/M4P53UQ4NRAVLBKZOHV5KZAM5E.jpg?auth=56a3c25ca47fa7b7515e4e3baaa0835928592da1fa68ec40b814c75b8789fd7f&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "03:27",
+     "autor": "",
+     "titulo_original": "Sancionaron a siete hinchas de Boca Juniors por amenazar a un chofer de un micro en la final de la Copa Argentina"
+    },
+    {
+     "id": "CL-16",
+     "titulo": "Las entradas para Messi contra River serán hasta 41% más baratas que su despedida",
+     "resumen": "El Inter Miami se presentará en el estadio Monumental en plena pretemporada, antes del arranque de la Liga Profesional, con precios de entrada menores a los de la despedida de Lionel Messi de la Selección.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/anunciaron-precios-entradas-partido-messi-river-41-baratas-despedida-seleccion_0_rLBikPu4DB.html",
+     "imagen": "https://www.clarin.com/img/2026/11/13/TKvk4mqYF_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "21:39",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Anunciaron los precios de las entradas para el partido de Messi contra River: serán hasta un 41% más baratas que su despedida de la Selección"
+    },
+    {
+     "id": "LN-11",
+     "titulo": "Franco Colapinto disfrutó sus vacaciones en bicicleta por San Andrés de Giles",
+     "resumen": "El piloto de Alpine aprovechó su estadía en el país para salir a andar en bicicleta por la localidad bonaerense donde vive su padre, y le regaló a una kiosquera un momento inolvidable con una foto. Antes, el domingo, había asistido al partido de despedida de Carlos Tevez en la Bombonera.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/franco-colapinto-salio-a-andar-en-bicicleta-por-san-andres-de-giles-y-tuvo-un-gran-gesto-con-una-nid22122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/CYVONNHKLNEXTCVJG4ZQ3WIPQY.png?auth=49566717f1db9320126c2703b3e41a36c6442f10d20e28b40fbf93b07ebb124a&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "20:22",
+     "autor": "",
+     "titulo_original": "Franco Colapinto salió a andar en bicicleta por San Andrés de Giles y tuvo un gran gesto con una kiosquera"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "LN-25",
+     "titulo": "El biólogo que defiende la biodiversidad del mar argentino desde Puerto Madryn",
+     "resumen": "Gregorio Bigatti, doctor en Biología e investigador del CONICET en Puerto Madryn, construyó un proyecto de divulgación y conservación de la fauna marina patagónica, con inmersiones científicas y transmisiones en vivo desde el fondo del océano. Nacido en Buenos Aires en 1973, hoy preside una iniciativa dedicada a dar a conocer los \"animales raros\" del mar argentino.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/salud/el-biologo-que-se-enamoro-de-los-animales-raros-y-emprendio-una-cruzada-para-defender-el-mar-nid22122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/V47CNDJKVVABPFHSIG6SHHJ7BQ.jpg?auth=69f7c63d34133f72e1e1beb2049e5ae20c0540578dd54b0179d27f3247bee7c0&smart=true&width=900&height=675",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "18:21",
+     "autor": "Alejandro Rapetti",
+     "titulo_original": "El biólogo que se enamoró de los “animales raros” y emprendió una cruzada para defender el mar Argentino"
+    },
+    {
+     "id": "AM-06",
+     "titulo": "Brasil seduce a los argentinos con playas de agua cálida y alquileres más baratos",
+     "resumen": "El Nordeste brasileño gana protagonismo este verano frente a los balnearios tradicionales, impulsado por mayor conectividad aérea y precios competitivos frente a otros destinos.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/real-estate/brasil-seduce-los-argentinos-playas-agua-calida-y-alquileres-mas-baratos-los-destinos-que-son-furor-este-verano-n6358701",
+     "imagen": "https://media.ambito.com/p/f9b4983dea37b9d543a5b9bab2285157/adjuntos/239/imagenes/043/849/0043849854/1200x675/1515x1106:1535x1126/maceio-brasil-propiedades.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "00:00",
+     "autor": "",
+     "titulo_original": "Brasil seduce a los argentinos con playas de agua cálida y alquileres más baratos: los destinos que son furor este verano"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "CL-11",
+     "titulo": "Accidente fatal en Córdoba: un conductor se descompensó y chocó contra un peaje",
+     "resumen": "El hombre murió tras la colisión, ocurrida sobre el kilómetro 682 de la autopista Córdoba-Rosario, a la altura de Toledo. En el siniestro también resultaron heridos su hijo y una mujer que caminaba por la zona.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/sociedad/accidente-fatal-cordoba-descompenso-choco-peaje-murio_0_Q8OOezhDA9.html",
+     "imagen": "https://www.clarin.com/img/2026/12/23/EMMh2B9Pb_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "03:36",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Accidente fatal en Córdoba: se descompensó, chocó contra un peaje y murió"
+    },
+    {
+     "id": "CL-26",
+     "titulo": "La reforma de la secundaria bonaerense se votará el 29 de diciembre",
+     "resumen": "El Gobierno de la provincia de Buenos Aires llevó un borrador sin terminar a la Dirección de Escuelas y no pudo avanzar con las iniciativas. Los cambios, considerados \"insuficientes\" por algunos sectores, se aprobarían con el voto de los consejeros gremiales y del oficialismo, y mantendrían el esquema de \"nadie repite\".",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/sociedad/cambios-secundaria-gobierno-bonaerense-llevo-borrador-terminar-reforma-vota-29-diciembre_0_VglHE7NWHv.html",
+     "imagen": "https://www.clarin.com/img/2025/11/24/zaHr7GX8q_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "17:31",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Cambios en la Secundaria: el Gobierno bonaerense llevó un borrador sin terminar y la reforma se vota el 29 de diciembre"
+    },
+    {
+     "id": "IB-24",
+     "titulo": "A 40 años de la Ley de Punto Final: las presiones sobre el gobierno de Alfonsín",
+     "resumen": "El 23 de diciembre de 1986, la Cámara de Diputados aprobó con celeridad la primera ley de impunidad para los responsables de los crímenes de la dictadura, apenas un año después de las condenas del Juicio a las Juntas. El presidente Raúl Alfonsín, presionado por las Fuerzas Armadas y sectores de su propio partido, había adelantado la medida en un discurso por cadena nacional pocos días antes.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/2026/12/23/a-40-anos-de-la-ley-de-punto-final-las-presiones-sobre-el-gobierno-de-alfonsin-para-terminar-con-los-juicios-de-lesa-humanidad/",
+     "imagen": "https://www.infobae.com/resizer/v2/4UEBF3TYFFH3JOA62XZGNMCPYM.jpg?auth=21c20da9048bc111c97bddc821e59346f28d036a9e7968ceb2d72f7f441a5bb6&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "02:54",
+     "autor": "Daniel Cecchini",
+     "titulo_original": "A 40 años de la Ley de Punto Final: las presiones sobre el gobierno de Alfonsín para terminar con los juicios de lesa humanidad"
+    },
+    {
+     "id": "IB-26",
+     "titulo": "Mapuches desafían una orden de desalojo en un camping de Villa La Angostura",
+     "resumen": "La comunidad Paichil Antriao reivindicó el carácter ancestral de un predio municipal que la Justicia ordenó desalojar, tras agotar las instancias judiciales en un conflicto que comenzó en 2011. El expediente volvió recientemente al fuero local, en el que se espera una nueva definición.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/12/23/villa-la-angostura-mapuches-desafian-una-orden-de-desalojo-y-reivindican-su-presencia-en-un-camping-municipal/",
+     "imagen": "https://www.infobae.com/resizer/v2/UESHFY5J3ZGLDLN35TCX3ORW7M.jpg?auth=db06bc0ef3f3db5c5867528a6a326af0ed9068551f7064e35ffe4e8e2dc0a10c&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "02:46",
+     "autor": "Francisco Poppe",
+     "titulo_original": "Villa La Angostura: mapuches desafían una orden de desalojo y reivindican su presencia en un camping municipal"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buen día. Este es el resumen de la mañana del miércoles veintitrés de diciembre.\n\nEn su mensaje de cadena nacional por los tres años de su gestión, el presidente Javier Milei defendió el ajuste fiscal, anunció un esquema de financiamiento de ciento veinte mil millones de dólares para dos mil veintisiete y pronosticó que el año que viene será de crecimiento. El Congreso cerró el período extraordinario convirtiendo en ley el Presupuesto dos mil veintisiete y el Súper RIGI, en una sesión con gritos y tensión en Diputados, mientras avanza la investigación por el intento de atentado contra YPF. El dólar oficial cerró ayer en mil seiscientos cincuenta y cinco pesos, el dólar blue en mil setecientos cinco, el oro cotiza en torno a los tres mil seiscientos dieciocho dólares la onza y el riesgo país se ubica en setecientos noventa y tres puntos básicos.\n\nEn política, Milei habló dieciséis minutos por cadena nacional, descartó un shock cambiario por las elecciones del año próximo y agradeció a los argentinos por soportar, dijo, dieciocho meses difíciles que atribuyó a la crisis internacional. La Policía allanó en Avellaneda la casa de un sospechoso de haber colocado el paquete bomba dirigido a la sede de YPF. En Diputados, la sesión que aprobó el Presupuesto derivó en gritos y en el pedido de desalojo de un militante; la misma Cámara convalidó el Súper RIGI, que amplía por treinta años los beneficios del régimen de promoción de inversiones. El fallo que le impidió a Gildo Insfrán un noveno mandato en Formosa dejó en guardia a otros gobernadores dialoguistas, como Osvaldo Jaldo en Tucumán y Gustavo Sáenz en Salta. Y en el Senado, el peronismo celebró como una victoria la caída por falta de quórum del acuerdo comercial con Estados Unidos; el Gobierno ahora pone en duda el viaje de Milei a Mar a Lago, previsto para el veintinueve de diciembre.\n\nEn economía y mercados, el vencimiento de enero del Tesoro, de cuatro mil quinientos millones de dólares, está prácticamente cubierto gracias al swap con China, desembolsos de organismos internacionales y los fondos de la privatización de AySA. Para dos mil veintisiete, la Argentina deberá pagarle al Fondo Monetario Internacional seis mil cien millones de dólares netos. El Banco Central compró dólares por sexta jornada consecutiva y ya acumula diecisiete mil ciento veintitrés millones en el año, por encima de la meta con el Fondo, mientras el riesgo país rozó los ochocientos puntos en sintonía con una caída de Wall Street. La confianza del consumidor subió a cuarenta y dos coma noventa y cinco puntos en diciembre, casi cinco por ciento más que noviembre, impulsada por los hogares de mayores ingresos. Los argentinos, según el INDEC, atesoraron once mil cuatrocientos treinta y cinco millones de dólares más en el año. Y la confianza de los industriales cayó a mínimos de dos mil veintiséis, por el consumo interno insuficiente.\n\nEn negocios y empresas, AySA volvió a manos privadas después de veinte años de gestión estatal: el consorcio de Walter Román y Mauricio Filiberti pagó trescientos cuarenta millones de dólares por el noventa por ciento de las acciones y se compromete a invertir dos mil millones entre dos mil veintisiete y dos mil treinta y uno. YPF presentó junto a Shell y Pluspetrol un proyecto bajo el RIGI por veintitrés mil sesenta y ocho millones de dólares en Vaca Muerta, con cuatro mil doscientos puestos de trabajo directos. IMPSA refinanció su deuda hasta dos mil cuarenta y cuatro. Supermercados Toledo, acorralada por las deudas, pidió liquidar sus granjas avícolas y su planta panificadora. Enel aprobó un nuevo crédito para que Edesur cubra gastos operativos, mientras miles de usuarios sufren cortes de energía. Y la brasileña Modulax inauguró en Formosa la primera biosiderúrgica del país.\n\nEn impuestos, laboral y normativa, ARCA actualizó el régimen de información de cuentas financieras y promueve el Régimen Simplificado de Ganancias como borrón y cuenta nueva para quienes tienen dólares fuera del sistema, aunque todavía no logra el resultado buscado. La Justicia imputó a Manuel Adorni y a su esposa por presunta evasión tributaria, vinculada a monedas digitales. El gremio gastronómico que conduce Luis Barrionuevo cerró nuevos acuerdos salariales con aumentos escalonados hasta mayo de dos mil veintisiete. Y la Superintendencia de Seguros habilitó mayor libertad para las coberturas de casco del seguro automotor, después de más de veinte años de condiciones uniformes.\n\nEn consumo, construcción y retail, la venta de inmuebles en la Ciudad tuvo uno de los mejores noviembres de su historia, con el monto promedio escriturado más alto desde julio de dos mil veintidós. Para una empresa de materiales de construcción, esa mejora del mercado inmobiliario es una señal favorable para la demanda de insumos el año próximo. El Banco Provincia renovó su aplicación de cobros para comercios, con reintegros de hasta doscientos mil pesos por mes. Y la diseñadora Anna Rossatti liquida su outlet de Villa Crespo con descuentos de hasta ochenta por ciento antes de mudarse a Recoleta.\n\nEn management y finanzas corporativas, el Banco Central busca hasta cien profesionales recién graduados, sin pedir experiencia, para once especialidades distintas. Y un análisis advierte sobre los riesgos de delegar tareas operativas en asistentes de inteligencia artificial que ya ejecutan acciones de forma autónoma, lo que exige definir controles claros antes de dejarlos actuar sin supervisión.\n\nEn el mundo, Donald Trump recibió en Mar a Lago al primer ministro israelí Gadi Eisenkot, en su primer encuentro presencial, con el programa nuclear iraní como eje central. Rusia atacó Kiev con misiles balísticos y bombardeó Zaporiyia. En Perú, un alud sobre la vía Interoceánica dejó al menos treinta y un muertos y ciento veinte heridos. La Policía Federal de Brasil allanó el estudio de Flavio Bolsonaro en Brasilia, por una causa de lavado de dinero con apuestas deportivas. En Chile escala la crisis por el derrame tóxico en el río Mapocho, que llevó al gobierno a denunciar judicialmente a ejecutivos de la minera Anglo American. Y la ONU avanza en la designación de la guyanesa Catherine Pollard como secretaria general interina, que sería la primera mujer en dirigir el organismo.\n\nLe Grand Continent analiza si aguantará el puente de Crimea hasta dos mil veintisiete, después de que el ejército ucraniano volviera a atacarlo con más de doscientos drones y misiles de crucero de fabricación propia, el quinto ataque contra la estructura desde el inicio de la invasión a gran escala.\n\nEn deportes, Lazio venció dos a uno a Inter en la final de la Supercopa de Italia, con un doblete del danés Gustav Isaksen, y dejó a Lautaro Martínez sin su décimo título en el club. Leonardo Ponzio renovó su contrato como entrenador de River hasta dos mil veintiocho, con una reestructuración completa del cuerpo técnico. Guillermo Barros Schelotto dejó Vélez y negocia con Racing, mientras Gustavo Quinteros vuelve al Fortín, ambos el mismo sábado. En la Euroliga, expulsaron a Facundo Campazzo y Real Madrid cayó ante Virtus Bologna. La AFA sorteó el fixture de la Liga Profesional dos mil veintisiete, que tendrá treinta equipos, eliminará las zonas y enfrentará a Boca con River en la fecha diez. Sancionaron a siete hinchas de Boca por amenazar a un chofer antes de la final de la Copa Argentina, y las entradas para Messi contra River serán hasta cuarenta y uno por ciento más baratas que las de su despedida de la Selección. Y Franco Colapinto, de vacaciones en el país, salió a andar en bicicleta por San Andrés de Giles y le regaló una foto inolvidable a una kiosquera del pueblo.\n\nEn turismo, Puerto Madryn es la base del biólogo Gregorio Bigatti, investigador del CONICET que lleva adelante un proyecto de divulgación y conservación del mar argentino. Y para quienes buscan playas de agua cálida este verano, el Nordeste de Brasil gana protagonismo frente a los balnearios tradicionales, con alquileres más baratos.\n\nEn sociedad, un hombre murió en Córdoba al descompensarse y chocar contra un peaje en la autopista Córdoba-Rosario. La reforma de la secundaria bonaerense se votará el veintinueve de diciembre. A cuarenta años de la Ley de Punto Final, un análisis repasa las presiones que llevaron a Raúl Alfonsín a aprobarla apenas un año después de las condenas del Juicio a las Juntas. Y en Villa La Angostura, la comunidad mapuche Paichil Antriao desafió una orden judicial de desalojo de un camping municipal.\n\nEso fue todo por ahora. La próxima edición sale al mediodía.",
+ "notas_del_editor": "No hubo fallas de descarga: las siete fuentes y el panel de mercados se actualizaron correctamente (8/8 series). Le Grand Continent aportó una sola nota en esta corrida, por lo que la sección Europa y geopolítica quedó con una nota en lugar de las 3 a 5 habituales. En turismo se incluyó la nota sobre Puerto Madryn (LN-25) como destino dentro de la Argentina, de acuerdo con la regla del esquema. No apareció ninguna novedad de Club Atlético Tigre en esta corrida.",
+ "slug": "2026-12-23-manana",
+ "generado_ba": "23/12/2026 10:20"
+}
