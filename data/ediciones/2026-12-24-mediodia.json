@@ -1,0 +1,787 @@
+{
+ "fecha": "2026-12-24",
+ "edicion": "mediodia",
+ "titulo": "Escala el caso Libra, apagón en el norte y optimismo por Vaca Muerta",
+ "apertura": "El caso Libra volvió a escalar en la Justicia después de que Javier Milei admitiera en su entrevista con Pedro Rosemblat que el tuit sobre la criptomoneda fue un error, mientras un apagón eléctrico en el norte del país reavivó el reclamo contra la empresa Transener. El Gobierno defendió el ritmo de las inversiones en Vaca Muerta y la ventaja comercial externa de cara a 2027, aunque Wall Street mantiene dudas sobre la recuperación de la economía argentina. A nivel internacional, las bolsas europeas treparon a máximos de cinco semanas por la extensión de la tregua comercial entre Estados Unidos y China.",
+ "claves": [
+  "El abogado Gregorio Dalbón pidió investigar a Milei por el caso Libra tras su admisión en la entrevista con Rosemblat y pidió citar al periodista como testigo.",
+  "Un apagón dejó sin luz a cuatro millones de personas en seis provincias del norte, y Salta y Jujuy reclamaron sanciones para Transener.",
+  "La economía argentina cerrará 2026 con un crecimiento de apenas 0,6%, frente al 4,5% de 2025, aunque mejoran las tendencias de mediano plazo.",
+  "Goldman Sachs y JP Morgan advirtieron que dos motores internos explican el 92% de la contracción económica de los últimos dos trimestres.",
+  "Pichetto presentó un proyecto para prohibir por diez años la importación de autos eléctricos chinos.",
+  "Vista Energy podría elevar 57% la rentabilidad de sus pozos en Vaca Muerta tras la aprobación de su proyecto bajo el RIGI.",
+  "Una encuesta privada mostró que el 87% de casi 800 empresas vinculadas al agro espera que le vaya bien en 2027.",
+  "El río Paraguay batió un récord histórico en Formosa y miles de familias pasarán la Navidad evacuadas por las inundaciones."
+ ],
+ "cifras": [
+  {
+   "nombre": "Crecimiento del PBI argentino en 2026",
+   "valor": "0,6%",
+   "variacion": "desde 4,5% en 2025",
+   "fuente": "AM-06"
+  },
+  {
+   "nombre": "Soja sin vender en el campo",
+   "valor": "US$ 4.500 millones",
+   "fuente": "IP-12"
+  },
+  {
+   "nombre": "Precio al productor de leche (noviembre)",
+   "valor": "$ 550 por litro",
+   "fuente": "CL-15"
+  },
+  {
+   "nombre": "Rentabilidad estimada de nuevos pozos de Vista Energy",
+   "valor": "+57%",
+   "fuente": "CR-04"
+  },
+  {
+   "nombre": "Ingreso de capitales proyectado a mercados emergentes en 2027",
+   "valor": "US$ 1,39 billones",
+   "fuente": "AM-16"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "intro": "El caso Libra volvió a la agenda judicial y un apagón masivo en el norte reavivó el reclamo contra la empresa de transporte eléctrico.",
+   "notas": [
+    {
+     "id": "AM-02",
+     "titulo": "Un abogado pidió investigar a Milei por el caso Libra tras su entrevista con Rosemblat",
+     "resumen": "Tras la entrevista con Pedro Rosemblat, en la que Milei admitió que el tuit sobre la criptomoneda fue un error, el abogado Gregorio Dalbón presentó un escrito ante la Procuraduría de Investigaciones Administrativas para incorporar esas declaraciones como prueba nueva en la causa Libra. También pidió abrir una investigación autónoma, preservar el video completo de la entrevista y citar al periodista como testigo.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/politica/caso-libra-piden-investigar-javier-milei-admitir-su-compromiso-davis-y-novelli-publicar-el-posteo-n6359462",
+     "imagen": "https://media.ambito.com/p/09a5f3708d65d794a1f80f70890ddd5f/adjuntos/239/imagenes/043/568/0043568854/milei-caso-libra.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "11:43",
+     "autor": "",
+     "titulo_original": "Caso $LIBRA: piden investigar a Javier Milei por admitir su compromiso con Davis y Novelli para publicar el posteo de la criptomoneda"
+    },
+    {
+     "id": "LN-04",
+     "titulo": "Se formalizaron nuevas salidas en la SIDE a pedido de Santiago Caputo",
+     "resumen": "En medio de la repercusión por la entrevista a Milei, trascendieron nuevas desvinculaciones en la Secretaría de Inteligencia del Estado. El titular del organismo, Cristian Auguadra, resistió en un primer momento pero terminó formalizando la salida de dos hombres cercanos al histórico espía Antonio Jaime Stiuso, el director de Contrainteligencia y quien se desempeñaba como jefe de gabinete, a pedido del asesor presidencial Santiago Caputo.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-las-repercusiones-de-todo-el-arco-politico-sobre-la-entrevista-nid24122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/UVZTTV2ZDZHLHIXW72RRZM6R5U.jpg?auth=358b273834b0ee2bb9ad1352e7279db42f52b4165051bdff40e3e650261c6d16&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "11:54",
+     "autor": "",
+     "titulo_original": "Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuperemos las Malvinas”, dijo el Presidente"
+    },
+    {
+     "id": "IP-03",
+     "titulo": "Pichetto propuso prohibir por diez años la importación de autos eléctricos chinos",
+     "resumen": "El legislador presentó un proyecto en el Congreso para limitar durante una década el ingreso de vehículos eléctricos fabricados en China, con el argumento de proteger el empleo automotriz argentino. La iniciativa apunta a frenar la competencia creciente de las marcas asiáticas en el mercado local.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/comex/473282-autos-chinos-frenados-argentina-alerta-industria-automotriz",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/05/616217.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "10:25",
+     "autor": "",
+     "titulo_original": "Pichetto presentó un proyecto para prohibir durante 10 años la importación de autos chinos"
+    },
+    {
+     "id": "LN-24",
+     "titulo": "Llaryora logró en Córdoba una reforma que le permite convocar antes a elecciones",
+     "resumen": "La Unicameral cordobesa aprobó, en una sesión con fuerte enfrentamiento político, reducir de 90 a 60 días el plazo mínimo para convocar a elecciones. Los bloques opositores se retiraron del recinto durante el debate. El gobernador Martín Llaryora, que buscará la reelección, todavía no fijó fecha electoral.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/cordoba-el-gobernador-llaryora-logro-una-reforma-electoral-y-tendra-mas-margen-para-definir-cuando-nid24122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/6ARV55CY6ZD4XCKMWQQXTWMNHQ.jfif?auth=a040b8ff471630ed115f1cb807e0de57c5c08aaea17ba48aed4cdca17298bc48&smart=true&width=900&height=564",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "08:47",
+     "autor": "Gabriela Origlia",
+     "titulo_original": "Córdoba: el gobernador Llaryora logró una reforma electoral y tendrá más margen para definir cuándo se vota"
+    },
+    {
+     "id": "IB-23",
+     "titulo": "Salta y Jujuy reclamaron sanciones para Transener tras un nuevo apagón en el norte",
+     "resumen": "Cuatro millones de personas en seis provincias del noroeste sufrieron el miércoles el segundo corte masivo de luz en pocos días, en plena ola de calor y en la víspera de Nochebuena. El gobernador salteño Gustavo Sáenz cuestionó a Transener después de que la empresa atribuyera el problema al uso de aires acondicionados, y ambas provincias pidieron sanciones ante la Secretaría de Energía de la Nación.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/12/24/haganse-cargo-un-gobernador-protesto-contra-una-empresa-tras-un-apagon-masivo-en-el-norte/",
+     "imagen": "https://www.infobae.com/resizer/v2/2EU2QQHZN5ABVIBMHGUODL647Q.png?auth=703715cb8fbcbbaef4163ba1d014cef0e3c641df68359ce4bc7375f204c1aa65&smart=true&width=900&height=513",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:01",
+     "autor": "",
+     "titulo_original": "“Háganse cargo”: Salta y Jujuy protestaron contra una empresa de energía tras un apagón masivo en el norte"
+    },
+    {
+     "id": "CL-09",
+     "titulo": "Una encuesta midió a 20 dirigentes políticos y seis marcaron récord de imagen negativa",
+     "resumen": "El estudio de la Universidad de San Andrés evaluó a siete referentes del oficialismo y trece de la oposición. Seis de ellos registraron su peor nivel histórico de rechazo, y solo una dirigente obtuvo una imagen negativa inferior al 50%.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/nueva-encuesta-midio-20-politicos-top-terminaron-record-imagen-negativa_0_CodZoYjfEZ.html",
+     "imagen": "https://www.clarin.com/img/2025/03/15/pEM5GwdA2_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "10:28",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Una nueva encuesta midió a 20 políticos top: seis terminaron con récord de imagen negativa"
+    },
+    {
+     "id": "CL-01",
+     "titulo": "Un informe midió diferencias de hasta 56 veces en el costo de los concejos deliberantes del país",
+     "resumen": "Un relevamiento de la Fundación Libertad sobre 73 municipios mostró que las legislaturas locales destinaron en 2026 más de 449.000 millones de pesos en partidas presupuestarias. Río Gallegos, Formosa y Ushuaia encabezan el ranking de costo por concejal, de casi 30 millones de pesos mensuales en los casos más altos.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/costo-politica-municipal-30-millones-mes-concejal-diferencias-56-veces-ciudades_0_LKwZAdtKGq.html",
+     "imagen": "https://www.clarin.com/img/2026/12/22/MkyJGU9ET_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "10:54",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El costo de la política municipal: casi $ 30 millones por mes por concejal y diferencias de hasta 56 veces entre ciudades"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "intro": "El balance de fin de año mostró una fuerte desaceleración de corto plazo, dudas de Wall Street sobre la recuperación y un clima más favorable en los mercados internacionales.",
+   "notas": [
+    {
+     "id": "AM-06",
+     "titulo": "La economía argentina cerrará 2026 con un crecimiento de apenas 0,6%, pero mejoran las tendencias de mediano plazo",
+     "resumen": "El PBI pasará de un crecimiento de 4,5% en 2025 a 0,6% en 2026, según el balance de los \"tres relojes\" de la economía. Pese a la fuerte desaceleración de corto plazo, el crecimiento promedio a tres años subió de 0,4% a 1,2% y a diez años de 0,3% a 0,5%, mientras la inflación cerraría en 30,7% frente al 31,5% de 2025.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/opiniones/los-tres-relojes-la-economia-argentina-el-balance-2026-n6359420",
+     "imagen": "https://media.ambito.com/p/6b087d72aa8e785ffb073b826dfeade9/adjuntos/239/imagenes/042/041/0042041477/argentina-economiajpg.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "10:31",
+     "autor": "",
+     "titulo_original": "Los tres relojes de la economía argentina: el balance de 2026"
+    },
+    {
+     "id": "CR-07",
+     "titulo": "Goldman Sachs y JP Morgan advirtieron que dos motores internos explican el 92% de la contracción económica",
+     "resumen": "En sendos informes a sus clientes, los bancos de inversión señalaron que dos componentes de la actividad interna explican el 92% de la caída acumulada en los últimos dos trimestres. Los bancos pusieron la lupa sobre qué necesita el Gobierno para sostener la recuperación de cara a las elecciones de 2027.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/el-92-que-preocupa-a-milei-dos-gigantes-de-wall-street-ponen-la-lupa-sobre-los-motores-apagados-de-la-economia/",
+     "imagen": "https://www.cronista.com/resizer/v2/JNHPII2WIJCUDDFKFSZINDEJXA.jpg?auth=3fd0ab2085aac4dd829607bab11a1e0efa64f05fa980095227e3b235367fb135&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:08",
+     "autor": "Santiago Escobar",
+     "titulo_original": "El 92% que preocupa a Milei: dos gigantes de Wall Street ponen la lupa sobre los motores apagados de la economía"
+    },
+    {
+     "id": "CR-08",
+     "titulo": "El Gobierno llega a 2027 con una ventaja comercial inédita en el frente externo",
+     "resumen": "El Cronista destacó que la aplicación provisional del Acuerdo Interino Mercosur-Unión Europea, la extensión del RIGI hasta julio de 2027, el avance del litio y los hidrocarburos no convencionales y la desgravación progresiva de retenciones industriales conforman un escenario externo más favorable que en las últimas décadas. El desafío, según el informe, es que ese dinamismo no conviva con el deterioro de la estructura productiva interna.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/argentina-ante-el-test-2027-las-5-claves-para-no-desperdiciar-la-ventaja-externa/",
+     "imagen": "https://www.cronista.com/resizer/v2/N5FKRXKJXZHR3JSUD5CH33QBIU.jpg?auth=69eab6605a1c9c456bff97323715a60f24eb00da68692dd0f308e52711447693&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:00",
+     "autor": "Horacio Pereira",
+     "titulo_original": "Argentina ante el test 2027: las 5 claves para no desperdiciar la ventaja externa"
+    },
+    {
+     "id": "IP-15",
+     "titulo": "El mercado de bonos elevó al 60% las chances de triunfo de Milei en 2027",
+     "resumen": "Los activos argentinos recuperaron parte de las pérdidas recientes y reflejaron una mejora en el humor de los inversores tras las últimas noticias políticas y económicas, según la lectura que hace el mercado de renta fija.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/finanzas/473187-las-chances-de-reeeleccion-de-javier-milei-suben-al-60-por-ciento-segun-bonos",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/09/603856.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "08:00",
+     "autor": "",
+     "titulo_original": "Milei gana terreno y las chances de triunfo en 2027 suben al 60%, según mercado de bonos"
+    },
+    {
+     "id": "AM-08",
+     "titulo": "Las bolsas europeas treparon a máximos de cinco semanas por la tregua comercial entre Estados Unidos y China",
+     "resumen": "Las acciones europeas alcanzaron su mejor nivel en cinco semanas en una rueda reducida por las fiestas, impulsadas por la extensión del acuerdo comercial entre Washington y Pekín. El oro subió ante la debilidad del dólar y las expectativas sobre la política de tasas de la Reserva Federal, mientras el petróleo retrocedió.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/finanzas/las-bolsas-europeas-suben-la-tregua-comercial-eeuu-y-china-y-cae-el-petroleo-n6359406",
+     "imagen": "https://media.ambito.com/p/4d8f79bac5a3ab1e83dabb3f034a8a14/adjuntos/239/imagenes/042/969/0042969539/mercados-nyse-wall-street.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "10:03",
+     "autor": "",
+     "titulo_original": "Las bolsas europeas suben por la tregua comercial entre EEUU y China y cae el petróleo"
+    },
+    {
+     "id": "AM-16",
+     "titulo": "El IIF prevé un ingreso de 1,39 billones de dólares a mercados emergentes en 2027",
+     "resumen": "El Instituto de Finanzas Internacionales proyectó una moderación de los flujos de capital hacia economías emergentes respecto de 2026, aunque se mantendrían en niveles elevados. La inteligencia artificial, el precio del petróleo y la política monetaria de la Reserva Federal serán factores clave para el resultado final.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/finanzas/mercados-emergentes-anticipan-un-ingreso-capitales-us139-billones-2027-pese-las-mayores-tasas-n6359322",
+     "imagen": "https://media.ambito.com/p/a680c87a5a76f084eeadf0f098c8110f/adjuntos/239/imagenes/042/929/0042929174/mercados-bolsas-finanzas-acciones-vivo-inversiones.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "07:00",
+     "autor": "",
+     "titulo_original": "Mercados emergentes: anticipan un ingreso de capitales de u$s1,39 billones en 2027, pese a las mayores tasas"
+    },
+    {
+     "id": "CL-18",
+     "titulo": "Hubo una leve mejora en las economías regionales, aunque la mayoría sigue en crisis",
+     "resumen": "La producción hortícola mejoró su situación y pasó a integrar las actividades consideradas en condición de prosperidad, según Coninagro. Pese a esa mejora puntual, el informe todavía registra ocho producciones regionales en rojo de las diecinueve relevadas.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/rural/registro-leve-mejora-economias-regionales-mayoria-sigue-crisis_0_NIVXTooNUY.html",
+     "imagen": "https://www.clarin.com/img/2022/09/29/CuNm81dHM_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "07:22",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Se registró una leve mejora en las economías regionales, aunque la mayoría sigue en crisis"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "intro": "",
+   "notas": [
+    {
+     "id": "CR-04",
+     "titulo": "Vista Energy podría elevar 57% la rentabilidad de sus pozos en Vaca Muerta tras la aprobación del RIGI",
+     "resumen": "Con el barril de petróleo en 60 dólares, un gran banco de inversión global estimó que Vista Energy, la petrolera que conduce Miguel Galuccio, podría incrementar 57% la rentabilidad de sus nuevos pozos tras recibir la aprobación de su proyecto Bandurria Norte bajo el Régimen de Incentivo para Grandes Inversiones, con desembolsos previstos por 6.000 millones de dólares. Para una empresa: la señal confirma que el sector energético sigue atrayendo inversión pese a la incertidumbre electoral, lo que puede sostener la actividad económica regional.",
+     "relacionadas": [
+      {
+       "id": "AM-13",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "La Argentina se prepara para otro salto energético: inversiones millonarias, récords de producción y un nuevo escenario mundial",
+       "url": "https://www.ambito.com/energia/la-argentina-se-prepara-otro-salto-energetico-inversiones-millonarias-records-produccion-y-un-nuevo-escenario-mundial-n6355577"
+      }
+     ],
+     "url": "https://www.cronista.com/finanzas-mercados/vaca-muerta-el-anuncio-de-caputo-que-podria-disparar-la-rentabilidad-de-una-petrolera-y-duplicar-el-valor-de-sus-acciones/",
+     "imagen": "https://www.cronista.com/resizer/v2/KKTTNFODVVEFPP7AMUDWPPLXDY.png?auth=d72485dd386861b79724cfcee18afd55c18c1ce3592d09f9f078358ccfa3e8f7&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "09:33",
+     "autor": "Santiago Escobar",
+     "titulo_original": "Vaca Muerta: el anuncio de Caputo que podría disparar la rentabilidad de una petrolera y duplicar el valor de sus acciones"
+    },
+    {
+     "id": "LN-09",
+     "titulo": "Techint construirá en México una planta de energía de 549 megavatios para la CFE",
+     "resumen": "La constructora del Grupo Techint firmó un contrato con la Comisión Federal de Electricidad de México para levantar una central térmica de ciclo combinado en Tamaulipas, que demandará 790 kilómetros de cables y más de 42.000 metros cúbicos de hormigón. La obra empleará en forma directa a unas 1.500 personas en el pico de la construcción y su entrada en operación comercial está prevista para diciembre de 2029.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/economia/de-vaca-muerta-a-tamaulipas-la-nueva-obra-energetica-que-techint-hara-en-mexico-nid24122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/67B3324QIZDMRML5VWQHO2DWNQ.jpeg?auth=9a925296f07ec3abf6cda15b6f60af14d7bae279bbc7ddfc486792b996400f61&smart=true&width=900&height=506",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "11:45",
+     "autor": "",
+     "titulo_original": "De Vaca Muerta a Tamaulipas, la nueva obra energética que Techint hará en México"
+    },
+    {
+     "id": "IP-06",
+     "titulo": "Barrigón, la marca de alfajores que nació hace dos años, vende 60.000 unidades por día",
+     "resumen": "La empresa, que arrancó en 2024 como una prueba comercial, llega a vender hasta 60.000 alfajores diarios en temporada alta y creció 140% en el último año.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/473283-la-marca-de-alfajores-que-nacio-hace-dos-anos-y-vende-60-000-por-dia",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633295.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "10:15",
+     "autor": "",
+     "titulo_original": "La marca de alfajores que nació hace dos años y vende 60.000 por día"
+    },
+    {
+     "id": "IP-14",
+     "titulo": "El puerto de Buenos Aires perdió competitividad y los exportadores reclaman modernizar sus muelles",
+     "resumen": "El Gobierno reconoció que las limitaciones de calado afectan la competitividad del puerto porteño y evalúa cambios para modernizarlo. Los exportadores plantearon sus reclamos ante la falta de infraestructura adecuada para el comercio exterior.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/comex/472949-obras-en-el-puerto-de-buenos-aires-los-reclamos-de-exportadores",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/12/589508.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "08:01",
+     "autor": "",
+     "titulo_original": "Puerto de Buenos Aires: el problema que preocupa a los exportadores y qué cambios necesita"
+    },
+    {
+     "id": "IP-18",
+     "titulo": "Volkswagen prueba en rutas argentinas la nueva Amarok que se fabricará en General Pacheco",
+     "resumen": "La automotriz alemana realiza pruebas en el país de la renovación de su pick-up, que se lanzará en 2027 y se producirá junto a SAIC, con una versión híbrida incluida.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/autos/472785-la-nueva-vw-amarok-ya-se-prueba-en-argentina-que-cambia-y-fechas",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632885.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "07:39",
+     "autor": "",
+     "titulo_original": "La nueva Amarok ya se prueba en rutas Argentina y se acerca una renovación clave"
+    },
+    {
+     "id": "CL-12",
+     "titulo": "Estados Unidos amplía sus exportaciones de harina de soja y le gana terreno a la Argentina",
+     "resumen": "Estados Unidos alcanzó un récord de 18,4 millones de toneladas exportadas y proyecta elevar los embarques a 20,6 millones de toneladas en el próximo ciclo, gracias a la expansión de su capacidad industrial y logística. Para una empresa: el avance norteamericano presiona la competitividad de la agroindustria argentina en uno de sus mercados tradicionales.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/rural/estados-unidos-amplia-exportaciones-harina-soja-aumenta-competencia-argentina_0_eAjgUKU7Ts.html",
+     "imagen": "https://www.clarin.com/img/2016/11/02/HJVh5unYNx_1200x630.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "08:39",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Estados Unidos amplía sus exportaciones de harina de soja y aumenta la competencia para Argentina"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Impuestos, laboral y normativa",
+   "intro": "",
+   "notas": [
+    {
+     "id": "IP-07",
+     "titulo": "ARCA habilitará la devolución del 30% retenido en compras con tarjeta a quienes no deban pagarlo",
+     "resumen": "Las percepciones del Impuesto a las Ganancias y de Bienes Personales que se cobran sobre consumos con tarjeta podrán ser reintegradas a los contribuyentes que no resulten alcanzados por esos tributos. Para una empresa: la medida puede destrabar fondos retenidos indebidamente y mejorar el flujo de caja de quienes gestionan tarjetas corporativas.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/impuestos/473278-compras-con-tarjeta-se-podra-solicitar-a-arca-la-devolucion-del-30-retenido",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/06/618450.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "10:05",
+     "autor": "",
+     "titulo_original": "Compras con tarjeta: se podrá solicitar a ARCA la devolución del 30% retenido"
+    },
+    {
+     "id": "IP-17",
+     "titulo": "ARCA implementó un régimen de información trimestral para el Registro de Beneficiarios Finales",
+     "resumen": "El organismo avanzó en la segunda etapa de conformación de ese registro público y dispuso que la información deberá presentarse cada trimestre. Para una empresa: implica un nuevo cronograma de cumplimiento normativo que las áreas contables deberán incorporar a su calendario de vencimientos.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/impuestos/473269-beneficiarios-finales-arca-implementa-un-regimen-de-informacion-trimestral",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpeg/2026/12/632905.jpeg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "07:55",
+     "autor": "",
+     "titulo_original": "Beneficiarios finales: ARCA implementa un régimen de información trimestral"
+    },
+    {
+     "id": "IP-16",
+     "titulo": "Aguinaldo de empleadas domésticas: cómo se calcula cuando trabajan en varias casas",
+     "resumen": "Cada familia empleadora debe calcular el sueldo anual complementario en función de lo que le pagó a la trabajadora durante el semestre, sin importar si esta presta servicios en dos o tres casas distintas. El cálculo se realiza de manera independiente en cada vínculo laboral.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/management/472939-empleadas-domesticas-aguinaldo-por-trabajar-en-varias-casas",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpeg/2022/07/538757.jpeg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "07:58",
+     "autor": "",
+     "titulo_original": "Aguinaldo de empleadas domésticas: cuánto cobran si trabajan en varias casas"
+    },
+    {
+     "id": "CL-13",
+     "titulo": "La agroindustria y el gremio aceitero acordaron una actualización salarial para 2027",
+     "resumen": "Las partes pactaron en principio un aumento de 10% hasta junio, aplicado de forma escalonada, al que seguirá una revisión salarial que contemple la inflación esperada para el resto del año.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/rural/paritarias-agroindustria-gremio-aceitero-acordaron-actualizacion-salarial-2027_0_CdCqW7pOZX.html",
+     "imagen": "https://www.clarin.com/img/2016/07/21/rkXWLCnKVg_1200x630.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "08:30",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Paritarias: la agroindustria y el gremio aceitero acordaron actualización salarial para 2027"
+    },
+    {
+     "id": "IB-25",
+     "titulo": "El Gobierno prorrogó hasta marzo de 2027 la revalidación de subsidios de luz y gas para clubes de barrio",
+     "resumen": "La Secretaría de Energía extendió el plazo para que 2.045 instituciones deportivas y sociales completen el trámite de reempadronamiento y conserven la bonificación en sus tarifas. El organismo aclaró, mediante la Disposición 23/2026, que la prórroga se otorgará \"por última vez\" y que quienes no presenten la documentación quedarán sin el beneficio.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/12/24/subsidios-a-la-luz-y-el-gas-para-clubes-de-barrio-como-es-el-tramite-para-pedirlo-y-que-plazo-fijo-el-gobierno/",
+     "imagen": "https://www.infobae.com/resizer/v2/A745PIVKSBGDTFKMNUBUEXKWAA.jpg?auth=f712efda153a9e761695ea6ea40c7ff737bd52a91574d6e5e17ec689f75011ee&smart=true&width=900&height=603",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "09:36",
+     "autor": "Fernando Meaños",
+     "titulo_original": "Subsidios a la luz y el gas para clubes de barrio: cómo es el trámite para pedirlos y qué plazo fijó el Gobierno"
+    }
+   ],
+   "id": "impuestos-laboral-y-normativa"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "intro": "",
+   "notas": [
+    {
+     "id": "IP-10",
+     "titulo": "Una cadena histórica abrió un nuevo supermercado de más de 2.100 metros cuadrados",
+     "resumen": "La empresa argentina amplió su presencia en el país con la apertura de un nuevo local de gran superficie, que generó nuevos puestos de trabajo y forma parte de un plan de expansión comercial.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/472895-abrio-un-nuevo-supermercado-de-mas-de-2100-metros-cuadrados",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632964.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "09:21",
+     "autor": "",
+     "titulo_original": "Abrió un nuevo supermercado de más de 2.100 metros cuadrados"
+    },
+    {
+     "id": "IP-01",
+     "titulo": "El 40% de los argentinos prefiere transferir con alias y el 67% quiere concentrar su dinero en una sola app",
+     "resumen": "Un estudio de Brain Network relevó cómo cambiaron los hábitos de pago en el país, con una fuerte adopción de transferencias, códigos QR y tecnología NFC entre los consumidores. Para una empresa: el dato confirma la consolidación de los medios de pago digitales como estándar en el punto de venta.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/finanzas/473289-billeteras-virtuales-y-bancos-como-eligen-los-argentinos-donde-pagar",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/02/592342.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "11:13",
+     "autor": "",
+     "titulo_original": "Transferencias, QR y NFC: cómo cambiaron los hábitos de pago de los argentinos"
+    },
+    {
+     "id": "IP-11",
+     "titulo": "Skinko, la marca coreana de cosmética, abrió 13 locales en Argentina en un año",
+     "resumen": "La cadena sumó una nueva tienda en el Alto Rosario Shopping y acelera su expansión en centros comerciales del país.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/actualidad/473208-furor-por-la-marca-coreana-que-abrio-13-locales-en-argentina-en-un-ano",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633213.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "08:58",
+     "autor": "",
+     "titulo_original": "Furor por la marca coreana que abrió 13 locales en Argentina en un año"
+    },
+    {
+     "id": "IP-13",
+     "titulo": "Las tasas para financiar el saldo de la tarjeta de crédito van del 56% al 105% anual según el banco",
+     "resumen": "Un relevamiento mostró la dispersión de tasas nominales anuales que cobran los bancos para refinanciar saldos impagos de tarjetas, con fuerte impacto en el costo de financiar una deuda de 1 millón de pesos según la entidad elegida.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/finanzas/472940-tarjeta-de-credito-ranking-de-tasas-de-refinanciamiento-por-banco",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/10/586067.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "08:08",
+     "autor": "",
+     "titulo_original": "Tarjetas de crédito: qué bancos cobran más interés por financiar el saldo"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Management y finanzas corporativas",
+   "intro": "",
+   "notas": [
+    {
+     "id": "CR-09",
+     "titulo": "El 87% de casi 800 empresas clave de la economía espera que le vaya bien en 2027",
+     "resumen": "Según el sondeo de expectativas empresariales de la consultora Zorraquín + Meneses, que relevó a 786 personas vinculadas al agro entre el 9 y el 16 de diciembre, el 83% tiene una mirada optimista sobre el país para el año próximo, frente a apenas el 13% que mostraba ese optimismo años atrás. Las empresas anticipan que deberán volver a concentrarse en los números de sus propias operaciones, después de años en que la inflación y el tipo de cambio permitían compensar desequilibrios financieros.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/800-empresas-clave-para-la-economia-sorprenden-con-sus-expectativas-para-el-2027/",
+     "imagen": "https://www.cronista.com/resizer/v2/2NBRT4IUHFHEFIT223PVH4UOV4.png?auth=ca28da998df58bd0c9b8e9372ccfe7a8d8233e695c5d8724d3c68002c7e367d2&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:00",
+     "autor": "Equipo Negocios",
+     "titulo_original": "800 empresas “clave” para la economía sorprenden con sus expectativas para el 2027"
+    },
+    {
+     "id": "IP-20",
+     "titulo": "Las pymes recurren a créditos para afrontar el pago del aguinaldo en medio de la caída de ventas",
+     "resumen": "La falta de liquidez y el retroceso en las ventas llevan a las pequeñas y medianas empresas a buscar financiamiento bancario y otras alternativas para reunir los fondos necesarios para pagar el sueldo anual complementario.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/finanzas/472934-aguinaldo-como-se-financian-las-pymes-para-pagar-en-diciembre",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/05/575704.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "07:15",
+     "autor": "",
+     "titulo_original": "Aguinaldo: cómo se financian las pymes para pagar los sueldos y qué tasas enfrentan"
+    },
+    {
+     "id": "CR-02",
+     "titulo": "El BCRA dio marcha atrás y dispuso asueto para los bancos el 31 de diciembre",
+     "resumen": "Tras el reclamo de la Asociación Bancaria, el Banco Central otorgó asueto a su personal para el 31 de diciembre e invitó al resto de las entidades financieras y cambiarias a seguir el mismo esquema que ya rige para la administración pública nacional. La medida, difundida a través del Comunicado N° 51247, revirtió la decisión original de mantener la actividad bancaria en esa fecha.",
+     "relacionadas": [
+      {
+       "id": "AM-03",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El BCRA dispuso asueto para bancos y entidades financieras el 31 de diciembre",
+       "url": "https://www.ambito.com/economia/el-bcra-dispuso-feriado-bancos-y-entidades-financieras-el-31-diciembre-n6359441"
+      }
+     ],
+     "url": "https://www.cronista.com/finanzas-mercados/el-bcra-dio-marcha-atras-dispuso-asueto-bancario-para-el-31-de-diciembre-e-invito-a-seguirlo/",
+     "imagen": "https://www.cronista.com/resizer/v2/VHICH5GREVCL7EOE7VGNIBUSPQ.jpg?auth=f52529010c3b6b8044acbe00dfcaa60f0acbfe0fb4c068a581070fec37b92f4b&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:50",
+     "autor": "Pilar Wolffelt",
+     "titulo_original": "BCRA dio marcha atrás: dispuso asueto para el 31 de diciembre e invitó a los bancos a seguirlo"
+    }
+   ],
+   "id": "management-y-finanzas-corporativas"
+  },
+  {
+   "nombre": "Mundo",
+   "intro": "",
+   "notas": [
+    {
+     "id": "CL-14",
+     "titulo": "Un atentado suicida en un funeral dejó al menos 27 muertos en Pakistán",
+     "resumen": "El atacante detonó un chaleco con explosivos durante la despedida de un vecino en la aldea de Qambar Khel, cerca del límite con Afganistán. Las autoridades paquistaníes apuntaron al Talibán paquistaní, aunque el grupo se desvinculó del hecho y lo repudió.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/mundo/atentado-suicida-funeral-27-muertos-decenas-heridos-aldea-pakistan_0_pSytTFkv2g.html",
+     "imagen": "https://www.clarin.com/img/2026/12/24/4ct8nJrZ4_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "08:28",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Atentado suicida en un funeral: al menos 27 muertos y decenas de heridos en una aldea de Pakistán"
+    },
+    {
+     "id": "CL-08",
+     "titulo": "Trump firmó la primera megaley agrícola de Estados Unidos desde 2018",
+     "resumen": "La norma, aprobada con apoyo bipartidista en ambas cámaras del Congreso, otorga más créditos para el campo y aprueba el uso de un nuevo combustible con etanol. Los demócratas lograron además una prórroga de dos años para que el gobierno federal continúe cubriendo la totalidad del financiamiento del programa de asistencia alimentaria SNAP.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/estados-unidos/trump-firmo-megaley-agricola-otorga-creditos-campo-aprueba-uso-combustible-etanol-pospone-financiacion-estatal-snap_0_D9EaElVKFQ.html",
+     "imagen": "https://www.clarin.com/img/2026/12/24/InmUdgiPs_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "10:29",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Trump firmó una megaley agrícola: otorga más créditos para el campo, aprueba el uso de un combustible con etanol y pospone la financiación estatal de SNAP"
+    },
+    {
+     "id": "AM-04",
+     "titulo": "Irán endureció su postura contra Trump en medio de la tensión por la presión militar de Estados Unidos sobre Cuba",
+     "resumen": "El portavoz de la Cancillería iraní, Esmail Baghaei, afirmó que Teherán busca ampliar sus vínculos internacionales y cuestionó el accionar de Washington e Israel en la región, en medio de la creciente presión militar estadounidense sobre el gobierno cubano.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/nunca-hubo-confianza-iran-endurece-su-estrategia-contra-donald-trump-mientras-crece-la-tension-acciones-militares-eeuu-contra-cuba-n6359439",
+     "imagen": "https://media.ambito.com/p/851edc6d98475f4be2059f0608b6512e/adjuntos/239/imagenes/043/220/0043220197/1200x675/smart/donald-trump-y-mojtaba-jamenei.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "11:22",
+     "autor": "",
+     "titulo_original": "\"Nunca hubo confianza\": Irán endurece su estrategia contra Donald Trump mientras crece la tensión por acciones militares de EEUU contra Cuba"
+    },
+    {
+     "id": "AM-17",
+     "titulo": "España entra en un nuevo ciclo político mientras Feijóo negocia su llegada a la Moncloa",
+     "resumen": "La nueva mayoría parlamentaria ya empezó a imprimir su sello en el Parlamento español, en un proceso que anticipa fricciones que exceden el reparto de cargos. El peso que tendrá Vox en la transformación política que se abre en 2027 es uno de los interrogantes centrales.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/mundo/espana-un-nuevo-ciclo-politico-las-primeras-senales-del-cambio-y-los-desafios-que-vienen-n6359366",
+     "imagen": "https://media.ambito.com/p/009ff00f659954dbfaf6648d30b570c9/adjuntos/239/imagenes/043/812/0043812789/feijoo-y-abascal.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "07:00",
+     "autor": "",
+     "titulo_original": "España ante un nuevo ciclo político: las primeras señales del cambio y los desafíos que vienen"
+    },
+    {
+     "id": "LN-05",
+     "titulo": "Militares rescataron con vida a 26 mineros atrapados dos días en una mina inundada en Bolivia",
+     "resumen": "Los trabajadores del yacimiento de oro San Lorenzo de Luriacani, en Sorata, quedaron atrapados luego de que lluvias vinculadas al fenómeno de El Niño inundaran el pozo. Uno de los mineros fue extraído sin vida; el resto fue rescatado con vida tras casi dos días bajo tierra.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/el-mundo/video-el-rescate-con-vida-de-26-operarios-atrapados-durante-dos-dias-en-una-mina-inundada-en-bolivia-nid24122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/MZLEEH7S75EA5HIRFQCUEUGPMQ.jpeg?auth=de55539e553538b744380db7606247ca4561615a696adff0f77a8299e28e5275&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "11:53",
+     "autor": "",
+     "titulo_original": "Video: El rescate con vida de 26 operarios atrapados durante dos días en una mina inundada en Bolivia"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Europa y geopolítica",
+   "intro": "Le Grand Continent analiza la crisis diplomática que atraviesa Bélgica y conversa con el alcalde de Kiev sobre la Navidad en guerra.",
+   "notas": [
+    {
+     "id": "GC-01",
+     "titulo": "La crisis con el embajador de Estados Unidos expone las contradicciones de la extrema derecha belga",
+     "resumen": "La revista sostiene que las amenazas del embajador estadounidense en Bruselas, vinculadas al pedido de aviones F-35, exponen las contradicciones de las derechas nacionalistas europeas en el país de la Unión más hostil hacia Donald Trump. Según su sondeo Eurobazuca de noviembre, solo el 6% de los belgas tiene una buena opinión de Trump, frente al 16% de media en la Unión Europea, y el 65% lo considera un enemigo de Europa.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/12/24/en-belgica-la-trampa-trumpista-se-cierra-sobre-la-extrema-derecha/",
+     "imagen": null,
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "09:12",
+     "autor": "Ramona Bloj",
+     "titulo_original": "En Bélgica, la trampa trumpista se cierra sobre la extrema derecha"
+    },
+    {
+     "id": "GC-02",
+     "titulo": "El alcalde de Kiev cuenta cómo se vive la Navidad en una ciudad en guerra",
+     "resumen": "En una conversación con la revista, el alcalde de la capital ucraniana describió que la ciudad celebrará la Nochebuena con las mismas tradiciones que el resto de Europa, pese a la guerra que atraviesa el país desde la invasión rusa. El relato se enmarca en el análisis de la publicación sobre una identidad europea que, sostiene, Ucrania ya comparte.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/12/24/esta-noche-en-kiev-se-celebra-navidad-en-europa/",
+     "imagen": null,
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "08:53",
+     "autor": "Louis Puel",
+     "titulo_original": "Esta noche, en Kiev, se celebra la Navidad en Europa"
+    }
+   ],
+   "id": "europa-y-geopolitica"
+  },
+  {
+   "nombre": "Deportes",
+   "intro": "",
+   "notas": [
+    {
+     "id": "LN-19",
+     "titulo": "Gennaro Gattuso, afuera del Mundial con Italia, hace historia al frente de la Lazio",
+     "resumen": "El entrenador, que no logró clasificar a la selección italiana al Mundial 2026, lidera en soledad la Serie A con el conjunto romano y el martes conquistó la Supercopa de Italia. Tras una derrota inicial por 2 a 0 ante Mantua en la Copa de Italia, Lazio encadenó 13 victorias y tres empates que le permiten sumar 42 puntos en el campeonato.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/gennaro-gattuso-el-entrenador-que-quedo-afuera-del-mundial-2026-con-italia-y-quiere-hacer-historia-nid24122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/4FYNO2S7PFDR5MH5PJCT6PLR5Y.jpg?auth=12d25a5f70e09cb6a32b8013cef4359d47395571b069fe1532ce118adbbb0ea9&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "09:20",
+     "autor": "",
+     "titulo_original": "Gennaro Gattuso, el entrenador que quedó afuera del Mundial 2026 con Italia y quiere hacer historia con Lazio"
+    },
+    {
+     "id": "LN-20",
+     "titulo": "Murió a los 27 años el expiloto de TC Pista Ricardo Degoumois",
+     "resumen": "El joven, que había comenzado su carrera automovilística de niño y se dedicaba en los últimos años a la abogacía, fue hallado sin vida en su domicilio de la ciudad santafesina de Reconquista. Había competido en el TC Pista y el TC Mouras antes de retirarse del automovilismo.",
+     "relacionadas": [
+      {
+       "id": "AM-11",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Conmoción en el automovilismo: murió Ricardo Degoumois, expiloto de TC Pista y TC Mouras",
+       "url": "https://www.ambito.com/deportes/conmocion-el-automovilismo-murio-ricardo-degoumois-expiloto-tc-pista-y-tc-mouras-n6359378"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/deportes/automovilismo/automovilismo-murio-ricardo-degoumois-expiloto-de-tc-pista-a-los-27-anos-nid24122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/VHQAIYOC25HVBIA3WQ2YDFINOI.jpg?auth=958c03f8ce29a38a3634a53ddd8d2851c253509baa0ea565bcd84465464d9e90&smart=true&width=590&height=370",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "09:16",
+     "autor": "",
+     "titulo_original": "Automovilismo: murió Ricardo Degoumois, expiloto de TC Pista, a los 27 años"
+    },
+    {
+     "id": "LN-18",
+     "titulo": "La FIFA permitirá contratos de hasta cinco años para futbolistas menores de 18 desde 2027",
+     "resumen": "La nueva normativa reemplaza el límite de tres temporadas que regía desde hacía 33 años para los contratos profesionales de jugadores menores de edad. La medida busca dar a los clubes una herramienta para retener a sus promesas, aunque también genera dudas sobre el impacto en las carreras de los futbolistas más jóvenes.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/contratos-de-hasta-cinco-anos-para-menores-de-18-como-impactara-la-reforma-de-la-fifa-en-el-futbol-nid24122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/6EGTLKQISJFLXNCYVH6QARFVSA.JPG?auth=b0e12ce0b198b174db7f1348f262e8711b618910dc7b5ae25b210b3e0af578ce&smart=true&width=900&height=677",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "11:13",
+     "autor": "Leandro Contento",
+     "titulo_original": "Contratos de hasta cinco años para menores de 18: cómo impactará la reforma de la FIFA en el fútbol argentino"
+    },
+    {
+     "id": "IB-19",
+     "titulo": "Murió a los 27 años la surfista adaptada Georgina Melatini, doble medallista mundial",
+     "resumen": "La atleta, número tres del ranking de su disciplina, había ganado dos medallas de bronce en el Mundial ISA de California y fundó una escuela para acercar a personas con discapacidad al deporte acuático, según informó la Asociación de Surf Argentina.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2026/12/24/conmocion-en-el-deporte-argentino-murio-a-los-27-anos-georgina-melatini-doble-medallista-mundial-de-surf-adaptado/",
+     "imagen": "https://www.infobae.com/resizer/v2/YSD5VERM7NGG5P42N2JFYOONQM.jpg?auth=89caa02b89da86c68ea1f1fd30189fe8760266ad2d3de1afcec847f8a629866e&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:37",
+     "autor": "",
+     "titulo_original": "Conmoción en el deporte argentino: murió a los 27 años Georgina Melatini, doble medallista mundial de surf adaptado"
+    },
+    {
+     "id": "IB-24",
+     "titulo": "Crece la incertidumbre sobre el futuro de Franco Mastantuono en la Fiorentina",
+     "resumen": "Pese a que todavía le restan seis meses de préstamo, Real Madrid evalúa cortar la cesión del delantero de la selección argentina por el malestar del jugador ante la falta de minutos en el equipo italiano. Según La Gazzetta dello Sport, los dirigentes de la Fiorentina se mostraron \"sorprendidos y molestos\" por la postura de Mastantuono, y el director deportivo del club se contactó con sus pares del Real Madrid para buscar una solución.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2026/12/24/incertidumbre-por-el-futuro-de-franco-mastantuono-en-la-fiorentina-por-que-real-madrid-podria-decidir-que-cambie-de-club/",
+     "imagen": "https://www.infobae.com/resizer/v2/LICZ7M6D6FELHPVUUZTY32PCM4.jpg?auth=5753619dad3de804076f264ed82fdcfc95c93131b129c937a2893b250484a246&smart=true&width=900&height=507",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "09:59",
+     "autor": "",
+     "titulo_original": "Incertidumbre por el futuro de Franco Mastantuono en la Fiorentina: por qué Real Madrid podría decidir que cambie de club"
+    },
+    {
+     "id": "AM-14",
+     "titulo": "Lamine Yamal rompió el récord de cotización y superó a Cristiano Ronaldo en el ranking histórico",
+     "resumen": "El delantero español alcanzó una tasación de 268 millones de dólares, mientras que Cristiano Ronaldo ni siquiera figura entre los 25 futbolistas más valiosos de la historia.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/negocios/lamine-yamal-rompe-todos-los-records-cotizacion-que-lugar-del-ranking-historico-quedo-messi-n6357959",
+     "imagen": null,
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "08:00",
+     "autor": "",
+     "titulo_original": "Lamine Yamal rompe todos los récords de cotización: en qué lugar del ranking histórico quedó Lionel Messi"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "intro": "",
+   "notas": [
+    {
+     "id": "LN-22",
+     "titulo": "Una ruta de 536 kilómetros propone recorrer pueblos y paisajes de Córdoba en motorhome",
+     "resumen": "La Ruta 100 conecta Cruz del Eje con Río Cuarto, atraviesa más de 50 localidades y cuenta con una red de puntos de asistencia pensada para quienes viajan en casas rodantes. El corredor turístico une el noroeste serrano con otros valles de la provincia, pensado para esta temporada de verano.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/sociedad/cordoba-sobre-ruedas-una-ruta-de-536-kilometros-para-descubrir-pueblos-y-nuevos-paisajes-nid24122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/TDKVEQZL5FDYHN37P5SOO5BKD4.png?auth=e51e448c92c73e8d7c1eca6d1e4bf0219c8729b20060a4df5e00cab2d3c975e7&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "09:11",
+     "autor": "Gabriela Origlia",
+     "titulo_original": "Córdoba sobre ruedas: una ruta de 536 kilómetros para descubrir pueblos y nuevos paisajes"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "intro": "",
+   "notas": [
+    {
+     "id": "AM-01",
+     "titulo": "El río Paraguay batió un récord histórico en Formosa y miles de familias pasarán la Navidad evacuadas",
+     "resumen": "El curso de agua alcanzó los 9,64 metros en la provincia y superó el máximo histórico registrado en 1983 en Clorinda. Más de 2.000 personas fueron evacuadas y los vecinos levantan defensas para proteger sus viviendas ante la crecida provocada por el fenómeno de El Niño.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/informacion-general/formosa-enfrenta-una-inundacion-historica-el-rio-paraguay-bate-records-y-miles-familias-pasaran-la-navidad-evacuadas-el-nino-n6359467",
+     "imagen": "https://media.ambito.com/p/0771298cc665bd959a49c750c334885f/adjuntos/239/imagenes/043/841/0043841228/1200x675/770x506:790x526/formosa-el-nino-1500-x-1000.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "11:48",
+     "autor": "",
+     "titulo_original": "Formosa enfrenta una inundación histórica: el río Paraguay bate récords y miles de familias pasarán la Navidad evacuadas por El Niño"
+    },
+    {
+     "id": "LN-25",
+     "titulo": "Hay alerta roja y naranja por tormentas y calor extremo en varias provincias para este jueves",
+     "resumen": "El Servicio Meteorológico Nacional emitió alertas por fenómenos adversos en distintas zonas del país, con lloviznas desde la madrugada en el AMBA y una máxima prevista de 30 grados en la Ciudad de Buenos Aires. La alerta naranja por tormentas alcanza a Entre Ríos, Santa Fe y Santiago del Estero, con riesgo de granizo y ráfagas fuertes.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-roja-y-naranja-por-tormentas-y-calor-extremo-para-este-jueves-24-de-diciembre-las-nid24122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/AAUWLWHKGFD5DHM4DKTIZLYCEQ.png?auth=9f212856a53d9a3a0339dada5ef22d5010f76e027c991c7168c088f8f6c901b3&smart=true&width=638&height=434",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "07:17",
+     "autor": "",
+     "titulo_original": "Hay alerta roja y naranja por tormentas y calor extremo para este jueves 24 de diciembre: las provincias afectadas"
+    },
+    {
+     "id": "IP-09",
+     "titulo": "El Gobierno suspendió pensiones por invalidez e intimó a otros beneficiarios a presentar estudios",
+     "resumen": "La administración nacional interrumpió el pago de pensiones por invalidez a un grupo de beneficiarios y solicitó a otros que presenten información médica actualizada para continuar percibiéndolas.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/economia/473274-pensiones-discapacidad-riesgo-suspension-que-hacer-no-perder-beneficio-diciembre-2026",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/09/602324.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "09:31",
+     "autor": "",
+     "titulo_original": "Discapacidad: suspenden pensiones por invalidez e intiman a otros beneficiarios a presentar estudios"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buen día. Este es el resumen del mediodía del jueves 24 de diciembre. El dólar oficial cotiza en mil seiscientos cincuenta y cinco pesos, el dólar blue en mil setecientos cinco pesos, el riesgo país está en setecientos noventa y dos puntos y el oro cotiza en tres mil seiscientos cincuenta y cinco dólares la onza. El caso Libra volvió a escalar después de que Milei admitiera que el tuit sobre la criptomoneda fue un error, un apagón eléctrico en el norte reavivó el reclamo contra Transener, y el Gobierno defendió las inversiones en Vaca Muerta mientras Wall Street duda de la recuperación de cara a 2027.\n\nEn política, el abogado Gregorio Dalbón pidió investigar a Milei por el caso Libra y que sus declaraciones en la entrevista con Rosemblat se incorporen como prueba nueva, además de citar al periodista como testigo. En paralelo, trascendieron nuevas salidas en la Secretaría de Inteligencia del Estado, con dos hombres cercanos al espía Antonio Jaime Stiuso desplazados a pedido del asesor presidencial Santiago Caputo. El senador Miguel Ángel Pichetto presentó un proyecto para prohibir por diez años la importación de autos eléctricos chinos, para proteger el empleo automotriz argentino. En Córdoba, el gobernador Martín Llaryora logró una reforma electoral que reduce de noventa a sesenta días el plazo para convocar a elecciones, en una sesión con la oposición fuera del recinto. Salta y Jujuy reclamaron sanciones para Transener después de que un apagón dejara sin luz a cuatro millones de personas en seis provincias del norte. Y una encuesta de la Universidad de San Andrés mostró que seis de veinte dirigentes políticos marcaron récord de imagen negativa, mientras un informe de la Fundación Libertad reveló diferencias de hasta cincuenta y seis veces en el costo de los concejos deliberantes del país.\n\nEn economía, el balance de los tres relojes mostró que la actividad argentina cerrará 2026 con un crecimiento de apenas cero coma seis por ciento, muy por debajo del cuatro coma cinco por ciento de 2025, aunque las tendencias de mediano y largo plazo mejoran. Goldman Sachs y JP Morgan advirtieron que dos motores internos explican el noventa y dos por ciento de la contracción de los últimos dos trimestres. El Cronista destacó que la Argentina llega a 2027 con una ventaja inédita en el frente externo, gracias al acuerdo comercial con la Unión Europea, la extensión del régimen de incentivos para grandes inversiones y el avance del litio y los hidrocarburos no convencionales. El mercado de bonos elevó al sesenta por ciento las chances de triunfo de Milei en 2027, mientras las bolsas europeas treparon a máximos de cinco semanas por la tregua entre Estados Unidos y China, con el oro en alza y el petróleo en baja. El Instituto de Finanzas Internacionales proyectó capitales por un billón trescientos noventa mil millones de dólares hacia emergentes en 2027, y Coninagro reportó una leve mejora en las economías regionales, aunque ocho de diecinueve producciones siguen en rojo.\n\nEn negocios, un gran banco de inversión global estimó que Vista Energy podría elevar cincuenta y siete por ciento la rentabilidad de sus nuevos pozos en Vaca Muerta, tras la aprobación de su proyecto Bandurria Norte bajo el régimen de incentivos para grandes inversiones. Para una empresa de materiales de construcción, confirma que el sector energético sigue atrayendo inversión pese a la incertidumbre electoral. Techint construirá para la Comisión Federal de Electricidad de México una planta de energía de quinientos cuarenta y nueve megavatios en Tamaulipas, que empleará a mil quinientas personas en el pico de obra. La marca de alfajores Barrigón, que nació hace apenas dos años, llegó a vender sesenta mil unidades por día y creció ciento cuarenta por ciento en el último año. El Gobierno reconoció que el puerto de Buenos Aires perdió competitividad por las limitaciones de calado, Volkswagen prueba en rutas argentinas la nueva Amarok que se fabricará en General Pacheco, y Estados Unidos amplía sus exportaciones de harina de soja ganándole terreno a la Argentina.\n\nEn impuestos y normativa, ARCA habilitará la devolución del treinta por ciento retenido en compras con tarjeta a quienes no resulten alcanzados por el Impuesto a las Ganancias ni por Bienes Personales, lo que puede destrabar fondos retenidos indebidamente para empresas que gestionan tarjetas corporativas. El organismo también implementó un régimen de información trimestral para el Registro de Beneficiarios Finales, un nuevo compromiso de cumplimiento para las áreas contables. La agroindustria y el gremio aceitero acordaron un aumento salarial del diez por ciento hasta junio para 2027, y el Gobierno prorrogó hasta marzo de ese año los subsidios de luz y gas para más de dos mil clubes de barrio.\n\nEn consumo y construcción, una cadena histórica argentina abrió un nuevo supermercado de más de dos mil cien metros cuadrados. Un estudio de Brain Network mostró que el cuarenta por ciento de los argentinos prefiere transferir dinero con alias y el sesenta y siete por ciento quiere concentrar sus operaciones en una sola aplicación, lo que confirma la consolidación de los medios de pago digitales en el punto de venta. La marca coreana Skinko abrió trece locales en el país en un año, y un relevamiento mostró que las tasas para financiar el saldo de la tarjeta de crédito van del cincuenta y seis al ciento cinco por ciento anual según el banco.\n\nEn management y finanzas corporativas, una encuesta a casi ochocientas empresas vinculadas al agro mostró que el ochenta y siete por ciento espera que le vaya bien en 2027, frente a apenas el trece por ciento que tenía esa expectativa años atrás. Las pymes recurren a créditos bancarios para afrontar el aguinaldo en medio de la caída de ventas. Y el Banco Central dio marcha atrás y dispuso asueto para los bancos el treinta y uno de diciembre, después del reclamo de la Asociación Bancaria.\n\nEn el mundo, un atentado suicida en un funeral dejó al menos veintisiete muertos en Pakistán, cerca del límite con Afganistán. Trump firmó la primera megaley agrícola de Estados Unidos desde 2018, con más créditos para el campo y un nuevo combustible con etanol. Irán endureció su discurso contra Trump por la presión militar estadounidense sobre Cuba, y España entró en un nuevo ciclo político mientras Feijóo negocia su llegada a la Moncloa. En Bolivia, militares rescataron con vida a veintiséis mineros atrapados casi dos días en una mina inundada por lluvias de El Niño.\n\nLe Grand Continent analiza cómo la crisis con el embajador de Estados Unidos en Bruselas expone las contradicciones de la extrema derecha belga, en el país de la Unión más hostil hacia Trump. La revista también conversó con el alcalde de Kiev sobre cómo la capital ucraniana celebrará esta noche la Navidad con las mismas tradiciones que el resto de Europa, pese a la guerra.\n\nEn deportes, Gennaro Gattuso, afuera del Mundial con Italia, lidera en soledad la Serie A al frente de la Lazio, con el que conquistó la Supercopa italiana. El automovilismo argentino está de luto por la muerte a los veintisiete años de Ricardo Degoumois, expiloto de Turismo Carretera Pista, hallado sin vida en su casa de Reconquista. La FIFA permitirá desde 2027 contratos de hasta cinco años para futbolistas menores de dieciocho años, en reemplazo del límite de tres temporadas vigente desde hacía treinta y tres años. También murió a los veintisiete años la surfista adaptada Georgina Melatini, doble medallista mundial y fundadora de una escuela inclusiva de deporte acuático. Crece la incertidumbre sobre Franco Mastantuono en la Fiorentina, donde Real Madrid evalúa cortar su préstamo por la falta de minutos del delantero argentino, y Lamine Yamal rompió el récord de cotización del fútbol mundial, superando a Cristiano Ronaldo en el ranking histórico.\n\nPara cerrar, en turismo, Córdoba propone una ruta de quinientos treinta y seis kilómetros para recorrer en casa rodante o motorhome, que une Cruz del Eje con Río Cuarto a través de más de cincuenta localidades del noroeste serrano. Y en sociedad, el río Paraguay batió un récord histórico en Formosa con una crecida de nueve coma sesenta y cuatro metros, y miles de familias pasarán la Navidad evacuadas por las inundaciones asociadas a El Niño, mientras el Servicio Meteorológico Nacional mantiene alerta roja y naranja por tormentas y calor extremo en varias provincias del país.\n\nEso fue todo por ahora. La próxima edición sale a las seis de la tarde.",
+ "slug": "2026-12-24-mediodia",
+ "generado_ba": "24/12/2026 15:17"
+}
