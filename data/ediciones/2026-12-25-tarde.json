@@ -1,0 +1,710 @@
+{
+ "fecha": "2026-12-25",
+ "edicion": "tarde",
+ "titulo": "Riesgo país bajo 800 puntos, Trump avanza con los chips y alerta por hantavirus",
+ "apertura": "El cierre de semana trajo señales mixtas: el riesgo país cedió por primera vez debajo de los 800 puntos y las acciones y bonos argentinos consolidaron el rebote de diciembre, mientras Donald Trump confirmó que firmará la restricción a la exportación de chips a China pese a admitir que puede traer problemas. En el plano sanitario, preocupa la circulación de hantavirus en la Patagonia tras un nuevo caso grave en Neuquén, y en el plano político dos provincias más, Mendoza y Santa Cruz, se sumaron a la suspensión de las PASO para 2027. Afuera, Irán amenazó con frenar la producción de petróleo y gas de Oriente Medio y el alud en el sur de Perú ya suma 73 muertos.",
+ "claves": [
+  "El riesgo país cedió por primera vez debajo de los 800 puntos desde octubre y el índice MSCI Merval ganó 2,4% en la semana, hasta los 95.438 puntos.",
+  "Donald Trump confirmó que firmará el proyecto que restringe la exportación de chips a China, pese a admitir que la medida \"puede causar muchos problemas\"; Beijing respondió con la amenaza de represalias.",
+  "Mendoza y Santa Cruz se sumaron a Entre Ríos y Chaco en la suspensión de las PASO para 2027, con lo que ya son cuatro los distritos sin primarias.",
+  "Un joven de San Martín de los Andes, Neuquén, está internado grave por hantavirus; hay tres contactos aislados y 15 profesionales de salud en observación.",
+  "Irán amenazó con paralizar hasta tres años la producción de petróleo y gas de Oriente Medio si Estados Unidos reanuda los ataques militares.",
+  "El alud en el sur de Perú ya dejó 73 muertos y 71 heridos, con las tareas de rescate en curso y la Carretera Central todavía bloqueada.",
+  "Las ventas minoristas pymes de Navidad subieron apenas 0,1% interanual, según la CAME, sostenidas por el financiamiento con tarjeta de crédito.",
+  "Una fábrica de maquinaria agrícola en Córdoba vendió dos tractores armados por sus propios trabajadores para pagarles parte de los sueldos atrasados."
+ ],
+ "cifras": [
+  {
+   "nombre": "Índice MSCI Merval",
+   "valor": "95.438 puntos",
+   "variacion": "+2,4% semanal",
+   "fuente": "IB-23"
+  },
+  {
+   "nombre": "Reservas del Banco Central",
+   "valor": "US$ 53.000 millones",
+   "variacion": "máximo desde 2019",
+   "fuente": "IB-23"
+  },
+  {
+   "nombre": "Ventas minoristas pymes de Navidad (CAME)",
+   "valor": "+0,1% interanual",
+   "fuente": "CR-01"
+  },
+  {
+   "nombre": "Hipoteca a 30 años en Estados Unidos",
+   "valor": "7,21%",
+   "fuente": "AM-01"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "CL-01",
+     "titulo": "ya son cuatro las provincias que no tendrán PASO en 2027",
+     "resumen": "Mendoza suspendió las primarias y el gobernador de Santa Cruz, Claudio Vidal, hizo lo propio mediante un veto al Código Electoral provincial. Se suman así a Entre Ríos y Chaco, que ya habían anunciado la suspensión de las PASO para el año electoral.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/provincias-confirmaron-paso-2027-distritos-suspendieron_0_0nquwIBrXB.html",
+     "imagen": "https://www.clarin.com/img/2025/07/24/tNLPal3Tu_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "16:48",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Dos provincias más confirmaron que no tendrán PASO en 2027 y ya son cuatro los distritos que las suspendieron"
+    },
+    {
+     "id": "CL-02",
+     "titulo": "tras las críticas de Milei, Villarruel dio un mensaje navideño sobre la incertidumbre",
+     "resumen": "La vicepresidenta grabó un mensaje de fin de año en el que habló de \"momentos de incertidumbre\" y afirmó que \"cuando el futuro se vuelve incierto, lo que nos sostiene es la fe\". El video se conoció después de las críticas públicas que le dirigió el presidente Javier Milei.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/criticas-milei-previa-ano-electoral-villarruel-dio-mensaje-navideno-hablo-momentos-incertidumbre_0_mh3Oxfjp8V.html",
+     "imagen": "https://www.clarin.com/img/2026/12/25/jkk24eQeD_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "16:46",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Tras las críticas de Milei y en la previa al año electoral, Villarruel dio un mensaje navideño y habló de “momentos de incertidumbre”"
+    },
+    {
+     "id": "CL-03",
+     "titulo": "la entrevista de Rosemblat a Milei se vendió como tal, pero fue un cruce de monólogos",
+     "resumen": "El streamer Pedro Rosemblat entrevistó al presidente Javier Milei desde la Casa Rosada, pero según el análisis de Clarín ninguno de los dos buscaba una entrevista real: Milei encadenó monólogos ante un interlocutor identificado como militante peronista. La transmisión alcanzó un pico de audiencia relevante y generó repercusión en medios y redes sociales.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/sociedad/falsa-entrevista-rosemblat-milei_0_Gnuvg0PtJ7.html",
+     "imagen": "https://www.clarin.com/img/2026/12/23/IGem_YlmU_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "16:46",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "La falsa entrevista de Rosemblat a Milei"
+    },
+    {
+     "id": "IB-14",
+     "titulo": "ambientalistas advierten que la nueva ley del mercado de carbono carece de garantías",
+     "resumen": "El Círculo de Políticas Ambientales y la Fundación Ambiente y Recursos Naturales cuestionaron la ley que crea un marco regulatorio para los mercados de carbono, aprobada por el Congreso sin instancias de debate técnico. Advirtieron que la norma podría permitir que otros países usen créditos generados en territorio argentino para cumplir sus propias metas climáticas, en perjuicio de los compromisos asumidos por el país bajo el Acuerdo de París.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/12/25/ambientalistas-advierten-que-la-ley-de-mercado-de-carbono-que-aprobo-el-congreso-carece-de-garantias-suficientes/",
+     "imagen": "https://www.infobae.com/resizer/v2/CI3EYR53HNHIHPFCWXCP7VS32Y.png?auth=80f349d0a4830a874192ba74bf67125bbbedd052fcb3a9d10b087af72da52a37&smart=true&width=900&height=502",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "16:08",
+     "autor": "David Cayón",
+     "titulo_original": "Ambientalistas advierten que la ley de mercado de carbono que aprobó el Congreso carece de garantías suficientes"
+    },
+    {
+     "id": "CR-03",
+     "titulo": "Milei dijo que la inflación \"se acerca a su inevitable final\" en un mensaje de fin de año",
+     "resumen": "El presidente grabó un video, difundido en Nochebuena, en el que agradeció a los argentinos por el esfuerzo de los tres años de gestión y afirmó que la inflación se encamina a desaparecer tras el 1,5% de noviembre. Pidió sostener el rumbo económico de cara a 2027.",
+     "relacionadas": [
+      {
+       "id": "IP-03",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Milei dijo que \"la inflación se acerca a su inevitable final\" y aludió a su reelección",
+       "url": "https://www.iprofesional.com/politica/473344-milei-dijo-que-la-inflacion-se-acerca-a-su-inevitable-final"
+      },
+      {
+       "id": "AM-13",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Javier Milei subrayó que la inflación \"se acerca a su final\" y llamó a sostener el rumbo del Gobierno",
+       "url": "https://www.ambito.com/milei-subrayo-que-la-inflacion-se-acerca-su-final-y-llamo-sostener-el-rumbo-del-gobierno-n6359715"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-tras-el-15-de-noviembre/",
+     "imagen": "https://www.cronista.com/resizer/v2/VAVYAKMVOBFRRN3YXIZ42W5CJA.jpg?auth=0d2324f78e943fadcf66b275ace4a497068cdd647c3134fe932edc4fccc25840&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "12:17",
+     "autor": "Equipo Mesa Web",
+     "titulo_original": "Milei aseguró que la inflación “se acerca a su inevitable final” tras el 1,5% de noviembre"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "IB-23",
+     "titulo": "las acciones y los bonos argentinos tocaron sus precios más altos en dos meses",
+     "resumen": "El índice MSCI Merval ganó 2,4% en la última semana y cerró en 95.438 puntos, mientras los ADR treparon hasta 5%. El riesgo país cedió por primera vez debajo de los 800 puntos desde octubre y las reservas del Banco Central se acercaron a los 53.000 millones de dólares, un máximo desde 2019. Para una empresa: el contexto financiero más favorable podría abaratar el acceso al crédito en dólares de cara a 2027, aunque persiste la cautela por las elecciones presidenciales del año próximo.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/12/25/las-acciones-y-los-bonos-consolidaron-el-rebote-de-diciembre-y-anotaron-sus-precios-mas-altos-en-dos-meses/",
+     "imagen": "https://www.infobae.com/resizer/v2/RQMJLTDCWZDO5MI6GFKAF2KBDM.JPG?auth=0eb9fc83bfad965331f91552f4b83e01e93a12d514a62b8efa5fa3d52e3fa934&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "14:18",
+     "autor": "Juan Gasalla",
+     "titulo_original": "Las acciones y los bonos consolidaron el rebote de diciembre y anotaron sus precios más altos en dos meses"
+    },
+    {
+     "id": "AM-01",
+     "titulo": "en Estados Unidos la hipoteca a 30 años trepó a 7,21% y profundiza el freno inmobiliario",
+     "resumen": "El promedio de la tasa hipotecaria fija a 30 años en Estados Unidos subió a 7,21%, mientras la de 15 años pasó de 6,55% a 6,59%. El encarecimiento del financiamiento golpeó las ventas de viviendas usadas, que en noviembre tuvieron su menor ritmo en más de 16 años.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/credito-caro-eeuu-la-hipoteca-30-anos-trepo-721-y-profundiza-el-estancamiento-inmobiliario-n6359724",
+     "imagen": "https://media.ambito.com/p/122fc8c7fad62b03f538a75cd057491d/adjuntos/239/imagenes/043/507/0043507117/ley-viviendas-eeuu.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "18:06",
+     "autor": "",
+     "titulo_original": "Crédito caro en EEUU: la hipoteca a 30 años trepó a 7,21% y profundiza el estancamiento inmobiliario"
+    },
+    {
+     "id": "AM-20",
+     "titulo": "China acelera el estímulo económico para 2027 con más gasto fiscal y liquidez",
+     "resumen": "Tras dos días de reuniones clave en Beijing, las autoridades económicas y monetarias chinas coordinaron herramientas para sostener el ritmo de actividad el año próximo y contener distorsiones en la renta fija. Prometieron mayor gasto fiscal y liquidez. Para una empresa: una China más dinámica sostiene la demanda de los commodities que exporta la Argentina.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/china-acelera-el-estimulo-2027-promete-mas-gasto-fiscal-liquidez-y-vigilancia-bonos-n6359656",
+     "imagen": "https://media.ambito.com/p/150e642bd63dfdb5d297fe031493999a/adjuntos/239/imagenes/041/389/0041389634/china-economia-mercadosjpg.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "12:41",
+     "autor": "",
+     "titulo_original": "China acelera el estímulo para 2027: promete más gasto fiscal, liquidez y vigilancia de bonos"
+    },
+    {
+     "id": "CR-02",
+     "titulo": "tras su peor año en más de una década, Wall Street espera una revancha del oro en 2027",
+     "resumen": "El oro cayó 15% en el año, hasta los 3.630 dólares la onza, en su mayor derrumbe anual en 13 años, luego de haber tocado un récord de más de 5.500 dólares en enero. Una encuesta del Financial Times entre analistas de Wall Street proyecta que el metal podría recuperarse hasta unos 4.500 dólares la onza hacia fines de 2027, impulsado por la flexibilización monetaria en Estados Unidos y la demanda de bancos centrales.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/financial-times/el-oro-se-desplomo-pero-wall-street-espera-la-revancha-cuanto-puede-subir-en-2027/",
+     "imagen": "https://www.cronista.com/resizer/v2/DJ5VZIXNHVHE5NOAYU26HIZACI.png?auth=c4b07609f640ad2ab1eddb0a2053ba5e80af6e9431705d1b00a81be9d729f22b&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "13:24",
+     "autor": "Daniel Thomas",
+     "titulo_original": "El oro se desplomó, pero Wall Street espera la revancha: cuánto puede subir en 2027"
+    },
+    {
+     "id": "AM-12",
+     "titulo": "Trump confirmó que firmará la restricción a la exportación de chips a China y Beijing amenazó con represalias",
+     "resumen": "El presidente estadounidense admitió que la norma, aprobada por unanimidad en el Congreso, \"puede causar muchos problemas\" y dañar al sector tecnológico, pero confirmó que de todos modos la rubricará. El Ministerio de Comercio chino respondió con la amenaza de represalias comerciales. Para una empresa: una escalada en la disputa tecnológica entre ambas potencias puede encarecer insumos electrónicos y afectar cadenas de suministro globales.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/donald-trump-confirmo-que-firmara-proyecto-ley-restringir-chips-china-y-beijing-amenazo-represalias-n6359711",
+     "imagen": "https://media.ambito.com/p/03c1b37cb0fadff188404f2e48675ea1/adjuntos/239/imagenes/043/812/0043812610/1200x675/715x369:735x389/nvidia-china-eeuu.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "15:27",
+     "autor": "",
+     "titulo_original": "Donald Trump confirmó que firmará proyecto de ley para restringir chips a China y Beijing amenazó con represalias"
+    },
+    {
+     "id": "AM-17",
+     "titulo": "cuánto invertir en un plazo fijo en dólares antes de fin de año para ganar 100 dólares en enero",
+     "resumen": "El Banco Nación ofrece una tasa diferencial para los depósitos en dólares constituidos por canales electrónicos antes del cierre del año. La nota detalla el monto necesario para obtener un rendimiento de 100 dólares en enero de 2027.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/plazo-fijo-dolares-cuanto-tengo-que-invertir-antes-fin-ano-ganar-us-100-enero-2027-n6358586",
+     "imagen": "https://media.ambito.com/p/e9a14bb6bd5df1f685fcb7993528114a/adjuntos/239/imagenes/043/690/0043690886/1200x675/889x564:909x584/plazo-fijo-freepik.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "14:00",
+     "autor": "",
+     "titulo_original": "Plazo fijo en dólares: cuánto tengo que invertir antes de fin de año para ganar u$s 100 en enero 2027"
+    },
+    {
+     "id": "IP-01",
+     "titulo": "de agujero negro de dólares a motor de la economía: el Gobierno apuesta a la energía para 2027",
+     "resumen": "El sector energético se perfila como el motor más firme de la recuperación económica el año próximo, con el aporte adicional del campo. La nota también señala las dificultades que enfrentará el consumo en el arranque de 2027.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/economia/473316-de-agujero-negro-de-dolares-a-motor-de-la-economia-la-carta-que-tiene-milei-para-2027",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/09/626220.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "17:51",
+     "autor": "",
+     "titulo_original": "De agujero negro de dólares a motor de la economía: Milei apuesta a la energía para 2027"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "CL-04",
+     "titulo": "el Canal de la Ciudad pasa a manos privadas: lo manejará el dueño de Blender y Carajo",
+     "resumen": "Cale Group, de Augusto Marini, asumirá la operación del canal porteño desde el 1° de abril de 2027, tras un período de transición que comienza el 1° de enero con cuatro programas en vivo. Se renovaron 70 contratos de empleados hasta fin de marzo, sin continuidad garantizada, y 50 trabajadores fueron transferidos a otras áreas del Gobierno porteño.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/canal-ciudad-pasa-manos-privadas-abril-manejara-dueno-blender-carajo_0_jLPzA4ZIGR.html",
+     "imagen": "https://www.clarin.com/img/2026/11/27/2c6M0i8Qa_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "16:36",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El Canal de la Ciudad pasa a manos privadas: desde abril lo manejará el dueño de Blender y Carajo"
+    },
+    {
+     "id": "IB-21",
+     "titulo": "una fábrica de maquinaria agrícola vendió tractores armados por sus propios trabajadores para pagar sueldos atrasados",
+     "resumen": "Pauny, que atraviesa una crisis financiera, vendió dos tractores ensamblados por los operarios que ocupan pacíficamente su planta de Las Varillas, Córdoba. El dinero se repartió entre los 417 trabajadores, que llevan más de tres meses sin cobrar el salario completo; por la primera venta cada uno recibió 263.500 pesos. Esta semana también recibieron créditos provinciales.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/12/25/una-fabrica-de-maquinaria-agricola-vendio-2-tractores-que-fabricaron-sus-trabajadores-para-pagarles-parte-de-los-sueldos-atrasados/",
+     "imagen": "https://www.infobae.com/resizer/v2/QGL66NV3HVED5CWBT4JLYXQYOU.jpg?auth=7d77e1b5426beb99a11f1dfd055fbb352d85c1b80533eb2c7632a3566e77d3d0&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "15:12",
+     "autor": "",
+     "titulo_original": "Una fábrica de maquinaria agrícola vendió 2 tractores que fabricaron sus trabajadores para pagarles parte de los sueldos atrasados"
+    },
+    {
+     "id": "CL-18",
+     "titulo": "LATAM sumará cuatro vuelos desde Aeroparque hacia Brasil y Paraguay en 2027",
+     "resumen": "La aerolínea proyecta nuevas rutas hacia la capital paraguaya y tres destinos de Brasil, con lo que estima ampliar un 7% su oferta desde Buenos Aires.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/economia/latam-lanzara-nuevos-vuelos-aeroparque-brasil-paraguay-rutas-sumara-2027_0_ciRhWwpyjR.html",
+     "imagen": "https://www.clarin.com/img/2017/09/28/BJWjqscoW_1200x630.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "12:57",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "LATAM lanzará cuatro nuevos vuelos desde Aeroparque hacia Brasil y Paraguay: qué rutas sumará en 2027"
+    },
+    {
+     "id": "AM-19",
+     "titulo": "exportaciones y Vaca Muerta concentran los esfuerzos de la política económica del Gobierno",
+     "resumen": "Un análisis señala que el actual mapa de ganadores y perdedores sectoriales responde a decisiones de política económica que priorizaron promover exportaciones y acelerar inversiones en Vaca Muerta y en minería.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/opiniones/es-sostenible-el-actual-esquema-ganadores-y-perdedores-n6359682",
+     "imagen": "https://media.ambito.com/p/37887ee6cd96b88d97fc06fb5c57c6d3/adjuntos/239/imagenes/043/793/0043793501/1200x675/smart/colapso-industrial-frente-persianas-cerradas.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "13:09",
+     "autor": "",
+     "titulo_original": "¿Es sostenible el actual esquema de ganadores y perdedores?"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Impuestos, laboral y normativa",
+   "notas": [
+    {
+     "id": "LN-24",
+     "titulo": "un juez declaró inconstitucional la prohibición de cobrar tasas municipales en las boletas de luz",
+     "resumen": "La Justicia Federal de San Francisco, Córdoba, falló a favor de la Cooperativa de Servicios Públicos de Morteros y declaró inconstitucional la resolución del Ministerio de Economía que prohíbe incluir tasas y cargos municipales ajenos al servicio en las boletas de luz. El fallo, que puede ser apelado, sostiene que la Nación no puede dictarle a una distribuidora de jurisdicción provincial cómo facturar; por ahora alcanza solo a esa cooperativa, de más de diez mil usuarios, y suma un nuevo revés a una de las medidas impulsadas por el ministro Luis Caputo.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/un-juez-federal-declaro-inconstitucional-una-decision-del-gobierno-que-impide-cobrar-tasas-en-las-nid25122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/K6JBKH7ODZCHTA3XGOTKIXNMXI.jpg?auth=e7a6eb55b8d9334c57e47b7d86043f25cafa77db4009cf3125e49c89f993a7d1&smart=true&width=900&height=604",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "15:47",
+     "autor": "Hernán Cappiello",
+     "titulo_original": "Un juez federal declaró inconstitucional una decisión del Gobierno que impide cobrar tasas en las boletas de luz"
+    },
+    {
+     "id": "AM-18",
+     "titulo": "Bienes Personales: qué mirar con los dólares y las inversiones antes del cierre del 31 de diciembre",
+     "resumen": "La nota repasa qué activos quedan alcanzados por el impuesto a los Bienes Personales, cuáles pueden quedar exentos y por qué reacomodar los ahorros a último momento no siempre conviene de cara al cierre del ejercicio fiscal.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/bienes-personales-que-pasa-los-dolares-y-las-inversiones-al-31-diciembre-y-que-mirar-antes-del-cierre-n6359691",
+     "imagen": "https://media.ambito.com/p/0f4b15b203385cc67b66ae95ecb1dbb7/adjuntos/239/imagenes/043/855/0043855844/1200x675/smart/bienes-personales-arca.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "13:21",
+     "autor": "",
+     "titulo_original": "Bienes Personales: qué pasa con los dólares y las inversiones al 31 de diciembre y qué mirar antes del cierre"
+    },
+    {
+     "id": "IP-02",
+     "titulo": "el Banco Central dispuso asueto para los empleados bancarios el 31 de diciembre tras presión gremial",
+     "resumen": "La decisión llegó después de las críticas del gremio bancario que lidera Sergio Palazzo. Ahora deberán definir su postura las cámaras empresariales.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/economia/473346-el-bcra-dispuso-asueto-para-empleados-bancarios-el-31-de-diciembre",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632491.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "17:50",
+     "autor": "",
+     "titulo_original": "El BCRA dispuso asueto para empleados bancarios el 31 de diciembre, tras presión gremial"
+    }
+   ],
+   "id": "impuestos-laboral-y-normativa"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "notas": [
+    {
+     "id": "CR-01",
+     "titulo": "las ventas de Navidad crecieron apenas 0,1% y el crédito fue el protagonista",
+     "resumen": "Según la CAME, las ventas minoristas pymes de Navidad subieron 0,1% interanual a precios constantes, en un escenario de cautela de los consumidores y fuerte dependencia del financiamiento con tarjeta de crédito; el 87% de los comercios relevados aplicó promociones o planes de cuotas para sostener la demanda. El gasto promedio llegó a 65.173 pesos y la mitad de los rubros relevados vendió menos que en la Navidad de 2025; perfumería, calzado e indumentaria fueron los que salvaron el balance interanual, mientras electrónica, librería y juguetería cerraron en rojo.",
+     "relacionadas": [
+      {
+       "id": "IB-24",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Con consumidores cautelosos que usaron mucho la tarjeta, las ventas de Navidad subieron solo 0,1%: cuál fue el ticket promedio",
+       "url": "https://www.infobae.com/economia/2026/12/25/con-consumidores-cautelosos-que-usaron-mucho-la-tarjeta-las-ventas-de-navidad-subieron-solo-01-cual-fue-el-ticket-promedio/"
+      },
+      {
+       "id": "AM-15",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Navidad 2026: las ventas minoristas pymes subieron apenas 0,1% real frente al año pasado",
+       "url": "https://www.ambito.com/economia/navidad-2026-las-ventas-minoristas-pymes-subieron-apenas-01-real-frente-al-ano-pasado-n6359685"
+      },
+      {
+       "id": "CL-20",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Regalos de Navidad: cuánto gastaron los argentinos y qué rubros concentraron las compras",
+       "url": "https://www.clarin.com/economia/regalos-navidad-gastaron-argentinos-rubros-concentraron-compras_0_bW5f7GatyF.html"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/navidad-sin-repunte-del-consumo-las-ventas-crecieron-apenas-01-y-el-credito-fue-protagonista/",
+     "imagen": "https://www.cronista.com/resizer/v2/NMGDBM5DUNACBEMZH2EMPO3IHA.png?auth=45f765d748c007c6088886afbb0a74bac99ed311f2cb7f4d15c770e7c79048e9&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "16:46",
+     "autor": "Zoe Braziulis",
+     "titulo_original": "Navidad sin repunte del consumo: las ventas crecieron apenas 0,1% y el crédito fue protagonista"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Management y finanzas corporativas",
+   "notas": [
+    {
+     "id": "LN-12",
+     "titulo": "un informe de SAP y Oxford Economics señala los cinco desafíos de la inteligencia artificial en las empresas para 2027",
+     "resumen": "El estudio The Value of AI 2026, elaborado con 2.600 líderes empresariales de 13 países, indica que el 83% de las organizaciones reconoce el potencial transformador de la inteligencia artificial agéntica, pero apenas el 3% se siente completamente preparado para implementarla y escalarla. La tecnología ya está presente en el 30% de las tareas de una compañía promedio, proporción que podría llegar al 48% en los próximos dos años.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/economia/IA/ia-en-las-empresas-los-cinco-desafios-que-marcaran-el-rumbo-de-2027-nid25122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/QRJPXT2SVJBRBKR2UVM6PK7IIM.JPG?auth=4d9bffd0c5def0577d4045a7518fb38fdc6f4109c1b4dfeceb380938510d44a1&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "16:53",
+     "autor": "",
+     "titulo_original": "IA en las empresas: los cinco desafíos que marcarán el rumbo de 2027"
+    },
+    {
+     "id": "AM-07",
+     "titulo": "50 CEOs revelaron cómo usan la inteligencia artificial en su trabajo diario",
+     "resumen": "Los directivos relevados llevan el uso de la inteligencia artificial más allá de las herramientas habituales de eficiencia: desde crear interlocutores para debatir decisiones hasta desarrollar entrenadores personales.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/negocios/50-ceo-revelaron-como-usan-la-inteligencia-artificial-las-respuestas-sorprendieron-n6359738",
+     "imagen": "https://media.ambito.com/p/42733c45e751a6d8b580abe21f689298/adjuntos/239/imagenes/043/856/0043856354/1200x675/smart/profesional-ia-la-oficina-moderna.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "17:13",
+     "autor": "",
+     "titulo_original": "50 CEO revelaron cómo usan la inteligencia artificial: las respuestas sorprendieron"
+    },
+    {
+     "id": "AM-06",
+     "titulo": "¿están las empresas preparadas para un mundo con menos trabajo?",
+     "resumen": "El avance de la inteligencia artificial y los robots podría generar una abundancia que reduzca la necesidad de trabajar, lo que plantea desafíos de gestión sobre qué harán las personas con su tiempo y cómo se redefine el propósito laboral dentro de las organizaciones.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/negocios/estamos-listos-un-mundo-trabajo-n6359742",
+     "imagen": "https://media.ambito.com/p/76e333398ca65af648fba2c5bd3de9ef/adjuntos/239/imagenes/043/856/0043856356/1200x675/smart/robot-y-humano-contemplan-la-ciudad-del-futuro.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "17:22",
+     "autor": "",
+     "titulo_original": "¿Estamos listos para un mundo sin trabajo?"
+    }
+   ],
+   "id": "management-y-finanzas-corporativas"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "CL-06",
+     "titulo": "Irán amenaza con paralizar la producción de petróleo y gas de Oriente Medio si Estados Unidos reanuda los ataques",
+     "resumen": "La Guardia Revolucionaria iraní advirtió que frenará por hasta tres años la extracción de crudo y gas en la región si Washington reanuda los bombardeos. El mensaje llegó después de que Donald Trump deslizara la posibilidad de ordenar una nueva ofensiva militar.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/mundo/iran-amenaza-paralizar-produccion-petroleo-gas-oriente-medio-estados-unidos-reanuda-ataques_0_W8poON7A8D.html",
+     "imagen": "https://www.clarin.com/img/2026/12/25/yhC9dTwGV_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "16:27",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Irán amenaza con paralizar la producción de petróleo y gas de Oriente Medio si Estados Unidos reanuda los ataques"
+    },
+    {
+     "id": "IB-09",
+     "titulo": "una milicia proiraní reivindicó un ataque contra una base de Estados Unidos en Kuwait",
+     "resumen": "Kataib Hezbolá reivindicó un ataque lanzado contra territorio kuwaití en represalia por la muerte de cuatro personas en un atentado contra esa fuerza en el sur de Irak, atribuido a Washington. El grupo dijo haber empleado \"armamento apropiado\" en la ofensiva.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/agencias/2026/12/25/kataib-hezbola-reivindica-un-ataque-lanzado-este-jueves-contra-una-base-de-eeuu-en-kuwait/",
+     "imagen": "https://www.infobae.com/resizer/v2/6S33BKNTGNHAFHQHSJSUF53GZU.jpg?auth=f3903bc5f6bd8f4d81bcee769f9a2490f78250558c4a592ff9d9ae9ce4ac58f8&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "18:00",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "Kataib Hezbolá reivindica un ataque lanzado este jueves contra una base de EEUU en Kuwait"
+    },
+    {
+     "id": "CL-17",
+     "titulo": "ya son 73 los muertos por el alud en el sur de Perú",
+     "resumen": "Los equipos de rescate hallaron nuevos cuerpos tras el deslizamiento en la región de Puno, que además dejó 71 heridos y continúa con decenas de desaparecidos. El organismo que supervisa la infraestructura de transporte advirtió que el desbloqueo de la Carretera Central, afectada por el alud, demorará porque no alcanza con retirar lodo y piedras: habrá que reconstruir parte de la vía.",
+     "relacionadas": [
+      {
+       "id": "IB-04",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Huaico destruyó parte de la Carretera Central: Ositrán advierte que el desbloqueo demorará",
+       "url": "https://www.infobae.com/peru/2026/12/25/huaico-destruyo-parte-de-la-carretera-central-ositran-advierte-que-el-desbloqueo-demorara/"
+      }
+     ],
+     "url": "https://www.clarin.com/mundo/73-muertos-gran-alud-sur-peru-ademas-71-heridos_0_1VtcC7LxkZ.html",
+     "imagen": "https://www.clarin.com/img/2026/12/25/DhLa4STo3_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "13:08",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Ya son 73 los muertos por el gran alud en el sur de Perú: hay además 71 heridos"
+    },
+    {
+     "id": "IB-19",
+     "titulo": "Ucrania conmemora su quinta Navidad en guerra bajo una tregua parcial de 48 horas",
+     "resumen": "La tregua redujo los bombardeos masivos contra la retaguardia, pero los combates continuaron en el frente y las autoridades ucranianas registraron más de un centenar de incumplimientos atribuidos a Moscú. La población teme una nueva escalada cuando termine el alto el fuego.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2026/12/25/los-ucranianos-conmemoran-su-quinta-navidad-en-guerra-bajo-una-tregua-parcial-de-48-horas/",
+     "imagen": "https://www.infobae.com/resizer/v2/WHSQKLYE5BFIVPNZBWBNDB74GI.JPG?auth=d750f9f9d8e6afce7f25829b1ffb81264f7fdea8996de2aafb11dce36c95c4be&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "15:21",
+     "autor": "Francisco González Tomadin",
+     "titulo_original": "Los ucranianos conmemoran su quinta Navidad en guerra bajo una tregua parcial de 48 horas"
+    },
+    {
+     "id": "CL-12",
+     "titulo": "en su bendición navideña, el papa León XIV pidió por las víctimas de Gaza, Ucrania y Sudán",
+     "resumen": "Durante la tradicional bendición Urbi et Orbi en el Vaticano, el pontífice pidió por la paz mundial y rezó especialmente por las víctimas de esos tres conflictos. Pronunció su felicitación navideña en diez idiomas distintos y otorgó la indulgencia plenaria a los fieles presentes.",
+     "relacionadas": [
+      {
+       "id": "IB-26",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "La segunda Navidad de León XIV: un reclamo a la conciencia con la mente en Ucrania y Gaza",
+       "url": "https://www.infobae.com/america/mundo/2026/12/25/la-segunda-navidad-de-leon-xiv-un-reclamo-a-la-conciencia-con-la-mente-en-ucrania-y-gaza/"
+      }
+     ],
+     "url": "https://www.clarin.com/mundo/bendicion-navidena-papa-pidio-victimas-gaza-ucrania-sudan-humanidad-rostro-puede-violento_0_ge1eFcAzyo.html",
+     "imagen": "https://www.clarin.com/img/2026/12/25/fvaYf6Nai_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "15:00",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "En su bendición navideña, el Papa pidió por las víctimas de Gaza, Ucrania y Sudán: “Nuestra humanidad tiene un rostro que no puede ser violento”"
+    },
+    {
+     "id": "CL-14",
+     "titulo": "una fuerte tormenta invernal causó retrasos de vuelos y accidentes en Estados Unidos en plena Navidad",
+     "resumen": "Miles de vuelos sufrieron cancelaciones y demoras en terminales como Chicago O'Hare y LaGuardia en medio de una temporada récord de traslados. Ante las complicaciones, las aerolíneas eximieron a los pasajeros del pago de tarifas por reprogramación.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/mundo/fuerte-tormenta-invernal-causa-retrasos-vuelos-accidentes-estados-unidos-plena-navidad_0_RAjy9iesBK.html",
+     "imagen": "https://www.clarin.com/img/2026/12/25/-g85TNcLl_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "14:13",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Una fuerte tormenta invernal causa retrasos de vuelos y accidentes en Estados Unidos en plena Navidad"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "CL-16",
+     "titulo": "nocaut de Cédric Doumbé a Jake Paul en la velada de boxeo de Dubái",
+     "resumen": "El youtuber estadounidense cayó en el sexto asalto ante el excampeón mundial de kickboxing, que disputaba apenas su segunda pelea profesional de boxeo. La derrota puso en duda el futuro deportivo de Paul y volvió a golpear la mandíbula que ya le había fracturado Anthony Joshua.",
+     "relacionadas": [
+      {
+       "id": "IB-02",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Chocó cabezas con su rival y peleó ocho rounds con una inflamación escalofriante en su rostro: la dramática pelea por el título mundial en la velada de Jake Paul",
+       "url": "https://www.infobae.com/deportes/2026/12/25/choco-cabezas-con-su-rival-y-peleo-ocho-rounds-con-una-inflamacion-escalofriante-en-su-rostro-la-dramatica-pelea-por-el-titulo-mundial-en-la-velada-de-jake-paul/"
+      },
+      {
+       "id": "LN-02",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Jake Paul, en la lona: el youtuber más famoso del boxeo terminó nocaut y hay dudas sobre su futuro",
+       "url": "https://www.lanacion.com.ar/deportes/boxeo/jake-paul-en-la-lona-el-youtuber-mas-famoso-del-boxeo-termino-nocaut-y-hay-dudas-sobre-su-futuro-nid25122026/"
+      }
+     ],
+     "url": "https://www.clarin.com/deportes/zurdazo-lona-demoledor-nocaut-cedric-doumbe-jake-paul-dubai-volvio-castigar-mandibula-fracturado-anthony-joshua_0_3EASNsxmVk.html",
+     "imagen": "https://www.clarin.com/img/2026/12/25/DEgP44dL2_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "13:10",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Un zurdazo y a la lona: el demoledor nocaut de Cédric Doumbé a Jake Paul en Dubái que volvió a castigar la mandíbula que le había fracturado Anthony Joshua"
+    },
+    {
+     "id": "CL-15",
+     "titulo": "Messi volvió al top 10 del ranking de los 100 mejores futbolistas del mundo de The Guardian",
+     "resumen": "Harry Kane encabezó la clasificación, seguido por Lamine Yamal y Kylian Mbappé; Messi escaló 25 posiciones hasta meterse entre los diez primeros, mientras Cristiano Ronaldo quedó relegado al puesto 60. Hay otros nueve argentinos en la lista, de Nico Paz a Leandro Paredes, capitán de Boca y único representante del fútbol argentino local.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/100-mejores-futbolistas-mundo-the-guardian-messi-volvio-top-10-argentinos-nico-paz-leandro-paredes_0_ynQWJzw11M.html",
+     "imagen": "https://www.clarin.com/img/2026/12/25/S0tEZSmMc_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "13:37",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Los 100 mejores futbolistas del mundo según The Guardian: Messi volvió al top 10 y hay otros nueve argentinos, de Nico Paz a Leandro Paredes"
+    },
+    {
+     "id": "CL-11",
+     "titulo": "el chino Zhang se perderá el Abierto de Australia porque su manager se olvidó de anotarlo",
+     "resumen": "El tenista, medallista olímpico en París 2024, buscaba recuperar terreno en el ranking tras una larga ausencia por lesión. El descuido administrativo lo dejó sin su oportunidad de clasificar al primer Grand Slam del año.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/pesadilla-zhang-ex-31-mundo-perdera-abierto-australia-manager-olvido-anotarlo_0_zh3BR6kdj9.html",
+     "imagen": "https://www.clarin.com/img/2026/12/25/f0zZrVB7F_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "15:07",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "La pesadilla de Zhang: el ex 31 del mundo se perderá el Abierto de Australia porque su manager se olvidó de anotarlo"
+    },
+    {
+     "id": "CL-19",
+     "titulo": "murió a los 28 años el velocista sudafricano Clarence Munyai",
+     "resumen": "El atleta, que tenía el récord nacional sudafricano de los 200 metros, participó en dos Juegos Olímpicos y se había inspirado en Usain Bolt para dedicarse al atletismo. La federación de su país confirmó la muerte sin informar las causas.",
+     "relacionadas": [
+      {
+       "id": "AM-05",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Murió a los 28 años Clarence Munyai, el atleta sudafricano récord nacional de los 200 metros",
+       "url": "https://www.ambito.com/deportes/murio-los-28-anos-clarence-munyai-el-atleta-sudafricano-record-nacional-los-200-metros-n6359745"
+      }
+     ],
+     "url": "https://www.clarin.com/deportes/conmocion-atletismo-mundial-murio-28-anos-clarence-munyai-velocista-sono-usain-bolt-marco-hito-sudafrica_0_I41g8Ikj8J.html",
+     "imagen": "https://www.clarin.com/img/2026/12/25/LuRSGbjlN_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "12:40",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Conmoción en el atletismo mundial: murió a los 28 años Clarence Munyai, el velocista que soñó ser Usain Bolt y marcó un hito en Sudáfrica"
+    },
+    {
+     "id": "LN-01",
+     "titulo": "Salomón Rondón hizo 23 goles en Pachuca y busca ser el máximo goleador histórico del club",
+     "resumen": "El delantero venezolano, de 37 años, fue el goleador del año del fútbol mexicano con 18 tantos en el Apertura y cinco en el Clausura, sus mejores registros en 20 temporadas como profesional. Ahora apunta a superar la marca histórica del argentino Franco Jara como máximo artillero de Pachuca.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/salomon-rondon-desafia-el-dni-hizo-23-goles-en-pachuca-fue-el-goleador-del-ano-y-quiere-ser-el-nid25122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/2DUJRUKTPJHHVCFBCNNAHVL5WU.jpg?auth=f108117535308c79358386094ff6df123f41f8ad7a1d35b4864dc37bfc2205c6&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:55",
+     "autor": "",
+     "titulo_original": "Salomón Rondón desafía el DNI: hizo 23 goles en Pachuca, fue el goleador del año y quiere ser el máximo artillero de la historia del club"
+    },
+    {
+     "id": "CL-13",
+     "titulo": "la Navidad de Nico Paz en Finlandia, entre nieve y paisajes de Laponia",
+     "resumen": "El mediocampista del Como, de la Selección argentina, aprovechó el receso del fútbol italiano para viajar con su pareja a la tierra de Papá Noel. La pareja compartió un álbum de fotos del viaje en redes sociales.",
+     "relacionadas": [
+      {
+       "id": "IB-15",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Nico Paz y su novia Emma Ramírez pasaron Navidad en Finlandia: el álbum con las espectaculares fotos",
+       "url": "https://www.infobae.com/deportes/2026/12/25/nico-paz-y-su-novia-emma-ramirez-pasaron-navidad-en-finlandia-el-album-con-las-espectaculares-fotos/"
+      }
+     ],
+     "url": "https://www.clarin.com/deportes/navidad-cuento-nico-paz-novia-emma-ramirez-finlandia-nieve-paisajes-ensueno-romantica-declaracion_0_DgPOnx6Rmn.html",
+     "imagen": "https://www.clarin.com/img/2026/12/25/SzVpMqvls_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "14:25",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "La Navidad de cuento de Nico Paz y su novia Emma Ramírez en Finlandia: nieve, paisajes de ensueño y una romántica declaración"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "IP-04",
+     "titulo": "cómo los argentinos pueden ahorrar casi 20% en restaurantes durante las vacaciones en Uruguay",
+     "resumen": "La nota explica cómo aprovechar el reintegro de impuestos en consumos gastronómicos durante la estadía en el país vecino, pagando con tarjetas emitidas en la Argentina.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/turismo/473342-como-ahorrar-casi-20-por-ciento-en-restaurantes-durante-vacaciones-en-uruguay",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/04/614994.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "12:22",
+     "autor": "",
+     "titulo_original": "Cómo los argentinos podrán ahorrar casi 20% en restaurantes durante vacaciones en Uruguay"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "LN-03",
+     "titulo": "preocupa la circulación de hantavirus en la Patagonia tras un caso grave en Neuquén",
+     "resumen": "Un joven de San Martín de los Andes fue trasladado de urgencia a la ciudad de Neuquén, donde permanece internado en estado crítico y con pronóstico reservado. Hay tres contactos suyos aislados y 15 profesionales de la salud en observación, mientras la red epidemiológica provincial se activó de manera prioritaria.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/sociedad/hantavirus-preocupa-la-circulacion-viral-en-la-patagonia-tras-la-confirmacion-de-un-infectado-que-nid25122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/IIXDD64OHFHUHASLCWAQH5V2CI.jpg?auth=c673988f86abcc9d3ab5102dc8af9611ee2806bcbd3d054ba5bc39a65d3f0fba&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:30",
+     "autor": "Paz García Pastormerlo",
+     "titulo_original": "Hantavirus: preocupa la circulación viral en la Patagonia, tras la confirmación de un infectado que está internado grave"
+    },
+    {
+     "id": "IB-17",
+     "titulo": "una alerta amarilla por tormentas complicó la tarde de Navidad en el AMBA",
+     "resumen": "Lluvias inesperadas descargaron sobre gran parte del Área Metropolitana de Buenos Aires desde el mediodía, con acumulados que podrían llegar a los 50 milímetros. El Servicio Meteorológico Nacional había previsto una probabilidad de lluvia menor al 40% para la tarde, pero la situación se complicó hacia la noche.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/2026/12/25/llueve-en-el-amba-y-rige-una-alerta-amarilla-por-tormentas-durante-la-navidad-como-seguira-el-tiempo/",
+     "imagen": "https://www.infobae.com/resizer/v2/IPYBIBROBVEWVI7VZ436XCVBUA.png?auth=413e48ac6c4b2d19626b4be4d13e960726e1c5b45440d5fa82fe68f0ed912ef1&smart=true&width=900&height=502",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "15:43",
+     "autor": "",
+     "titulo_original": "Llueve en el AMBA y rige una alerta amarilla por tormentas durante la Navidad: cómo seguirá el tiempo"
+    },
+    {
+     "id": "IB-13",
+     "titulo": "más de 100 alcoholemias positivas en los controles nacionales de Navidad",
+     "resumen": "La Agencia Nacional de Seguridad Vial controló 10.313 vehículos en 77 puntos del país durante la noche del 24 y la madrugada del 25 de diciembre, y labró 200 infracciones con 118 licencias de conducir retenidas. Un conductor superó los tres gramos por litro de alcohol en sangre en la autopista Panamericana, el triple del límite legal.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/2026/12/25/tome-muy-poquito-para-brindar-mas-de-100-alcoholemias-positivas-en-los-controles-nacionales-del-ansv-por-navidad/",
+     "imagen": "https://www.infobae.com/resizer/v2/U77GUI3PPRETZL42GQCOIPVTY4.png?auth=7781f4cdef0a44ddf5900c6012c0fa4bda504cd6afb1652c8acb3a205cca7932&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "16:29",
+     "autor": "",
+     "titulo_original": "“Tomé muy poquito, para brindar”: más de 100 alcoholemias positivas en los controles nacionales del ANSV por Navidad"
+    },
+    {
+     "id": "IB-11",
+     "titulo": "murieron dos mujeres en un incendio en Chaco: eran la expareja y la hija de un funcionario provincial",
+     "resumen": "El fuego se originó en el cielorraso de una habitación de una vivienda en Resistencia y les impidió escapar por la puerta principal; los cuerpos fueron hallados en un cuarto trasero. Las víctimas, de 10 y 50 años, eran la hija y la expareja de Francisco Romero Csatelán, subsecretario de Trabajo del Chaco.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/2026/12/25/murieron-dos-mujeres-en-el-incendio-de-una-casa-en-chaco-eran-la-ex-y-la-hija-de-un-funcionario-local/",
+     "imagen": "https://www.infobae.com/resizer/v2/IKYPLCQA3ZBTTCCBUSCEA2ISHE.jpeg?auth=fc07c66a0ff4d397b23f7d1bd774edf6cf9036bd7e106a9400c1d5e8cc53dee8&smart=true&width=900&height=404",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "18:00",
+     "autor": "",
+     "titulo_original": "Murieron dos mujeres en el incendio de una casa en Chaco: eran la ex y la hija de un funcionario local"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buenas tardes. Este es el resumen de la tarde del viernes veinticinco de diciembre.\n\nEl cierre de esta semana de fiestas trajo señales mixtas. Las acciones y los bonos argentinos consolidaron el rebote de diciembre y el riesgo país cedió por primera vez debajo de los ochocientos puntos desde octubre, mientras Donald Trump confirmó que firmará la restricción a la exportación de chips a China pese a admitir que la medida puede traer problemas, y Beijing respondió con la amenaza de represalias. Preocupa además la circulación de hantavirus en la Patagonia, tras un nuevo caso grave en Neuquén, y en la política dos provincias más, Mendoza y Santa Cruz, se sumaron a la suspensión de las primarias para el año que viene. Afuera, Irán amenazó con frenar la producción de petróleo y gas de Oriente Medio y el alud en el sur de Perú ya suma setenta y tres muertos. El dólar oficial cerró la última rueda hábil en mil seiscientos cincuenta y cinco pesos para la venta, el riesgo país quedó en setecientos noventa y un puntos y el oro cotiza en torno a los tres mil seiscientos cincuenta dólares la onza.\n\nEn política, Mendoza suspendió las primarias y el gobernador de Santa Cruz, Claudio Vidal, hizo lo mismo mediante un veto al código electoral provincial, con lo que ya son cuatro los distritos, junto a Entre Ríos y Chaco, sin primarias en el año electoral. La vicepresidenta Victoria Villarruel grabó un mensaje de fin de año en el que habló de momentos de incertidumbre, después de las críticas públicas que le dirigió el presidente Javier Milei. Dos organizaciones ambientalistas advirtieron que la nueva ley que crea un mercado de carbono, aprobada por el Congreso casi sin debate, carece de garantías y podría permitir que otros países usen créditos generados en la Argentina para cumplir sus propias metas climáticas. Y el propio Milei difundió un video de fin de año en el que afirmó que la inflación se acerca a su final, tras el uno coma cinco por ciento de noviembre.\n\nEn economía y mercados, el índice Merval ganó dos coma cuatro por ciento en la semana y cerró en noventa y cinco mil cuatrocientos treinta y ocho puntos, mientras las reservas del Banco Central se acercaron a los cincuenta y tres mil millones de dólares, un máximo desde dos mil diecinueve. En Estados Unidos, la tasa hipotecaria a treinta años trepó a siete coma veintiuno por ciento y profundizó el freno en las ventas de viviendas usadas, que en noviembre tuvieron su menor ritmo en más de dieciséis años. China anunció que acelerará el estímulo fiscal y monetario para dos mil veintisiete, lo que podría sostener la demanda de los productos que exporta la Argentina. Tras su peor año en más de una década, Wall Street espera una revancha del oro en dos mil veintisiete, con una proyección media de cuatro mil quinientos dólares la onza. \n\nEn negocios y empresas, el Canal de la Ciudad pasará a manos privadas: Cale Group, del empresario Augusto Marini, asumirá la operación desde abril de dos mil veintisiete, con la continuidad laboral de buena parte del personal todavía sin garantizar. Una fábrica cordobesa de maquinaria agrícola, Pauny, que atraviesa una crisis financiera, vendió dos tractores armados por sus propios trabajadores durante la ocupación pacífica de la planta, y repartió lo recaudado entre los cuatrocientos diecisiete operarios que llevan más de tres meses sin cobrar el salario completo. LATAM sumará cuatro vuelos desde Aeroparque hacia Brasil y Paraguay el año próximo. Y un análisis remarcó que el Gobierno concentra sus esfuerzos en promover exportaciones y acelerar inversiones en Vaca Muerta y en minería.\n\nEn impuestos y normativa, un juez federal de Córdoba declaró inconstitucional la resolución que prohíbe incluir tasas municipales en las boletas de luz, en un fallo que por ahora alcanza solo a una cooperativa de Morteros pero que suma un nuevo revés a una de las medidas impulsadas por el ministro Luis Caputo. De cara al treinta y uno de diciembre, conviene revisar qué activos quedan alcanzados por el impuesto a los bienes personales. Y el Banco Central dispuso asueto para los empleados bancarios ese mismo día, después de la presión del gremio que conduce Sergio Palazzo.\n\nEn consumo y construcción, la Confederación Argentina de la Mediana Empresa informó que las ventas minoristas pymes de Navidad subieron apenas cero coma uno por ciento interanual, sostenidas casi exclusivamente por el financiamiento con tarjeta de crédito: el ochenta y siete por ciento de los comercios aplicó promociones o planes de cuotas, el gasto promedio llegó a los sesenta y cinco mil ciento setenta y tres pesos, y la mitad de los rubros vendió menos que el año pasado. Para una empresa de retail, el dato confirma que la demanda sigue dependiendo del crédito más que de una recuperación genuina del poder adquisitivo.\n\nEn management y finanzas corporativas, un informe de SAP y Oxford Economics, con dos mil seiscientos líderes empresariales de trece países, encontró que el ochenta y tres por ciento de las organizaciones reconoce el potencial transformador de la inteligencia artificial, pero apenas el tres por ciento se siente completamente preparado para implementarla. Cincuenta directivos contaron cómo la usan más allá de las herramientas habituales de eficiencia, y un análisis plantea si las empresas están preparadas para un mundo con menos trabajo.\n\nEn el mundo, la Guardia Revolucionaria de Irán amenazó con paralizar hasta tres años la producción de petróleo y gas de Oriente Medio si Estados Unidos reanuda los bombardeos, después de que Trump deslizara la posibilidad de una nueva ofensiva militar. La milicia proiraní Kataib Hezbolá reivindicó un ataque contra una base estadounidense en Kuwait, en represalia por un atentado atribuido a Washington en el sur de Irak. En Perú, ya son setenta y tres los muertos por el alud que afectó la región de Puno, con setenta y un heridos y la Carretera Central todavía bloqueada. Ucrania conmemoró su quinta Navidad en guerra bajo una tregua parcial de cuarenta y ocho horas, que redujo los bombardeos masivos pero no evitó más de un centenar de incumplimientos atribuidos a Moscú. El papa León catorce, en su bendición de Navidad, pidió por las víctimas de Gaza, Ucrania y Sudán. Y una fuerte tormenta invernal provocó cancelaciones de vuelos en Chicago y Nueva York en plena temporada récord de viajes.\n\nEn deportes, el youtuber Jake Paul terminó noqueado en el sexto asalto ante el francés Cédric Doumbé, en una velada de boxeo en Dubái que puso en duda su futuro arriba del ring. El ranking de los cien mejores futbolistas del mundo de The Guardian tuvo a Harry Kane en el primer puesto, mientras Lionel Messi escaló veinticinco posiciones y volvió a meterse entre los diez primeros. El tenista chino Zhang se quedará afuera del Abierto de Australia porque su representante se olvidó de inscribirlo a tiempo. El atletismo mundial lamentó la muerte, a los veintiocho años, del velocista sudafricano Clarence Munyai, que tenía el récord nacional de los doscientos metros. El venezolano Salomón Rondón hizo veintitrés goles en el año con la camiseta de Pachuca y busca convertirse en el máximo goleador histórico del club mexicano. Y Nico Paz, de la selección argentina, pasó la Navidad junto a su pareja en la región finlandesa de Laponia.\n\nEn turismo, los argentinos que viajen a Uruguay pueden ahorrar cerca de un veinte por ciento en restaurantes gracias al reintegro de impuestos en los consumos pagados con tarjetas emitidas en la Argentina.\n\nY en sociedad, un joven de San Martín de los Andes permanece internado en estado crítico por hantavirus, con tres contactos aislados y quince profesionales de la salud en observación. Una alerta amarilla por tormentas complicó la tarde de Navidad en el área metropolitana de Buenos Aires, con lluvias que podrían dejar hasta cincuenta milímetros. Los controles nacionales de tránsito detectaron más de cien alcoholemias positivas durante los festejos, con un conductor que triplicó el límite legal en la autopista Panamericana. Y en Chaco, un incendio en una vivienda de Resistencia dejó dos muertas: la expareja y la hija de un funcionario provincial.\n\nEso fue todo por ahora. La próxima edición sale mañana a las siete.",
+ "notas_del_editor": "No hubo material de Le Grand Continent en esta corrida (0 notas), por lo que se omitió la sección Europa y geopolítica. Tampoco apareció ningún destino turístico argentino en el material crudo de esta corrida; se usó la única nota de turismo disponible (Uruguay). La sección Consumo, construcción y retail tuvo muy poco material propio esta vez (sin novedades de materiales de construcción, cemento o Índice Construya), por lo que quedó con una sola nota.",
+ "slug": "2026-12-25-tarde",
+ "generado_ba": "25/12/2026 21:18"
+}
