@@ -1,0 +1,851 @@
+{
+ "fecha": "2026-12-28",
+ "edicion": "manana",
+ "titulo": "Estados Unidos ataca a Cuba mientras el Litoral suma evacuados por las inundaciones",
+ "apertura": "Estados Unidos bombardeó instalaciones militares en La Habana y escaló la tensión con Cuba, con un Gobierno argentino que respaldó la ofensiva de Washington. En el plano local, las inundaciones en el Litoral ya superan los dieciocho mil evacuados, la inflación de diciembre se perfila moderada y el consumo masivo sigue en baja. En el fútbol, arrancó fuerte el mercado de pases y River confirmó a Leo Ponzio como entrenador hasta 2028.",
+ "claves": [
+  "Estados Unidos atacó instalaciones militares en Cuba; Trump dice que el régimen 'quiere hablar' y Milei respaldó la ofensiva.",
+  "Las inundaciones en el Litoral dejan más de 18.000 evacuados en Formosa, Chaco y Corrientes.",
+  "La inflación de diciembre rondaría entre 1,5% y 1,9%, en línea con el cierre de 2025.",
+  "El consumo masivo cayó 6,7% interanual en noviembre, con los kioscos como el canal más golpeado.",
+  "Los bonos CER fueron la mejor inversión en pesos de 2026, con una ganancia de 35% frente al 12% del dólar.",
+  "ARCA actualizó los montos del Régimen Penal Tributario y confirmó la devolución automática de una cuota a monotributistas.",
+  "El peronismo cierra el año sin definir liderazgo ni candidaturas para 2027, en medio de carteles que impulsan a Kicillof.",
+  "El crédito bancario al agro alcanzó un récord de 8,3 billones de pesos, con la mayor dolarización en 25 años."
+ ],
+ "cifras": [
+  {
+   "nombre": "Bonos CER, suba acumulada en 2026",
+   "valor": "35%",
+   "fuente": "CR-06"
+  },
+  {
+   "nombre": "Crédito bancario al agro",
+   "valor": "$ 8,3 billones",
+   "variacion": "+10,9% interanual",
+   "fuente": "CR-13"
+  },
+  {
+   "nombre": "Consumo masivo (noviembre)",
+   "valor": "-6,7% interanual",
+   "fuente": "IB-20"
+  },
+  {
+   "nombre": "Vencimiento de deuda del 9 de enero",
+   "valor": "US$ 4.400 millones",
+   "fuente": "IB-19"
+  },
+  {
+   "nombre": "Evacuados por inundaciones en el Litoral",
+   "valor": "más de 18.000 personas",
+   "fuente": "CL-21"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "CL-03",
+     "titulo": "aparecen carteles con la consigna \"Kicillof presidente\" en rutas bonaerenses",
+     "resumen": "En rutas de la provincia de Buenos Aires aparecieron carteles sin sello partidario con la consigna \"Orden y futuro\" que impulsan a Axel Kicillof como candidato presidencial. En la gobernación se despegaron de la iniciativa y apuntaron a referentes de La Matanza, donde la militancia de Fernando Espinoza salió a justificar el adelantamiento del debate.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/lanzan-kicillof-presidente-kicillof-puso-carteles-rutas_0_Q0kwkLOCZ9.html",
+     "imagen": "https://www.clarin.com/img/2026/12/28/zuCUaM4wW_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "06:01",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Lanzan a Kicillof presidente antes que Kicillof: quién puso los carteles en las rutas"
+    },
+    {
+     "id": "CL-07",
+     "titulo": "el peronismo termina el año sin acordar cómo definirá liderazgo y candidaturas",
+     "resumen": "Los referentes del espacio postergaron una tercera cumbre prevista para discutir un mecanismo de selección de candidatos ante la suspensión de las PASO. Tampoco hubo acuerdo sobre las re-reelecciones de intendentes bonaerenses, debate que quedaría para febrero.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/peronismo-cierra-ano-resolver-definira-liderazgo-candidaturas_0_4O8n7w9wex.html",
+     "imagen": "https://www.clarin.com/img/2025/03/15/pEM5GwdA2_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "06:01",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El peronismo cierra el año sin resolver cómo definirá el liderazgo y las candidaturas"
+    },
+    {
+     "id": "IB-12",
+     "titulo": "Santilli define a Bullrich como \"la socia política\" de Milei y confirma su candidatura bonaerense",
+     "resumen": "El jefe de Gabinete, que será candidato de La Libertad Avanza a gobernador de Buenos Aires en 2027, dijo que mantiene contacto diario con Patricia Bullrich y con el presidente de Diputados, Martín Menem, para coordinar la agenda legislativa. También se refirió a las inundaciones en el Litoral y a la tensión con Cuba.",
+     "relacionadas": [
+      {
+       "id": "CL-12",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Diego Santilli habló de una posible candidatura y dijo cómo es su relación con Patricia Bullrich: \"Hablamos todo el día\"",
+       "url": "https://www.clarin.com/politica/diego-santilli-hablo-posible-candidatura-dijo-relacion-patricia-bullrich-hablamos-dia_0_XcTUg0nEwb.html"
+      }
+     ],
+     "url": "https://www.infobae.com/politica/2026/12/28/diego-santilli-hablo-de-la-relacion-entre-el-gobierno-y-patricia-bullrich-es-la-socia-politica-del-presidente/",
+     "imagen": "https://www.infobae.com/resizer/v2/GBMIBAKM75BETGWV4QUZRXSVF4.png?auth=28dd74804e06bf3a9d18b0fc47ca6d820ccf321b43ee1475ec39727d6f8cd9c4&smart=true&width=900&height=418",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "05:18",
+     "autor": "",
+     "titulo_original": "Diego Santilli habló de la relación entre el Gobierno y Patricia Bullrich: \"Es la socia política del Presidente\""
+    },
+    {
+     "id": "CL-14",
+     "titulo": "Recalde propone que el subte sea gratis en la Ciudad y Jorge Macri le responde",
+     "resumen": "El senador kirchnerista Mariano Recalde planteó debatir la gratuidad del subte porteño en una entrevista radial, lo que generó un cruce con el jefe de Gobierno porteño. Macri cuestionó la propuesta y afirmó que la Ciudad \"nunca será kirchnerizada\".",
+     "relacionadas": [
+      {
+       "id": "IP-08",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Recalde reveló que el PJ porteño trabaja para que el subte sea gratis: qué respondió Macri",
+       "url": "https://www.iprofesional.com/actualidad/473414-recalde-revelo-que-el-pj-porteno-trabaja-para-que-el-subte-sea-gratis-que-respondio-macri"
+      }
+     ],
+     "url": "https://www.clarin.com/politica/senador-kirchnerista-quiere-subte-gratis-ciudad-jorge-macri-salio-cruzarlo-venden-espejitos-colores-nadie_0_pmw1T2f0TI.html",
+     "imagen": "https://www.clarin.com/img/2026/12/27/UhSnh8vTZ_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "21:18",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Un senador kirchnerista quiere que el subte sea gratis en la Ciudad y Jorge Macri salió a cruzarlo: \"Ya no venden espejitos de colores a nadie\""
+    },
+    {
+     "id": "LN-20",
+     "titulo": "el Reino Unido evita confirmar qué medidas tomará contra la Argentina por la ley Malvinas",
+     "resumen": "Pese a trascendidos en la prensa británica sobre un posible embargo de bienes argentinos o un bloqueo a la entrada al Tratado Transpacífico, el Foreign Office no precisó qué represalias prepara tras las sanciones argentinas a petroleras que operan en Malvinas. En octubre, la canciller británica para Territorios de Ultramar había dicho que se evaluarían \"medidas apropiadas\".",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/pese-a-los-trascendidos-el-reino-unido-elude-confirmar-que-medidas-prepara-contra-la-argentina-por-nid27122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/ROJERHHTHFHRTPF2YJLSIA2V4A.jpg?auth=6baec5d552cf4131791b5f307a503ec2450914bd7ab4dfc011ce4c7cfd787ec7&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "16:37",
+     "autor": "Diego Sánchez",
+     "titulo_original": "Pese a los trascendidos, el Reino Unido elude confirmar qué medidas prepara contra la Argentina por la ley Malvinas"
+    },
+    {
+     "id": "IB-16",
+     "titulo": "el PJ cierra el año en el Senado sin plan de gobierno ni agenda propia",
+     "resumen": "El bloque que reúne a kirchneristas y justicialistas terminó 2026 con menos legisladores y sin mayoría propia, mientras el oficialismo logró la mayor cantidad de jueces aprobados desde que funciona el Consejo de la Magistratura. Dirigentes del espacio reconocieron que piensan más en la campaña de 2027 que en la actividad legislativa.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/12/28/senado-el-pj-cierra-2026-sin-plan-y-con-un-milei-al-que-le-va-pesimamente-mal-pero-politicamente-muy-bien/",
+     "imagen": "https://www.infobae.com/resizer/v2/AATX7R3YPRCVVDUO3QFEH756O4.JPG?auth=6672fbb9f8700f267948127f6797a9d6882b22bbe99db27f465ad5500dd4cbe4&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "03:52",
+     "autor": "Mariano Casal",
+     "titulo_original": "Senado: el PJ cierra 2026 sin plan y con un Milei al que “le va pésimamente mal, pero políticamente muy bien”"
+    },
+    {
+     "id": "AM-15",
+     "titulo": "los damnificados por el caso Libra suman las declaraciones de Milei como hecho nuevo",
+     "resumen": "Los querellantes de la causa por la criptomoneda Libra apelaron el cierre de la investigación y buscan llegar a la Corte Suprema. Incorporaron como prueba las declaraciones del presidente Javier Milei en una entrevista con Pedro Rosemblat.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/politica/caso-libra-los-damnificados-buscan-llegar-la-corte-suprema-y-suman-las-declaraciones-javier-milei-como-hecho-nuevo-n6360017",
+     "imagen": "https://media.ambito.com/p/7d7e5227696feb508a5d954554aeb57c/adjuntos/239/imagenes/042/241/0042241811/novelli-milei-1jpg.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "15:13",
+     "autor": "",
+     "titulo_original": "Caso $LIBRA: los damnificados buscan llegar a la Corte Suprema y suman las declaraciones de Javier Milei como hecho nuevo"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "IB-21",
+     "titulo": "la inflación de diciembre tendría una suba moderada y cerraría el año casi igual que en 2025",
+     "resumen": "Tras el 1,5% de noviembre, las consultoras privadas proyectan entre 1,5% y 1,9% para diciembre, con los alimentos como uno de los rubros de mayor incidencia. El dato de noviembre había marcado una fuerte desaceleración frente al 2,2% de octubre, algo que el Gobierno celebró.",
+     "relacionadas": [
+      {
+       "id": "CL-18",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Los precios de los alimentos se aceleraron pero la inflación cerraría diciembre debajo del 2%",
+       "url": "https://www.clarin.com/economia/precios-alimentos-aceleraron-inflacion-cerraria-diciembre-debajo-2_0_iXlm5REANz.html"
+      }
+     ],
+     "url": "https://www.infobae.com/economia/2026/12/28/la-inflacion-de-diciembre-viene-con-subas-moderadas-en-alimentos-pero-el-dato-anual-seria-casi-igual-al-de-2025/",
+     "imagen": "https://www.infobae.com/resizer/v2/ZXX6R2MSNFDPBMZPEJHMFODBFI.JPG?auth=da3a0ab61f24c0f0ff6b3596a9eb183b16ca2ab0357d817e9087363e0231be9e&smart=true&width=900&height=621",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "03:17",
+     "autor": "Lucrecia Eterovich",
+     "titulo_original": "La inflación de diciembre viene con subas moderadas en alimentos, pero el dato anual sería casi igual al de 2025"
+    },
+    {
+     "id": "IB-19",
+     "titulo": "el Gobierno descarta usar el swap con China para el vencimiento de deuda del 9 de enero",
+     "resumen": "El secretario de Finanzas, Federico Furiase, confirmó que los US$ 1.800 millones activados del swap con China no se destinarán al pago de enero, que ronda los US$ 4.400 millones. El equipo económico espera además desembolsos de la CAF y de Fonplata para cubrir parte del vencimiento.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/12/28/para-el-pago-de-enero-el-gobierno-descarta-utilizar-el-swap-con-china-y-tambien-otros-usd-300-millones-que-llegan-este-lunes/",
+     "imagen": "https://www.infobae.com/resizer/v2/IDEKSQWZ65FPHAQDTERCILNOFA.jpg?auth=ee68f2e0490c05305205d5a2c404a3368c63b3352ccd6fc0ee6cb286c01f0a75&smart=true&width=900&height=595",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "03:17",
+     "autor": "Lucrecia Eterovich",
+     "titulo_original": "Para el pago de enero, el Gobierno descarta utilizar el swap con China y también otros USD 300 millones que llegan este lunes"
+    },
+    {
+     "id": "CR-04",
+     "titulo": "2027 arranca con un \"muro\" de US$ 120.000 millones pero con la actividad real en duda",
+     "resumen": "Javier Milei había anunciado en cadena nacional un esquema de contención cambiaria compuesto por los swaps con China y Estados Unidos y compras de reservas. El año electoral pondrá en duda el programa financiero por los vencimientos de deuda y la dolarización habitual de los años electorales, mientras persisten las dudas sobre la economía real y el empleo. Para una empresa: el esquema busca dar previsibilidad al tipo de cambio, aunque el nivel de actividad seguirá siendo la gran incógnita para planificar ventas.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/hacia-2027-los-desafios-de-la-economia-y-el-tamano-real-del-muro-de-milei/",
+     "imagen": "https://www.cronista.com/resizer/v2/YX3VZGTNEBEWJNCH7MLTLDYTYU.jpg?auth=187c5037d832eb976576572c7d25cfe1a1b054493ca3460c072986ee36eaeb0c&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:00",
+     "autor": "María Victoria Lippo",
+     "titulo_original": "Hacia 2027: los desafíos de la economía y el tamaño real del “muro” de Milei"
+    },
+    {
+     "id": "AM-05",
+     "titulo": "Wall Street celebra las fiestas por anticipado con la tregua comercial entre Estados Unidos y China",
+     "resumen": "La distensión entre ambas potencias permitió retomar el rally bursátil en los mercados internacionales. Sin embargo, persisten dudas sobre las decisiones de la Reserva Federal, la inflación estadounidense y la sostenibilidad de las inversiones en inteligencia artificial.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/con-ayuda-beijing-wall-street-desactiva-las-alarmas-y-celebra-las-fiestas-anticipado-n6360054",
+     "imagen": "https://media.ambito.com/p/8c1ab4450dd457391f48b94bf9871214/adjuntos/239/imagenes/041/318/0041318366/mercados-wall-street-acciones-bolsas-inversiones-finanzas.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "00:00",
+     "autor": "",
+     "titulo_original": "Con ayuda de China, Wall Street desactiva las alarmas y celebra las fiestas por anticipado"
+    },
+    {
+     "id": "CR-06",
+     "titulo": "los bonos CER fueron la mejor inversión en pesos de 2026",
+     "resumen": "Los títulos ajustados por CER ganaron 35% en pesos en el año, por encima del 28% de los plazos fijos y muy por arriba del 12% que subió el dólar, según el economista Fernando Marull. La inflación acumulada fue de 28,3% entre enero y noviembre según el INDEC, lo que explica el buen desempeño de estos instrumentos.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/bonos-cer-ganadores-del-2026-viento-de-popa-en-los-mercados-para-el-2027/",
+     "imagen": "https://www.cronista.com/resizer/v2/SOPOSOXVBREMJMEX425YO4ZO6Q.jpg?auth=51ecfcce24c46a555d0adbaaac3886788a4d7e1ecca4b0539d301c3d73bc3ec5&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "05:30",
+     "autor": "Guillermo Laborda",
+     "titulo_original": "Bonos CER, ganadores del 2026: viento de popa en los mercados para el 2027"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "CR-01",
+     "titulo": "Paladini, con un siglo de historia, evalúa salir de compras tras expandirse con US$ 30 millones",
+     "resumen": "La cuarta generación de la familia que dirige el frigorífico fundado en Santa Fe en 1923 dijo que la empresa, que ya cuenta con siete plantas industriales, mantiene conversaciones para adquirir otras compañías de alimentos en la Argentina y Uruguay. Pablo Paladini remarcó la intención de seguir creciendo sin perder el carácter familiar del grupo.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/es-gigante-nacional-en-alimentos-esta-interesado-en-salir-de-compras-y-se-expande-con-us-30-millones/",
+     "imagen": "https://www.cronista.com/resizer/v2/HNMPCYHPH5FYBCEM7CMFYWR7YI.jpg?auth=4ff55fdb0b9a18a65ffbad61e433ceda42eb041e719f83a1643a7c31a68b2fc8&smart=true&width=900&height=601",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:00",
+     "autor": "Micaela Mura",
+     "titulo_original": "Es gigante nacional en alimentos, está interesado en salir de compras y se expande con u$s 30 millones"
+    },
+    {
+     "id": "CR-02",
+     "titulo": "el Gobierno consigue financiamiento del BID para modernizar un sistema aduanero calificado de \"arcaico\"",
+     "resumen": "El Banco Interamericano de Desarrollo aprobó US$ 60 millones adicionales para reemplazar el Sistema Informático Malvina, en medio de reclamos del sector privado por la falta de controles sobre el contrabando. La reforma busca reducir costos y tiempos operativos para los operadores de comercio exterior.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/reforma-de-aduana-el-gobierno-consiguio-fondos-del-bid-y-avanza-el-fin-de-un-sistema-arcaico/",
+     "imagen": "https://www.cronista.com/resizer/v2/R6VJMCYPHFBGTO2SPTCQMYV6TE.jpg?auth=311ad090c2848710716828954bbe6e470355125a43e319beb139df3a8b05ad68&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:00",
+     "autor": "Belén Ehuletche",
+     "titulo_original": "Reforma de Aduana: el Gobierno consiguió fondos del BID y avanza el fin de un sistema “arcaico”"
+    },
+    {
+     "id": "CR-03",
+     "titulo": "CAF detalla las claves del crédito exprés que le dio a la Argentina y cómo planea financiar a pymes",
+     "resumen": "Christian Asinelli, vicepresidente de programación estratégica de CAF, explicó que el organismo aprobó en julio una garantía de US$ 250 millones para la Argentina, que se suma a un desembolso de US$ 250 millones que se concreta esta semana para el pago de deuda de enero. El funcionario también se refirió al potencial exportador de empresas argentinas vía Chile.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/christian-asinelli-de-caf-las-claves-del-credito-expres-para-caputo-fondos-para-obras-y-como-financiar-a-pymes/",
+     "imagen": "https://www.cronista.com/resizer/v2/VSKAWOY6JFEUVOR63F22536IMY.JPEG?auth=d262f9030b55e0097deb9eca1fa8eeb533fea73ba0976c1a565e8d4774f503c9&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:00",
+     "autor": "Patricia Valli",
+     "titulo_original": "Christian Asinelli, de CAF: las claves del crédito exprés para Caputo, fondos para obras y cómo financiar a pymes"
+    },
+    {
+     "id": "CR-13",
+     "titulo": "el crédito al agro llega a un récord de $ 8,3 billones con la mayor dolarización en 25 años",
+     "resumen": "El financiamiento bancario al sector agropecuario creció 10,9% real interanual en septiembre, muy por encima del 3,3% del crédito total a la economía, según la Bolsa de Comercio de Rosario. Los préstamos en dólares explicaron casi todo el impulso y llevaron la participación del agro al 5,4% del financiamiento total del sistema financiero.",
+     "relacionadas": [
+      {
+       "id": "AM-12",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El crédito al campo alcanzó un récord de $8,3 billones y la dolarización del financiamiento es la más alta en 25 años",
+       "url": "https://www.ambito.com/campo/el-credito-al-alcanzo-un-record-83-billones-y-la-dolarizacion-del-financiamiento-es-la-mas-alta-25-anos-n6360026"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/record-de-financiamiento-al-agro-por-que-los-dolares-ganan-terreno-frente-al-credito-en-pesos/",
+     "imagen": "https://www.cronista.com/resizer/v2/KBFBRNEGL5FSPKXSMZPTLCTDRE.jpg?auth=6b38d707a1b1f5e219bf51adc26c6c5cecedf9d63e623c24021ec1a31565ac56&smart=true&width=900&height=601",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "19:49",
+     "autor": "Kiara Calvert de Bohun",
+     "titulo_original": "Récord de financiamiento al agro: por qué los dólares ganan terreno frente al crédito en pesos"
+    },
+    {
+     "id": "AM-06",
+     "titulo": "AXION renueva la estética de toda su red de estaciones de servicio",
+     "resumen": "La petrolera inauguró en Palermo la primera estación con el nuevo formato, que pone el foco en la tienda y la gastronomía con una propuesta de Lele Cristóbal. La compañía prevé extender el modelo, de estética cálida y nórdica, a toda su red en el país.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/axion-energy-lanzo-una-renovacion-integral-su-red-e-inauguro-su-primera-estacion-nueva-estetica-palermo-n6358828",
+     "imagen": "https://media.ambito.com/p/35db80ed03116cad3ad43da88cb40c99/adjuntos/239/imagenes/043/850/0043850240/1200x675/smart/estacion-salguero-axion-energy.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "00:00",
+     "autor": "",
+     "titulo_original": "AXION energy lanzó una renovación integral de su red e inauguró su primera estación con nueva estética en Palermo"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Impuestos, laboral y normativa",
+   "notas": [
+    {
+     "id": "IP-01",
+     "titulo": "los salarios no repuntan y Caputo enfrenta una encrucijada de cara a las paritarias 2027",
+     "resumen": "Pese a la desaceleración de la inflación, la recuperación del poder adquisitivo preocupa al Gobierno por su impacto en la actividad y el humor social. Según un relevamiento de Ámbito, cinco de diez categorías laborales analizadas cerrarían 2026 con caída salarial en términos reales. Para una empresa: la negociación paritaria de 2027 será clave para proyectar la masa salarial en un contexto de consumo todavía débil.",
+     "relacionadas": [
+      {
+       "id": "AM-01",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Salarios vs. inflación: qué gremios ganaron y cuáles perdieron poder adquisitivo en 2026",
+       "url": "https://www.ambito.com/economia/salarios-vs-inflacion-que-gremios-ganaron-y-cuales-perdieron-poder-adquisitivo-2026-n6360011"
+      }
+     ],
+     "url": "https://www.iprofesional.com/economia/473348-salarios-no-repuntan-y-caputo-enfrenta-encrusijada-en-paritarias-2027",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/06/597794.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "07:00",
+     "autor": "",
+     "titulo_original": "Los salarios no repuntan y Caputo enfrenta una encrucijada para las paritarias 2027"
+    },
+    {
+     "id": "IP-02",
+     "titulo": "ARCA actualiza los montos del Régimen Penal Tributario y las multas formales para 2027",
+     "resumen": "El organismo recaudador ajustó por la variación anual de la UVA los parámetros monetarios que regirán entre el 1 de enero y el 31 de diciembre de 2027. La actualización alcanza tanto a los montos que definen delitos tributarios como a las multas por incumplimientos formales.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/impuestos/473425-arca-actualiza-los-montos-del-regimen-penal-tributario-y-las-multas-formales-para-2027",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/06/618837.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "06:39",
+     "autor": "",
+     "titulo_original": "ARCA actualiza los montos del Régimen Penal Tributario y las multas formales para 2027"
+    },
+    {
+     "id": "IP-03",
+     "titulo": "ARCA devolverá una cuota del monotributo en 2027",
+     "resumen": "El beneficio es automático para los contribuyentes que pagaron sus cuotas de 2026 con débito directo o tarjeta y se acreditará en la misma cuenta, sin necesidad de presentar una solicitud.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/actualidad/473419-arca-devuelve-una-cuota-a-monotributistas-en-2027-como-hacer-para-cobrarla",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/12/607581.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "21:17",
+     "autor": "",
+     "titulo_original": "ARCA devuelve una cuota a monotributistas en 2027: cómo hacer para cobrarla"
+    },
+    {
+     "id": "IP-11",
+     "titulo": "se puede deducir hasta $ 6 millones de Ganancias por empleadas domésticas",
+     "resumen": "ARCA permite descontar del impuesto a las Ganancias los salarios y las contribuciones patronales del personal doméstico, hasta un límite anual de $ 6 millones. El trámite se realiza a través del organismo recaudador.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/actualidad/473298-empleadas-domesticas-como-deducir-hasta-6-millones-de-ganancias",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/08/623052.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "15:21",
+     "autor": "",
+     "titulo_original": "Empleadas domésticas: cómo deducir hasta $6 millones de Ganancias"
+    },
+    {
+     "id": "AM-11",
+     "titulo": "AGIP fija el plazo de la Feria Fiscal de verano en la Ciudad",
+     "resumen": "El fisco porteño estableció las fechas en las que regirá la Feria Fiscal de enero, un período que suspende los plazos administrativos y procesales en la relación con los contribuyentes.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/novedades-fiscales/agip-fijo-el-plazo-la-feria-fiscal-verano-que-implica-el-contribuyente-n6360045",
+     "imagen": "https://media.ambito.com/p/dd97bdabe0b16972b3fdf2fa23d491d7/adjuntos/239/imagenes/040/642/0040642671/agip-filialjpg.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "18:59",
+     "autor": "",
+     "titulo_original": "AGIP fijó el plazo de la Feria Fiscal de verano ¿qué implica para el contribuyente?"
+    }
+   ],
+   "id": "impuestos-laboral-y-normativa"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "notas": [
+    {
+     "id": "IB-20",
+     "titulo": "el consumo masivo cayó 6,7% interanual en noviembre y los kioscos fueron los más golpeados",
+     "resumen": "Según la Canasta de Consumo de NielsenIQ, las ventas en volumen retrocedieron en el bimestre octubre-noviembre, aunque la caída fue menor a la del período previo, cuando el índice había bajado 7,5%. Las bebidas fueron el rubro que más incidió en la baja y todos los canales de comercialización registraron descensos; en el acumulado de 2026 el consumo cae 2,3% respecto de 2025. Para una empresa: la retracción del consumo masivo es una señal de alerta a la hora de planificar ventas y reposición de stock de cara al verano.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/12/28/el-consumo-masivo-siguio-en-caida-en-noviembre-retrocedio-67-anual-y-los-kioscos-fueron-los-mas-golpeados/",
+     "imagen": "https://www.infobae.com/resizer/v2/FEJX7MDMARB7VMBVLZZPGEXVDA.jpg?auth=68d4ef7ac15ace5ca989de221aee0e544f3f83c0357e3274e8224b9a859d5aa1&smart=true&width=900&height=678",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "03:17",
+     "autor": "",
+     "titulo_original": "El consumo masivo siguió en caída en noviembre: retrocedió 6,7% anual y los kioscos fueron los más golpeados"
+    },
+    {
+     "id": "IP-10",
+     "titulo": "abrió un nuevo supermercado de más de 2.100 metros cuadrados",
+     "resumen": "Una cadena histórica del país amplió su presencia con la apertura de un nuevo local, que generó nuevos puestos de trabajo. La empresa apuesta a seguir expandiendo su red comercial.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/472895-abrio-un-nuevo-supermercado-de-mas-de-2100-metros-cuadrados",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/632964.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "15:21",
+     "autor": "",
+     "titulo_original": "Abrió un nuevo supermercado de más de 2.100 metros cuadrados"
+    },
+    {
+     "id": "AM-13",
+     "titulo": "el INDEC publicará tres informes clave sobre la evolución del consumo",
+     "resumen": "Los relevamientos corresponden a octubre e incluyen las ventas por distintos canales comerciales, como supermercados y shoppings. En septiembre, los tres segmentos habían mostrado retrocesos en la comparación mensual.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/el-indec-publicara-tres-informes-clave-medir-la-evolucion-del-consumo-argentina-n6360025",
+     "imagen": "https://media.ambito.com/p/7a23eefc828bc0aeb07de23e6e19e47f/adjuntos/239/imagenes/043/433/0043433845/indec-ipc-inflacion.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "15:51",
+     "autor": "",
+     "titulo_original": "El INDEC publicará tres informes clave para medir la evolución del consumo en Argentina"
+    },
+    {
+     "id": "LN-06",
+     "titulo": "se venden 80 departamentos en menos de tres semanas en una zona en expansión de Punta del Este",
+     "resumen": "El corredor que une la playa Brava con La Barra, antes dominado por pinares y casas bajas, concentra ahora nuevos desarrollos en altura e inversiones inmobiliarias millonarias. La avenida Miguel Ángel se consolida como epicentro de la próxima etapa de expansión del balneario uruguayo.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/propiedades/venden-80-departamentos-en-menos-de-tres-semanas-en-una-de-las-zonas-que-mas-crece-de-punta-del-este-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/RCVBSYAEOBCYHEQWRFXCVAZ2ME.jpeg?auth=3d15eadb39fa4e1ead5cc27c15b93190b110b141059dd309c4063f83aeb1dd59&smart=true&width=900&height=506",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "06:12",
+     "autor": "",
+     "titulo_original": "Venden 80 departamentos en menos de tres semanas en una de las zonas que más crece de Punta del Este"
+    },
+    {
+     "id": "CR-12",
+     "titulo": "cómo conviene pagar las vacaciones en Brasil, con tarjeta o con Pix",
+     "resumen": "Con el dólar cotizando a 5,65 reales, conviene comprar los dólares en el mercado libre de cambios y vincularlos a Pix o a las tarjetas de débito o crédito para aprovechar el tipo de cambio. La brecha entre el dólar oficial y el contado con liquidación define cuál es la opción más conveniente para cada viajero.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/como-conviene-pagar-las-vacaciones-en-brasil-con-tarjeta-o-con-pix/",
+     "imagen": "https://www.cronista.com/resizer/v2/IGKLXSNYTRBILE5SSSQO5SU6RM.jpg?auth=c0e04914fd462eb2ebcfb21f173d88e75efaf28bdb56473431cea13e222a2be8&smart=true&width=900&height=596",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "20:22",
+     "autor": "Leandro Dario",
+     "titulo_original": "Cómo conviene pagar las vacaciones en Brasil: ¿con tarjeta o con Pix?"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "LN-04",
+     "titulo": "Estados Unidos lanza un ataque militar contra instalaciones de Cuba en La Habana",
+     "resumen": "Donald Trump anunció que las fuerzas estadounidenses y el Comando Sur realizaron un \"ataque de precisión\" con 32 bombas contra una instalación militar y un astillero naval en el puerto de La Habana, donde según el mandatario Cuba construía drones de ataque. Trump calificó la operación como un \"éxito total\" y afirmó que todas las armas ofensivas cubanas fueron destruidas.",
+     "relacionadas": [
+      {
+       "id": "CL-22",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Donald Trump redobla la presión y asegura que Estados Unidos tiene \"la oportunidad de liberar Cuba\"",
+       "url": "https://www.clarin.com/mundo/donald-trump-redobla-presion-asegura-estados-unidos-oportunidad-liberar-cuba_0_JzDjCXHx0M.html"
+      },
+      {
+       "id": "IP-06",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Trump acusó a Cuba de fabricar misiles y drones y alimentó los rumores de una intervención",
+       "url": "https://www.iprofesional.com/actualidad/473416-trump-acuso-a-cuba-de-fabricar-misiles-y-drones-y-alimento-los-rumores-de-una-intervencion"
+      },
+      {
+       "id": "GC-01",
+       "fuente_codigo": "GC",
+       "fuente": "Le Grand Continent",
+       "titulo": "Los Estados Unidos de Donald Trump acaban de atacar a Cuba",
+       "url": "https://legrandcontinent.eu/es/2026/12/28/estados-unidos-acaban-de-atacar-cuba/"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/el-mundo/estados-unidos-lanzo-una-operacion-militar-en-la-habana-contra-objetivos-militares-del-regimen-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/3P5RJGNANRCY5DES4YB4FJ7QJU.JPG?auth=3e511d1580bc5716610f8e5cafe5f3abdf7212b1716efbb876b4aa80277e33dd&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "06:49",
+     "autor": "",
+     "titulo_original": "Estados Unidos lanzó un ataque militar contra Cuba"
+    },
+    {
+     "id": "IB-04",
+     "titulo": "Trump dice que el régimen cubano se contactó para hablar tras el ataque",
+     "resumen": "El mandatario estadounidense aseguró que Washington no busca ampliar la ofensiva contra la isla, pero advirtió que responderá ante cualquier represalia cubana. El presidente Javier Milei respaldó la posición de Estados Unidos y confirmó que viajará esta semana a una cena con Trump en Mar-a-Lago.",
+     "relacionadas": [
+      {
+       "id": "LN-01",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Estados Unidos atacó a Cuba, EN VIVO: Trump ordenó una avanzada contra objetivos militares en La Habana",
+       "url": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-trump-ordeno-una-avanzada-contra-objetivos-militares-en-la-nid28122026/"
+      },
+      {
+       "id": "CR-14",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "Alineado a Trump, Milei apuntó contra el gobierno de Cuba y ofreció ayuda argentina en medio de las amenazas de EE.UU.",
+       "url": "https://www.cronista.com/economia-politica/alineado-a-trump-milei-apunto-contra-el-gobierno-de-cuba-y-ofrecio-ayuda-argentina-en-medio-de-las-amenazas-de-eeuu/"
+      },
+      {
+       "id": "IP-07",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Milei aseguró que Cuba \"merece vivir en libertad\" y dijo que Argentina está para ayudar",
+       "url": "https://www.iprofesional.com/actualidad/473415-milei-aseguro-que-cuba-merece-vivir-en-libertad-y-dijo-que-argentina-esta-para-ayudar"
+      },
+      {
+       "id": "IB-11",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "En medio de las tensiones con Cuba, Milei volverá a viajar a EEUU para participar de una cena con Trump y otros líderes latinoamericanos",
+       "url": "https://www.infobae.com/politica/2026/12/28/en-medio-de-las-tensiones-con-cuba-javier-milei-volvera-a-viajar-a-los-estados-unidos-para-participar-de-una-cena-del-escudo-de-las-americas/"
+      }
+     ],
+     "url": "https://www.infobae.com/estados-unidos/2026/12/28/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
+     "imagen": "https://www.infobae.com/resizer/v2/HJKKRQP2HJBE3M2PUNZETCBNE4.JPG?auth=627eab88f51f0fd831d7683d6e77810ef9baf69534f668e61aa00142321bd6c9&smart=true&width=900&height=691",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "07:05",
+     "autor": "Carlos Eduardo Martínez, Sebastián Bruno Martinez",
+     "titulo_original": "EN VIVO: Donald Trump dijo que el régimen cubano se contactó tras la operación en La Habana: “Quieren hablar”"
+    },
+    {
+     "id": "CL-24",
+     "titulo": "Díaz-Canel advierte que Cuba \"no teme\" una guerra con Estados Unidos",
+     "resumen": "El presidente cubano dijo que su país defenderá la soberanía \"hasta las últimas consecuencias\" y calificó de injustificable una eventual agresión estadounidense. El Ministerio de Comunicaciones de Cuba había calificado el ataque como una violación del derecho internacional.",
+     "relacionadas": [
+      {
+       "id": "LN-02",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Ataque militar de EEUU: el Ministerio de Comunicaciones de Cuba lo calificó como una violación del derecho internacional",
+       "url": "https://www.lanacion.com.ar/el-mundo/ataque-militar-de-eeuu-el-ministerio-de-comunicaciones-de-cuba-lo-califico-como-una-violacion-del-nid28122026/"
+      },
+      {
+       "id": "AM-09",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "En plena tensión con EEUU, Javier Milei cargó contra Cuba y aseguró: \"Merece vivir en libertad\"",
+       "url": "https://www.ambito.com/politica/en-plena-tension-eeuu-javier-milei-cargo-contra-cuba-y-aseguro-merece-vivir-libertad-n6360067"
+      }
+     ],
+     "url": "https://www.clarin.com/mundo/queremos-guerra-tememos-advertencia-diaz-canel-escalada-estadounidense-cuba_0_K8VYe4pIpH.html",
+     "imagen": "https://www.clarin.com/img/2026/03/16/2RZHF-ruP_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "18:41",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "\"No queremos la guerra, pero no la tememos\": la advertencia de Díaz Canel ante la escalada estadounidense contra Cuba"
+    },
+    {
+     "id": "AM-10",
+     "titulo": "Caricom se ofrece como mediador entre Cuba y Estados Unidos",
+     "resumen": "El bloque regional propuso abrir un canal de diálogo entre Washington y La Habana para evitar una confrontación militar mayor, aliviar la situación humanitaria y reducir el impacto de la crisis en el Caribe.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/mundo/caricom-se-ofrecio-como-mediador-cuba-y-eeuu-el-aumento-las-tensiones-n6360060",
+     "imagen": "https://media.ambito.com/p/a2e715a534ae88d0cf27770ddc53714d/adjuntos/239/imagenes/043/843/0043843251/eeuu-cuba.jpeg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "19:38",
+     "autor": "",
+     "titulo_original": "Caricom se ofreció como mediador entre Cuba y EEUU ante el aumento de las tensiones"
+    },
+    {
+     "id": "IB-22",
+     "titulo": "el primer ministro israelí ordena crear un equipo contra la violencia tras las protestas en Tel Aviv",
+     "resumen": "Gadi Eisenkot dispuso un grupo de trabajo, a cargo del viceprimer ministro Yoram Cohen, después de que una manifestación convocada por el ex premier Benjamin Netanyahu derivara en enfrentamientos con la policía que dejaron 31 agentes heridos y un centenar de detenidos. El nuevo gobierno, que asumió el 10 de diciembre, prometió \"tolerancia cero\" con la violencia.",
+     "relacionadas": [
+      {
+       "id": "LN-24",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Eisenkot promete mano dura tras los disturbios en las protestas convocadas por Netanyahu",
+       "url": "https://www.lanacion.com.ar/el-mundo/eisenkot-promete-mano-dura-tras-los-disturbios-en-las-protestas-convocadas-por-netanyahu-nid27122026/"
+      },
+      {
+       "id": "CL-26",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "El nuevo primer ministro de Israel prometió \"tolerancia cero\" con los violentos durante las protestas a favor de Netanyahu",
+       "url": "https://www.clarin.com/mundo/nuevo-primer-ministro-israel-prometio-tolerancia-cero-violentos-protestas-favor-netanyahu_0_jCUpPwxFwM.html"
+      }
+     ],
+     "url": "https://www.infobae.com/america/mundo/2026/12/28/eisenkot-ordeno-crear-un-equipo-interministerial-contra-la-violencia-tras-los-disturbios-en-las-protestas-contra-su-gobierno-en-israel/",
+     "imagen": "https://www.infobae.com/resizer/v2/6STCSMJGEBHADIGPBULQ5OPWIY.JPG?auth=f65bc9612735638e4da6215c075bc2f693adb2a1ab96b72327199caa857cc479&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "02:46",
+     "autor": "",
+     "titulo_original": "Eisenkot ordenó crear un equipo interministerial contra la violencia tras los disturbios en las protestas contra su gobierno en Israel"
+    },
+    {
+     "id": "LN-23",
+     "titulo": "al menos 21 personas mueren aplastadas en una estampida en un concierto en Camerún",
+     "resumen": "El hecho ocurrió cuando miles de personas intentaban ingresar a un recital del artista franco-congoleño Tiakola en Yaundé. Las autoridades locales reportaron además una treintena de heridos.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/el-mundo/tragedia-en-camerun-estaban-por-entrar-a-un-concierto-hubo-una-estampida-y-al-menos-21-personas-nid27122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/2KSDAYKBV5GH3BBVEQ6TZ2PCBQ.JPG?auth=eea2dc6c0f231895ec010bb2018b21a7452c4af3278e7a43e1b0b5b14de0498a&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "16:25",
+     "autor": "",
+     "titulo_original": "Tragedia en Camerún: estaban por entrar a un concierto, hubo una estampida y al menos 21 personas fallecieron aplastadas"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Europa y geopolítica",
+   "intro": "Le Grand Continent dedica su cobertura al ataque de Estados Unidos contra Cuba y a los riesgos de una escalada bélica mayor.",
+   "notas": [
+    {
+     "id": "GC-01",
+     "titulo": "¿operación limitada o inicio de una guerra mayor? Le Grand Continent analiza el ataque a Cuba",
+     "resumen": "La revista describe el bombardeo estadounidense contra el puerto de La Habana como una operación presentada como preventiva y ya concluida, pero advierte que Trump amenazó con una respuesta \"mucho más potente y severa\" ante cualquier represalia. El análisis pone el foco en las reservas expresadas por sectores dentro de la propia administración estadounidense.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/12/28/estados-unidos-acaban-de-atacar-cuba/",
+     "imagen": null,
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "05:37",
+     "autor": "Ramona Bloj",
+     "titulo_original": "Los Estados Unidos de Donald Trump acaban de atacar a Cuba"
+    },
+    {
+     "id": "GC-02",
+     "titulo": "un informe secreto de RAND Corporation concluye que la Fuerza Aérea de Estados Unidos no está lista para una guerra de gran escala",
+     "resumen": "El estudio, encargado por el Mando de Combate Aéreo y revelado por The New York Times, analiza los primeros 40 días de la guerra contra Irán y concluye que los procesos de combate actuales han demostrado ser incapaces de sostener operaciones de gran envergadura. Le Grand Continent advierte que, sin esas mejoras, Estados Unidos no estaría en condiciones de librar un conflicto de magnitud contra China.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/12/28/lectura-resultados-informe-secreto-rand-corporation-guerra-iran/",
+     "imagen": null,
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "04:06",
+     "autor": "Ramona Bloj",
+     "titulo_original": "Una lectura inmediata de los resultados del informe secreto de la RAND Corporation sobre la guerra en Irán"
+    },
+    {
+     "id": "GC-03",
+     "titulo": "por qué cuesta creer en una guerra cuyos indicios se multiplican",
+     "resumen": "La revista entrevista a un historiador especializado en los orígenes de la Primera Guerra Mundial para analizar los mecanismos de negación social frente a señales crecientes de conflicto. El análisis conecta esa reflexión histórica con el clima de tensión internacional actual, de Cuba a Oriente Medio.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/12/27/por-que-creemos-que-es-imposible-guerra-indicios-se-multiplican/",
+     "imagen": "https://legrandcontinent.eu/es/wp-content/uploads/sites/2/2026/12/03-blindspot-15-02-2-125x87.jpg",
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "15:11",
+     "autor": "Ramona Bloj",
+     "titulo_original": "¿Por qué creemos que es imposible una guerra cuyos indicios se multiplican?"
+    }
+   ],
+   "id": "europa-y-geopolitica"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "CL-11",
+     "titulo": "Leo Ponzio cuenta cómo reconstruyó el vínculo entre River y sus hinchas",
+     "resumen": "El entrenador, que renovó su contrato hasta 2028 tras ganar dos títulos en una semana, habló de la influencia de Marcelo Gallardo y de los desafíos que tendrá el equipo en 2027.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/leo-ponzio-intimo-devolverle-alegria-river-miedo_0_4bjExcFvx9.html",
+     "imagen": "https://www.clarin.com/img/2026/12/26/IygKmsK7U_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "04:01",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Leo Ponzio, íntimo, tras devolverle la alegría a River: \"No le tenía miedo a nada\""
+    },
+    {
+     "id": "CL-23",
+     "titulo": "arranca el mercado de pases con River y Boca mirando a Brasil y San Lorenzo condicionado por sus deudas",
+     "resumen": "Ponzio y Arruabarrena buscan sumar jerarquía sin desarmar los planteles que terminaron 2026 con títulos, mientras Racing e Independiente se reinventan bajo Guillermo Barros Schelotto y Gustavo Álvarez. En Boedo, las inhibiciones de San Lorenzo condicionan cualquier movimiento.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/mercado-pases-grandes-river-boca-modo-brasil-racing-independiente-reinventan-san-lorenzo-pelea-deudas_0_O77NjglWPf.html",
+     "imagen": "https://www.clarin.com/img/2026/12/24/I60QFoqat_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "18:52",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El mercado de pases de los cinco grandes: River y Boca en modo Brasil, Racing e Independiente se reinventan y San Lorenzo pelea contra sus deudas"
+    },
+    {
+     "id": "LN-17",
+     "titulo": "Messi, Boca y River tienen fuerte presencia en los Globe Soccer Awards de Dubai",
+     "resumen": "El rosarino compite por el premio al mejor futbolista del mundo tras haber llevado a la selección argentina hasta la final del Mundial 2026, mientras Nicolás Paz y Emiliano Martínez también están nominados en sus categorías. Boca y River compiten además en una categoría de clubes que se estrena este año.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/de-messi-a-boca-y-river-la-fuerte-presencia-argentina-en-los-globe-soccer-awards-nid27122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/BW3P6TDQ6ZBQJC3SW6PS67RIWU.JPG?auth=516bbd64e3570089d789b122f0253f3cbd9bb86d1ef2e1e7ddbdddfaab07ff0f&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:11",
+     "autor": "",
+     "titulo_original": "De Messi a Boca y River: la fuerte presencia argentina en los Globe Soccer Awards"
+    },
+    {
+     "id": "CL-09",
+     "titulo": "Cristiano Ronaldo está a ocho goles de los mil, con una ventaja de 55 sobre Messi",
+     "resumen": "El delantero del Al Nassr, de 41 años, comenzará 2027 cerca de esa marca histórica, en medio de un conflictivo retiro de la selección de Portugal.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/cristiano-ronaldo-goles-mil-carrera-messi-portugues-punto-ganar_0_K7lBQuRLvC.html",
+     "imagen": "https://www.clarin.com/img/2026/11/20/ISkDQCm60_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "06:01",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Cristiano Ronaldo, a ocho goles de los mil: la carrera con Messi que el portugués está a punto de ganar"
+    },
+    {
+     "id": "CL-19",
+     "titulo": "Max Verstappen reveló que estuvo cerca de retirarse de la Fórmula 1",
+     "resumen": "El neerlandés contó que evaluó durante varios meses dejar la categoría e incluso frenó la renovación de su contrato con Red Bull, por su desencanto con el reglamento técnico vigente. El regreso de los motores V8 en 2030 le devolvió el entusiasmo.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/max-verstappen-revelo-cerca-retirarse-formula-1-confesion-familia-motivos-hicieron-dudar_0_w0pamRPq0m.html",
+     "imagen": "https://www.clarin.com/img/2026/12/27/iCnsg_P8p_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "19:41",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Max Verstappen reveló que estuvo cerca de retirarse de la Fórmula 1: la confesión a su familia y los motivos que lo hicieron dudar"
+    },
+    {
+     "id": "LN-22",
+     "titulo": "el TC 2027 ya tiene su cronograma completo de 15 fechas",
+     "resumen": "El Turismo Carretera arrancará el 14 de febrero en el autódromo de Rosario y cerrará el 12 de diciembre, cuando se conozca al campeón. El calendario incluye paradas en El Calafate, Viedma y Río Cuarto, entre otras sedes.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/automovilismo/tc-2027-este-es-el-cronograma-de-todas-las-fechas-de-la-proxima-temporada-nid27122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/7TXPDKAOZRG7NHHNQGOHRF6AKU.JPG?auth=a1f302fac346da0b7fb72f1ce2f6994230c3d58475d26b1fba3a1d0427118da6&smart=true&width=900&height=562",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "16:30",
+     "autor": "",
+     "titulo_original": "TC 2027: este es el cronograma de todas las fechas de la próxima temporada"
+    },
+    {
+     "id": "CL-16",
+     "titulo": "el Chapa Retegui reveló que atraviesa un cáncer",
+     "resumen": "El histórico entrenador de Los Leones y Las Leonas, de 57 años, contó su diagnóstico y habló de su participación en un Ironman en Estados Unidos y del casamiento de su hija Micaela.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/conmovedora-revelacion-chapa-retegui-oro-olimpico-carrera-importante-vida_0_CKV6iH1cGL.html",
+     "imagen": "https://www.clarin.com/img/2026/12/27/W0mAztqZW_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "20:22",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "La conmovedora revelación del Chapa Retegui: del oro olímpico a la carrera más importante de su vida"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "LN-13",
+     "titulo": "Comodoro Rivadavia se perfila como una escala ideal para recorrer la Patagonia costera",
+     "resumen": "La ciudad chubutense, a orillas del golfo San Jorge, ofrece navegación entre toninas y lobos marinos, kayak, stand up paddle y visitas a Rocas Coloradas. El destino combina atractivos naturales con la historia petrolera de la zona, fundada en 1901.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/salud/verano-2027-una-escala-ideal-en-la-ruta-3-para-los-que-recorren-la-patagonia-costera-nid26122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/NLGLXQXEBFAOJHX2Z5RENYFYHU.JPG?auth=123f6892b7820e7232e2bfca50319ebdc16fd96dec75394686c1b1ca68cafccb&smart=true&width=900&height=505",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "06:00",
+     "autor": "Gabriela Vigo",
+     "titulo_original": "Verano 2027: una escala ideal en la ruta 3 para los que recorren la Patagonia costera"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "CL-21",
+     "titulo": "ya son más de 18.000 los evacuados por las inundaciones en Formosa, Chaco y Corrientes",
+     "resumen": "El río Paraná comenzó a estabilizarse, aunque el río Paraguay sigue creciendo. Por primera vez desde que se desató el fenómeno de El Niño, funcionarios nacionales visitaron las zonas afectadas; en Chaco continúa la búsqueda de una mujer y dos niños desaparecidos.",
+     "relacionadas": [
+      {
+       "id": "IB-13",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Buscan a una mujer y dos niños en Chaco que desaparecieron en medio de la crecida del río",
+       "url": "https://www.infobae.com/sociedad/2026/12/28/buscan-a-una-mujer-y-dos-ninos-en-chaco-que-desaparecieron-en-medio-de-la-crecida-del-rio/"
+      }
+     ],
+     "url": "https://www.clarin.com/sociedad/18000-personas-evacuadas-inundaciones-formosa-chaco-corrientes-gobierno_0_hQ4jRkX1ss.html",
+     "imagen": "https://www.clarin.com/img/2026/12/26/etbPHiovsr_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "19:28",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Hay más de 18.000 personas evacuadas por las inundaciones en Formosa, Chaco y Corrientes, según el Gobierno"
+    },
+    {
+     "id": "LN-21",
+     "titulo": "confirman un segundo caso de hantavirus en Neuquén en una semana",
+     "resumen": "El Ministerio de Salud provincial reportó un nuevo caso en un hombre de 45 años internado en Zapala, tras uno anterior registrado en San Martín de los Andes. Las muestras fueron enviadas para su análisis de laboratorio.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/sociedad/alerta-en-neuquen-confirman-un-segundo-caso-de-hantavirus-en-apenas-una-semana-nid27122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/BLWKKHU5JJAEJAHDFPWVDCKLRY.jfif?auth=5af1be899905052f9058e9c3171f1108830fd10902f6f278834b46e40cf4fb74&smart=true&width=606&height=330",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "16:36",
+     "autor": "Paz García Pastormerlo",
+     "titulo_original": "Alerta en Neuquén: confirman un segundo caso de hantavirus en apenas una semana"
+    },
+    {
+     "id": "LN-26",
+     "titulo": "el tren Mitre a Tigre suspende su servicio por 37 días durante el verano",
+     "resumen": "La interrupción regirá desde el 4 de enero hasta el 9 de febrero por obras de renovación integral de la infraestructura ferroviaria en el corredor Retiro-Tigre. Trenes Argentinos explicó que los trabajos requieren ventanas continuas que no pueden ejecutarse de noche ni los fines de semana.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/sociedad/el-tren-mitre-a-tigre-vuelve-a-suspender-sus-servicios-en-el-verano-cuantos-dias-estara-interrumpido-nid27122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/AU7R4D2NHNC4DNWOMUZNIQJRA4.jpg?auth=a3455edca230197603b959502b004d217f73c1610ff59c9dea569f5ef0d973c1&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "15:51",
+     "autor": "",
+     "titulo_original": "El tren Mitre a Tigre vuelve a suspender sus servicios en el verano: cuántos días estará interrumpido y cuándo reanuda su funcionamiento"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buen día. Este es el resumen de la mañana del lunes 28 de diciembre. La noticia que domina el día es el ataque militar de Estados Unidos contra instalaciones en Cuba, que escala la tensión en la región justo cuando el Gobierno argentino respalda la posición de Washington. En el plano local, las inundaciones en el Litoral ya superan los dieciocho mil evacuados, mientras la inflación de diciembre se perfila moderada y el consumo masivo sigue retrocediendo. En el deporte, el mercado de pases del fútbol argentino arrancó con fuerza y River confirmó la continuidad de Leo Ponzio como entrenador hasta dos mil veintiocho. En cuanto a los números del día, el dólar oficial cerró ayer en mil seiscientos cincuenta y cinco pesos para la venta, el dólar blue operó esta mañana en mil setecientos cinco pesos, el riesgo país se ubica en torno a los setecientos noventa y un puntos básicos y el oro cotiza por encima de los tres mil seiscientos dólares la onza. A eso se suma que los bonos ajustados por CER fueron la mejor inversión en pesos del año, con una ganancia del treinta y cinco por ciento, muy por encima del dólar. En política, aparecieron carteles sin sello partidario en las rutas bonaerenses con la consigna Kicillof presidente, algo de lo que el gobernador se despegó públicamente. El peronismo, mientras tanto, termina el año sin resolver cómo definirá su liderazgo ni las candidaturas para la elección de dos mil veintisiete, con una discusión sobre las re reelecciones de intendentes que quedó para febrero. El jefe de Gabinete, Diego Santilli, confirmó que será candidato a gobernador bonaerense por La Libertad Avanza y definió a Patricia Bullrich como la socia política del presidente. También hubo un cruce entre el senador Mariano Recalde, que propuso que el subte porteño sea gratuito, y el jefe de Gobierno Jorge Macri, que rechazó la idea. Según La Nación, el Reino Unido evita confirmar qué represalias prepara contra la Argentina por la ley Malvinas, pese a trascendidos sobre un posible embargo de bienes o un bloqueo al ingreso al Tratado Transpacífico. Y los damnificados por el caso de la criptomoneda Libra sumaron las declaraciones del presidente Milei como prueba nueva en su intento de llegar a la Corte Suprema. En economía, las consultoras privadas proyectan que la inflación de diciembre se ubicará entre uno coma cinco y uno coma nueve por ciento, después del uno coma cinco por ciento de noviembre, lo que dejaría el año prácticamente en línea con dos mil veinticinco. El Gobierno confirmó que no usará el swap con China para afrontar el vencimiento de deuda del nueve de enero, que ronda los cuatro mil cuatrocientos millones de dólares, y espera en cambio desembolsos de la CAF y de Fonplata. De cara a dos mil veintisiete, el presidente Milei habla de un muro de ciento veinte mil millones de dólares para contener el tipo de cambio, aunque persisten las dudas sobre la actividad económica real; para una empresa, ese esquema busca dar previsibilidad cambiaria, pero el nivel de actividad seguirá siendo la gran incógnita para planificar ventas. En el plano internacional, Wall Street retomó el rally bursátil gracias a la tregua comercial entre Estados Unidos y China, aunque persisten dudas sobre la Reserva Federal y las inversiones en inteligencia artificial. En negocios y empresas, el frigorífico santafesino Paladini, que ya va por su cuarta generación familiar, evalúa salir de compras después de expandirse con una inversión de treinta millones de dólares. El Banco Interamericano de Desarrollo aprobó sesenta millones de dólares adicionales para modernizar el sistema aduanero argentino, calificado de arcaico por el sector privado. Desde la CAF, su vicepresidente Christian Asinelli explicó los detalles del crédito exprés que el organismo le dio a la Argentina y el plan para financiar a las pymes. El crédito bancario al agro alcanzó un récord de ocho coma tres billones de pesos, con la mayor dolarización en veinticinco años, según la Bolsa de Comercio de Rosario. Y AXION renovó la estética de toda su red de estaciones de servicio, con una primera estación piloto en Palermo. En impuestos y normativa, los salarios no logran repuntar y el Gobierno enfrenta una difícil negociación de paritarias para dos mil veintisiete, con cinco de cada diez categorías laborales relevadas por Ámbito cerrando el año con pérdida de poder adquisitivo. ARCA actualizó los montos del Régimen Penal Tributario y de las multas formales para el año que viene, y confirmó que devolverá de forma automática una cuota a los monotributistas que pagaron con débito directo o tarjeta. También informó que se puede deducir hasta seis millones de pesos del impuesto a las Ganancias por el salario de empleadas domésticas. En la Ciudad, la AGIP fijó el plazo de la Feria Fiscal de verano. En consumo y construcción, el consumo masivo cayó seis coma siete por ciento interanual en noviembre, con los kioscos como el canal más golpeado, según la consultora NielsenIQ; para una empresa, esa retracción es una señal de alerta a la hora de planificar ventas y reposición de stock de cara al verano. Una cadena histórica de supermercados abrió un nuevo local de más de dos mil cien metros cuadrados. El INDEC publicará esta semana tres informes clave sobre la evolución del consumo correspondientes a octubre. Y en Punta del Este se vendieron ochenta departamentos en menos de tres semanas, en una zona que concentra inversiones inmobiliarias millonarias. En el mundo, Estados Unidos atacó con treinta y dos bombas una instalación militar y un astillero naval en el puerto de La Habana, en una operación que el presidente Donald Trump calificó de éxito total y con la que, según dijo, se destruyó el programa de drones de ataque cubano. Trump aseguró después que el régimen cubano se contactó para hablar, aunque advirtió que responderá ante cualquier represalia. El presidente Miguel Díaz Canel respondió que Cuba no teme una guerra y que defenderá su soberanía hasta las últimas consecuencias. El bloque regional Caricom se ofreció como mediador entre Washington y La Habana. El presidente Milei respaldó la posición de Estados Unidos y viajará esta semana a una cena con Trump en Mar a Lago. En Israel, el primer ministro Gadi Eisenkot ordenó crear un equipo contra la violencia después de que una protesta convocada por el ex primer ministro Benjamin Netanyahu dejara treinta y un policías heridos y un centenar de detenidos. Y en Camerún, al menos veintiuna personas murieron aplastadas en una estampida durante un concierto en Yaundé. Le Grand Continent analiza si el ataque a Cuba es una operación limitada o el comienzo de una guerra mayor, y advierte sobre la amenaza de Trump de una respuesta aún más dura. La revista también difunde un informe secreto de la RAND Corporation que concluye que la Fuerza Aérea de Estados Unidos no está en condiciones de sostener una guerra de gran escala, a partir del análisis de los primeros cuarenta días del conflicto con Irán. Y reflexiona, junto a un historiador especialista en la Primera Guerra Mundial, sobre por qué cuesta creer en una guerra cuyos indicios se multiplican. En deportes, Leo Ponzio, que renovó su contrato como entrenador de River hasta dos mil veintiocho, contó cómo reconstruyó el vínculo entre el plantel y los hinchas tras ganar dos títulos en una semana. El mercado de pases arrancó fuerte: River y Boca miran al fútbol brasileño, Racing e Independiente se reinventan y San Lorenzo sigue condicionado por sus deudas. Lionel Messi, Boca y River tienen fuerte presencia en los Globe Soccer Awards de Dubai. Cristiano Ronaldo está a ocho goles de los mil, con una ventaja de cincuenta y cinco tantos sobre Messi. Max Verstappen reveló que estuvo cerca de retirarse de la Fórmula uno por su desencanto con el reglamento técnico actual. El Turismo Carretera ya tiene el cronograma completo de la temporada dos mil veintisiete, con inicio el catorce de febrero en Rosario. Y el entrenador Carlos Retegui, el Chapa, reveló que atraviesa un cáncer. Para cerrar, una recomendación de turismo: Comodoro Rivadavia, a orillas del golfo San Jorge en Chubut, se perfila como una escala ideal para recorrer la Patagonia costera, con navegación entre toninas y lobos marinos, kayak y visitas a Rocas Coloradas. Eso fue todo por ahora. La próxima edición sale al mediodía.",
+ "notas_del_editor": "No aparecieron novedades de Franco Colapinto ni de Club Atlético Tigre en el material de esta corrida, por lo que no se los menciona.",
+ "slug": "2026-12-28-manana",
+ "generado_ba": "28/12/2026 10:15"
+}
