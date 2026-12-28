@@ -1,0 +1,700 @@
+{
+ "fecha": "2026-12-28",
+ "edicion": "tarde",
+ "titulo": "Trump da detalles del ataque a Cuba y los mercados argentinos cierran en baja",
+ "apertura": "Donald Trump reveló que se lanzaron 32 bombas sobre instalaciones militares en La Habana sin recibir respuesta cubana, mientras una investigación detectó apuestas sospechosas en mercados de predicción minutos antes del ataque y Ucrania trasladó en secreto piezas de museo ante la guerra con Rusia. En la Argentina, el Merval cerró con una baja de 1,93% y el oro perforó los US$ 3.600, en una rueda marcada por la tensión internacional, mientras el Gobierno extendió beneficios fiscales a las importaciones y avanzan distintas negociaciones políticas y judiciales. En el deporte, Franco Colapinto deslumbró en el Festival de Goodwood y Leandro Paredes habló de la eliminación de Brasil del Mundial.",
+ "claves": [
+  "Trump reveló que se lanzaron 32 bombas sobre La Habana sin recibir respuesta militar cubana; crecen las versiones sobre apuestas sospechosas en Polymarket previas al ataque.",
+  "El Merval cerró con una baja de 1,93% y el oro perforó los US$ 3.600, en medio de la tensión internacional por Cuba.",
+  "El Gobierno negocia con el gobernador de Chubut que La Libertad Avanza no compita por la gobernación en marzo, a cambio de su respaldo a Milei en octubre.",
+  "ARCA extendió hasta junio de 2027 la exclusión de percepciones de IVA y Ganancias para la importación de bienes de primera necesidad.",
+  "La Corte falló en 467 causas contra el cobro de Ganancias a jubilados en situación de vulnerabilidad.",
+  "La cobertura cambiaria de los privados ya superó los US$ 19.700 millones, por encima de las compras del BCRA.",
+  "Franco Colapinto deslumbró con un show en el Festival de Goodwood, a bordo de un Lotus de Fórmula 1 de 2012.",
+  "Continúa la búsqueda de un joven de 22 años que cayó al río Luján durante una fiesta en Tigre."
+ ],
+ "cifras": [
+  {
+   "nombre": "Índice Merval, cierre",
+   "valor": "93.456,58 puntos",
+   "variacion": "-1,93%",
+   "fuente": "IB-04"
+  },
+  {
+   "nombre": "Petróleo brent",
+   "valor": "US$ 90,15",
+   "variacion": "-0,72%",
+   "fuente": "IB-08"
+  },
+  {
+   "nombre": "Cobertura cambiaria del sector privado",
+   "valor": "US$ 19.797 millones",
+   "fuente": "CR-05"
+  },
+  {
+   "nombre": "Presión tributaria proyectada 2027",
+   "valor": "21,70% del PBI",
+   "fuente": "CR-17"
+  },
+  {
+   "nombre": "Bitcoin",
+   "valor": "US$ 48.000",
+   "variacion": "-3%",
+   "fuente": "AM-12"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "CL-13",
+     "titulo": "fuerte polémica en Mendoza por un proyecto que restringe el acceso a la información pública",
+     "resumen": "El radicalismo provincial votó dividido: los seguidores del gobernador Alfredo Cornejo apoyaron la iniciativa junto a legisladores libertarios, mientras el sector del diputado Luis Petri la rechazó junto al peronismo y el PRO. El proyecto, que ya tuvo media sanción en Diputados, fue cuestionado por ADEPA y FOPEA por limitar la transparencia. El tratamiento en el Senado está previsto para febrero.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/fuerte-polemica-proyecto-ley-restringe-acceso-informacion-publica-mendoza_0_GpKXtwU7eF.html",
+     "imagen": "https://www.clarin.com/img/2026/09/23/0KF60HtAN_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "13:51",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Fuerte polémica por un proyecto de ley que restringe el acceso a la información pública en Mendoza"
+    },
+    {
+     "id": "LN-09",
+     "titulo": "el intendente de San Isidro impulsa una investigación contra Posse por viviendas inconclusas",
+     "resumen": "El juez federal Sebastián Ramos citó a declaración indagatoria a exfuncionarios municipales que se desempeñaron bajo el mandato de Gustavo Posse, en una causa impulsada por el actual intendente Ramón Lanús por presunto fraude en un plan de 250 viviendas iniciado en tiempos del kirchnerismo nacional. La municipalidad pidió además que se convoque a declarar al propio Posse, a quien Lanús derrotó en una interna de Juntos por el Cambio en 2023.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/san-isidro-el-intendente-lanus-impulsa-una-investigacion-contra-posse-por-viviendas-inconclusas-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/PR6RJQRSO5BBBHGTL6NORP5MFA.png?auth=3332d9711411ec3a54a627943839ebb86a93b6f1f8a2b161ab890b8f68d1d06a&smart=true&width=900&height=624",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:50",
+     "autor": "",
+     "titulo_original": "San Isidro: el intendente Lanús impulsa una investigación contra Posse por viviendas inconclusas"
+    },
+    {
+     "id": "LN-19",
+     "titulo": "piden el juicio político del juez federal de Campana por el manejo del caso AFA",
+     "resumen": "La abogada María Eugenia Talerico, ex vicepresidenta de la Unidad de Información Financiera, pidió el juicio político por mal desempeño del juez Adrián González Charvay y del camarista Alberto Lugones por su actuación en la causa que investiga el presunto desvío de fondos y lavado de activos en la AFA. La denuncia describe una secuencia de decisiones que permitió trasladar la causa a una jurisdicción sin competencia, donde quedó casi paralizada durante once meses.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/piden-el-juicio-politico-del-juez-federal-de-campana-por-el-manejo-del-caso-afa-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/JJIIBOZ4IBA6PLQY2Z7SITWIAI.jpg?auth=32ecc30ac02cf637f1e6edb0295c1e87a55a00b5b63ea1820619392676454e7a&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "15:06",
+     "autor": "",
+     "titulo_original": "Piden el juicio político del juez federal de Campana por el manejo del caso AFA"
+    },
+    {
+     "id": "IB-19",
+     "titulo": "la CGT se reúne mañana con el Gobierno y reclamará \"paritarias libres\"",
+     "resumen": "La central obrera, con el triunvirato de Jorge Sola, Cristian Jerónimo y Octavio Argüello, se reunirá este martes con la ministra de Capital Humano, Sandra Pettovello, en el primer encuentro oficial desde que La Libertad Avanza llegó al poder hace tres años. La agenda de diez puntos incluye la pérdida de fuentes de trabajo, el cierre de empresas, la ley de cabotaje y el financiamiento de las obras sociales.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/12/28/la-cgt-se-reune-manana-con-el-gobierno-reclamaran-paritarias-libres-y-una-mesa-de-dialogo-permanente/",
+     "imagen": "https://www.infobae.com/resizer/v2/3FPVMKPFIJDLDPKAKWJ42FIWTY.jpg?auth=20eeb5dc3d269bda64007165bcccec43e1bd8ead3acbfdbd66d625f655a18b88&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "15:49",
+     "autor": "Andrés Klipphan",
+     "titulo_original": "La CGT se reúne mañana con el Gobierno: reclamarán “paritarias libres” y una “mesa de diálogo permanente”"
+    },
+    {
+     "id": "IB-20",
+     "titulo": "el Gobierno negocia con Torres que La Libertad Avanza no compita por la gobernación de Chubut",
+     "resumen": "El acuerdo contempla que el espacio libertario no presente candidato propio en las elecciones provinciales del 21 de marzo, a cambio del respaldo del gobernador Ignacio Torres a la reelección de Milei en octubre de 2027. Las negociaciones reúnen al jefe de Gabinete Diego Santilli, a Karina Milei y a los Menem, y toman como antecedente el acuerdo alcanzado en Neuquén.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/12/28/el-gobierno-y-torres-negocian-un-acuerdo-para-que-la-libertad-avanza-no-compita-por-la-gobernacion-de-chubut/",
+     "imagen": "https://www.infobae.com/resizer/v2/2QS7H74Z7ZAJNPJSB2J2N7GN5E.jpg?auth=a57c1b085f55bcad8e328604e6ea05baf24014f2211b88571258915d22a1cd69&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "15:43",
+     "autor": "Facundo Chaves",
+     "titulo_original": "El Gobierno y Torres negocian un acuerdo para que La Libertad Avanza no compita por la gobernación de Chubut"
+    },
+    {
+     "id": "IB-23",
+     "titulo": "el juez Rafecas indagará a 13 represores por el secuestro de menores en Atlético, Banco y Olimpo",
+     "resumen": "La causa investiga lo ocurrido con 26 niños y adolescentes mantenidos cautivos en esos tres centros clandestinos de detención durante la última dictadura. Las indagatorias se realizarán entre el 16 de febrero y el 5 de marzo de 2027, a partir de una denuncia del fiscal Carlos Rivolo y de la Procuraduría de Crímenes contra la Humanidad.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/12/28/el-juez-rafecas-indagara-a-13-represores-por-el-secuestro-y-cautiverio-de-menores-en-atletico-banco-y-olimpo/",
+     "imagen": "https://www.infobae.com/resizer/v2/C4QO6XNMHVFNTM7V74PXCRLC2M.jpg?auth=5d79d435922d5a43bb56b10074de5bf854a6ae1e80cfdb3d291e5adf01ad36ad&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "15:28",
+     "autor": "Karina Poritzker",
+     "titulo_original": "El juez Rafecas indagará a 13 represores por el secuestro y cautiverio de menores en Atlético, Banco y Olimpo"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "CR-01",
+     "titulo": "el oro perfora los 3.600 dólares y vive su peor año desde 2013",
+     "resumen": "El metal precioso cayó más de 1% este lunes y perforó la barrera de los 3.600 dólares por onza, con los futuros de febrero en 3.604,97 dólares. El activo acumula una pérdida superior al 16% en 2026 y de casi 36% desde sus máximos históricos de enero, presionado por las expectativas de un mayor endurecimiento monetario en Estados Unidos.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/el-oro-perfora-los-us-3600-y-vive-su-peor-ano-desde-2013-como-impacta-en-reservas-conviene-comprar/",
+     "imagen": "https://www.cronista.com/resizer/v2/BPWGDU2WBZHA3JWWHMX7VNU5HY.jpg?auth=b0ce6f056e5e30c1b2a16b170fabf7df55d5a064d0fce6b363d0988d5e1e6cbb&smart=true&width=600&height=400",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "17:48",
+     "autor": "Pilar Wolffelt",
+     "titulo_original": "El oro perfora los u$s 3600 y vive su peor año desde 2013: el impacto en el BCRA y si conviene comprar"
+    },
+    {
+     "id": "IB-04",
+     "titulo": "la Bolsa de Buenos Aires cerró con una baja de 1,93%",
+     "resumen": "El índice Merval cerró en 93.456,58 unidades, con todas las líderes en terreno negativo; los mayores descensos fueron para Telecom Argentina (-8,9%) y Cresud (-4,1%). En el mercado oficial de cambios, el dólar se mantuvo en 1.655 pesos para la venta en el Banco Nación.",
+     "relacionadas": [
+      {
+       "id": "IB-15",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Las acciones y los bonos argentinos operan con bajas, en una rueda pendiente de la renovada tensión internacional por Cuba",
+       "url": "https://www.infobae.com/economia/2026/12/28/las-acciones-y-los-bonos-argentinos-operan-con-leves-bajas-en-una-rueda-pendiente-de-la-renovada-tension-internacional-por-cuba/"
+      }
+     ],
+     "url": "https://www.infobae.com/america/agencias/2026/12/28/la-bolsa-de-buenos-aires-cierra-con-una-bajada-del-193/",
+     "imagen": null,
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "18:01",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "La Bolsa de Buenos Aires cierra con una bajada del 1,93 %"
+    },
+    {
+     "id": "CR-06",
+     "titulo": "Wall Street cambia de favoritos: las acciones de valor destronan a las tecnológicas",
+     "resumen": "El índice Russell 1000 Value trepó 21,8% en el año, mientras el Russell 1000 Growth cayó 4,5%, la mayor ventaja de las acciones de valor sobre las de crecimiento desde el año 2000. Los temores a una desaceleración de la inteligencia artificial y la suba de tasas de interés frenaron el rally tecnológico que dominaba Wall Street.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/financial-times/wall-street-cambia-de-favoritos-las-acciones-que-destronaron-a-las-tecnologicas/",
+     "imagen": "https://www.cronista.com/resizer/v2/SR3AQWDIIZF5HGVOANCIXWDVDA.png?auth=339b30606aaf5276dcbf0d9f5e8422a1046b329fb985df30a86eae068baf9c10&smart=true&width=900&height=601",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "17:13",
+     "autor": "Emily Herbert",
+     "titulo_original": "Wall Street cambia de favoritos: las acciones que destronaron a las tecnológicas"
+    },
+    {
+     "id": "CR-05",
+     "titulo": "la cobertura cambiaria de los privados ya superó las compras récord del BCRA",
+     "resumen": "La compra de activos vinculados al tipo de cambio por parte del sector privado alcanzó los 19.797 millones de dólares, cerca del 37% de las reservas brutas del Banco Central, según un informe de la consultora LCG. En el último mes se compraron 1.006 millones de dólares, de los cuales 847 millones fueron títulos dólar linked, mientras las compras de dólares del BCRA se desaceleraron en noviembre. Para una empresa: una mayor dolarización de carteras privadas puede tensionar el acceso a divisas para pagos de importaciones.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/dolar-la-cobertura-cambiaria-de-privados-ya-supero-las-compras-record-del-bcra/",
+     "imagen": "https://www.cronista.com/resizer/v2/67Y7V5GKDFGTNHFJUHFBYUC6ZA.jpg?auth=2e6ba4e4553208a8a247627e687d18e6789b5fdc47143e01d9844f83dd674da0&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "17:17",
+     "autor": "Leandro Dario",
+     "titulo_original": "Dólar: la cobertura cambiaria de privados ya superó las compras récord del BCRA"
+    },
+    {
+     "id": "CR-08",
+     "titulo": "un informe de la City identifica seis factores que moverán el dólar y el riesgo país en 2027",
+     "resumen": "El riesgo país ya se duplicó desde julio y un bróker argentino anticipa que la presión electoral sobre el dólar y los activos locales podría manifestarse mucho antes de las elecciones de octubre. El informe sostiene que la prima de riesgo dependerá, sobre todo, de que se despeje la incertidumbre política del año electoral.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/un-peso-pesado-de-la-city-marco-los-seis-factores-que-pueden-mover-el-dolar-y-el-riesgo-pais-en-2027/",
+     "imagen": "https://www.cronista.com/resizer/v2/ZEFSDYDAGVCNTNCYRP6SBDYJPA.jpeg?auth=2b84ab4aeb0c918f1fc318e63bc55cc104e102f6bac4a9d6d8810689d6296b48&smart=true&width=900&height=599",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "16:59",
+     "autor": "Audiencias Member",
+     "titulo_original": "Un titán de la City marcó los seis factores que pueden mover el dólar y el riesgo país en 2027"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "IP-05",
+     "titulo": "nuevo RIGI por casi 400 millones de dólares para un oleoducto clave de Vaca Muerta",
+     "resumen": "El Comité Evaluador aprobó el ingreso al régimen de incentivo de un oleoducto de 207 kilómetros entre Neuquén y Río Negro, que sumará capacidad de despacho hacia el VMOS y los puertos de exportación de petróleo.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/energia/473538-nuevo-rigi-por-casi-400-millones-dolares-en-obra-clave-para-exportar-petroleo-de-vaca-muerta",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2022/10/544000.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "16:40",
+     "autor": "",
+     "titulo_original": "Nuevo RIGI por casi u$s400 millones en obra clave para exportar petróleo de Vaca Muerta"
+    },
+    {
+     "id": "CR-13",
+     "titulo": "los nuevos dueños de las estaciones Shell importan un cargamento de crudo brasileño",
+     "resumen": "Mercuria Energy Group, que rebautizará la red como Signar, acordó la compra de unos 350.000 barriles de petróleo pesado brasileño que llegará a principios de febrero y se procesará en la refinería de Dock Sud, en Avellaneda. Es la primera importación de este tipo desde 2018, en momentos en que cae la extracción de crudo convencional en el país.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/los-nuevos-duenos-de-las-estaciones-shell-reactivan-una-refineria-y-traen-un-cargamento-de-crudo-importado/",
+     "imagen": "https://www.cronista.com/resizer/v2/DKPN3DPZMFH6BMUDTIYZ3XYEDA.png?auth=6cc78ce265c96c91f8d2aa29fd4f2194ddb585c6d2be9de116ea6151410ff91f&smart=true&width=900&height=525",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "16:11",
+     "autor": "Equipo Negocios",
+     "titulo_original": "Los nuevos dueños de las estaciones Shell traen un cargamento de crudo importado para su refinería"
+    },
+    {
+     "id": "IP-21",
+     "titulo": "hackearon a la empresa que distribuye medicamentos a 10.500 farmacias argentinas",
+     "resumen": "La firma suspendió sus servicios digitales tras detectar el ciberataque, en momentos en que abastece a más de 10.500 farmacias en todo el país.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/473521-hackearon-a-empresa-drogueria-del-sud-que-vende-remedios-a-10000-farmacias-en-argentina",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/630901.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "14:22",
+     "autor": "",
+     "titulo_original": "Hackearon a la empresa que vende remedios a 10.000 farmacias en Argentina"
+    },
+    {
+     "id": "CR-11",
+     "titulo": "Brasil pierde terreno en el Mercosur mientras avanzan China y Estados Unidos",
+     "resumen": "En once meses, Brasil perdió más de 2.500 millones de dólares en ventas de vehículos y autopartes a la Argentina, mientras China gana terreno como proveedor industrial del bloque y Estados Unidos como destino de exportaciones de recursos naturales, según un relevamiento del economista Federico Kisza, de Analytica. El cambio en la dinámica comercial anticipa uno de los grandes interrogantes sobre la futura estructura productiva de la región.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/el-comercio-exterior-que-deja-2026-un-nuevo-mapa-de-socios-y-viejos-desafios-industriales/",
+     "imagen": "https://www.cronista.com/resizer/v2/IKJN37X77FGQNI2PKY77NSPPLM.jpg?auth=55a3031c95e81fb8a446cd28ffb1003b0a683d4a4e4b9c166b7dbdbeb340e922&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "16:15",
+     "autor": "Belén Ehuletche",
+     "titulo_original": "Golpe al corazón del Mercosur: el negocio millonario que perdió Brasil mientras avanzan China y EE.UU."
+    },
+    {
+     "id": "CR-09",
+     "titulo": "Los Grobo Agropecuaria gana tiempo hasta mayo para convencer a más de 1.000 acreedores",
+     "resumen": "La Justicia Comercial extendió hasta el 31 de mayo el período de exclusividad para que la empresa y su controlada Agrofina reestructuren su deuda en el marco de sus concursos preventivos, que originalmente vencía el 16 de febrero. La audiencia informativa quedó fijada para el 24 de ese mes; entre las opciones en danza figura una quita del 85% para los acreedores.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/respiro-para-un-peso-pesado-del-campo-tiene-hasta-mayo-para-convencer-a-mas-de-1000-acreedores/",
+     "imagen": "https://www.cronista.com/resizer/v2/D77W33VVMZANLNZL7HYRIJVQNA.jpg?auth=fef315080c541477f49cad31dd1cd77d56e7e2f8eb4a6d71308814dcb42357ce&smart=true&width=900&height=513",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "16:56",
+     "autor": "Juana Posbeyikian",
+     "titulo_original": "Respiro para un peso pesado del campo: tiene hasta mayo para convencer a más de 1000 acreedores"
+    },
+    {
+     "id": "CR-22",
+     "titulo": "demorar la compra de equipos de tecnología puede costarle a las empresas argentinas hasta 10% más",
+     "resumen": "La expansión de la inteligencia artificial y los centros de datos disparó los precios del hardware a escala global y redujo la vigencia de las cotizaciones, según explicó un gerente de tecnología de Kingston para América Latina. Durante 2026 las memorias RAM subieron más de 100% y las unidades de estado sólido entre 70% y 80%, mientras las notebooks llegaron a encarecerse hasta 50% a principios de año antes de estabilizarse. Para una empresa: demorar una orden de compra de equipamiento se convirtió en un costo financiero adicional a tener en cuenta.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/infotechnology/gadgets/precio-del-hardware-demorar-la-compra-de-equipos-puede-costarles-a-las-empresas-argentinas-hasta-un-10-mas/",
+     "imagen": "https://www.cronista.com/resizer/v2/DR7CPM356ZGJZAOKGISCCRR4IU.jpg?auth=737e7ee359915e666d483fadfd8ffdc4387dc7c88dcae32c5acc92050f0a1d33&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "14:38",
+     "autor": "Sebastián De Toma",
+     "titulo_original": "Precio del hardware: demorar la compra de equipos puede costarles a las empresas argentinas hasta un 10% más"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Impuestos, laboral y normativa",
+   "notas": [
+    {
+     "id": "IP-16",
+     "titulo": "la Corte falló en 467 causas contra el cobro de Ganancias a jubilados",
+     "resumen": "El máximo tribunal consideró insuficientes las reformas al impuesto a las Ganancias de 2021 y 2024 para proteger a los jubilados en situación de vulnerabilidad.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/impuestos/473530-ganancias-sobre-jubilaciones-la-corte-rechazo-el-cobro-en-467-causas",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpeg/2026/12/633461.jpeg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "15:29",
+     "autor": "",
+     "titulo_original": "Ganancias sobre jubilaciones: la Corte falló en 467 causas contra el cobro del impuesto"
+    },
+    {
+     "id": "CR-19",
+     "titulo": "el Gobierno extiende hasta junio un beneficio fiscal clave para las importaciones",
+     "resumen": "A través de la Resolución General 5943/2026, ARCA prorrogó hasta el 30 de junio de 2027 la exclusión de los regímenes de percepción de IVA y Ganancias para la importación de bienes de primera necesidad e insumos productivos. Para una empresa: la continuidad del beneficio reduce el costo financiero de esas importaciones hasta mediados de 2027.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/el-gobierno-extiende-un-beneficio-fiscal-clave-en-la-previa-electoral/",
+     "imagen": "https://www.cronista.com/resizer/v2/T7UACINMDFHUFCDONEDSRNMXOA.jpg?auth=524bcad1f624c8a3750150abb5f4b2d0c3393a5c860488aa89c22c15797d541d&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "15:00",
+     "autor": "Equipo Economía",
+     "titulo_original": "El Gobierno extiende un beneficio fiscal clave en la previa electoral"
+    },
+    {
+     "id": "CR-17",
+     "titulo": "habrá mayor presión tributaria en 2027: cuáles son los impuestos que más subirían",
+     "resumen": "Una proyección de la Oficina de Presupuesto del Congreso estima que la presión tributaria pasará de 21,06% a 21,70% del PBI el año próximo, el mayor incremento desde 2012 si se excluye 2020. La carga impositiva, sin contar aportes y contribuciones a la Seguridad Social, subirá de 15,80% a 16,63% del PBI, mientras la Seguridad Social bajará levemente. Para una empresa: el aumento proyectado de la presión tributaria es un factor a considerar en la planificación fiscal de 2027.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/habra-mayor-presion-tributaria-para-2027-de-cuanto-sera-y-que-impuestos-subiran/",
+     "imagen": "https://www.cronista.com/resizer/v2/GZLBVKAYKFBXPD7VNZYV5WM6SU.png?auth=907ad2c3d7546719cc63e490a7114d63ca9e1a20e652a413c2dc6ea025b41b82&smart=true&width=900&height=509",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "15:28",
+     "autor": "Audiencias Member",
+     "titulo_original": "Habrá mayor presión tributaria en 2027: de cuánto será y qué impuestos subirían más"
+    }
+   ],
+   "id": "impuestos-laboral-y-normativa"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "notas": [
+    {
+     "id": "CR-12",
+     "titulo": "sin repunte: el consumo en supermercados y mayoristas volvió a caer en octubre",
+     "resumen": "Según el INDEC, la facturación a precios constantes cayó 2,2% en los supermercados y 4,9% en los autoservicios mayoristas frente a octubre de 2025, con bajas acumuladas cercanas a 2,8% en los primeros diez meses del año. En la medición desestacionalizada, los supermercados mostraron una suba mensual de 0,6%, mientras el segmento mayorista cedió 0,7%. Para una empresa minorista: la recuperación del consumo masivo sigue siendo gradual.",
+     "relacionadas": [
+      {
+       "id": "AM-03",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Las ventas en supermercados cortaron en octubre una racha de 4 bajas al hilo, pero en mayoristas volvieron a caer",
+       "url": "https://www.ambito.com/economia/las-ventas-supermercados-cortaron-octubre-una-racha-4-bajas-al-hilo-pero-mayoristas-volvieron-caer-n6360387"
+      },
+      {
+       "id": "IP-01",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Ventas en supermercados tuvieron un leve rebote mensual, pero siguen por debajo de 2025",
+       "url": "https://www.iprofesional.com/economia/473547-ventas-en-supermercados-tuvieron-un-leve-rebote-mensual-pero-siguen-por-debajo-de-2025"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/sin-repunte-el-consumo-en-supermercados-y-mayoristas-anoto-otra-caida-interanual-en-octubre/",
+     "imagen": "https://www.cronista.com/resizer/v2/W6DADKXPJFE3VCTBK4QMECJI5M.jpg?auth=c21ed0c5ad51bfbe87ef210e052fdd5a9084ae9ebb712d7c929753d536ff0ed6&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "16:13",
+     "autor": "Equipo Mesa Web",
+     "titulo_original": "Sin repunte: el consumo en supermercados y mayoristas anotó otra caída interanual en octubre"
+    },
+    {
+     "id": "CR-04",
+     "titulo": "el ex hotel Enjoy de Punta del Este se reconvierte en shopping y departamentos de lujo",
+     "resumen": "El grupo brasileño JHSF, que compró el predio frente a la Playa Mansa por 160 millones de dólares, prepara las primeras aperturas en el ex Conrad con un shopping de unas 50 marcas, un hotel Fasano y edificios residenciales. La compañía estima que las ventas de los departamentos y dúplex, de entre 250 y 1.200 metros cuadrados, alcanzarán los 1.500 millones de dólares.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/el-ex-hotel-estrella-de-punta-del-este-se-reconvierte-en-shopping-y-departamentos-de-lujo-con-u-540-millones/",
+     "imagen": "https://www.cronista.com/resizer/v2/22AYAMHRLZE2DEV76323KFQUVE.jpg?auth=4a8dc6c9d2171acdf1034197c6a06df559378dc9a85912614ad7837e350f67a0&smart=true&width=900&height=662",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "17:32",
+     "autor": "Micaela Mura",
+     "titulo_original": "El ex hotel “estrella” de Punta del Este se reconvierte en shopping y departamentos de lujo con u$s 540 millones"
+    },
+    {
+     "id": "AM-14",
+     "titulo": "alquileres de enero: cuánto aumentarán los contratos y qué puede pasar con los precios en 2027",
+     "resumen": "Los ajustes por ICL serán diferentes según la frecuencia pactada en cada contrato. La mayor disponibilidad de departamentos en la Ciudad de Buenos Aires amplía el margen de negociación, aunque los especialistas advierten que no todos los barrios presentan las mismas condiciones.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/real-estate/alquileres-enero-2027-cuanto-aumentaran-los-contratos-y-que-puede-pasar-los-precios-el-ano-n6360274",
+     "imagen": "https://media.ambito.com/p/8807ed5160981fa82c8c1dba9d9d5d6a/adjuntos/239/imagenes/043/657/0043657959/1200x675/878x770:898x790/alquileres-calculadora-propiedades.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "14:32",
+     "autor": "",
+     "titulo_original": "Alquileres en enero de 2027: cuánto aumentarán los contratos y qué puede pasar con los precios durante el año"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "LN-17",
+     "titulo": "por qué Estados Unidos atacó Cuba y qué podría pasar ahora",
+     "resumen": "El presidente Donald Trump anunció que el objetivo del ataque fue el programa ofensivo de drones y misiles de la isla, aunque no está claro si el régimen cubano cuenta con esas capacidades. Fue la tercera gran intervención militar de Estados Unidos en el año, después de la captura del venezolano Nicolás Maduro en enero y la guerra contra Irán junto con Israel.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/estados-unidos/por-que-estados-unidos-ataco-cuba-y-que-podria-pasar-ahora-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/CUFUMZLF55AYNAUB5EHT4O7DRA.JPG?auth=bb52c698b8a2e983c51ccb77d3e049d47bf5c54b1c9b2ee359e4afd7fdd604dc&smart=true&width=900&height=695",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "15:11",
+     "autor": "",
+     "titulo_original": "Por qué Estados Unidos atacó Cuba y qué podría pasar ahora"
+    },
+    {
+     "id": "LN-04",
+     "titulo": "Operación Northwood: el plan de los años sesenta para justificar una invasión a Cuba",
+     "resumen": "El documento, desclasificado recién en 1997, detalla cómo el gobierno de Dwight Eisenhower evaluó distintas opciones de ataques autoinfligidos para generar un pretexto y derrocar al castrismo a comienzos de esa década. El plan nunca se concretó, pero resurge como antecedente histórico en medio de la nueva escalada militar de Washington contra La Habana.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/lifestyle/operacion-northwood-el-documento-del-plan-que-buscaba-justificar-la-invasion-estadounidense-a-cuba-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/YCZC6NZJUFCUDFXCNDQ6YVO7FA.png?auth=575231dd856286fe21923b855925d69708b0305b93df8188116ebe267d4cc4c2&smart=true&width=816&height=610",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:53",
+     "autor": "Luján Berardi",
+     "titulo_original": "“Operación Northwood”, el documento del plan que buscaba justificar la invasión estadounidense a Cuba en plena Guerra Fría"
+    },
+    {
+     "id": "LN-07",
+     "titulo": "detectan decenas de apuestas sospechosas en Polymarket minutos antes del ataque a Cuba",
+     "resumen": "Según una investigación de la firma BETINT, 61 cuentas de creación reciente apostaron en conjunto unos 17.000 dólares a una ofensiva estadounidense contra la isla, con ganancias potenciales de alrededor de 143.000 dólares. Muchas de esas cuentas hicieron su única apuesta dentro de la hora posterior a su creación, lo que generó sospechas de un posible uso de información privilegiada.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/estados-unidos/detectan-decenas-de-apuestas-sospechosas-en-polymarket-momentos-antes-del-ataque-de-eeuu-en-cuba-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/6XVPV4XP6ZDNPO3JYF5TIODQV4.JPG?auth=ef57f1dd326a8c8f276d19e240cd66c8a9d3960019707edf1c22ba9f64cae541&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:51",
+     "autor": "",
+     "titulo_original": "Detectan decenas de apuestas sospechosas en Polymarket momentos antes del ataque de EE.UU. en Cuba"
+    },
+    {
+     "id": "LN-21",
+     "titulo": "euforia en la Pequeña Habana de Miami tras el ataque de Estados Unidos",
+     "resumen": "Multitudes de exiliados cubanos salieron a las calles del barrio antes del amanecer del lunes para celebrar la ofensiva militar de Washington contra la isla, agitando banderas cubanas y estadounidenses frente al emblemático Café Versailles.",
+     "relacionadas": [
+      {
+       "id": "IB-09",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Díaz-Canel denuncia un \"genocidio\" contra Cuba y encabeza una multitudinaria protesta en La Habana",
+       "url": "https://www.infobae.com/america/agencias/2026/12/28/diaz-canel-denuncia-un-genocidio-contra-cuba-y-encabeza-una-multitudinaria-protesta-en-la-habana/"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/estados-unidos/euforia-en-el-barrio-de-la-pequena-habana-de-miami-tras-el-ataque-de-eeuu-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/LLCWKISGYRDC3MHNTUAPJIA2VY.jpg?auth=c3dd1d9bb83bfab98525b247e6aee752df6b3e63c7801c94d6af870dde56217f&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "14:40",
+     "autor": "",
+     "titulo_original": "Euforia en el barrio de la Pequeña Habana de Miami tras el ataque de EE.UU."
+    },
+    {
+     "id": "IB-22",
+     "titulo": "en plena guerra con Rusia, Ucrania trasladó en secreto 783 obras de museo al Louvre y a Lituania e Islandia",
+     "resumen": "El operativo, desarrollado desde comienzos de diciembre bajo estricta confidencialidad, buscó resguardar piezas del Museo Nacional de Arte, dibujos de Taras Shevchenko y obras del Museo Khanenko ante los bombardeos rusos, que ya dañaron o destruyeron más de 4.950 sitios e instituciones culturales en el país.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/cultura/2026/12/28/en-medio-de-la-guerra-con-rusia-ucrania-traslada-en-secreto-783-obras-de-museo-al-louvre-y-a-instituciones-de-lituania-e-islandia/",
+     "imagen": "https://www.infobae.com/resizer/v2/C5PQJ3PBLFA5TF7Z2TRCDKRRKA.jpg?auth=90b8249609d0c86e9bcbc8b67bacbed2e7396ec7406c2b03d663b6eacfc5ed90&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "15:35",
+     "autor": "Celeste Sawczuk",
+     "titulo_original": "En medio de la guerra con Rusia, Ucrania traslada en secreto 783 obras de museo al Louvre y a instituciones de Lituania e Islandia"
+    },
+    {
+     "id": "CL-10",
+     "titulo": "los ataques de Trump a Cuba son vistos como una trampa de la Guerra Fría",
+     "resumen": "Un análisis de Clarín sostiene que la remoción de un régimen incómodo nunca fue, históricamente, una buena receta para Estados Unidos, y que el resultado de ese tipo de intervenciones terminó siendo peor que lo esperado. El texto advierte que el gobierno de Trump enfrenta ahora ese mismo dilema con la ofensiva contra La Habana.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/mundo/ataques-donald-trump-cuba-trampa-guerra-fria_0_q1SluSgkUO.html",
+     "imagen": "https://www.clarin.com/img/2026/12/28/Lp1rpizdL_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "15:30",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Los ataques de Donald Trump a Cuba son una trampa de la Guerra Fría"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Europa y geopolítica",
+   "intro": "Le Grand Continent publicó hoy una sola nota, ajena al conflicto con Cuba: la última entrega de su serie de entrevistas a los candidatos presidenciales franceses.",
+   "notas": [
+    {
+     "id": "GC-01",
+     "titulo": "cómo David Lisnard quiere presidir Francia",
+     "resumen": "En el último episodio de su serie de entrevistas presidenciales, Le Grand Continent dialogó en profundidad con el alcalde de Cannes y candidato de Nouvelle Énergie sobre su concepción del Estado, del derecho y del poder presidencial, de cara a las elecciones francesas de 2027. La entrevista se suma a las ya realizadas a Marine Le Pen, Édouard Philippe, Bruno Retailleau, Raphaël Glucksmann y Jean-Luc Mélenchon.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/12/28/como-david-lisnard-quiere-presidir-francia/",
+     "imagen": "https://legrandcontinent.eu/es/wp-content/uploads/sites/2/2026/12/MC_010-125x94.jpg",
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "14:14",
+     "autor": "Ramona Bloj",
+     "titulo_original": "Cómo David Lisnard quiere presidir Francia. Entrevista exclusiva"
+    }
+   ],
+   "id": "europa-y-geopolitica"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "LN-14",
+     "titulo": "Boxing Day en el rugby francés: Pau sigue como líder y regresa Juan Cruz Mallía",
+     "resumen": "En la decimotercera fecha del Top 14, el Pau confirmó su liderazgo con varios argentinos en sus filas, mientras el cordobés Juan Cruz Mallía volvió a jugar tras el esguince de rodilla que sufrió en noviembre con Los Pumas ante Irlanda.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/rugby/boxing-day-en-el-rugby-un-regreso-importante-y-varios-argentinos-en-accion-en-europa-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/R4X6CJRMXNCJZBA66EULTXBDZE.JPG?auth=0e21339a8c139cdb4867d33f6f9696f4842e08a17e8505e06702fc23be08f10e&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "15:22",
+     "autor": "Nicolás Casanova",
+     "titulo_original": "Boxing Day en el rugby: un regreso importante y varios argentinos en acción en Europa"
+    },
+    {
+     "id": "LN-22",
+     "titulo": "Recopa Sudamericana: confirmada la fecha del partido entre Boca y Palmeiras",
+     "resumen": "Los campeones de la Copa Sudamericana y la Libertadores 2026 se enfrentarán en la Recopa 2027: la ida se jugará el 18 de febrero en la Argentina y la revancha, el 24 de ese mes en Brasil, ambas a las 21.30. El ganador sucederá a Lanús, campeón de la edición anterior tras vencer a Flamengo por penales.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/recopa-sudamericana-cuando-es-el-partido-entre-boca-y-palmeiras-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/HJCTT6343VFSJPFDMGFPPP57XI.jpg?auth=af00e2ffb04d4445914911baa54baf067b9b21cc115360cf73852e3e10317b74&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "14:36",
+     "autor": "",
+     "titulo_original": "Recopa Sudamericana: cuándo es el partido entre Boca y Palmeiras"
+    },
+    {
+     "id": "LN-20",
+     "titulo": "Clarence Seedorf denuncia los prejuicios contra los técnicos negros en el fútbol europeo",
+     "resumen": "El ex mediocampista, hoy DT de Corinthians, afirmó que \"mientras los blancos no hagan suya esta batalla\" contra la discriminación, \"no llegaremos lejos\". Contó que tras ganar la Champions League con el Milan tuvo que esperar dos años para conseguir un nuevo trabajo, en China.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/clarence-seedorf-y-los-prejuicios-contra-los-tecnicos-negros-mientras-los-blancos-no-hagan-suya-esta-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/YQHY4WYCNVHL3EKBVFRSYSO34Y.jpg?auth=d2bc611f4151636ae4f88221f60c1688239c00c122e66a83b35e3374af028b64&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "14:47",
+     "autor": "",
+     "titulo_original": "Clarence Seedorf y los prejuicios contra los técnicos negros: “Mientras los blancos no hagan suya esta batalla, no llegaremos lejos”"
+    },
+    {
+     "id": "IB-11",
+     "titulo": "el Dibu Martínez entrenó con guantes por primera vez en Estados Unidos y avanza en su recuperación",
+     "resumen": "El arquero de la Selección, de 33 años, se entrenó con una protección especial en el dedo anular tras la fractura sufrida en la final de la Europa League con el Aston Villa. En la misma práctica, Nico Paz entrenó diferenciado en el gimnasio y Nicolás Tagliafico inició su recuperación de un desgarro.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2026/06/12/el-gesto-de-dolor-del-dibu-martinez-el-abrazo-entre-dos-figuras-y-los-ausentes-las-perlitas-de-la-practica-de-la-seleccion/",
+     "imagen": "https://www.infobae.com/resizer/v2/D37BX74EYNA7TNEZ3JI5GIRBDE.png?auth=3a247c07c69788e75ae8a1254b4c5b59612b9a0d33d9cb30205e23b41fae11fd&smart=true&width=900&height=502",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "16:57",
+     "autor": "",
+     "titulo_original": "El gesto de dolor del Dibu Martínez, el abrazo entre dos figuras y los ausentes: las perlitas de la práctica de la Selección"
+    },
+    {
+     "id": "IB-12",
+     "titulo": "Franco Colapinto deslumbró con un show en el Festival de Goodwood",
+     "resumen": "El piloto argentino de Alpine cerró la edición 2026 del Festival de la Velocidad de Goodwood a bordo de un Lotus E20 de la temporada 2012 de Fórmula 1, el mismo auto que ya había manejado en abril en las calles de Buenos Aires. Completó dos ascensos por la colina de 1,86 kilómetros y realizó un trompo que desató la ovación del público, ante una sorpresa del jefe de Williams que lo emocionó.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2026/07/12/show-de-colapinto-en-el-festival-de-la-velocidad-de-goodwood-de-la-frase-sobre-su-futuro-a-encender-la-previa-de-argentina-inglaterra/",
+     "imagen": "https://www.infobae.com/resizer/v2/BRJGK4U7TJFKTFFJAJ5KL3YYXM.png?auth=07c0f063ef9a51198449c30fe8768efe8aab43f56740171419fb3cc117e1285b&smart=true&width=900&height=502",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "16:54",
+     "autor": "Darío Coronel",
+     "titulo_original": "Show de Colapinto en el Festival de Goodwood: el dato clave sobre su futuro y la frase que encendió la previa de Argentina-Inglaterra"
+    },
+    {
+     "id": "IB-14",
+     "titulo": "Leandro Paredes habló de la eliminación de Brasil del Mundial y tuvo un mensaje para Neymar",
+     "resumen": "El mediocampista de la Selección se refirió a la temprana caída de Brasil ante Noruega en los octavos de final, en la previa del cruce de Argentina contra Egipto por la misma instancia del Mundial 2026.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2026/07/06/hace-ruido-la-sentencia-de-leandro-paredes-sobre-la-eliminacion-de-brasil-del-mundial-y-su-mensaje-para-neymar/",
+     "imagen": "https://www.infobae.com/resizer/v2/UK7LXEM4Q5E3TEGXCDKVGRMWJA.jpg?auth=ae544fb2263082f61417c0b4c3daf4f2375d5630551a6b0aa2f163ea9d91b53c&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "16:51",
+     "autor": "",
+     "titulo_original": "“Hace ruido”: la sentencia de Leandro Paredes sobre la eliminación de Brasil del Mundial y su mensaje para Neymar"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "CR-18",
+     "titulo": "Bariloche prepara su temporada de verano 2027 entre lagos, montañas y eventos",
+     "resumen": "La ciudad rionegrina, a unos 1.600 kilómetros de Buenos Aires, ofrece en esta época del año cerros verdes, lagos de tonos turquesa y playas de agua fría para descansar o hacer deportes. La temporada llega después de un enero con 79% de ocupación hotelera promedio, con picos más altos en fechas de alta demanda.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/clase/break/bariloche-2027-cuanto-cuesta-viajar-y-que-actividades-se-pueden-hacer-entre-lagos-montanas-y-eventos/",
+     "imagen": "https://www.cronista.com/resizer/v2/ZKNOSVZ4LFHIXONHWKAHRO52VA.jpg?auth=beab0d34f9bccb76f3ab47259f106b23239eedf5437026657cf4bd8d658de48c&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "15:27",
+     "autor": "Equipo Audiencias Argentina",
+     "titulo_original": "Bariloche 2027: cuánto cuesta viajar y qué actividades se pueden hacer entre lagos, montañas y eventos"
+    },
+    {
+     "id": "IB-26",
+     "titulo": "turismo nocturno y rutas multidestino cambian los hábitos de viaje en El Salvador",
+     "resumen": "El Instituto Salvadoreño de Turismo amplió los horarios en parques durante diciembre y promueve una oferta que combina naturaleza, playas, patrimonio urbano y actividades nocturnas, con el Centro Histórico de San Salvador como uno de los puntos que concentra la transformación.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/el-salvador/2026/12/28/turismo-nocturno-y-rutas-multidestino-el-cambio-en-los-habitos-de-viaje-dentro-de-el-salvador/",
+     "imagen": "https://www.infobae.com/resizer/v2/NRVW623DM5HATHXK2KULZAAOKE.jpg?auth=107da8e8ed0b9bde6745fc70fed7ee8a5121a586ed90a7776737e0db7903423b&smart=true&width=900&height=561",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "13:13",
+     "autor": "Abigail Parada",
+     "titulo_original": "Turismo nocturno y rutas multidestino: el cambio en los hábitos de viaje dentro de El Salvador"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "LN-10",
+     "titulo": "buscan a un joven de 22 años que cayó al río Luján durante una fiesta en Tigre",
+     "resumen": "Facundo Herrera cayó al agua desde el yate Maharani mientras participaba de un festejo de fin de año, en una zona entre San Fernando y Tigre. La Prefectura Naval mantiene un operativo de rastrillaje desde la madrugada sin resultados positivos hasta el momento.",
+     "relacionadas": [
+      {
+       "id": "CL-12",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Desesperada búsqueda de Facundo Herrera, un joven de 22 años que cayó al río en Tigre durante una fiesta en un barco",
+       "url": "https://www.clarin.com/sociedad/desesperada-busqueda-facundo-herrera-joven-22-anos-cayo-rio-tigre-fiesta-barco_0_hzVNPwKYwn.html"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/seguridad/que-se-sabe-del-joven-que-cayo-al-rio-lujan-durante-una-fiesta-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/BR6UPLYUGJFT5BHRUA7BEZQROY.png?auth=aff574841588ca637de31c365e2af4ee87a613dd73d79547d8d3652ab159bdd3&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:50",
+     "autor": "",
+     "titulo_original": "Qué se sabe del joven que cayó al río Luján durante una fiesta"
+    },
+    {
+     "id": "AM-10",
+     "titulo": "condenaron a 10 años de prisión a Felicitas Alvite, \"La Toretto\", que seguirá con arresto domiciliario",
+     "resumen": "El Tribunal Oral en lo Criminal N°2 de La Plata consideró por unanimidad que la joven fue responsable del homicidio simple con dolo eventual de Walter Armand, el motociclista que murió atropellado en abril de 2024, y le impuso además 10 años de inhabilitación para conducir. Su amiga Valentina Velázquez recibió tres años de prisión en suspenso; el hermano de la víctima cuestionó el pedido de disculpas de la condenada.",
+     "relacionadas": [
+      {
+       "id": "IB-18",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "“La única víctima fue mi hermano”: la reacción de la familia de Walter Armand tras la condena a “La Toretto”",
+       "url": "https://www.infobae.com/sociedad/policiales/2026/12/28/la-unica-victima-fue-mi-hermano-la-reaccion-de-la-familia-de-walter-armand-tras-la-condena-a-la-toretto/"
+      },
+      {
+       "id": "IP-20",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Caso La Toretto: prisión domiciliaria y 10 años de condena por homicidio con dolo eventual",
+       "url": "https://www.iprofesional.com/legales/473523-caso-la-toretto-10-anos-de-prision-domiciliaria-por-homicidio-con-dolo-eventual"
+      }
+     ],
+     "url": "https://www.ambito.com/informacion-general/juicio-la-toretto-este-lunes-se-conocera-el-veredicto-la-muerte-walter-armand-n6360072",
+     "imagen": "https://media.ambito.com/p/4afd21bc029a2f61c1e3db423d4a9adb/adjuntos/239/imagenes/043/857/0043857861/1200x675/587x139:607x159/felicitas-alvite-walter-armand.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "14:57",
+     "autor": "",
+     "titulo_original": "Condenaron a 10 años de prisión a Felicitas Alvite, \"La Toretto\", pero continuará con arresto domiciliario"
+    },
+    {
+     "id": "LN-24",
+     "titulo": "PAMI dejará de usar troqueles físicos en las farmacias desde enero de 2027",
+     "resumen": "El instituto de jubilados y pensionados implementará mecanismos digitales para registrar las solicitudes de medicamentos, aunque el sistema tradicional convivirá con el nuevo durante la transición. Según PAMI, los afiliados mantienen garantizada la cobertura de medicamentos durante el cambio.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/sociedad/que-cambios-aplicara-pami-para-el-retiro-de-medicamentos-a-partir-de-enero-de-2027-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/5OYOZWFD7FE3VCLYI5EPBW5R3M.jpg?auth=471014f09052c76c234b81f5e96526ac0f90ebec578ae5a3a466affcc8657122&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "14:29",
+     "autor": "",
+     "titulo_original": "Chau troqueles en farmacias: estos son los cambios aplicará PAMI para el retiro de medicamentos a partir de enero de 2027"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buenas tardes. Este es el resumen de la tarde del lunes 28 de diciembre. Estados Unidos dio nuevos detalles del ataque militar contra Cuba, mientras una investigación detectó apuestas sospechosas en mercados de predicción minutos antes de la ofensiva y Ucrania trasladó en secreto piezas de museo ante la guerra con Rusia. En la Argentina, los mercados cerraron en baja por la tensión internacional y el Gobierno avanza en varias negociaciones políticas y judiciales. En cuanto a los números del día, el índice Merval cerró con una caída de uno coma noventa y tres por ciento, en noventa y tres mil cuatrocientos cincuenta y seis puntos. El petróleo brent bajó cero coma setenta y dos por ciento, hasta noventa dólares con quince centavos. El bitcoin retrocedió más de tres por ciento, hasta los cuarenta y ocho mil dólares. La cobertura cambiaria del sector privado ya superó los diecinueve mil setecientos dólares, por encima de las compras de dólares del Banco Central. Y una proyección del Congreso estima que la presión tributaria subirá a veintiuno coma setenta por ciento del producto bruto interno en dos mil veintisiete.\n\nEn política, en Mendoza se desató una fuerte polémica por un proyecto que restringe el acceso a la información pública: el radicalismo provincial votó dividido, con los seguidores del gobernador Alfredo Cornejo a favor junto a los libertarios, y el sector del diputado Luis Petri en contra junto al peronismo y el PRO; el tratamiento en el Senado quedó para febrero. En San Isidro, el intendente Ramón Lanús impulsa una investigación contra su antecesor Gustavo Posse por un plan de doscientas cincuenta viviendas que nunca se completó. La abogada María Eugenia Talerico pidió el juicio político de un juez y un camarista por su manejo de la causa que investiga el desvío de fondos de la AFA. La CGT se reunirá mañana con la ministra Sandra Pettovello con un reclamo de diez puntos, en el primer encuentro oficial desde que asumió el Gobierno. El oficialismo negocia con el gobernador de Chubut, Ignacio Torres, que La Libertad Avanza no presente candidato propio a la gobernación en marzo, a cambio de su apoyo a la reelección de Milei en octubre. Y el juez Daniel Rafecas indagará a trece represores por el secuestro de veintiséis niños y adolescentes en los centros clandestinos Atlético, Banco y Olimpo durante la última dictadura.\n\nEn economía y mercados, el oro perforó la barrera de los tres mil seiscientos dólares la onza y transita su peor año desde dos mil trece, presionado por las expectativas de una política monetaria más dura en Estados Unidos. La Bolsa de Buenos Aires cerró con la baja ya mencionada, golpeada por acciones como Telecom Argentina y Cresud. En Wall Street, las acciones de valor le sacaron ventaja a las tecnológicas por primera vez desde el año dos mil, en medio de dudas sobre el rally de la inteligencia artificial. Y un informe de una consultora porteña anticipa que la presión electoral sobre el dólar y el riesgo país podría manifestarse mucho antes de las elecciones de octubre.\n\nEn negocios y empresas, el Comité Evaluador del RIGI aprobó un nuevo proyecto de casi cuatrocientos millones de dólares para un oleoducto de doscientos siete kilómetros entre Neuquén y Río Negro, clave para la exportación de petróleo de Vaca Muerta. Los nuevos dueños de las estaciones Shell, que pasarán a llamarse Signar, importarán un cargamento de crudo brasileño para la refinería de Dock Sud, la primera operación de este tipo desde dos mil dieciocho. Una empresa que distribuye medicamentos a más de diez mil quinientas farmacias argentinas sufrió un ciberataque y debió suspender sus servicios digitales. Brasil perdió más de dos mil quinientos millones de dólares en ventas de autos y autopartes a la Argentina en once meses, mientras China gana terreno como proveedor industrial del Mercosur. La empresa Los Grobo Agropecuaria ganó tiempo hasta mayo para negociar con más de mil acreedores en su concurso preventivo. Y para una empresa, demorar la compra de equipos de tecnología puede salir hasta diez por ciento más caro, porque la inteligencia artificial disparó los precios del hardware a escala global.\n\nEn impuestos y normativa, la Corte Suprema falló en cuatrocientas sesenta y siete causas contra el cobro del impuesto a las Ganancias a jubilados en situación de vulnerabilidad. El Gobierno extendió hasta junio de dos mil veintisiete la exclusión de las percepciones de IVA y Ganancias para la importación de bienes de primera necesidad e insumos productivos, lo que para una empresa reduce el costo financiero de esas operaciones. Y una proyección oficial anticipa que la presión tributaria aumentará el año próximo, el mayor incremento desde dos mil doce si se excluye la pandemia.\n\nEn consumo y construcción, las ventas en supermercados y autoservicios mayoristas volvieron a caer en octubre frente a un año atrás, según el INDEC, aunque en la medición mensual desestacionalizada los supermercados mostraron una leve mejora; para una empresa minorista, la recuperación del consumo masivo sigue siendo gradual. El grupo brasileño JHSF avanza con la reconversión del ex hotel Enjoy de Punta del Este en un shopping y departamentos de lujo, con una inversión de quinientos cuarenta millones de dólares. Y los alquileres de enero tendrán ajustes distintos según la frecuencia pactada en los contratos, en un contexto de mayor disponibilidad de departamentos en la Ciudad de Buenos Aires.\n\nEn el mundo, Donald Trump dio detalles del ataque contra Cuba y afirmó que se lanzaron treinta y dos bombas sobre instalaciones militares en La Habana sin recibir respuesta, con el objetivo de destruir un programa ofensivo de drones y misiles cubano, aunque no quedó claro si el régimen realmente contaba con esas capacidades. Se trata de la tercera gran intervención militar de Estados Unidos en el año, después de la captura del venezolano Nicolás Maduro en enero y la guerra contra Irán junto a Israel. Trascendió además la llamada Operación Northwood, un plan de los años sesenta que buscaba justificar con ataques autoinfligidos una invasión a Cuba y que recién se desclasificó en mil novecientos noventa y siete. Una investigación de la firma BETINT detectó que sesenta y una cuentas de creación reciente en la plataforma Polymarket apostaron en conjunto unos diecisiete mil dólares a una ofensiva estadounidense contra la isla, con ganancias potenciales de ciento cuarenta y tres mil dólares, lo que generó sospechas de uso de información privilegiada. En Miami, multitudes de exiliados cubanos celebraron la ofensiva en el barrio de la Pequeña Habana. Un análisis de Clarín advierte que los ataques de Trump a Cuba repiten una trampa histórica de la Guerra Fría, porque la remoción de regímenes incómodos nunca fue una buena receta para Estados Unidos. Y en medio de la guerra con Rusia, Ucrania trasladó en secreto setecientas ochenta y tres piezas de museo al Louvre y a instituciones de Lituania e Islandia, para resguardarlas de los bombardeos que ya dañaron miles de sitios culturales ucranianos.\n\nLe Grand Continent entrevistó en profundidad a David Lisnard, alcalde de Cannes y candidato de Nouvelle Énergie, sobre su concepción del Estado y del poder presidencial, en el último episodio de su serie dedicada a los candidatos a las elecciones francesas de dos mil veintisiete.\n\nEn deportes, en el rugby francés el Pau se mantiene como líder del Top catorce, con el regreso de Juan Cruz Mallía tras su lesión de rodilla. Ya está confirmada la fecha de la Recopa Sudamericana entre Boca y Palmeiras, con la ida el dieciocho de febrero en la Argentina y la revancha el veinticuatro en Brasil. El ex futbolista Clarence Seedorf, hoy entrenador de Corinthians, denunció los prejuicios que todavía enfrentan los técnicos negros en Europa. El arquero Emiliano Martínez entrenó con guantes por primera vez en Estados Unidos y avanza en su recuperación, mientras Nico Paz trabajó diferenciado y Nicolás Tagliafico empezó a recuperarse de un desgarro. Franco Colapinto deslumbró con un show en el Festival de Goodwood, al mando de un Lotus de Fórmula uno de dos mil doce, con el que hizo un trompo que desató la ovación del público. Y Leandro Paredes habló de la temprana eliminación de Brasil del Mundial, en la previa del cruce de la Selección contra Egipto.\n\nPara cerrar, en turismo, Bariloche prepara su temporada de verano con lagos, montañas y actividades para todos los grupos, después de un enero con setenta y nueve por ciento de ocupación hotelera promedio. Y en sociedad, continúa la búsqueda de un joven de veintidós años que cayó al río Luján durante una fiesta de fin de año en Tigre, mientras en La Plata confirmaron la condena a diez años de prisión para Felicitas Alvite, conocida como la Toretto, que seguirá cumpliendo arresto domiciliario. Eso fue todo por ahora. Mañana a las siete, la próxima edición.",
+ "notas_del_editor": "No aparecieron novedades de Club Atlético Tigre en el material de esta corrida, por lo que no se lo menciona. Le Grand Continent solo publicó una nota en esta ventana horaria, ajena al conflicto de Cuba, por lo que la sección Europa y geopolítica tiene una sola nota.",
+ "slug": "2026-12-28-tarde",
+ "generado_ba": "28/12/2026 21:14"
+}
