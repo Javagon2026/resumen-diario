@@ -1,0 +1,999 @@
+{
+ "fecha": "2026-12-29",
+ "edicion": "manana",
+ "titulo": "El ataque de EEUU a Cuba sacude los mercados y la política argentina",
+ "apertura": "El ataque militar de Estados Unidos contra Cuba domina la agenda política y económica del día: hundió a las acciones argentinas en Wall Street, mantuvo nervioso al dólar y dejó a la región sin una respuesta conjunta. En el plano doméstico, Victoria Villarruel profundizó su distanciamiento de Javier Milei a días de que el Gobierno reciba por primera vez a la CGT, mientras la última semana del año concentra vencimientos impositivos y el cierre de carteras por Bienes Personales. El consumo muestra señales mixtas, con un leve repunte en los supermercados que no alcanza a revertir diez meses de caída.",
+ "claves": [
+  "Estados Unidos atacó instalaciones militares en Cuba; Trump defendió la ofensiva y Díaz-Canel lo desafió, mientras América Latina no logró una respuesta conjunta.",
+  "El ataque hundió a las acciones argentinas hasta 9% en Wall Street y el riesgo país rozó los 800 puntos básicos.",
+  "El dólar oficial cerró estable en 1.655 pesos, pero el BCRA no compró divisas por segunda rueda y el blue subió a 1.720 pesos.",
+  "Villarruel cuestionó a Milei en su primera entrevista en dos años y medio y puso en duda su reelección.",
+  "La última semana del año concentra vencimientos impositivos en ARCA, IGJ, ARBA y AGIP, y conviene revisar la foto patrimonial para Bienes Personales antes del 31 de diciembre.",
+  "Las ventas en supermercados repuntaron 0,6% en octubre pero siguen 3,1% por debajo de mayo.",
+  "Vaca Muerta multiplicó por 22 su producción de petróleo desde 2016 y llegó a 705 mil barriles diarios.",
+  "Le Grand Continent describe el aislamiento internacional de Estados Unidos tras el ataque a Cuba."
+ ],
+ "cifras": [
+  {
+   "nombre": "Merval (en dólares)",
+   "valor": "-1,1%",
+   "fuente": "CR-16"
+  },
+  {
+   "nombre": "Dólar contado con liqui",
+   "valor": "$ 1.745",
+   "variacion": "-1%",
+   "fuente": "CR-18"
+  },
+  {
+   "nombre": "Reservas del BCRA",
+   "valor": "US$ 52.700 millones",
+   "variacion": "-US$ 219 millones",
+   "fuente": "AM-15"
+  },
+  {
+   "nombre": "Cobertura cambiaria privada",
+   "valor": "US$ 19.797 millones",
+   "fuente": "CR-22"
+  },
+  {
+   "nombre": "Producción Vaca Muerta",
+   "valor": "705.000 barriles/día",
+   "fuente": "IP-05"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "AM-01",
+     "titulo": "el Gobierno recibe a la CGT por primera vez",
+     "resumen": "El Gobierno recibirá este martes a la CGT por primera vez, en un encuentro pautado para las 12 en el despacho de la ministra de Capital Humano, Sandra Pettovello. La cita llega a días del último paro general y se presenta con \"agenda abierta\", sin temario cerrado.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/politica/cambio-politico-dias-del-ultimo-paro-el-gobierno-javier-milei-recibe-la-cgt-primera-vez-n6360460",
+     "imagen": "https://media.ambito.com/p/daf01551b0a534839122094124ec3093/adjuntos/239/imagenes/043/602/0043602634/1200x675/1249x1060:1269x1080/jorge-sola-cgt.jpeg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "07:00",
+     "autor": "",
+     "titulo_original": "¿Cambio político? A días del último paro, el Gobierno de Javier Milei recibe a la CGT por primera vez"
+    },
+    {
+     "id": "AM-11",
+     "titulo": "Villarruel cuestiona a Milei y pone en duda su reelección",
+     "resumen": "En su primera entrevista en dos años y medio, la vicepresidenta Victoria Villarruel dijo que \"la desesperanza es lo que más me duele\" y cuestionó el rumbo del Gobierno. Evitó confirmar si será candidata en 2027, descartó volver a compartir fórmula con Milei y afirmó que \"no cree en las alianzas de rodillas\", en referencia al alineamiento con Donald Trump.",
+     "relacionadas": [
+      {
+       "id": "CR-13",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "Villarruel puso en duda la reelección de Milei y advirtió sobre su alineamiento con Trump: “No creo en las alianzas de rodillas”",
+       "url": "https://www.cronista.com/economia-politica/victoria-villarruel-puso-en-duda-la-reeleccion-de-milei-y-advirtio-sobre-su-alineamiento-con-trump-no-creo-en-las-alianzas-de-rodillas/"
+      },
+      {
+       "id": "IP-08",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Villarruel desafía a Milei y levanta el perfil de cara a la campaña con guiño al peronismo",
+       "url": "https://www.iprofesional.com/politica/473572-villarruel-desafia-a-milei-y-sube-el-perfil-con-guino-al-peronismo-rumbo-a-elecciones"
+      }
+     ],
+     "url": "https://www.ambito.com/politica/victoria-villarruel-cuestiono-javier-milei-la-desesperanza-es-lo-que-mas-me-duele-n6360440",
+     "imagen": "https://media.ambito.com/p/89d9ee9a51c427d8751a7a14ee0fba54/adjuntos/239/imagenes/043/755/0043755172/1200x675/smart/victoria-villarruel.jpeg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "23:55",
+     "autor": "",
+     "titulo_original": "Victoria Villarruel cuestionó a Javier Milei: \"La desesperanza es lo que más me duele\""
+    },
+    {
+     "id": "CL-21",
+     "titulo": "un diputado de LLA Chubut denuncia presiones de Casa Rosada por la candidatura a gobernador",
+     "resumen": "El diputado César Treffinger publicó una carta en la que acusó a la conducción nacional de La Libertad Avanza de exigirle que bajara su candidatura a gobernador de Chubut para respaldar la reelección de Ignacio Torres. Según relató, a cambio le ofrecieron competir por una banca de senador y cargos en el Ejecutivo.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/cruzo-limite-prometio-cruzar-diputado-lla-chubut-publico-explosiva-carta-casa-rosada-candidatura-gobernador_0_za7pluC7hU.html",
+     "imagen": "https://www.clarin.com/img/2023/03/08/v-4OGDips_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "20:51",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "\"Se cruzó un límite que se prometió nunca cruzar\": un diputado de LLA Chubut publicó una explosiva carta porque Casa Rosada le bajó su candidatura a gobernador"
+    },
+    {
+     "id": "LN-26",
+     "titulo": "el PJ termina el año sin candidato presidencial definido y sin PASO para elegirlo",
+     "resumen": "La suspensión de las PASO nacionales obliga al peronismo a buscar un método alternativo para elegir a su candidato presidencial de cara a 2027. Las distintas vertientes del partido, encolumnadas detrás de Cristina Kirchner, Axel Kicillof y Sergio Massa, no tienen por ahora reuniones agendadas para resolverlo.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/el-pj-cierra-el-ano-sin-candidato-definido-sin-las-paso-para-decidirlo-y-con-una-carrera-bonaerense-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/YYNRZEBSZRHENO4GQP43IQGZVE.jpg?auth=afd18cc7408e501ab4590f5e566df91fe953588f0caadf60275db4706bc33a04&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:32",
+     "autor": "Javier Fuego Simondet",
+     "titulo_original": "El PJ cierra el año sin candidato definido, sin las PASO para decidirlo y con una carrera bonaerense multitudinaria"
+    },
+    {
+     "id": "LN-22",
+     "titulo": "la fiscalía pidió indagar a 79 acusados por el rulo del dólar blue, entre ellos el novio de Wanda Nara",
+     "resumen": "El fiscal federal Franco Picardi solicitó al juez Lijo indagar a 79 acusados por maniobras financieras con el \"rulo\" del dólar blue durante el gobierno de Alberto Fernández, en un dictamen de más de 500 páginas. Entre los señalados están el financista Elías Piccirillo y Martín Migueles, pareja de Wanda Nara.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/la-fiscalia-pidio-indagar-a-piccirillo-al-exnovio-de-wanda-nara-y-a-otros-77-acusados-por-las-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/4W2NTUGT6JH6VIY4SKUVBZLOXI.jpg?auth=aec99a03a76584ba81ca1dc2f78079b5ce4e4b3afee46c966b5ead694ec96c63&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "18:35",
+     "autor": "Hernán Cappiello",
+     "titulo_original": "La fiscalía pidió indagar a Piccirillo, al novio de Wanda Nara y a otros 77 acusados por el “rulo” del dólar blue"
+    },
+    {
+     "id": "CL-22",
+     "titulo": "el apoyo de Milei al ataque de EEUU a Cuba rompe seis décadas de tradición diplomática argentina",
+     "resumen": "Pese a los vaivenes desde la Revolución Cubana de 1959, nunca antes un presidente argentino había respaldado una intervención militar norteamericana en la isla como lo hizo Javier Milei tras el ataque de Estados Unidos a Cuba.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/milei-cuba-quiebre-tradicion-diplomatica-decadas_0_KZXpe9bm1Q.html",
+     "imagen": "https://www.clarin.com/img/2026/03/07/1YjS2N99u_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "20:40",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Milei y Cuba: el quiebre de una tradición diplomática de más de seis décadas"
+    },
+    {
+     "id": "LN-25",
+     "titulo": "San Isidro: el intendente Lanús avanza con una causa contra Posse por viviendas inconclusas",
+     "resumen": "El juez federal Sebastián Ramos citó a indagatoria a exfuncionarios de la gestión de Gustavo Posse por un presunto fraude en un plan de 250 viviendas de la era kirchnerista, a instancias de una investigación impulsada por el actual intendente Ramón Lanús. Ambos dirigentes compartieron el espacio de Juntos por el Cambio hasta enfrentarse en una interna en 2023.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/san-isidro-el-intendente-lanus-impulsa-una-investigacion-contra-posse-por-viviendas-inconclusas-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/PR6RJQRSO5BBBHGTL6NORP5MFA.png?auth=3332d9711411ec3a54a627943839ebb86a93b6f1f8a2b161ab890b8f68d1d06a&smart=true&width=900&height=624",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:50",
+     "autor": "",
+     "titulo_original": "San Isidro: el intendente Lanús impulsa una investigación contra Posse por viviendas inconclusas"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "CR-18",
+     "titulo": "el dólar oficial se mantuvo estable pero el BCRA no pudo comprar divisas por segunda rueda",
+     "resumen": "El dólar oficial cerró estable en 1.655 pesos para la venta, mientras el dólar blue subió 15 pesos hasta 1.720 pesos y amplió la brecha con el mayorista al 5,5%. El Banco Central no logró comprar divisas por segunda jornada consecutiva y las reservas cayeron US$219 millones, hasta ubicarse por encima de los US$52.700 millones. La cobertura cambiaria del sector privado, según la consultora LCG, ya alcanzó los US$19.797 millones y superó las compras acumuladas del BCRA en el año.",
+     "relacionadas": [
+      {
+       "id": "AM-12",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El dólar blue desafió la baja del MEP y el CCL: saltó $15 y se alejó de los $1.700",
+       "url": "https://www.ambito.com/finanzas/el-dolar-blue-desafio-la-baja-del-mep-y-el-ccl-salto-15-y-se-alejo-los-1700-n6360436"
+      },
+      {
+       "id": "AM-14",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El dólar oficial cerró en máximos nominales, los financieros cedieron hasta 1% y la brecha perforó el 7%",
+       "url": "https://www.ambito.com/finanzas/el-dolar-abre-la-ultima-semana-del-ano-la-mira-puesta-los-vencimientos-enero-n6360110"
+      },
+      {
+       "id": "AM-15",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El BCRA no compró dólares por segunda rueda al hilo y las reservas anotaron la mayor baja en casi un mes",
+       "url": "https://www.ambito.com/finanzas/el-bcra-no-compro-dolares-segunda-rueda-al-hilo-y-las-reservas-anotaron-la-mayor-baja-casi-un-mes-n6360410"
+      },
+      {
+       "id": "CR-22",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "Dólar: la cobertura cambiaria de privados ya superó las compras récord del BCRA",
+       "url": "https://www.cronista.com/finanzas-mercados/dolar-la-cobertura-cambiaria-de-privados-ya-supero-las-compras-record-del-bcra/"
+      }
+     ],
+     "url": "https://www.cronista.com/finanzas-mercados/bcra-no-pudo-sumar-pero-el-dolar-mantuvo-la-tendencia-que-solo-se-altero-en-el-mercado-blue/",
+     "imagen": "https://www.cronista.com/resizer/v2/RKTC2U5GYFFFFKVVKYNO6AFPQY.jpg?auth=2ebf52636803fe439a9a3759c2e495981e8a9929f3ecfbac2e03c5cd3f02c309&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "18:07",
+     "autor": "Mariano Gorodisch",
+     "titulo_original": "BCRA no pudo sumar pero el dólar mantuvo la tendencia que solo se alteró en el mercado blue"
+    },
+    {
+     "id": "CR-16",
+     "titulo": "las acciones argentinas se derrumbaron hasta 9% en Wall Street tras el ataque a Cuba",
+     "resumen": "Los ADR argentinos cayeron hasta 9,2% en Nueva York y el Merval perdió 1,1% medido en dólares, en una jornada marcada por la tensión geopolítica por el ataque a Cuba y la toma de ganancias de fin de año. El riesgo país rozó los 800 puntos básicos, mientras Wall Street también cerró en rojo por las dudas sobre los semiconductores y las perspectivas de OpenAI.",
+     "relacionadas": [
+      {
+       "id": "AM-19",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El MSCI Merval y los ADRs cayeron tras el ataque de EEUU a Cuba y el riesgo país rozó los 800 puntos",
+       "url": "https://www.ambito.com/finanzas/los-bonos-dolares-operan-tendencia-mixta-y-el-riesgo-pais-se-ubica-debajo-los-800-puntos-n6360242"
+      },
+      {
+       "id": "IP-26",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Caen acciones y el riesgo país se acerca a los 800 puntos tras ataque de EE.UU. a Cuba",
+       "url": "https://www.iprofesional.com/finanzas/473456-caen-acciones-y-el-riesgo-pais-se-acerca-a-los-800-puntos-tras-ataque-de-eeuu-a-cuba"
+      },
+      {
+       "id": "AM-18",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Wall Street cerró en rojo por un doble frente de tensión: el ataque a Cuba y la disputa tecnológica con China",
+       "url": "https://www.ambito.com/finanzas/el-ataque-eeuu-cuba-sacude-los-mercados-caen-los-futuros-wall-street-y-se-fortalece-el-dolar-n6360118"
+      }
+     ],
+     "url": "https://www.cronista.com/finanzas-mercados/acciones-argentinas-sufren-la-aversion-al-riesgo-global-y-caen-hasta-9-en-wall-street/",
+     "imagen": "https://www.cronista.com/resizer/v2/GXXXXH5NHNH5NPZT3ZRLNRQMF4.png?auth=d2065fd01a34dabfefd4686250513ca7dcf5317edbf17c6f4cd74df71ad9819a&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "18:58",
+     "autor": "Leandro Dario",
+     "titulo_original": "Las acciones argentinas sufrieron el impacto global: se sintió en la City pero más en Nueva York"
+    },
+    {
+     "id": "LN-21",
+     "titulo": "Caputo sumó otros US$250 millones de un organismo regional para afrontar vencimientos de enero",
+     "resumen": "El ministro de Economía, Luis Caputo, anunció un préstamo de US$250 millones de Fonplata que se desembolsará en los primeros días de enero, que se suma a otros US$250 millones ya girados por la CAF. El Gobierno busca completar los US$4.500 millones que vencen el 9 de enero con tenedores de bonos Globales y Bonares; los desembolsos de organismos internacionales en diciembre ya suman unos US$1.300 millones.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/economia/caputo-suma-otros-us250-millones-de-un-organismo-regional-para-pagar-la-deuda-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/YTHAWBKL25BBVJOV77VIB4I5AY.jpg?auth=c051e5625e254fdb426b63715c3b9967c2dbd6cee653eb6d339ee458307c8b2d&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "18:48",
+     "autor": "",
+     "titulo_original": "Caputo suma otros US$250 millones de un organismo regional para pagar la deuda"
+    },
+    {
+     "id": "CR-08",
+     "titulo": "los mercados ya cerraron el año: pesan el impuesto a los Bienes Personales y los bonos de fin de año",
+     "resumen": "Con solo dos ruedas por delante, los operadores ya recompusieron sus carteras para la \"foto\" patrimonial de Bienes Personales del 31 de diciembre y evitan mover posiciones. La tasa de plazo fijo para cruzar las elecciones presidenciales de 2027 cerró en 29% anual, mientras el riesgo país avanzó 0,40% hasta los 795 puntos básicos. Para una empresa: el comportamiento expectante del mercado antes de las elecciones sugiere cautela para decisiones de financiamiento de corto plazo en pesos.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/los-mercados-ya-brindaron-pesan-los-bonus-y-la-foto-para-bienes-personales/",
+     "imagen": "https://www.cronista.com/resizer/v2/HPYT6VZ2VFGNZOGI3X65M3HLR4.png?auth=79fcc650bd7b5ee4510e4f1cfe2d610ed177ba8de92e56e37564c3c36f9c35ed&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "05:30",
+     "autor": "Guillermo Laborda",
+     "titulo_original": "Los mercados ya brindaron: pesan los bonus y la foto para Bienes Personales"
+    },
+    {
+     "id": "AM-06",
+     "titulo": "la presión impositiva cerraría 2026 un punto del PBI por debajo del nivel que recibió Milei",
+     "resumen": "El dato contrasta con las declaraciones del Presidente, quien asegura haber devuelto al sector privado recursos equivalentes al 3% del PBI mediante la reducción de impuestos. Para una empresa: una presión tributaria que cae menos de lo anunciado oficialmente obliga a no descontar alivios fiscales adicionales en la planificación de 2027.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/la-presion-impositiva-cerraria-2026-un-punto-del-pbi-debajo-del-nivel-que-recibio-javier-milei-al-asumir-n6360341",
+     "imagen": null,
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "00:11",
+     "autor": "",
+     "titulo_original": "La presión impositiva cerraría 2026 un punto del PBI por debajo del nivel que recibió Javier Milei al asumir"
+    },
+    {
+     "id": "CR-03",
+     "titulo": "la morosidad bancaria provoca una \"fuga silenciosa\" de clientes entre entidades",
+     "resumen": "Los bancos restringieron los límites de las tarjetas de crédito ante la suba de la mora, lo que generó una migración de clientes hacia otras entidades y billeteras digitales sin cierre formal de cuentas. Según el BCRA, la irregularidad del crédito se ubica en 7,28% del total y llega a 11,71% en las familias, aunque acumula tres meses consecutivos de baja. Para una empresa: la restricción del crédito al consumo condiciona el financiamiento de compras minoristas y puede frenar la recuperación de ventas.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/la-fuga-silenciosa-de-carteras-de-los-que-quieren-pero-no-pueden-pagar-el-lado-b-de-la-morosidad/",
+     "imagen": "https://www.cronista.com/resizer/v2/2BSMAREOHVDRJCOW2QGFIDRJDI.jpg?auth=dd65f4a094dceba413f3d66b76df3f203e42182ac9fb838b4ea35f1804b5d129&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:00",
+     "autor": "Leandro Dario",
+     "titulo_original": "La “fuga silenciosa de carteras” de los que quieren, pero no pueden pagar: el lado B de la morosidad"
+    },
+    {
+     "id": "CR-01",
+     "titulo": "los ingresos tambalearon en 2026: el salario informal creció pero no compensó la pérdida de poder adquisitivo",
+     "resumen": "Según el Indec, los ingresos de los trabajadores informales subieron 37,1% en los primeros diez meses del año, frente a una inflación acumulada de 26,3% en el mismo período, aunque el dato es cuestionado por cambios metodológicos. La caída del empleo formal y la suba de la morosidad golpearon el consumo durante 2026.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/los-ingresos-tambalearon-en-2026-que-margen-de-mejora-queda-para-el-ano-electoral/",
+     "imagen": "https://www.cronista.com/resizer/v2/HJBXBI4TGBHZPOO52QVSLOLI7M.jpg?auth=b0215d32aa32a8eaa2178949c75b224793605943d6104bb5bba88efee4d7fdd1&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:38",
+     "autor": "María Victoria Lippo",
+     "titulo_original": "Los ingresos tambalearon en 2026: qué margen de mejora queda para el año electoral"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "IP-05",
+     "titulo": "Vaca Muerta multiplicó por 22 su producción de petróleo desde 2016",
+     "resumen": "En noviembre de 2026 el shale llegó a 705 mil barriles diarios, equivalentes al 72,2% de la producción total del país. Quince áreas concentraron el 87% del crudo extraído, con 506 pozos nuevos perforados durante el año.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/energia/473535-vaca-muerta-multiplico-por-22-su-produccion-de-petroleo-desde-2016",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/03/593031.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "06:55",
+     "autor": "",
+     "titulo_original": "Vaca Muerta multiplicó por 22 su producción de petróleo desde 2016"
+    },
+    {
+     "id": "IP-24",
+     "titulo": "un nuevo oleoducto de Vaca Muerta ingresó al RIGI por casi US$400 millones",
+     "resumen": "El Comité Evaluador aprobó el ingreso al régimen de incentivos de un oleoducto de 207 kilómetros entre Neuquén y Río Negro, clave para sumar despacho de crudo hacia el VMOS y los puertos de exportación.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/energia/473538-nuevo-rigi-por-casi-400-millones-dolares-en-obra-clave-para-exportar-petroleo-de-vaca-muerta",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2022/10/544000.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "16:40",
+     "autor": "",
+     "titulo_original": "Nuevo RIGI por casi u$s400 millones en obra clave para exportar petróleo de Vaca Muerta"
+    },
+    {
+     "id": "IP-10",
+     "titulo": "Argentina se encamina a un récord histórico de exportaciones y a un superávit de US$30.000 millones",
+     "resumen": "El país se prepara para una inyección de divisas histórica por comercio exterior, aunque los expertos consultados advierten que factores climáticos y reformas pendientes serán determinantes para sostener la tendencia hasta 2027.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/comex/473570-record-exportador-argentino-sacude-economia-afectar-bolsillo-diciembre-2026",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/11/587976.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "21:06",
+     "autor": "",
+     "titulo_original": "Argentina se encamina a récord histórico de exportaciones y a un superávit de u$s30.000M"
+    },
+    {
+     "id": "CR-15",
+     "titulo": "Bodegas Bianchi reestructuró la totalidad de una deuda bancaria que superó los $17.000 millones",
+     "resumen": "La bodega mendocina, dueña de las marcas Don Valentín Lacrado y New Age, cerró la negociación con sus acreedores financieros luego de meses de cheques rechazados desde fines de 2025 y despidos. La compañía había obtenido antes un standstill con los bancos para ganar tiempo en la discusión de las nuevas condiciones de pago.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/el-giro-de-una-historica-bodega-mendocina-debia-mas-de-17000-millones-y-logro-un-hito-impensado/",
+     "imagen": "https://www.cronista.com/resizer/v2/K7JROUV55RFFLDURYSQKC3UUZM.jpg?auth=6921a093375c4ebbffc27beaee5a60dceff20e9fe2b13cc8373f6be211e21d9e&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "19:20",
+     "autor": "Micaela Mura",
+     "titulo_original": "El giro de una histórica bodega mendocina: debía más de $ 17.000 millones y logró un hito impensado"
+    },
+    {
+     "id": "CR-26",
+     "titulo": "Los Grobo y Agrofina ganaron tiempo hasta mayo para convencer a más de 1.000 acreedores",
+     "resumen": "La Justicia Comercial extendió hasta el 31 de mayo el período de exclusividad de los concursos preventivos de Los Grobo Agropecuaria y su controlada Agrofina, que vencía en febrero, y fijó la audiencia informativa para el 24 de ese mes. Entre las propuestas en danza figura una quita del 85%, aunque hay otras alternativas menos agresivas.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/respiro-para-un-peso-pesado-del-campo-tiene-hasta-mayo-para-convencer-a-mas-de-1000-acreedores/",
+     "imagen": "https://www.cronista.com/resizer/v2/D77W33VVMZANLNZL7HYRIJVQNA.jpg?auth=fef315080c541477f49cad31dd1cd77d56e7e2f8eb4a6d71308814dcb42357ce&smart=true&width=900&height=513",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "16:56",
+     "autor": "Juana Posbeyikian",
+     "titulo_original": "Respiro para un peso pesado del campo: tiene hasta mayo para convencer a más de 1000 acreedores"
+    },
+    {
+     "id": "IP-21",
+     "titulo": "las distribuidoras eléctricas refuerzan guardias tras los apagones masivos en diez provincias",
+     "resumen": "La cámara que agrupa a las empresas eléctricas encuadró los cortes en el fenómeno climático de El Niño y activó protocolos con guardias reforzadas, al tiempo que pidió observar la generación aguas arriba del sistema.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/energia/473550-que-medidas-toman-las-distribuidoras-tras-apagones-masivos-en-diez-provincias",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633479.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "18:44",
+     "autor": "",
+     "titulo_original": "Qué medidas toman las empresas distribuidoras tras los apagones masivos en diez provincias"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Impuestos, laboral y normativa",
+   "notas": [
+    {
+     "id": "IP-04",
+     "titulo": "última semana de vencimientos de 2026 en ARCA, IGJ, ARBA y AGIP",
+     "resumen": "La última semana del año concentra vencimientos que no forman parte del calendario impositivo mensual habitual, entre ellos la tasa anual 2026 de la IGJ para sociedades por acciones ya inscriptas, que prevé multas por mora según la Decisión Administrativa 46/2001.",
+     "relacionadas": [
+      {
+       "id": "IP-02",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Vence la tasa anual 2026 de la IGJ: cómo generar la boleta y cancelar la deuda",
+       "url": "https://www.iprofesional.com/impuestos/473432-vence-la-tasa-anual-2026-de-la-igj-como-generar-la-boleta-y-cancelar-la-deuda"
+      }
+     ],
+     "url": "https://www.iprofesional.com/impuestos/473441-vencimientos-de-fin-de-ano-que-vence-esta-semana-en-arca-igj-arba-y-agip",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/04/594458.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "07:00",
+     "autor": "",
+     "titulo_original": "Vencimientos de fin de año: fechas clave de esta semana en ARCA, IGJ, ARBA y AGIP"
+    },
+    {
+     "id": "IP-09",
+     "titulo": "ARCA devuelve en 2027 una cuota del Monotributo pagado en 2026",
+     "resumen": "El beneficio es automático para los monotributistas que pagaron sus cuotas de 2026 con débito directo o tarjeta y se acredita en la misma cuenta, sin necesidad de presentar ninguna solicitud.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/actualidad/473419-arca-devuelve-una-cuota-a-monotributistas-en-2027-como-hacer-para-cobrarla",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/12/607581.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "21:17",
+     "autor": "",
+     "titulo_original": "ARCA devuelve una cuota del Monotributo en 2027: cómo hacer para cobrarla"
+    },
+    {
+     "id": "CR-02",
+     "titulo": "los inversores calificados ajustan sus carteras antes del cierre fiscal para pagar menos Bienes Personales",
+     "resumen": "El impuesto toma como referencia el patrimonio que cada contribuyente posee al 31 de diciembre, por lo que quienes superan el mínimo no imponible trasladan ahorros hacia instrumentos exentos en los últimos días del año. Según un informe de BDI Consultora de Inversiones, mantener dólares sin invertir en una cuenta comitente puede costarle a un ahorrista casi $2 millones entre impuestos, anticipos y honorarios, un monto evitable con una simple transferencia bancaria. Para una empresa: la planificación de Bienes Personales al cierre de diciembre también aplica a accionistas y directivos con patrimonio personal gravado.",
+     "relacionadas": [
+      {
+       "id": "CR-05",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "El error que puede costarles casi $ 2 millones a los argentinos que tienen dólares en un broker",
+       "url": "https://www.cronista.com/finanzas-mercados/el-error-que-puede-costarles-casi-2-millones-a-los-argentinos-que-tienen-dolares-en-un-broker/"
+      }
+     ],
+     "url": "https://www.cronista.com/finanzas-mercados/ingresos-brutos-a-las-inversiones-que-estrategias-usan-los-ahorristas-para-evitar-el-impuesto/",
+     "imagen": "https://www.cronista.com/resizer/v2/OKHMZECOKBAAFCJC46H4OCIN6M.jpg?auth=c8589eb5f267ca91cc2f4df2b911223c1e12a7d4e0f54e2ff68f246cfa270aa2&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:00",
+     "autor": "Pilar Wolffelt",
+     "titulo_original": "Bajarse a tiempo: qué estrategia fiscal usan los inversores calificados ante Bienes Personales"
+    },
+    {
+     "id": "IB-18",
+     "titulo": "el Gobierno extendió hasta fines de 2027 la exención de contribuciones patronales para colegios privados",
+     "resumen": "Mediante el Decreto 1533/2026, las instituciones educativas privadas incorporadas a la enseñanza oficial mantendrán el esquema diferencial de aportes patronales vigente, en lugar de pasar a las alícuotas generales del Capítulo 3 del Título IV de la Ley 27.541. La medida, que rige desde el 1° de enero de 2027, busca limitar el impacto sobre las cuotas y los presupuestos provinciales.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/12/29/el-gobierno-extendio-el-regimen-que-exime-a-los-colegios-privados-de-pagar-contribuciones-patronales/",
+     "imagen": "https://www.infobae.com/resizer/v2/LCVBAAC5JRC4LODY3CTEHT3KXY.png?auth=30da686ee8248d7e635c82216466fed42943ea6b5d724221b8e6c2aed3a0dca3&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "04:34",
+     "autor": "",
+     "titulo_original": "El Gobierno extendió el régimen que exime a los colegios privados de pagar contribuciones patronales"
+    },
+    {
+     "id": "LN-12",
+     "titulo": "el servicio doméstico cobrará en enero los mismos valores de diciembre",
+     "resumen": "Los trabajadores del sector mantienen los montos de la resolución 6/2026 a la espera de una nueva negociación salarial, ya que en diciembre se liquidó el último tramo de aumento previsto. Las cifras oficiales corresponden a los mínimos por hora, aunque en la práctica se pagan valores superiores.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/economia/paritaria-de-servicio-domestico-cuanto-cobran-en-enero-de-2027-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/HURRA4QFV5EK7OVDOLA63RA55U.jpg?auth=e785b1f7f2c2f701c490d0b43d603ca49b99f7a9af55f4ce8c135ac0e967371d&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "19:59",
+     "autor": "",
+     "titulo_original": "Paritaria de servicio doméstico: cuánto cobran en enero de 2027"
+    },
+    {
+     "id": "IB-19",
+     "titulo": "el Gobierno cambió los requisitos para obtener la ciudadanía argentina por inversión",
+     "resumen": "Dos decretos publicados en el Boletín Oficial, el 1531/2026 y la Resolución 2274/2026 del Ministerio de Economía, permiten a los extranjeros iniciar el trámite antes de concretar la inversión, aunque deberán presentar una declaración jurada y acreditar solvencia económica. El nuevo esquema también fijó en $225.000 el costo de las residencias permanentes y temporarias.",
+     "relacionadas": [
+      {
+       "id": "CL-11",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "El Gobierno cambió las condiciones para obtener la ciudadanía argentina mediante inversiones: los nuevos montos y requisitos",
+       "url": "https://www.clarin.com/economia/gobierno-cambio-condiciones-obtener-ciudadania-argentina-mediante-inversiones-nuevos-montos-requisitos_0_Ngs7LFc93S.html"
+      }
+     ],
+     "url": "https://www.infobae.com/politica/2026/12/29/que-cambia-para-obtener-la-ciudadania-argentina-por-inversion-y-cuanto-costaran-las-residencias/",
+     "imagen": "https://www.infobae.com/resizer/v2/TC5AKM6PGRG5XNGLPWCNEBLB2Q.png?auth=6722be3a82d596a519564659d22cb83587df85c7a0777944393ab373450bdb5d&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "04:20",
+     "autor": "",
+     "titulo_original": "Qué cambia para obtener la ciudadanía argentina por inversión y cuánto costarán las residencias"
+    }
+   ],
+   "id": "impuestos-laboral-y-normativa"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "notas": [
+    {
+     "id": "CL-26",
+     "titulo": "las ventas en supermercados repuntaron en octubre pero acumulan diez meses de caída interanual",
+     "resumen": "Las compras en las grandes cadenas crecieron 0,6% respecto de septiembre, cortando una racha de cuatro bajas mensuales consecutivas, aunque se mantienen 3,1% por debajo de los niveles de mayo. Los shoppings mejoraron 2,6%, pero los autoservicios mayoristas volvieron a retroceder y acumulan una caída del 13,7% en los últimos dos años. Para una empresa: el consumo masivo sigue sin recuperar el nivel previo pese a señales puntuales de mejora, por lo que conviene planificar reposición y precios con cautela.",
+     "relacionadas": [
+      {
+       "id": "IP-23",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Ventas en supermercados tuvieron un leve rebote mensual, pero siguen por debajo de 2025",
+       "url": "https://www.iprofesional.com/economia/473547-ventas-en-supermercados-tuvieron-un-leve-rebote-mensual-pero-siguen-por-debajo-de-2025"
+      },
+      {
+       "id": "AM-23",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Las ventas en supermercados cortaron en octubre una racha de 4 bajas al hilo, pero en mayoristas volvieron a caer",
+       "url": "https://www.ambito.com/economia/las-ventas-supermercados-cortaron-octubre-una-racha-4-bajas-al-hilo-pero-mayoristas-volvieron-caer-n6360387"
+      }
+     ],
+     "url": "https://www.clarin.com/economia/ventas-supermercados-repuntaron-octubre-acumulan-meses-caida-interanual_0_smUkzprUZE.html",
+     "imagen": "https://www.clarin.com/img/2025/09/04/tKrCp2qu6_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "17:24",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Las ventas en supermercados repuntaron en octubre, pero acumulan diez meses de caída interanual"
+    },
+    {
+     "id": "CR-21",
+     "titulo": "un histórico hotel de Punta del Este se transforma en shopping y departamentos de lujo por US$540 millones",
+     "resumen": "El grupo brasileño JHSF, que había comprado el ex Enjoy Punta del Este (antes Conrad) por US$160 millones, prepara las primeras aperturas de un shopping con cerca de 50 marcas y un hotel Fasano frente a la Playa Mansa. La compañía estima que las ventas de los departamentos y dúplex de entre 250 y 1.200 metros cuadrados que construirá en el predio alcanzarán los US$1.500 millones.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/el-ex-hotel-estrella-de-punta-del-este-se-reconvierte-en-shopping-y-departamentos-de-lujo-con-u-540-millones/",
+     "imagen": "https://www.cronista.com/resizer/v2/22AYAMHRLZE2DEV76323KFQUVE.jpg?auth=4a8dc6c9d2171acdf1034197c6a06df559378dc9a85912614ad7837e350f67a0&smart=true&width=900&height=662",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "17:32",
+     "autor": "Micaela Mura",
+     "titulo_original": "El ex hotel “estrella” de Punta del Este se reconvierte en shopping y departamentos de lujo con u$s 540 millones"
+    },
+    {
+     "id": "CR-06",
+     "titulo": "boom de jets privados a Punta del Este: más de 200 vuelos en un solo día",
+     "resumen": "El aeropuerto Laguna del Sauce registró más de 220 vuelos el sábado 26 de diciembre, de los cuales 212 fueron aeronaves no comerciales, una cifra similar al récord histórico del verano pasado. En diciembre de 2025 el aeropuerto había operado más de 2.000 vuelos privados, el 70% de ellos procedentes de Argentina.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/negocios/boom-de-jets-privados-a-punta-del-este-viajes-desde-us-5800-y-mas-de-200-vuelos-en-un-dia-no-solo-por-turismo/",
+     "imagen": "https://www.cronista.com/resizer/v2/6XWVRJO765FNXAVTWE4I67MVAQ.png?auth=4013500770d37ada26ae33e131b1ea38ab313015971621e3f2c835caa98f9c71&smart=true&width=900&height=600",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "06:00",
+     "autor": "Luz De Sousa Quintas",
+     "titulo_original": "Boom de jets privados a Punta del Este: viajes desde u$s 5800 y más de 200 vuelos en un día no solo por turismo"
+    },
+    {
+     "id": "IP-07",
+     "titulo": "subieron 6,5% los cigarrillos en los kioscos",
+     "resumen": "British American Tobacco aplicó una suba promedio del 6,5% que alcanzó a 30 de sus 31 productos.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/actualidad/473576-aumentaron-los-cigarrillos-cuales-son-los-nuevos-precios",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/08/624390.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "22:43",
+     "autor": "",
+     "titulo_original": "Aumentaron los cigarrillos: cuáles son los nuevos precios"
+    },
+    {
+     "id": "IP-12",
+     "titulo": "Havanna lanzó un nuevo alfajor de temporada a $5.000",
+     "resumen": "La marca marplatense presentó el alfajor Dulce de Leche Granizado el sábado 26 de diciembre en su local de La Perla, con regalos para los primeros 100 fans. Por ahora se vende únicamente en los locales de la Costa Atlántica.",
+     "relacionadas": [
+      {
+       "id": "IP-15",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Nuevo alfajor de Havanna 2027 salió al mercado: precio, cómo es y dónde se consigue",
+       "url": "https://www.iprofesional.com/negocios/473255-nuevo-alfajor-de-havanna-para-el-verano-2027-como-es-y-donde-se-consigue-primero"
+      }
+     ],
+     "url": "https://www.iprofesional.com/actualidad/473387-nuevo-alfajor-de-havanna-dulce-de-leche-granizado-cuanto-sale-y-donde-se-consigue",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633514.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "20:20",
+     "autor": "",
+     "titulo_original": "Precio del nuevo alfajor de Havanna Dulce de Leche Granizado y dónde se consigue"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Management y finanzas corporativas",
+   "notas": [
+    {
+     "id": "CR-20",
+     "titulo": "dónde colocar los pesos y los dólares que quedan líquidos tras el cierre del año",
+     "resumen": "Los instrumentos de renta fija de corto plazo a tasa fija en pesos ofrecen rendimientos efectivos anuales cercanos al 29%, según Flavio Castro, del equipo de Asset Management de Criteria. El menú de opciones para 2027 incluye bonos soberanos y obligaciones negociables tanto en pesos como en moneda extranjera, según el horizonte y la tolerancia al riesgo de cada inversor.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/inversiones-del-dia-despues-donde-colocar-los-dolares-y-los-pesos-que-quedan-en-cuentas-a-la-vista/",
+     "imagen": "https://www.cronista.com/resizer/v2/R4XV2PXKC5H6JKIG4HFOFTPWWA.jpg?auth=e1c435d5cea4f3a95e0b1e6405e4ef10d855163ec6a43d0b3b31cfc456ee6fdb&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "17:37",
+     "autor": "Equipo Finanzas",
+     "titulo_original": "Inversiones del día después: dónde colocar los dólares y los pesos que quedan en cuentas a la vista"
+    },
+    {
+     "id": "CR-23",
+     "titulo": "Wall Street le dio la espalda a las tecnológicas: las acciones de valor tuvieron su mejor año desde 2000",
+     "resumen": "El índice Russell 1000 Value trepó 21,8% en el año, mientras el Russell 1000 Growth cayó 4,5%, en un contexto de temores a una desaceleración de la inteligencia artificial y suba de tasas de interés. Es la mayor ventaja de las acciones de valor sobre las de crecimiento desde el año 2000.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/financial-times/wall-street-cambia-de-favoritos-las-acciones-que-destronaron-a-las-tecnologicas/",
+     "imagen": "https://www.cronista.com/resizer/v2/SR3AQWDIIZF5HGVOANCIXWDVDA.png?auth=339b30606aaf5276dcbf0d9f5e8422a1046b329fb985df30a86eae068baf9c10&smart=true&width=900&height=601",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "17:13",
+     "autor": "Emily Herbert",
+     "titulo_original": "Wall Street cambia de favoritos: las acciones que destronaron a las tecnológicas"
+    },
+    {
+     "id": "CR-19",
+     "titulo": "el oro perfora los US$3.600 y encamina su peor año desde 2013",
+     "resumen": "El metal precioso, que había llegado a rozar los US$5.600 por onza en enero, acumula una caída superior al 16% en el año y casi 36% desde sus máximos históricos, presionado por expectativas de mayor endurecimiento monetario en Estados Unidos. Los futuros con entrega en febrero de 2027 retrocedieron 1,14%, hasta los US$3.604,97.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/el-oro-perfora-los-us-3600-y-vive-su-peor-ano-desde-2013-como-impacta-en-reservas-conviene-comprar/",
+     "imagen": "https://www.cronista.com/resizer/v2/BPWGDU2WBZHA3JWWHMX7VNU5HY.jpg?auth=b0ce6f056e5e30c1b2a16b170fabf7df55d5a064d0fce6b363d0988d5e1e6cbb&smart=true&width=600&height=400",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "17:48",
+     "autor": "Pilar Wolffelt",
+     "titulo_original": "El oro perfora los u$s 3600 y vive su peor año desde 2013: el impacto en el BCRA y si conviene comprar"
+    }
+   ],
+   "id": "management-y-finanzas-corporativas"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "AM-13",
+     "titulo": "Estados Unidos atacó instalaciones militares en Cuba y Trump defendió la intervención",
+     "resumen": "Donald Trump lanzó un ataque \"de precisión\" sobre La Habana y aseguró haber destruido instalaciones estratégicas, al afirmar que buscaba terminar con un programa cubano de drones y misiles ofensivos; el analista Andrés Repetto señaló en LN+ que, por ahora, Washington condiciona una nueva escalada a que Cuba no responda militarmente. El presidente cubano, Miguel Díaz-Canel, rechazó la justificación estadounidense y desafió a Trump ante una multitud, mientras en Miami cientos de cubanos salieron a festejar el operativo. En España, la presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, cargó contra quienes critican la intervención y los acusó de \"mirar para otro lado durante décadas\".",
+     "relacionadas": [
+      {
+       "id": "LN-23",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Un analista internacional explicó en detalle el ataque militar de Estados Unidos contra Cuba y si puede volver a ocurrir",
+       "url": "https://www.lanacion.com.ar/el-mundo/un-analista-internacional-explico-en-detalle-el-ataque-militar-de-estados-unidos-contra-cuba-y-si-nid28122026/"
+      },
+      {
+       "id": "IP-11",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Soldados, aviones, submarinos, barcos: cuántos tiene Estados Unidos y cuántos Cuba",
+       "url": "https://www.iprofesional.com/actualidad/473569-soldados-aviones-submarinos-barcos-cuantos-tiene-estados-unidos-y-cuantos-cuba"
+      },
+      {
+       "id": "IP-20",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "\"Aquí no se rinde nadie\": ante una multitud, el presidente de Cuba desafío a Trump",
+       "url": "https://www.iprofesional.com/politica/473555-aqui-no-se-rinde-nadie-ante-una-multitud-el-presidente-de-cuba-desafio-a-trump"
+      },
+      {
+       "id": "CL-13",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "\"Hagamos grande a Cuba otra vez\": los videos de los cubanos festejando en las calles de Miami tras el ataque de EE.UU. a La Habana",
+       "url": "https://www.clarin.com/mundo/hagamos-grande-cuba-vez-videos-festejos-cubanos-calles-miami-ataque-eeuu-habana_0_LDJcoJZHy8.html"
+      },
+      {
+       "id": "IB-05",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Ayuso carga contra los \"indignados por la entrada de EEUU en Cuba\" y les acusa de \"mirar para otro lado durante décadas\"",
+       "url": "https://www.infobae.com/espana/agencias/2026/12/29/ayuso-carga-contra-los-indignados-por-la-entrada-de-eeuu-en-cuba-y-les-acusa-de-mirar-para-otro-lado-durante-decadas/"
+      }
+     ],
+     "url": "https://www.ambito.com/mundo/eeuu-ataque-cuba-la-habana-bombardeo-ofensiva-militar-donald-trump-en-vivo-minuto-a-minuto-28-diciembre",
+     "imagen": "https://media.ambito.com/p/b1f4927f88db12f3541248d373e853cb/adjuntos/239/imagenes/043/859/0043859128/1500-donald-trump-conferencia-casa-blanca.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "23:40",
+     "autor": "",
+     "titulo_original": "EEUU atacó Cuba EN VIVO: Donald Trump defendió la intervención: \"Queremos que Cuba sea abierta y libre\""
+    },
+    {
+     "id": "LN-20",
+     "titulo": "el ataque a Cuba expone la parálisis política de América Latina",
+     "resumen": "La región no logró una respuesta conjunta: en la Celac, el intento del presidente uruguayo Yamandú Orsi de consensuar una declaración light sobre Cuba, sin mencionar a Trump ni hablar de \"ataque militar\", fracasó. El respaldo de Javier Milei a la intervención volvió a enfrentarlo con el brasileño Lula da Silva, en un nuevo capítulo de la división regional frente a Washington.",
+     "relacionadas": [
+      {
+       "id": "IP-13",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "El ataque de EE.UU. vuelve a dejar en veredas opuestas a Milei y Lula da Silva",
+       "url": "https://www.iprofesional.com/politica/473565-el-ataque-de-eeuu-vuelve-a-dejar-en-veredas-opuestas-a-milei-y-lula-da-silva"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/estados-unidos/desintegracion-y-silencio-el-ataque-a-cuba-expone-la-paralisis-de-america-latina-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/N2ZPADM5JFEC7MN3OE3LBJ5C44.jpg?auth=f9fde147fb5ad9520de354778c1d6b0e582bed129179a1d23160e45ac12f33b1&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "18:50",
+     "autor": "Janaína Figueiredo",
+     "titulo_original": "Desintegración y silencio: el ataque a Cuba expone la parálisis de América Latina"
+    },
+    {
+     "id": "LN-24",
+     "titulo": "detectan apuestas sospechosas en Polymarket horas antes del ataque a Cuba",
+     "resumen": "Según un informe de la firma BETINT, 61 cuentas de reciente creación apostaron en conjunto unos US$17.000 a una ofensiva estadounidense contra Cuba y podían obtener ganancias por unos US$143.000. Varias de esas cuentas hicieron su primera y única apuesta dentro de la hora posterior a su creación; una se abrió menos de dos horas antes del ataque.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/estados-unidos/detectan-decenas-de-apuestas-sospechosas-en-polymarket-momentos-antes-del-ataque-de-eeuu-en-cuba-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/6XVPV4XP6ZDNPO3JYF5TIODQV4.JPG?auth=ef57f1dd326a8c8f276d19e240cd66c8a9d3960019707edf1c22ba9f64cae541&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:51",
+     "autor": "",
+     "titulo_original": "Detectan decenas de apuestas sospechosas en Polymarket momentos antes del ataque de EE.UU. en Cuba"
+    },
+    {
+     "id": "CL-16",
+     "titulo": "Putin reconoció que un misil ruso cruzó hacia Finlandia por una falla técnica",
+     "resumen": "El presidente ruso se comunicó con su par finlandés, Alexander Stubb, y calificó el episodio de \"involuntario\". También admitió que un avión militar ruso había cruzado recientemente el espacio aéreo finlandés.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/mundo/inusual-mea-culpa-vladimir-putin-reconocio-misil-ruso-cruzo-finlandia-falla-tecnica_0_4PtU6W9mvj.html",
+     "imagen": "https://www.clarin.com/img/2026/12/29/hMaajNXFG_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "22:15",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Inusual mea culpa de Vladimir Putin: reconoció que un misil ruso cruzó hacia Finlandia por una \"falla técnica\""
+    },
+    {
+     "id": "IB-10",
+     "titulo": "un accidente de tráfico en Nigeria dejó más de 40 muertos y 70 heridos",
+     "resumen": "Un vehículo articulado que trasladaba a más de cien personas perdió el control en una ruta del estado de Níger, en el centro-oeste del país, según confirmaron las autoridades de seguridad vial nigerianas.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/agencias/2026/12/29/mueren-mas-de-40-personas-y-unas-70-resultan-heridas-en-un-accidente-de-trafico-en-el-oeste-de-nigeria/",
+     "imagen": "https://www.infobae.com/resizer/v2/3WPCNY7KARAE5OQKQXGCMMEM4A.jpg?auth=a7373594da7f0711e8f2a17e004ab21968f850c8fa16b7cbe73cff1265a2ff03&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "07:01",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "Mueren más de 40 personas y unas 70 resultan heridas en un accidente de tráfico en el oeste de Nigeria"
+    },
+    {
+     "id": "IB-08",
+     "titulo": "los hutíes dicen haber avanzado en el cerco sobre la ciudad yemení de Taiz",
+     "resumen": "El grupo rebelde, alineado con Irán, afirmó haber tomado nuevas posiciones montañosas estratégicas en los alrededores de Taiz, uno de los últimos bastiones del gobierno yemenita reconocido internacionalmente.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/agencias/2026/12/29/los-huties-dicen-haber-avanzado-en-el-cerco-sobre-la-ciudad-de-taiz/",
+     "imagen": null,
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "07:01",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "Los Hutíes dicen haber avanzado en el cerco sobre la ciudad de Taiz"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Europa y geopolítica",
+   "notas": [
+    {
+     "id": "GC-01",
+     "titulo": "Le Grand Continent: Estados Unidos quedó prácticamente solo en el mundo tras el ataque a Cuba",
+     "resumen": "La revista francesa analiza, con mapas y datos, la desintegración de las alianzas internacionales de Washington luego del bombardeo contra instalaciones militares y navales en el puerto de La Habana durante la noche del 27 al 28 de diciembre. Según su análisis, Trump buscó terminar con un supuesto programa cubano de drones y misiles pese a las reservas de su secretario de Estado, Marco Rubio, mientras instaba a la población cubana a levantarse contra el gobierno.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2026/12/29/tras-los-ataques-a-cuba-eua-de-trump-esta-casi-solo/",
+     "imagen": null,
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "23:24",
+     "autor": "Ramona Bloj",
+     "titulo_original": "Tras los ataques contra Cuba, el Estados Unidos de Trump se encuentra prácticamente solo en el mundo"
+    }
+   ],
+   "id": "europa-y-geopolitica"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "CL-01",
+     "titulo": "Harry Kane fue el máximo goleador del mundo en 2026, con Messi octavo",
+     "resumen": "El delantero inglés anotó 56 goles en el año y se consagró como el goleador número uno tras estar tres temporadas en el podio sin lograrlo. Lionel Messi terminó en el octavo puesto de la tabla mundial, con 41 tantos.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/ano-harry-kane-fin-2026-ingles-pudo-completar-calendario-maximo-goleador_0_uuerzhMufR.html",
+     "imagen": "https://www.clarin.com/img/2026/12/28/Fs_ABO0PI_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "05:55",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El año de Harry Kane: al fin, en 2026 el inglés pudo completar el calendario como máximo goleador"
+    },
+    {
+     "id": "CL-07",
+     "titulo": "Messi y Paredes competirán por el premio Rey de América, que ninguno de los dos ganó nunca",
+     "resumen": "El diario El País confirmó a los cuatro finalistas del galardón continental: Lionel Messi, Leandro Paredes, el \"Flaco\" López y Gustavo Gómez. El ganador se conocerá el 31 de diciembre, en una jornada que también definirá al mejor entrenador entre Lionel Scaloni y Gustavo Arruabarrena.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/messi-vs-paredes-pelea-premio-gano-jamas_0_sNz3mKYJ2p.html",
+     "imagen": "https://www.clarin.com/img/2026/07/17/vxcLEOqS0_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "05:07",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Messi vs. Paredes, la pelea por un premio que ninguno de los dos ganó jamás"
+    },
+    {
+     "id": "AM-02",
+     "titulo": "Racing cerró el primer refuerzo de 2027 entre los cinco grandes del fútbol argentino",
+     "resumen": "El club de Avellaneda se convirtió en el primero de los cinco grandes en confirmar una incorporación para la temporada que viene, mientras otros nombres empiezan a sonar en sus rivales directos.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/deportes/racing-cerro-su-primer-refuerzo-2027-asi-esta-el-mercado-pases-los-cinco-grandes-n6360454",
+     "imagen": "https://media.ambito.com/p/d4805a5078ed7264acf79e05f0544bd1/adjuntos/239/imagenes/043/860/0043860246/1200x675/smart/enzo-diaz.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "01:36",
+     "autor": "",
+     "titulo_original": "Racing cerró a su primer refuerzo para 2027: así está el mercado de pases de los cinco grandes"
+    },
+    {
+     "id": "LN-17",
+     "titulo": "Independiente se sumó a la pelea por el arquero Agustín Marchesín",
+     "resumen": "El arquero de 38 años, que dejará Boca a fin de año, mantenía un acuerdo de palabra con Estudiantes de La Plata, pero todavía no había firmado contrato cuando el Rojo entró en la negociación. El interés de Independiente surgió después de que el club decidiera no renovarle el vínculo a su actual capitán, Rodrigo Rey.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/independiente-se-sumo-a-los-interesados-por-el-arquero-agustin-marchesin-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/6QH4ABYO2RFT7N3PTMDV4ROPTI.JPG?auth=c9cfc0b02aa29c7e4d35aa47e16d198f66025ca9906283106fde649c0c8aa8a0&smart=true&width=900&height=599",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "19:45",
+     "autor": "",
+     "titulo_original": "Independiente se sumó a los interesados por el arquero Agustín Marchesin"
+    },
+    {
+     "id": "LN-18",
+     "titulo": "Martín Demichelis se juega un semestre a todo o nada en el Leipzig alemán",
+     "resumen": "El entrenador argentino no empató 0-0 en ninguno de los 23 partidos que dirigió en sus primeros seis meses al frente del equipo alemán, con triunfos por 5-4, 6-0, 5-0 y 5-1 pero también derrotas abultadas. Recibió el respaldo del director deportivo pese a las opiniones divididas sobre su estilo ofensivo.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/martin-demichelis-y-un-semestre-en-leipzig-a-todo-o-nada-goleadas-a-favor-y-en-contra-y-ningun-0-0-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/3FMZXZV6BRBO7NAJX7VHSJJ5QI.jpg?auth=207da48ebc22f27c98f8a83b78be5697c993016a60e93f96e1966068b93670dd&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "19:28",
+     "autor": "Claudio Mauri",
+     "titulo_original": "Martín Demichelis y un semestre en Leipzig a todo o nada: goleadas a favor y en contra, y ningún 0-0"
+    },
+    {
+     "id": "LN-13",
+     "titulo": "el Australian Open 2027 arrancará el 17 de enero con la baja de Jannik Sinner y diez argentinos en el cuadro",
+     "resumen": "El primer Grand Slam del año se disputará en Melbourne Park hasta el 31 de enero, sin el número 2 del mundo, Jannik Sinner, lesionado. Carlos Alcaraz buscará defender el título masculino y Elena Rybakina el femenino, mientras que Francisco Cerúndolo, Tomás Etcheverry y Thiago Tirante encabezan la delegación argentina.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/tenis/australian-open-2027-cuando-empieza-fechas-y-como-sera-el-primer-grand-slam-del-ano-nid28122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/D7BTJN3EEBDUPGIWHELFDZBENA.JPG?auth=fafcf94b0ce3055f99c9d0b0936e89d54e6bed33c6f124f7a35f2bd8ff04c5aa&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "19:59",
+     "autor": "",
+     "titulo_original": "Australian Open 2027: cuándo empieza, fechas y cómo será el primer Grand Slam del año"
+    },
+    {
+     "id": "CL-24",
+     "titulo": "Cristiano Ronaldo anticipó el retiro de él y de Messi, y pidió frenar las guerras",
+     "resumen": "En la ceremonia de los Globe Soccer Awards, donde recibió el premio The Greatest a su carrera, el portugués reconoció que \"Messi y yo nos retiraremos muy pronto\" porque no queda mucho camino por delante. También aprovechó su protagonismo en la gala para pedir que \"paren las guerras\", en referencia a los ataques de Estados Unidos sobre Cuba.",
+     "relacionadas": [
+      {
+       "id": "AM-05",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El llamativo pedido de Cristiano Ronaldo en medio de una entrega de trofeos: \"Paren las guerras\"",
+       "url": "https://www.ambito.com/deportes/el-llamativo-pedido-cristiano-ronaldo-medio-una-entrega-trofeos-paren-las-guerras-n6360451"
+      }
+     ],
+     "url": "https://www.clarin.com/deportes/messi-retiraremos-pronto-cristiano-ronaldo-aseguro-viene-fin-futbol_0_qMqLcaOoHx.html",
+     "imagen": "https://www.clarin.com/img/2021/12/13/62cJ0S-ZY_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "20:22",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "\"Messi y yo nos retiraremos muy pronto\": Cristiano Ronaldo aseguró que se viene el fin de una era en el fútbol"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "IP-25",
+     "titulo": "cuáles son los restaurantes mejor calificados de Mar del Plata",
+     "resumen": "Entre parrillas, bodegones y restaurantes de cocina de autor y de pescados y mariscos, el ranking releva los puntajes que los usuarios de las plataformas digitales le asignan a la oferta gastronómica marplatense de cara al verano.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/finanzas/473526-mar-del-plata-cuales-son-los-restaurantes-mejor-calificados-por-los-usuarios-de-redes",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/01/590701.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "16:01",
+     "autor": "",
+     "titulo_original": "Mar del Plata: cuáles son los restaurantes mejor calificados por los usuarios de redes"
+    },
+    {
+     "id": "IP-19",
+     "titulo": "qué documentación necesitan los argentinos para viajar a Brasil o Uruguay este verano",
+     "resumen": "Brasil y Uruguay figuran entre los destinos preferidos de los turistas argentinos para las vacaciones de verano. La nota detalla qué papeles son necesarios para cruzar la frontera hacia cada uno de esos países.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/turismo/473556-que-documentacion-necesitan-los-argentinos-para-viajar-a-brasil-o-uruguay-este-verano",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/10/626978.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "19:03",
+     "autor": "",
+     "titulo_original": "Qué documentación necesitan los argentinos para viajar a Brasil o Uruguay este verano"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "IB-21",
+     "titulo": "a 25 años de la Masacre de Floresta, el barrio sigue pidiendo memoria y justicia",
+     "resumen": "El 29 de diciembre de 2001, un suboficial retirado de la Policía Federal fusiló a Maximiliano Tasca, Cristian Gómez y Adrián Matassa en el minimercado de una estación de servicio de avenida Gaona y Bahía Blanca, y les plantó un arma para simular un enfrentamiento. El caso, emblemático de gatillo fácil, derivó en una condena ejemplar y los vecinos del barrio mantienen viva la causa como símbolo de memoria.",
+     "relacionadas": [
+      {
+       "id": "AM-03",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "A 25 años de la Masacre de Floresta: la lucha por justicia que se convirtió en emblema de un barrio",
+       "url": "https://www.ambito.com/a-25-anos-la-masacre-floresta-la-lucha-justicia-que-se-convirtio-emblema-un-barrio-n6360453"
+      }
+     ],
+     "url": "https://www.infobae.com/sociedad/2026/12/29/a-25-anos-de-la-masacre-de-floresta-triple-crimen-gatillo-facil-y-el-dolor-de-un-barrio-que-hace-memoria-y-pide-nunca-mas/",
+     "imagen": "https://www.infobae.com/resizer/v2/55ATH3PN6JFIDBVCMZCPO7CK4A.jpg?auth=adfe523b28499ae6123e271c4c72415dbbf1939b22cdf707a80eb8bba0b2e73d&smart=true&width=900&height=503",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "04:04",
+     "autor": "Fernanda Jara",
+     "titulo_original": "A 25 años de la masacre de Floresta: triple crimen, gatillo fácil y el dolor de un barrio que hace memoria y pide “Nunca Más”"
+    },
+    {
+     "id": "IB-25",
+     "titulo": "un veterano de Malvinas convirtió su complejo turístico en un comedor para 200 inundados en Corrientes",
+     "resumen": "Juan Carlos Arrieta, quien combatió en Monte Longdon, y otro veterano, Julio Romero, organizaron en Paso de la Patria un operativo solidario para asistir a las familias afectadas por las inundaciones. En paralelo, Mercado Pago activó un botón de donaciones para colaborar con los más de 20.000 desplazados por las crecidas históricas de los ríos Paraná, Paraguay y Uruguay en el Litoral.",
+     "relacionadas": [
+      {
+       "id": "IP-16",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Mercado Pago activó el botón Donar para ayudar a los afectados por las inundaciones",
+       "url": "https://www.iprofesional.com/actualidad/473562-mercado-pago-activo-el-boton-donar-para-ayudar-a-los-afectados-por-las-inundaciones"
+      }
+     ],
+     "url": "https://www.infobae.com/sociedad/2026/12/29/es-veterano-de-malvinas-sobrevivio-al-infierno-de-monte-longdon-y-ahora-convirtio-su-complejo-turistico-en-un-comedor-para-200-inundados/",
+     "imagen": "https://www.infobae.com/resizer/v2/FAG3K4AB6FH7XBYDSF5A7Z5Y7U.jpg?auth=f7e2d5259e3ddef9286b3ea6d5c4b3c83489c321c012b196ee89af235952595f&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "03:39",
+     "autor": "Adrián Pignatelli",
+     "titulo_original": "Es veterano de Malvinas, sobrevivió al infierno de Monte Longdon y ahora convirtió su complejo turístico en un comedor para 200 inundados"
+    },
+    {
+     "id": "CL-25",
+     "titulo": "un ciberataque derrumbó plataformas científicas de Nature y de Harvard",
+     "resumen": "La primera falla de seguridad afectó a la revista Nature y a otros productos de su mismo grupo editorial, mientras que Harvard Dataverse permanecerá inactiva hasta el 4 de enero, según informaron sus responsables.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/sociedad/ciberataque-derrumba-plataformas-cientificas-importantes-mundo-cae-harvard_0_7ANEwMZnbn.html",
+     "imagen": "https://www.clarin.com/img/2026/12/07/YbjK9PbY1_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "20:05",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Ciberataque derrumba una de las plataformas científicas más importantes del mundo y cae también la de Harvard"
+    },
+    {
+     "id": "AM-07",
+     "titulo": "la pobreza en la Ciudad de Buenos Aires subió al 18,4% y afecta a 565.000 personas",
+     "resumen": "El indicador aumentó 2,2 puntos interanuales en el tercer trimestre de 2026, con mayor impacto en el sur porteño. El 31% de los menores de 17 años en la Ciudad vive en hogares pobres.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/la-pobreza-caba-subio-al-184-y-ya-afecta-565000-personas-crecio-el-impacto-los-chicos-n6360443",
+     "imagen": "https://media.ambito.com/p/ed5199dbe66c7993fa463d6ae09e9b56/adjuntos/239/imagenes/041/499/0041499722/pobreza-desempleo.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "00:09",
+     "autor": "",
+     "titulo_original": "La pobreza en CABA subió al 18,4% y ya afecta a 565.000 personas: creció el impacto sobre los chicos"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buen día. Este es el resumen de la mañana del martes veintinueve de diciembre.\n\nEl ataque militar de Estados Unidos contra Cuba domina la agenda del día: hundió a las acciones argentinas en Wall Street, mantuvo nervioso al dólar y dejó a la región latinoamericana sin una respuesta conjunta. En el plano doméstico, Victoria Villarruel profundizó su distanciamiento de Javier Milei a días de que el Gobierno reciba por primera vez a la central obrera, mientras la última semana del año concentra vencimientos impositivos y el cierre de carteras por el impuesto a los Bienes Personales.\n\nLas cifras del día: el dólar oficial cerró en mil seiscientos cincuenta y cinco pesos para la venta, el dólar blue en mil setecientos veinte pesos, y el oro cotiza alrededor de tres mil seiscientos veinticuatro dólares la onza. El riesgo país se mantiene cerca de los ochocientos puntos básicos.\n\nEn política, el Gobierno recibirá hoy por primera vez a la CGT, en un encuentro pautado para el mediodía con la ministra de Capital Humano, Sandra Pettovello, con agenda abierta y a días del último paro general. La vicepresidenta Victoria Villarruel dio su primera entrevista en dos años y medio y dijo que la desesperanza es lo que más le duele; evitó confirmar si será candidata en 2027 y descartó volver a compartir fórmula con Milei. En Chubut, el diputado César Treffinger denunció que la conducción nacional de La Libertad Avanza le exigió bajar su candidatura a gobernador para respaldar la reelección de Ignacio Torres. El peronismo, por su parte, termina el año sin candidato presidencial definido y sin las primarias nacionales para elegirlo. La fiscalía pidió indagar a setenta y nueve acusados, entre ellos el financista Elías Piccirillo y la pareja de Wanda Nara, por maniobras con el rulo del dólar blue durante el gobierno de Alberto Fernández. Y en San Isidro, la Justicia avanza contra exfuncionarios de la gestión de Gustavo Posse por un plan de viviendas inconcluso.\n\nEn economía y mercados, las acciones argentinas sufrieron el impacto global del ataque a Cuba: los certificados argentinos llegaron a caer más de nueve por ciento en Wall Street y el Merval perdió uno coma uno por ciento medido en dólares. El dólar oficial se mantuvo estable, pero el Banco Central no logró comprar divisas por segunda rueda consecutiva y las reservas cayeron doscientos diecinueve millones de dólares. La cobertura cambiaria del sector privado ya alcanzó casi veinte mil millones de dólares, según la consultora LCG, y superó las compras acumuladas del Banco Central en el año. El ministro Luis Caputo anunció un nuevo préstamo de doscientos cincuenta millones de dólares del organismo Fonplata para ayudar a afrontar el vencimiento de deuda de cuatro mil quinientos millones de dólares del nueve de enero. Según El Cronista, la presión impositiva cerraría el año un punto del producto bruto por debajo del nivel que recibió Milei al asumir. Y un informe del Banco Central muestra que la morosidad bancaria sigue en siete coma veintiocho por ciento en el total de los créditos y en once coma setenta y uno por ciento entre las familias, lo que generó una fuga silenciosa de clientes entre bancos y billeteras digitales.\n\nEn negocios y empresas, Vaca Muerta multiplicó por veintidós su producción de petróleo desde dos mil dieciséis y llegó en noviembre a setecientos cinco mil barriles diarios, el setenta y dos por ciento del total del país. Un nuevo oleoducto entre Neuquén y Río Negro ingresó al régimen de incentivos por casi cuatrocientos millones de dólares. Argentina se encamina a un récord histórico de exportaciones y a un superávit comercial de treinta mil millones de dólares. Bodegas Bianchi logró reestructurar una deuda bancaria que había superado los diecisiete mil millones de pesos. Y Los Grobo Agropecuaria ganó tiempo hasta mayo para negociar con sus acreedores en su concurso preventivo.\n\nEn impuestos y normativa, la última semana del año concentra vencimientos en ARCA, la Inspección General de Justicia, ARBA y AGIP. ARCA devolverá en enero una cuota del monotributo pagada en 2026, de forma automática, para quienes abonaron con débito automático o tarjeta. Los inversores ajustan sus carteras antes del treinta y uno de diciembre para pagar menos Bienes Personales, ya que el impuesto le saca una foto al patrimonio ese día; según un informe privado, mantener dólares sin invertir en una cuenta comitente puede costarle a un ahorrista casi dos millones de pesos evitables con una simple transferencia. El Gobierno también extendió la exención de contribuciones patronales para los colegios privados y mantuvo sin cambios los valores del servicio doméstico para enero. Además, cambió los requisitos para obtener la ciudadanía argentina por inversión.\n\nEn consumo y construcción, las ventas en los supermercados crecieron cero coma seis por ciento en octubre respecto de septiembre, cortando cuatro meses consecutivos de baja, aunque todavía están tres coma uno por ciento debajo de los niveles de mayo. En Punta del Este, el grupo brasileño JHSF transforma el histórico hotel Enjoy, antes Conrad, en un shopping y departamentos de lujo por quinientos cuarenta millones de dólares, mientras el aeropuerto de la zona registró más de doscientos vuelos privados en un solo día del fin de semana. Subieron seis coma cinco por ciento los cigarrillos en los kioscos, y Havanna lanzó un nuevo alfajor de temporada a cinco mil pesos en sus locales de la costa atlántica.\n\nEn management y finanzas corporativas, los instrumentos de renta fija de corto plazo en pesos ofrecen rendimientos cercanos al veintinueve por ciento anual, según Criteria. Las acciones de valor de Wall Street tuvieron su mejor año frente a las tecnológicas desde el año dos mil, con una suba de casi veintidós por ciento. Y el oro perfora los tres mil seiscientos dólares la onza y encamina su peor año desde dos mil trece.\n\nEn el mundo, Estados Unidos atacó instalaciones militares en Cuba y Donald Trump defendió la intervención asegurando que quiere que la isla sea abierta y libre; el presidente cubano Miguel Díaz-Canel rechazó la acusación y desafió a Trump ante una multitud, mientras en Miami los cubanos festejaron en las calles. La región latinoamericana no logró una respuesta conjunta: en la Comunidad de Estados Latinoamericanos y Caribeños fracasó un intento uruguayo de consensuar una declaración, y el respaldo de Milei a Trump lo volvió a enfrentar con el brasileño Lula da Silva. Una investigación de la firma Betint detectó cuentas recién creadas en Polymarket que apostaron a un ataque estadounidense contra Cuba horas antes de que ocurriera. Y Vladimir Putin reconoció que un misil ruso cruzó hacia Finlandia por una falla técnica.\n\nLe Grand Continent analiza que Estados Unidos quedó prácticamente solo en el mundo tras el ataque a Cuba, con un mapa de alianzas internacionales en plena desintegración; la revista francesa recuerda que Trump avanzó pese a las reservas de su propio secretario de Estado, Marco Rubio.\n\nEn deportes, Harry Kane fue el máximo goleador del mundo en 2026 con cincuenta y seis tantos, mientras Lionel Messi terminó octavo con cuarenta y uno. Messi y Leandro Paredes competirán por el premio Rey de América, que se definirá el treinta y uno de diciembre. Racing cerró el primer refuerzo de 2027 entre los cinco grandes del fútbol argentino, e Independiente se sumó a la pelea por el arquero Agustín Marchesín. Martín Demichelis se juega un semestre a todo o nada en el Leipzig alemán. El Abierto de Australia arrancará el diecisiete de enero con la baja de Jannik Sinner y diez argentinos en el cuadro principal. Y Cristiano Ronaldo, en los Globe Soccer Awards, anticipó que él y Messi se retirarán muy pronto, y pidió que paren las guerras.\n\nEn turismo, Mar del Plata ofrece un ranking de los restaurantes mejor calificados por los usuarios, de cara al verano. Y quienes viajen a Brasil o Uruguay este verano deben revisar qué documentación necesitan para cruzar la frontera.\n\nPara cerrar, en sociedad se recuerdan hoy los veinticinco años de la masacre de Floresta, cuando un policía fusiló a tres jóvenes del barrio en un caso emblemático de gatillo fácil. Un veterano de Malvinas convirtió su complejo turístico en un comedor para doscientos inundados en Corrientes, mientras Mercado Pago activó un botón de donaciones para los desplazados por las inundaciones en el litoral. Y la pobreza en la Ciudad de Buenos Aires subió al dieciocho coma cuatro por ciento.\n\nEso fue todo por ahora. La próxima edición sale al mediodía.",
+ "slug": "2026-12-29-manana",
+ "generado_ba": "29/12/2026 10:18"
+}
