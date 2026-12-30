@@ -1,0 +1,831 @@
+{
+ "fecha": "2026-12-30",
+ "edicion": "mediodia",
+ "titulo": "Riesgo país sube a 809 puntos y Jujuy confirma 34 muertos por el calor",
+ "apertura": "El mediodía profundiza las señales de alerta económica: el riesgo país subió por cuarto día consecutivo a 809 puntos y la actividad industrial volvió a caer en noviembre, según la UIA. En paralelo, el Gobierno convocó a los gremios estatales a una paritaria tensa, con ATE advirtiendo con un paro, mientras ARCA recordó que hoy es el último día para pagar multas sin el aumento de enero. En el plano social, el SAME confirmó oficialmente 34 muertes por la ola de calor en Jujuy, una cifra distinta a la difundida por la mañana, y el fútbol argentino lamentó la confirmación de la muerte del arquero del Santos junto a tres familiares en Búzios.",
+ "claves": [
+  "El riesgo país subió por cuarto día consecutivo, a 809 puntos, y el Merval y los bonos en dólares operaron con bajas leves.",
+  "La actividad industrial volvió a caer en noviembre y la UIA ubicó al sector 12% por debajo de los niveles de 2023.",
+  "El SAME confirmó oficialmente 34 muertes por la ola de calor en Jujuy, cifra distinta a los 50 muertos que había informado antes Clarín.",
+  "El Gobierno convocó a ATE y UPCN a la paritaria estatal; ATE reclama una suma fija de $500.000 y advierte con un paro.",
+  "Hoy es el último día para pagar las multas de ARCA antes de que suban 32,5% desde 2027.",
+  "ANSES confirmó que la jubilación mínima de enero sube a $460.694, con el bono de $70.000, y pagará desde el 11 de enero.",
+  "Encontraron sin vida al arquero del Santos, Diógenes Vinicius da Silva, junto a su madre, su hijo y la niñera, tras el accidente de lancha en Búzios.",
+  "Franco Colapinto quedó fuera de los diez primeros en la votación al mejor piloto de la Fórmula 1, que ganó Max Verstappen."
+ ],
+ "cifras": [
+  {
+   "nombre": "Tasa TAMAR (mayorista bancos)",
+   "valor": "24,6% TNA",
+   "fuente": "CR-11"
+  },
+  {
+   "nombre": "Actividad industrial vs. niveles de 2023",
+   "valor": "-12%",
+   "fuente": "AM-05"
+  },
+  {
+   "nombre": "Actividad económica octubre",
+   "valor": "-1,8% interanual",
+   "fuente": "CR-11"
+  },
+  {
+   "nombre": "Bitcoin",
+   "valor": "US$ 48.000",
+   "fuente": "AM-14"
+  },
+  {
+   "nombre": "Jubilación mínima enero 2027",
+   "valor": "$ 460.694",
+   "fuente": "CR-22"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "LN-19",
+     "titulo": "el mapa de vínculos de Victoria Villarruel con el peronismo en vísperas de un año electoral",
+     "resumen": "La vicepresidenta rompió un silencio mediático de más de dos años con una entrevista en la que reivindicó un perfil nacionalista, católico y productivista, con guiños al peronismo. No definió si será candidata en 2027 y sigue enfrentada con el presidente Javier Milei, según La Nación.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/rumbo-a-2027-el-mapa-de-vinculos-de-villarruel-con-el-peronismo-en-visperas-de-un-ano-electoral-nid30122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/6KAVH3XHYJD43OV2P5COHZ3FBA.jpeg?auth=a7814316270e4ff1cae1ae3aeed853b6664cf14c9207e701145ca28f5de4831b&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "08:19",
+     "autor": "Delfina Celichini",
+     "titulo_original": "Rumbo a 2027: el mapa de vínculos de Villarruel con el peronismo en vísperas de un año electoral"
+    },
+    {
+     "id": "LN-02",
+     "titulo": "Fernando de Andreis dijo que no es un momento cómodo para ser dirigente del Pro",
+     "resumen": "En un mensaje de fin de año titulado \"2027: el año de la incertidumbre\", el diputado y secretario general del partido, mano derecha de Mauricio Macri, atribuyó la incomodidad al avance de La Libertad Avanza y llamó a reinventarse, aunque ratificó su ambición de gobernar la Ciudad de Buenos Aires, según La Nación.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/fernando-de-andreis-mano-derecha-de-mauricio-macri-dijo-que-no-es-un-momento-comodo-para-ser-nid30122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/Y7XPYDPVXZCN5OHTRCN52HRH4E.jpg?auth=d806ceb32b1c56cda75e8a2a6e2038715143e4b91fba8d9d2c60961a6b5904cd&smart=true&width=900&height=506",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "12:05",
+     "autor": "",
+     "titulo_original": "Fernando de Andreis, mano derecha de Mauricio Macri, dijo que no es “un momento cómodo para ser dirigente del Pro”"
+    },
+    {
+     "id": "IB-16",
+     "titulo": "el Gobierno convocó a los gremios estatales a retomar la paritaria y ATE reclamó una suma fija de $500.000",
+     "resumen": "El encuentro virtual entre funcionarios, UPCN y ATE comenzó a las 11:30. El secretario general de ATE, Rodolfo Aguiar, advirtió que si no hay una oferta satisfactoria por encima de la inflación el gremio podría iniciar 2027 con un paro, según Infobae, Clarín, Ámbito y El Cronista.",
+     "relacionadas": [
+      {
+       "id": "CL-22",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Javier Milei, EN VIVO: el Gobierno convocó a paritarias a los gremios estatales y crece la tensión por un posible paro",
+       "url": "https://www.clarin.com/politica/javier-milei-vivo-gobierno-convoco-paritarias-gremios-estatales-crece-tension-posible-paro_0_JBHaadvyu3.html"
+      },
+      {
+       "id": "AM-20",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "El Gobierno citó a estatales para retomar la negociación paritaria",
+       "url": "https://www.ambito.com/politica/el-gobierno-cito-estatales-retomar-la-negociacion-paritaria-n6360890"
+      },
+      {
+       "id": "CR-15",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "Paritarias estatales: el Gobierno convocó a ATE para cerrar un acuerdo, ¿qué pide el gremio?",
+       "url": "https://www.cronista.com/economia-politica/paritarias-estatales-el-gobierno-convoco-a-ate-para-cerrar-un-acuerdo-que-pide-el-gremio/"
+      }
+     ],
+     "url": "https://www.infobae.com/politica/2026/12/30/el-gobierno-convoco-a-negociar-los-salarios-estatales-ate-reclamo-500000-de-suma-fija/",
+     "imagen": "https://www.infobae.com/resizer/v2/FDKQ3ALQRVCBFADIKDBM76GKAI.jfif?auth=bbb1208edcb7ae1200951fa1192e166fa2e19efa7b1ac54b7e88e209fe19a3c4&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "11:19",
+     "autor": "Juan Piscetta",
+     "titulo_original": "El Gobierno convocó a negociar los salarios estatales: ATE reclamó $500.000 de suma fija"
+    },
+    {
+     "id": "IB-15",
+     "titulo": "antes de la campaña, proponen rotular la propaganda electoral creada con inteligencia artificial",
+     "resumen": "El proyecto, impulsado por la senadora peronista Anabel Fernández Sagasti, prevé penas de prisión para quien difunda material audiovisual sintético que suplante a candidatos o autoridades electorales, con excepciones para la parodia y la sátira, informó Infobae.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2026/12/30/en-la-previa-a-la-campana-proponen-rotular-la-propaganda-electoral-creada-con-ia/",
+     "imagen": "https://www.infobae.com/resizer/v2/XY7A5756BZEIHNTRGQJATJUWBY.jpeg?auth=ec982505eec578d3587544e815fba107bdee0e459bcecbcd4d5807727fa80a34&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "11:21",
+     "autor": "David Cayón",
+     "titulo_original": "En la previa a la campaña, proponen rotular la propaganda electoral creada con IA"
+    },
+    {
+     "id": "AM-11",
+     "titulo": "tras respaldar a Trump por el ataque a Cuba, Milei se reunió con el secretario de Estado Marco Rubio",
+     "resumen": "El encuentro se dio en el marco de la cumbre del Escudo de las Américas en Mar-a-Lago e incluyó también al canciller Pablo Quirno y al embajador Peter Lamelas, según Ámbito.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/politica/tras-respaldar-donald-trump-cuba-javier-milei-se-mostro-marco-rubio-n6360906",
+     "imagen": "https://media.ambito.com/p/4d32e38697224ffb2db233e78dbdf64c/adjuntos/239/imagenes/043/862/0043862914/escudo-las-americas.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "10:16",
+     "autor": "",
+     "titulo_original": "Tras respaldar a Donald Trump por Cuba, Javier Milei se mostró con Marco Rubio"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "IB-01",
+     "titulo": "el riesgo país subió por cuarto día consecutivo y llegó a los 809 puntos",
+     "resumen": "A las 12 horas el Merval bajaba 0,1% en Buenos Aires y los bonos soberanos en dólares cedían 0,2% en promedio. El indicador de JP Morgan volvió al nivel del 17 de diciembre, mientras el bono del Tesoro de Estados Unidos a diez años rendía 5,06% anual, según Infobae.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/12/30/minima-baja-para-las-acciones-y-los-bonos-argentinos-mientras-el-riesgo-pais-sube-por-cuarto-dia/",
+     "imagen": "https://www.infobae.com/resizer/v2/3DCZGIYQKNCLTPSV3UXLFI2XA4.JPG?auth=49cfe16fb2f36f35206771ac72764c67f28b8abf38dd51a8c1b0d34bc293b0a3&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:05",
+     "autor": "",
+     "titulo_original": "Mínima baja para las acciones y los bonos argentinos, mientras el riesgo país sube por cuarto día"
+    },
+    {
+     "id": "AM-04",
+     "titulo": "el dólar mayorista cae por segunda rueda consecutiva, pero cierra el año con un alza de casi 12%",
+     "resumen": "La suba resulta muy inferior a la inflación del período. La demanda de instrumentos de cobertura cambiaria ronda los US$ 20.000 millones y ya supera el pico previo a las elecciones de 2025, según Ámbito. Para una empresa: la brecha entre el avance del dólar y la inflación anticipa presión de costos que no se trasladó del todo a precios.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/finanzas/dolar-el-mercado-afronta-la-ultima-rueda-del-ano-calma-y-la-mirada-puesta-las-elecciones-2027-n6360838",
+     "imagen": "https://media.ambito.com/p/6475dab5d56bcd68835f7758eb50f13f/adjuntos/351/imagenes/041/253/0041253505/1200x675/smart/dolar-tipo-cambio-divisa.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "11:40",
+     "autor": "",
+     "titulo_original": "El dólar mayorista cae por segunda rueda consecutiva, pero se enfila a cerrar el año con un avance de casi 12%"
+    },
+    {
+     "id": "AM-05",
+     "titulo": "la actividad industrial volvió a caer en noviembre y empeoran las expectativas para 2027",
+     "resumen": "Según un relevamiento de la UIA, que coincide con otras mediciones privadas, el entramado fabril se ubica 12% por debajo de los niveles de 2023, informó Ámbito.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/la-actividad-industrial-volvio-caer-noviembre-y-empeoran-las-expectativas-2027-n6360965",
+     "imagen": "https://media.ambito.com/p/62d8904ab66296f23a4486b9627bcb14/adjuntos/239/imagenes/043/558/0043558060/industria-horno-gas-fundicion.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "11:31",
+     "autor": "",
+     "titulo_original": "La actividad industrial volvió a caer en noviembre y empeoran las expectativas para 2027"
+    },
+    {
+     "id": "AM-07",
+     "titulo": "la Fed publicará hoy las actas de su última reunión y el mercado busca señales sobre las tasas",
+     "resumen": "Las minutas ofrecerán más detalles sobre los factores que impulsan la inflación estadounidense, que se mantiene muy por encima de la meta del 2% interanual, según Ámbito.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/la-fed-publicara-los-detalles-su-ultima-reunion-y-el-mercado-busca-senales-el-futuro-las-tasas-n6360928",
+     "imagen": "https://media.ambito.com/p/a3e89f51c7b652b60a8a9a9f0f24ed31/adjuntos/239/imagenes/040/929/0040929442/1200x675/1721x443:1741x463/reserva-federal-fedjpg.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "10:57",
+     "autor": "",
+     "titulo_original": "La Fed publicará los detalles de su última reunión y el mercado busca señales sobre el futuro de las tasas"
+    },
+    {
+     "id": "CR-11",
+     "titulo": "qué está pasando en la Argentina y qué espera el mercado para 2027",
+     "resumen": "La inflación de noviembre fue de 1,5%, la más baja del año; la tasa TAMAR se ubica en 24,6% nominal anual y el dólar mayorista cotizaba a $1.630 el 24 de diciembre. El REM del Banco Central proyecta para fines de 2027 una tasa de 22,5% y un dólar de $2.028; la actividad cayó 1% y 1,6% en el segundo y tercer trimestre, y en octubre no creció y retrocedió 1,8% interanual, según El Cronista. Para una empresa: el REM anticipa una suba del dólar mayor a la de 2026, lo que exige revisar la cobertura cambiaria de cara al año electoral.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/columnistas/que-esta-pasando-en-la-argentina-y-que-espera-el-mercado-para-2027/",
+     "imagen": "https://www.cronista.com/resizer/v2/EPVIH7AJYBDKXAVMD2VERNCUYU.jpg?auth=3a83692f28ce54fde9aeb5f92522dbf5812cbfbcb3a2d2033de5aa91104f62fd&smart=true&width=829&height=466",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:46",
+     "autor": "Miguel Sulichin",
+     "titulo_original": "Qué está pasando en la Argentina y qué espera el mercado para 2027"
+    },
+    {
+     "id": "CR-19",
+     "titulo": "la sequía que castiga a Brasil podría convertirse en un alivio inesperado para las reservas argentinas",
+     "resumen": "Morgan Stanley advirtió que la combinación de sequías, inundaciones y enfermedades podría dejar la próxima cosecha de soja brasileña muy por debajo de las proyecciones del Departamento de Agricultura de Estados Unidos, lo que favorecería las exportaciones argentinas en el año electoral, según El Cronista.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/dolares-clave-para-milei-por-que-la-pesadilla-que-padece-brasil-puede-engrosar-las-reservas-argentinas/",
+     "imagen": "https://www.cronista.com/resizer/v2/BX25JZ6E7JHXXKBKN23FSH7IV4.png?auth=b097fddb7f2b915be4e8db1f6019c0ae5d150ecd3bf5ec19093461236fa2604f&smart=true&width=666&height=375",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "08:36",
+     "autor": "Santiago Escobar",
+     "titulo_original": "Dólares clave para Milei: por qué la pesadilla que padece Brasil puede engrosar las reservas argentinas"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "AM-03",
+     "titulo": "la minería podría quintuplicar sus exportaciones de la mano del litio y el cobre",
+     "resumen": "El sector exportó US$ 8.089 millones hasta noviembre y acumula una cartera de inversiones en el RIGI por más de US$ 46.700 millones, según Ámbito.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/energia/la-mineria-podria-quintuplicar-sus-exportaciones-las-inversiones-el-empleo-y-los-riesgos-n6359964",
+     "imagen": "https://media.ambito.com/p/ede1c264492f13488800d2ffa69dd854/adjuntos/239/imagenes/043/857/0043857608/1200x675/854x378:874x398/la-mina-dolares.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "11:45",
+     "autor": "",
+     "titulo_original": "La minería podría quintuplicar sus exportaciones: las inversiones, el empleo y los riesgos"
+    },
+    {
+     "id": "LN-16",
+     "titulo": "aprueban el ingreso al RIGI de una inversión de US$ 382 millones para un nuevo oleoducto en Vaca Muerta",
+     "resumen": "Se trata del proyecto Duplicar Norte, de Oleoductos del Valle, que contempla 207 kilómetros de cañería de 26 pulgadas con capacidad para transportar 220.000 barriles diarios y busca agilizar la salida de crudo del norte de la cuenca neuquina hacia los puertos de exportación, según La Nación.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/sociedad/trump-hablo-de-buenas-conversaciones-con-cuba-junto-a-milei-desde-el-1ro-de-enero-comienza-la-baja-nid30122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/DMTPYC5U2FHFPGTQ4B64FU2KCU.jpg?auth=4965a3ef8ad2775a3b453bb09c9daf2a2d6a26cae4b16f2e571267ebb8c7e7e4&smart=true&width=900&height=601",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "08:30",
+     "autor": "",
+     "titulo_original": "Trump habló de “buenas conversaciones con Cuba” junto a Milei; desde el 1ro de enero comienza la baja de retenciones al campo"
+    },
+    {
+     "id": "CL-19",
+     "titulo": "con el sistema eléctrico bajo presión, el Gobierno sale a buscar 2.500 megavatios de inversión privada",
+     "resumen": "La Secretaría de Energía, mediante la Resolución 369/2026, convocó a empresas a presentar proyectos de generación térmica y almacenamiento con contratos de hasta 15 años remunerados mediante cargos a la demanda, con el objetivo de reducir los cortes de luz en los picos de consumo, según Clarín, Infobae e iProfesional.",
+     "relacionadas": [
+      {
+       "id": "IB-24",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "El Gobierno busca sumar 2.500 MW de potencia eléctrica con inversiones privadas para reducir los cortes de luz",
+       "url": "https://www.infobae.com/economia/2026/12/30/el-gobierno-busca-sumar-2500-mw-de-potencia-electrica-con-inversiones-privadas-para-reducir-los-cortes-de-luz/"
+      },
+      {
+       "id": "IP-10",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "El Gobierno licita 2.500 MW para evitar cortes en zonas críticas",
+       "url": "https://www.iprofesional.com/energia/473748-el-gobierno-licita-2500-mw-para-evitar-cortes-en-zonas-criticas"
+      }
+     ],
+     "url": "https://www.clarin.com/energia-y-mineria/sistema-electrico-presion-gobierno-sale-buscar-inversiones-privadas_0_7bcPk648yc.html",
+     "imagen": "https://www.clarin.com/img/2020/04/14/SrP6eepGFb_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "08:38",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Con el sistema eléctrico bajo presión, el Gobierno sale a buscar inversiones privadas"
+    },
+    {
+     "id": "IP-07",
+     "titulo": "Ecocarnes pidió su concurso preventivo con compromisos vencidos por más de $62.900 millones",
+     "resumen": "La empresa, que arrastra además deudas por US$ 11 millones, afecta a bancos y cerealeras entre sus acreedores, informó iProfesional.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/473752-crisis-en-ecocarnes-la-lista-de-bancos-y-cerealeras-acreedoras",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/11/630214.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "10:47",
+     "autor": "",
+     "titulo_original": "Ecocarnes en concurso preventivo y las empresas que integran su lista de acreedores"
+    },
+    {
+     "id": "IP-20",
+     "titulo": "Illy Caffè desembarca en Argentina con una inversión de US$ 300.000",
+     "resumen": "La compañía italiana abrirá su primera cafetería local y apuesta al crecimiento del segmento de cafeterías de especialidad, según iProfesional.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/473732-illy-caffe-abre-su-primera-cafeteria-en-argentina-donde-estara-y-cuanto-invertira",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633655.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "09:27",
+     "autor": "",
+     "titulo_original": "Illy Caffè llega a Argentina: abrirá su primera cafetería con una inversión de u$s 300.000"
+    },
+    {
+     "id": "IP-21",
+     "titulo": "Salomon planea llegar a diez tiendas propias en Argentina para 2027",
+     "resumen": "La marca de indumentaria para actividad física y de montaña nacida en los Alpes franceses avanza con su desembarco local, detalló iProfesional.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/management/473734-como-entrar-a-trabajar-a-la-marca-de-ropa-deportiva-salomon-en-argentina-en-2027",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/07/600487.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "09:26",
+     "autor": "",
+     "titulo_original": "Cómo entrar a trabajar a la marca de ropa deportiva Salomon en Argentina en 2027"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Impuestos, laboral y normativa",
+   "notas": [
+    {
+     "id": "CR-09",
+     "titulo": "hoy es el último día para pagar las multas de ARCA antes de que suban casi 33% en 2027",
+     "resumen": "El ajuste, oficializado mediante la Resolución General 5942/2026, hace que desde el 1 de enero los importes suban 32,53%. El plazo legal vence el 31 de diciembre, pero ese día habrá asueto bancario, por lo que este miércoles es la última jornada hábil para pagar a los valores de 2026, según El Cronista. Para una empresa: conviene revisar hoy mismo las multas pendientes antes del aumento.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/solo-por-hoy-las-multas-de-arca-que-conviene-pagar-antes-de-que-suban-casi-33-en-2027/",
+     "imagen": "https://www.cronista.com/resizer/v2/KYQVXECXXZFVXFS3CRPB2QGZ3M.jpg?auth=cec224bca0120a6d2b082615ce561a946582b1add8ab8d34d28447e30067f19f&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:57",
+     "autor": "Audiencias Member",
+     "titulo_original": "Solo por hoy: las multas de ARCA que conviene pagar antes de que suban casi 33% en 2027"
+    },
+    {
+     "id": "IP-05",
+     "titulo": "AGIP prorrogó el plazo para que los comercios porteños informen Ingresos Brutos en las facturas",
+     "resumen": "La extensión alcanza a los comercios de la Ciudad de Buenos Aires que deben detallar el impuesto en facturas y tickets a consumidores finales, informó iProfesional.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/impuestos/473755-iibb-caba-prorrogan-plazo-para-comenzar-a-informar-los-impuestos-en-las-facturas",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/03/614112.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "10:59",
+     "autor": "",
+     "titulo_original": "IIBB CABA: prorrogan plazo para comenzar a informar los impuestos en las facturas"
+    },
+    {
+     "id": "IP-19",
+     "titulo": "la Justicia mantuvo la cuota solidaria del 2% de la Rama Automotor de la UOM",
+     "resumen": "El dictamen judicial extiende esa retención, clave para el financiamiento gremial, mientras se definen nuevas condiciones laborales derivadas de la reforma laboral, según iProfesional.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/legales/473736-reforma-laboral-que-paso-con-la-cuota-solidaria-de-la-uom-en-automotor",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633515.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "09:45",
+     "autor": "",
+     "titulo_original": "Reforma laboral y UOM: la Justicia mantiene la cuota solidaria de la Rama Automotor"
+    },
+    {
+     "id": "CR-22",
+     "titulo": "ANSES confirmó los montos de enero: la jubilación mínima sube a $460.694 y se mantiene el bono de $70.000",
+     "resumen": "El aumento del 1,52% surge de la inflación de noviembre y también rige para el haber máximo, que pasa a $3.100.037. El organismo comenzará a pagar a jubilados y pensionados el lunes 11 de enero, según El Cronista, con precisiones de La Nación sobre el esquema de asignaciones familiares.",
+     "relacionadas": [
+      {
+       "id": "CR-20",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "ANSES confirmó los nuevos montos de SUAF y AUH en enero 2027: cuánto cobro y cuándo, los topes y el calendario completo",
+       "url": "https://www.cronista.com/economia-politica/anses-confirmo-los-nuevos-montos-de-suaf-y-auh-en-enero-2027-cuanto-cobro-y-cuando-los-topes-y-el-calendario-completo/"
+      },
+      {
+       "id": "LN-21",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "SUAF de Anses: el monto de las asignaciones familiares en enero de 2027",
+       "url": "https://www.lanacion.com.ar/economia/suaf-de-anses-el-monto-de-las-asignaciones-familiares-en-enero-de-2027-nid29122026/"
+      }
+     ],
+     "url": "https://www.cronista.com/economia-politica/jubilados-anses-cuanto-y-cuando-cobro-en-enero-2027-con-aumento-confirmado-y-bono/",
+     "imagen": "https://www.cronista.com/resizer/v2/HCCGEIY4KJA4TGJYXYNLYDHFTM.jpg?auth=9efc061d66017837ddb0722b588fd2f84c864ebd41198cb301ae3ca245b87cfa&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "07:53",
+     "autor": "Equipo Mesa Web",
+     "titulo_original": "Jubilados ANSES: cuánto y cuándo cobro en enero 2027 con aumento confirmado y bono"
+    },
+    {
+     "id": "IP-09",
+     "titulo": "ANSES extendió hasta el 31 de marzo el plazo para presentar la Libreta de la AUH y cobrar el 20% retenido",
+     "resumen": "La prórroga, dispuesta por la Resolución 348/2026, corresponde al ciclo lectivo 2026 y acredita los controles de salud, vacunación y escolaridad de los menores a cargo, según iProfesional y El Cronista.",
+     "relacionadas": [
+      {
+       "id": "CR-08",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "Atención AUH: ANSES extendió el plazo para presentar la Libreta y cobrar el 20% retenido",
+       "url": "https://www.cronista.com/economia-politica/atencion-auh-anses-extendio-el-plazo-para-presentar-la-libreta-y-cobrar-el-20-retenido/"
+      },
+      {
+       "id": "IP-11",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "AUH ANSES: extienden plazo para presentar la libreta y cobrar el 20% retenido",
+       "url": "https://www.iprofesional.com/impuestos/473742-auh-anses-extienden-plazo-para-presentar-la-libreta-y-cobrar-el-20-retenido"
+      },
+      {
+       "id": "CR-18",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "Confirmado por ANSES: la Libreta AUH se podrá presentar hasta esta fecha para cobrar el 20% retenido",
+       "url": "https://www.cronista.com/economia-politica/confirmado-por-anses-la-libreta-auh-se-podra-presentar-hasta-esta-fecha-para-cobrar-el-20-retenido/"
+      }
+     ],
+     "url": "https://www.iprofesional.com/economia/473745-auh-hasta-cuando-se-puede-presentar-la-libreta-para-cobrar-el-20-retenido",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/06/577430.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "10:22",
+     "autor": "",
+     "titulo_original": "AUH: ANSES extendió hasta marzo el plazo para presentar la Libreta y cobrar el 20% retenido"
+    }
+   ],
+   "id": "impuestos-laboral-y-normativa"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "intro": "La principal novedad del rubro es la nueva exigencia de infraestructura para autos eléctricos en edificios porteños.",
+   "notas": [
+    {
+     "id": "LN-08",
+     "titulo": "la Legislatura porteña avanzó con la instalación obligatoria de cargadores para autos eléctricos en edificios",
+     "resumen": "El proyecto modifica el Código de Edificación de la Ciudad e incorpora el punto 3.9.2.9, que exige infraestructura eléctrica en las construcciones futuras y regula cómo incorporar cargadores en edificios ya habitados, según La Nación.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/autos/la-ciudad-de-buenos-aires-reglamento-la-instalacion-de-cargadores-para-autos-electricos-en-edificios-nid30122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/J5EOULE2BBDBHCZLNJIHT4E3HU.jpg?auth=7be8c4ed15e08471f11fbc4b285314d5a629b49eb37aba2b57754261552073a9&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "11:54",
+     "autor": "",
+     "titulo_original": "La Ciudad de Buenos Aires reglamentó la instalación de cargadores para autos eléctricos en edificios: cómo es el paso a paso"
+    },
+    {
+     "id": "IB-22",
+     "titulo": "se acelera la baja de precios de los autos eléctricos tras la quita de aranceles para 2027",
+     "resumen": "Toyota se sumó a Volvo, Smart y Nissan en la reducción de precios de sus modelos 100% eléctricos tras la eliminación del arancel de importación extrazona del 35%. El SUV bZ4X cuesta ahora US$ 18.700 menos que a comienzos de diciembre, según Infobae. Para una empresa: la baja achica la brecha de precio frente a los combustibles tradicionales y puede mover la demanda del verano.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2026/12/30/aceleran-la-baja-de-precios-de-los-autos-electricos-tras-la-quita-de-aranceles-para-2027-los-modelos-que-ya-cuestan-menos/",
+     "imagen": "https://www.infobae.com/resizer/v2/56EQQUNIVVD73FY76OGQQDW3LU.jpg?auth=d8a3d65531f29c12b73b927a79f958e1117ad00907bc2455b7c3a759abf29bc3&smart=true&width=900&height=540",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:04",
+     "autor": "Diego Zorrero",
+     "titulo_original": "Aceleran la baja de precios de los autos eléctricos tras la quita de aranceles para 2027: los modelos que ya cuestan menos"
+    },
+    {
+     "id": "IP-02",
+     "titulo": "las automotrices preparan una agenda amplia de lanzamientos para 2027 en la Argentina",
+     "resumen": "Marcas generalistas, premium y chinas sumarán nuevos modelos, que arrancarán a mostrarse con las acciones de verano en la Costa, informó iProfesional.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/autos/473740-autos-2027-marcas-preparan-ola-de-lanzamientos-con-mas-hibridos-electricos-y-pickups",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633657.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "11:30",
+     "autor": "",
+     "titulo_original": "Uno por uno, los nuevos modelos de autos que se lanzarán en Argentina en 2027"
+    },
+    {
+     "id": "IP-24",
+     "titulo": "guía de descuentos en supermercados para las últimas compras del año",
+     "resumen": "iProfesional detalló los topes, porcentajes y medios de pago aprobados por las principales cadenas para aprovechar los reintegros hoy y mañana.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/finanzas/473723-descuentos-supermercados-hasta-50-por-ciento-aprovechar-reintegros-bancarios-diciembre-2026",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/12/633647.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "08:02",
+     "autor": "",
+     "titulo_original": "Supermercados: qué descuentos hay hoy y mañana para ahorrar en las últimas compras del año"
+    },
+    {
+     "id": "IP-22",
+     "titulo": "Banco Ciudad remata viviendas, oficinas y vehículos en una nueva subasta online",
+     "resumen": "El llamado habilita opciones de compra de inmuebles en distintos barrios porteños, con fechas, bases y requisitos para ofertar, según iProfesional.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/realestate/473731-subastas-banco-ciudad-enero-2027-departamentos-autos-y-motos",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/10/627329.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "09:25",
+     "autor": "",
+     "titulo_original": "Banco Ciudad remata viviendas y vehículos: fechas, bases y requisitos para ofertar"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Management y finanzas corporativas",
+   "notas": [
+    {
+     "id": "AM-16",
+     "titulo": "los bancos cierran hasta el 4 de enero por el fin de año",
+     "resumen": "Las sucursales de todo el país no atenderán al público desde el jueves 31 de diciembre hasta el domingo 3 de enero; durante el receso funcionarán los canales online y los cajeros para retirar efectivo, informó Ámbito. Para una empresa: conviene anticipar pagos, cobros y gestiones de tesorería antes del feriado bancario extendido.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/fin-ano-y-los-primeros-3-dias-2027-bancos-que-servicios-funcionaran-online-y-como-retirar-efectivo-n6360177",
+     "imagen": "https://media.ambito.com/p/e65c6093f35763bc55a32dc5abe1a0f0/adjuntos/239/imagenes/040/986/0040986988/1200x675/smart/cajero-billetes-2000-pesosjpg.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "09:58",
+     "autor": "",
+     "titulo_original": "Fin de año y los primeros 3 días de 2027 sin bancos: qué servicios funcionarán online y cómo retirar efectivo"
+    },
+    {
+     "id": "IP-14",
+     "titulo": "cuánto puede ganar hoy un trabajador que sabe usar inteligencia artificial",
+     "resumen": "El mercado paga más a quien combina la herramienta con experiencia, criterio para detectar errores y resultados que la empresa pueda medir, según iProfesional.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/tecnologia/473602-cuanto-se-gana-por-saber-usar-ia-los-sueldos-suben-hasta-25",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/09/602562.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "09:56",
+     "autor": "",
+     "titulo_original": "Cuánto puede ganar un trabajador que sabe usar IA"
+    },
+    {
+     "id": "CR-14",
+     "titulo": "las diez sorpresas que podrían dar vuelta los mercados en 2027, según un estratega de Wall Street",
+     "resumen": "El ejercicio, inspirado en los pronósticos anuales del estratega Byron Wien, repasa escenarios económicos, de mercado y políticos que los inversores suelen subestimar pero que, a juicio del autor, tienen más chances de ocurrir que de no ocurrir, publicó El Cronista.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/financial-times/las-10-sorpresas-que-podrian-dar-vuelta-los-mercados-en-2027/",
+     "imagen": "https://www.cronista.com/resizer/v2/IAIGBWVLQVDSVIC5DEJWUYXQW4.jpg?auth=258b667272db38f0eaca1336073970e6b38ed3fac3107fa9111d37200cdeadbc&smart=true&width=900&height=599",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "10:15",
+     "autor": "Ian Harnett",
+     "titulo_original": "Las 10 sorpresas que podrían dar vuelta los mercados en 2027"
+    }
+   ],
+   "id": "management-y-finanzas-corporativas"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "CL-14",
+     "titulo": "Kim Jong Un prometió desplegar más misiles de largo alcance tras el ataque de Estados Unidos a Cuba",
+     "resumen": "El líder norcoreano dijo que la ofensiva le dio a su país un nuevo incentivo para defenderse con su arsenal frente a lo que calificó de barbarie estadounidense. Un informe del Pentágono advirtió además que China podría estar ampliando sus capacidades de espionaje electrónico en una instalación cercana a La Habana, según Clarín e Infobae.",
+     "relacionadas": [
+      {
+       "id": "IB-17",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Cuba, una pieza sensible del avance de China en América Latina: qué dice el nuevo informe del Pentágono",
+       "url": "https://www.infobae.com/estados-unidos/2026/12/30/cuba-una-pieza-sensible-del-avance-de-china-en-america-latina-que-dice-el-nuevo-informe-del-pentagono/"
+      }
+     ],
+     "url": "https://www.clarin.com/new-york-times-international-weekly/kim-jong-promete-desplegar-misiles-largo-alcance-ataque-cuba_0_E3t0uFSJU7.html",
+     "imagen": "https://www.clarin.com/img/2026/12/30/yv4R-DZmc_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "09:30",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Kim Jong Un promete desplegar más misiles de largo alcance tras el ataque a Cuba"
+    },
+    {
+     "id": "IB-19",
+     "titulo": "dos oligarcas montaron en Rusia una empresa que lava millones para financiar la guerra en Ucrania",
+     "resumen": "El moldavo Ilan Shor y el director del banco estatal PSB, Pyotr Fradkov, lograron que Moscú les confíe operaciones por miles de millones de dólares mensuales, pese a las objeciones del banco central ruso y a las sanciones de Estados Unidos, Europa y Reino Unido, según el Financial Times citado por Infobae.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2026/12/30/como-dos-oligarcas-montaron-en-rusia-la-empresa-que-lava-millones-para-financiar-la-guerra-de-putin-en-ucrania/",
+     "imagen": "https://www.infobae.com/resizer/v2/654M7ZRFQRA7PAOTZM6CJEFFOE.jpg?auth=69db4b524a77751b799f47a6c4b19b4a39180e4729bde88875b381032ffde00d&smart=true&width=900&height=592",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:58",
+     "autor": "Casper Davis",
+     "titulo_original": "Cómo dos oligarcas montaron en Rusia la empresa que lava millones para financiar la guerra de Putin en Ucrania"
+    },
+    {
+     "id": "LN-11",
+     "titulo": "los líderes de las principales empresas de inteligencia artificial declararán ante el Congreso de Estados Unidos",
+     "resumen": "Elon Musk, Mark Zuckerberg y Sam Altman, entre otros, comparecerán el 9 de febrero ante una audiencia impulsada por los demócratas para avanzar en la regulación del sector, según La Nación.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/economia/IA/los-lideres-de-las-principales-empresas-de-ia-declararan-ante-el-congreso-de-eeuu-nid30122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/K27WPK4EMREHVL6BIOBXDUSBTI.jpg?auth=23d05137c066be02cbe2cab2af0c857e29cfb85ce9476848f77ff3bb2f159366&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "11:49",
+     "autor": "",
+     "titulo_original": "Los líderes de las principales empresas de IA declararán ante el Congreso de EE.UU."
+    },
+    {
+     "id": "IB-02",
+     "titulo": "Colombia firmó la extradición de 23 personas a Estados Unidos, entre ellas el jefe de Los Pachenca",
+     "resumen": "El presidente Abelardo de la Espriella incluyó a Carmen Evelio Castillo Carrillo, alias Muñeca, en la nueva lista de extraditables, un trámite que había estado congelado durante el gobierno de Gustavo Petro, informó Infobae.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/colombia/2026/12/30/quien-es-muneca-cabecilla-de-los-pachenca-incluido-en-la-lista-de-extraditados-a-ee-uu-por-el-presidente-abelardo-de-la-espriella-gobierno-petro-habia-suspendido-el-tramite/",
+     "imagen": "https://www.infobae.com/resizer/v2/ZIFQZA7YO5F37PYTUTXHI3QBQ4.jpeg?auth=f471072185b26f5c60021da9d14b4a2a7e6fbaae8d51498c0803a469f8368a19&smart=true&width=900&height=450",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:02",
+     "autor": "Jhon Bernal",
+     "titulo_original": "Quién es ‘Muñeca’, cabecilla de Los Pachenca incluido en la lista de extraditados a EE. UU. por el presidente Abelardo de la Espriella: Gobierno Petro había suspendido el trámite"
+    },
+    {
+     "id": "AM-18",
+     "titulo": "Brasil activará medidas recíprocas contra la Unión Europea por el veto a sus exportaciones de carne",
+     "resumen": "Francia y otros países frenaron en diciembre el levantamiento del embargo a la carne de ave y la miel brasileñas; Brasilia cuestiona además un trato discriminatorio por el uso de antibióticos en el ganado, según Ámbito.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/brasil-activara-medidas-reciprocas-contra-la-union-europea-el-veto-injustificado-sus-carnes-n6360889",
+     "imagen": "https://media.ambito.com/p/4af8631cc1f4f826746d0b091a894338/adjuntos/239/imagenes/043/800/0043800369/1200x675/smart/luiz-carlos-trabuco-y-lula-da-silva.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "09:32",
+     "autor": "",
+     "titulo_original": "Brasil activará medidas recíprocas contra la Unión Europea tras el veto \"injustificado\" de sus exportaciones de carne"
+    },
+    {
+     "id": "IB-11",
+     "titulo": "Ucrania y Rusia pactaron un nuevo canje de 500 prisioneros por cada bando",
+     "resumen": "El intercambio, el tercero de una serie, se realizará el 7 de enero, confirmó el negociador ucraniano David Arajamia, informó Infobae.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/agencias/2026/12/30/ucrania-anuncia-un-canje-de-prisioneros-adicional-con-rusia-de-500-soldados-por-cada-bando/",
+     "imagen": null,
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:00",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "Ucrania anuncia un canje de prisioneros adicional con Rusia de 500 soldados por cada bando"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "CL-11",
+     "titulo": "encontraron sin vida al arquero del Santos y a tres familiares tras el accidente de lancha en Búzios",
+     "resumen": "Diógenes Vinicius da Silva, de 25 años, murió junto a su madre, su hijo de 11 meses y la niñera del bebé; su esposa y su hermano menor fueron rescatados con vida. La investigación quedó a cargo de la policía de Búzios, que analiza un video de la embarcación para determinar si hubo colisión, según Clarín, Infobae y Ámbito.",
+     "relacionadas": [
+      {
+       "id": "IB-18",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Los detalles de la investigación tras la muerte del arquero del Santos en Búzios: el video clave de la lancha minutos antes del trágico accidente",
+       "url": "https://www.infobae.com/deportes/2026/12/30/los-detalles-de-la-investigacion-tras-la-desaparicion-del-arquero-de-santos-en-buzios-el-video-clave-de-la-lancha-minutos-antes-del-tragico-accidente/"
+      },
+      {
+       "id": "AM-10",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Conmoción por la muerte de Diógenes Vinicius da Silva: el video del accidente de la lancha en la que viajaba el arquero de Santos",
+       "url": "https://www.ambito.com/informacion-general/conmocion-la-muerte-diogenes-vinicius-da-silva-el-video-del-accidente-la-lancha-la-que-viajaba-el-arquero-santos-n6360919"
+      }
+     ],
+     "url": "https://www.clarin.com/deportes/hallaron-cuerpo-diogenes-vinicius-da-silva-arquero-santos-desaparecido-accidente-lancha-buzios_0_mtm9CTliUQ.html",
+     "imagen": "https://www.clarin.com/img/2026/12/29/IJzKkZb5e_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "09:46",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Luto en el fútbol: hallaron el cuerpo de Diógenes da Silva, el arquero de Santos que había desaparecido tras un accidente de lancha en Búzios"
+    },
+    {
+     "id": "LN-23",
+     "titulo": "Neymar fue padre por quinta vez junto a Bruna Biancardi",
+     "resumen": "La pareja le dio la bienvenida a Mariah, nacida el 29 de diciembre con 3,445 kilogramos y 46 centímetros, según La Nación.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/neymar-fue-papa-por-quinta-vez-con-bruna-biancardi-bienvenida-al-mundo-hija-nid30122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/4Z3ZHFHSI5FH5NMU5GRNDSR6YE.jpg?auth=0a6f86f5e6888a365c230ea0837fcc2df995731031fed4183553adbc243f5131&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "07:58",
+     "autor": "",
+     "titulo_original": "Neymar fue papá por quinta vez con Bruna Biancardi: “¡Bienvenida al mundo, hija!”"
+    },
+    {
+     "id": "IB-14",
+     "titulo": "Argentina ya tiene el equipo para enfrentar a Eslovaquia por la Copa Davis, con el regreso de Tomás Etcheverry",
+     "resumen": "El capitán Javier Frana convocó también a Francisco Cerúndolo, Thiago Tirante, Mariano Navone y Guido Andreozzi para la serie del 5 y 6 de febrero en el estadio Ruca Che de Neuquén, informó Infobae.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2026/12/30/javier-frana-anuncio-los-convocados-de-argentina-para-enfrentar-a-eslovaquia-por-la-copa-davis-con-el-regreso-de-tomas-etcheverry/",
+     "imagen": "https://www.infobae.com/resizer/v2/T53HYQFS4FC5ZJTA3R7DSQGVUM.png?auth=d9aef603ed1ddc68350ad02b3e34c46a7f63ae2905598db5b848dbe257fff145&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "11:22",
+     "autor": "",
+     "titulo_original": "Javier Frana anunció los convocados de Argentina para enfrentar a Eslovaquia por la Copa Davis con el regreso de Tomás Etcheverry"
+    },
+    {
+     "id": "AM-23",
+     "titulo": "Max Verstappen fue elegido otra vez el mejor piloto de la Fórmula 1 por los jefes de equipo",
+     "resumen": "El neerlandés extendió su dominio en la votación anual que organiza la categoría, mientras que Franco Colapinto quedó fuera de los diez primeros puestos, según Ámbito.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/deportes/max-verstappen-supero-al-campeon-del-mundo-y-volvio-ser-elegido-el-mejor-piloto-la-formula-1-que-paso-franco-colapinto-n6360858",
+     "imagen": "https://media.ambito.com/p/164d7f45b0c4eb1fb5ca823364a396a6/adjuntos/239/imagenes/043/862/0043862706/max-verstappen-gran-premio-abu-dhabi-2026-formula-1.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "09:03",
+     "autor": "",
+     "titulo_original": "Max Verstappen superó al campeón del mundo y volvió a ser elegido el mejor piloto de la Fórmula 1: qué pasó con Franco Colapinto"
+    },
+    {
+     "id": "AM-17",
+     "titulo": "River reordena su plantel, busca refuerzos y proyecta inversiones millonarias para 2027",
+     "resumen": "Cerro Porteño inició contactos por Matías Galarza Fonda y el Millonario negocia a Álex Arce, cuyo pase Independiente Rivadavia cotiza en US$ 7 millones. El presidente Stefano Di Carlo presentó además un balance con obras por US$ 145 millones en el Monumental, según Ámbito.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/deportes/river-reordena-su-plantel-busca-refuerzos-y-proyecta-inversiones-millonarias-2027-n6360882",
+     "imagen": "https://media.ambito.com/p/db2a674197d8920ccdfda0d0e0233ca5/adjuntos/239/imagenes/043/862/0043862897/1200x675/smart/stefano-di-carlo.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "09:51",
+     "autor": "",
+     "titulo_original": "River reordena su plantel, busca refuerzos y proyecta inversiones millonarias para 2027"
+    },
+    {
+     "id": "AM-12",
+     "titulo": "cortes de calles en el centro porteño por la San Silvestre 2026",
+     "resumen": "La última carrera del año se correrá este jueves 31 de diciembre desde las 7:30 y obligará a interrupciones totales y parciales en avenidas y calles de la Ciudad, con un operativo que ya comenzó el martes, informó Ámbito.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/deportes/san-silvestre-2026-los-cortes-calles-el-centro-porteno-la-ultima-carrera-del-ano-n6360911",
+     "imagen": null,
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "10:15",
+     "autor": "",
+     "titulo_original": "San Silvestre 2026: los cortes de calles en el centro porteño por la última carrera del año"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "IP-18",
+     "titulo": "cuánto cuesta alquilar un departamento y pasar el día en la playa en Mar del Plata este verano",
+     "resumen": "El alojamiento dispara los gastos familiares con valores en alza para la temporada 2027, a los que se suman los servicios de playa que encarecen el descanso, detalló iProfesional.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/turismo/473737-mar-del-plata-cuanto-cuesta-una-semana-de-vacaciones-con-alquiler-carpa-y-comida",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/01/610459.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "09:46",
+     "autor": "",
+     "titulo_original": "Vacaciones en Mar del Plata 2027: cuánto cuesta alquilar un departamento y pasar el día en la playa"
+    },
+    {
+     "id": "CR-02",
+     "titulo": "viajar a Ushuaia será más caro: la tasa aeroportuaria subió 16,8%",
+     "resumen": "El aeropuerto de la capital fueguina, que ya tenía la tasa de cabotaje más alta del país, pasará de $18.126 a $21.164 por pasajero. El aumento, autorizado por el ORSNA, regirá para los pasajes emitidos a partir de 30 días después de su publicación en el Boletín Oficial, según El Cronista.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/viajar-al-fin-del-mundo-sera-mas-caro-aumenta-la-tasa-aeroportuaria-y-se-encarecen-los-vuelos-a-ushuaia/",
+     "imagen": "https://www.cronista.com/resizer/v2/GJ45IVCWBFH6FPCRTWLJPBNAAQ.jpg?auth=85505c18294ebe344cbcacb2a4244833e9b1945d104330c18eb8e6a8df1c6dd3&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "12:02",
+     "autor": "Ayelén Trujillo",
+     "titulo_original": "Viajar al fin del mundo será más caro: aumenta la tasa aeroportuaria y se encarecen los vuelos a Ushuaia"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "LN-01",
+     "titulo": "el SAME confirmó 34 muertos por la ola de calor en Jujuy, una cifra distinta a la informada antes por Clarín",
+     "resumen": "Los fallecimientos, en su mayoría personas con enfermedades crónicas previas, se registraron en domicilios particulares entre el 24 y el 27 de diciembre, con sensaciones térmicas de hasta 55 grados. El organismo aclaró que no está confirmado que todas las muertes hayan sido consecuencia directa del calor, mientras el Servicio Meteorológico prevé tormentas y alivio térmico, según La Nación. Por la mañana, Clarín había informado al menos 50 muertos entre Jujuy, Salta, Chaco y Tucumán.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/sociedad/jujuy-murieron-34-adultos-mayores-durante-la-ola-de-calor-con-sensacion-termica-de-55c-nid30122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/3NKXPRQ6FBBKFPFWMCTAZUGNLQ.jpg?auth=c59ffa6a5113f47824a834da810c972dde3b7a7b5ea185b3ea48334bb343f22a&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "12:05",
+     "autor": "",
+     "titulo_original": "Ola de calor extrema en Jujuy: 34 fallecidos en sus domicilios y picos de 55 °C de sensación térmica"
+    },
+    {
+     "id": "IB-21",
+     "titulo": "detuvieron a dos adolescentes de 13 y 16 años por el crimen de un joven en La Matanza",
+     "resumen": "Los menores habrían participado del ataque contra Emanuel Rivero, de 29 años, baleado cuando iba en scooter a trabajar en Isidro Casanova. La policía recuperó una moto robada usada en el hecho y busca a otros dos sospechosos, informó Infobae.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/policiales/2026/12/29/detuvieron-a-un-adolescente-de-14-anos-por-el-crimen-del-joven-atacado-cuando-iba-a-trabajar-en-la-matanza/",
+     "imagen": "https://www.infobae.com/resizer/v2/MAHPH5UNGZEN3P57J6K66BJOLA.jpg?auth=03f935de5b54e3e833497392821fa7cb32d6c4fcb742da5d13f717408d7874f0&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "10:29",
+     "autor": "",
+     "titulo_original": "Detuvieron a dos adolescentes de 13 y 16 años por el asesinato del joven de La Matanza"
+    },
+    {
+     "id": "IB-23",
+     "titulo": "detuvieron en el aeropuerto de Rosario al financista de la banda narco Los Menores",
+     "resumen": "Joaquín \"Chirola\" Ruiz, de 29 años, fue sorprendido al bajar de un vuelo proveniente de Madrid. Está sindicado como el administrador del dinero de la organización que lidera Matías Gazzani, detenido hace dos semanas en Buenos Aires, según Infobae.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/policiales/2026/12/30/detuvieron-en-el-aeropuerto-de-rosario-al-financista-de-la-banda-narco-los-menores/",
+     "imagen": "https://www.infobae.com/resizer/v2/OUTASNZGP5C4HAN5VYR3VHXB6I.jpg?auth=171633867688fc0156b10d5836968e380767b57debc41e978c112ee8a5400ba8&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "09:59",
+     "autor": "Agustín Lago",
+     "titulo_original": "Detuvieron en el aeropuerto de Rosario al financista de la banda narco Los Menores"
+    },
+    {
+     "id": "IB-25",
+     "titulo": "desde el 4 de enero habrá controles con drones en las rutas bonaerenses",
+     "resumen": "Los dispositivos usarán inteligencia artificial para detectar conductores sin cinturón, con el celular en la mano o circulando por la banquina, y alertarán a los equipos de fiscalización sin emitir multas automáticas, explicó el ministro Martín Marinucci, informó Infobae.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/2026/12/30/el-gobierno-bonaerense-confirmo-que-el-lunes-4-de-enero-comenzaran-los-controles-en-las-rutas-con-drones/",
+     "imagen": "https://www.infobae.com/resizer/v2/KYPKJOTRORCXBL7HHNNOUARLFQ.JPG?auth=62e448ed4e4036a7c9a8dd6ccd65acae67c40fd5c24e22fae86ec36ae7349c33&smart=true&width=900&height=624",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "09:38",
+     "autor": "Alejandro Caminos",
+     "titulo_original": "El gobierno bonaerense confirmó que el lunes 4 de enero comenzarán los controles en las rutas con drones"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buen día. Este es el resumen del mediodía del miércoles treinta de diciembre. El panorama financiero sigue marcado por las señales de alerta de fin de año: el dólar oficial cotiza en mil seiscientos cincuenta y cinco pesos para la venta, el blue en mil setecientos quince, el oro en tres mil quinientos sesenta y nueve dólares la onza, y el riesgo país trepó por cuarto día consecutivo a ochocientos nueve puntos, según el índice que elabora JP Morgan. A esa hora, el Merval bajaba levemente en Buenos Aires y los bonos soberanos en dólares cedían en promedio dos décimas por ciento. En política, la vicepresidenta Victoria Villarruel rompió un silencio mediático de más de dos años con una entrevista en la que reivindicó un perfil nacionalista, católico y productivista, con guiños al peronismo, sin confirmar si será candidata en 2027 y mientras sigue enfrentada con el presidente Javier Milei. En el oficialismo, Fernando de Andreis, mano derecha de Mauricio Macri y secretario general del Pro, reconoció en un mensaje de fin de año que no es un momento cómodo para ser dirigente de su partido por el avance de La Libertad Avanza, aunque ratificó su ambición de gobernar la Ciudad de Buenos Aires. El Gobierno, por su parte, convocó a los gremios estatales a retomar la paritaria: la Asociación de Trabajadores del Estado reclama una suma fija de quinientos mil pesos y advirtió que, si no hay una oferta satisfactoria, podría arrancar 2027 con un paro. También se conoció un proyecto para rotular con un sello la propaganda electoral hecha con inteligencia artificial y aplicar penas de prisión a quien difunda material sintético que suplante a candidatos, con excepciones para la parodia. Y tras la cumbre de Mar-a-Lago, Javier Milei se reunió con el secretario de Estado norteamericano, Marco Rubio, junto al canciller Pablo Quirno. En economía, el dólar mayorista cayó por segunda rueda consecutiva, aunque cierra el año con una suba de casi doce por ciento, muy inferior a la inflación del período; la demanda de cobertura cambiaria ya ronda los veinte mil millones de dólares. La actividad industrial volvió a caer en noviembre y la Unión Industrial Argentina ubicó al sector doce por ciento por debajo de los niveles de 2023, con peores expectativas para el año próximo. El Cronista resumió además el panorama para 2027: la inflación de noviembre fue de uno coma cinco por ciento, la más baja del año; la tasa mayorista de los bancos se ubica en veinticuatro coma seis por ciento nominal anual, y el Banco Central proyecta para fin de 2027 un dólar de dos mil veintiocho pesos, mientras la actividad no creció en octubre y cayó uno coma ocho por ciento interanual. En Estados Unidos, la Reserva Federal publicará hoy las actas de su última reunión, con la inflación todavía muy por encima de la meta. Y un informe de Morgan Stanley advirtió que la sequía que castiga a Brasil podría terminar beneficiando las reservas argentinas, al reducir la oferta mundial de soja justo en un año electoral. En empresas, la minería podría quintuplicar sus exportaciones de la mano del litio y el cobre, con una cartera de inversiones que ya supera los cuarenta y seis mil setecientos millones de dólares en el régimen de incentivos. En Vaca Muerta se aprobó una nueva inversión de trescientos ochenta y dos millones de dólares para un oleoducto que ampliará la capacidad de exportación de crudo desde el norte de la cuenca. El Gobierno además lanzó una convocatoria para sumar dos mil quinientos megavatios de potencia eléctrica con inversión privada y reducir los cortes de luz. Entre las malas noticias, la empresa Ecocarnes pidió su concurso preventivo con deudas por más de sesenta y dos mil novecientos millones de pesos. Y dos marcas internacionales confirmaron su desembarco local: la cafetería italiana Illy Caffè y la marca de indumentaria deportiva Salomon, que proyecta diez tiendas propias para 2027. En impuestos y normativa, hoy es la última jornada para pagar las multas de ARCA a los valores de este año, porque desde 2027 subirán treinta y dos coma cinco por ciento; para una empresa, conviene revisar esos pagos pendientes antes de que termine el día. AGIP prorrogó además el plazo para que los comercios porteños informen Ingresos Brutos en las facturas, y la Justicia mantuvo la cuota solidaria del dos por ciento de la rama automotor de la Unión Obrera Metalúrgica. En materia previsional, ANSES confirmó que la jubilación mínima de enero sube a cuatrocientos sesenta mil seiscientos noventa y cuatro pesos, con el bono de setenta mil pesos, y empezará a pagar desde el once de enero; también extendió hasta el treinta y uno de marzo el plazo para presentar la libreta de la Asignación Universal por Hijo y cobrar el veinte por ciento retenido. En consumo y construcción, la Legislatura porteña avanzó con la instalación obligatoria de cargadores para autos eléctricos en los edificios nuevos de la Ciudad. Varias marcas, entre ellas Toyota, Volvo y Nissan, aceleraron la baja de precios de sus modelos eléctricos tras la eliminación del arancel de importación, y las automotrices preparan una agenda amplia de lanzamientos para 2027; para una empresa del sector, estos cambios achican la brecha de precio entre combustión y eléctricos y pueden mover la demanda del verano. También circulan guías de descuentos en los supermercados para las últimas compras del año, y el Banco Ciudad remata viviendas, oficinas y vehículos en una nueva subasta online. En management y finanzas corporativas, los bancos de todo el país cerrarán desde mañana jueves hasta el domingo, y recién el lunes cuatro de enero retoman la atención presencial; conviene anticipar pagos y cobros antes del receso. Un informe destacó además que hoy paga más quien combina el uso de la inteligencia artificial con experiencia y resultados medibles, y un estratega de Wall Street repasó diez sorpresas que podrían dar vuelta los mercados en 2027. En el mundo, Kim Jong Un prometió desplegar más misiles de largo alcance tras el ataque de Estados Unidos a Cuba, mientras un informe del Pentágono advirtió que China podría estar ampliando su capacidad de espionaje electrónico cerca de La Habana. El Financial Times reveló cómo dos oligarcas rusos montaron una empresa que lava miles de millones de dólares mensuales para financiar la guerra en Ucrania, pese a las sanciones occidentales. Los líderes de las principales empresas de inteligencia artificial, entre ellos Elon Musk, Mark Zuckerberg y Sam Altman, declararán el nueve de febrero ante el Congreso de Estados Unidos. Colombia firmó la extradición de veintitrés personas hacia Estados Unidos, entre ellas el jefe de la banda Los Pachenca. Brasil anunció que activará medidas recíprocas contra la Unión Europea por el veto a sus exportaciones de carne. Y Ucrania y Rusia pactaron un nuevo canje de quinientos prisioneros por cada bando para el siete de enero. En deportes, el fútbol de Brasil está de luto: encontraron sin vida al arquero del Santos, Diógenes Vinicius da Silva, junto a su madre, su hijo de once meses y la niñera, tras el accidente de lancha en Búzios; su esposa y su hermano fueron rescatados con vida. Neymar fue padre por quinta vez junto a Bruna Biancardi. La Selección argentina de tenis ya tiene el equipo para la Copa Davis frente a Eslovaquia, con el regreso de Tomás Etcheverry, en febrero en Neuquén. Max Verstappen fue elegido otra vez el mejor piloto de la Fórmula 1 por los jefes de equipo, mientras que Franco Colapinto quedó fuera de los diez primeros puestos de esa votación. River reordena su plantel y proyecta inversiones millonarias para 2027, y este jueves habrá cortes de calles en el centro porteño por la San Silvestre. Para cerrar, en turismo, Mar del Plata encarece el alquiler de departamentos y los servicios de playa de cara al verano, y viajar a Ushuaia también será más caro, porque la tasa aeroportuaria subió casi diecisiete por ciento. Y en sociedad, el Servicio de Asistencia Médica de Emergencia confirmó oficialmente treinta y cuatro muertes por la ola de calor en Jujuy, una cifra distinta a la informada antes por Clarín; además, detuvieron a dos adolescentes por el crimen de un joven en La Matanza, cayó en el aeropuerto de Rosario el financista de la banda narco Los Menores, y desde el cuatro de enero habrá controles con drones en las rutas bonaerenses. Eso fue todo por ahora. La próxima edición sale a las seis de la tarde.",
+ "notas_del_editor": "No se repitieron las notas ya publicadas en la edición de la mañana (ataque a Cuba y respaldo de Milei, riesgo país por encima de 800 puntos, récord de exportación de maíz, YPF y el GNL, ARCA y las billeteras virtuales, Rulli y Prestianni, inundaciones del Litoral) salvo como actualización: la ola de calor en Jujuy ahora tiene un conteo oficial del SAME (34 muertos) distinto al de Clarín por la mañana (50 muertos), y el caso del arquero del Santos pasó de 'desaparecido' a confirmado sin vida junto a tres familiares. Se omitió la sección Europa y geopolítica porque Le Grand Continent no trajo material nuevo respecto de la nota ya usada en la edición de la mañana (GC-01). Se buscó específicamente contenido de Franco Colapinto y de Club Atlético Tigre: Colapinto aparece mencionado en la nota de la votación al mejor piloto de la Fórmula 1 (AM-23) y se incluyó; no se encontró ninguna mención a Tigre en el material de esta corrida.",
+ "slug": "2026-12-30-mediodia",
+ "generado_ba": "30/12/2026 15:15"
+}
