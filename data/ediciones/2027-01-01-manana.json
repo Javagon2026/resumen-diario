@@ -1,0 +1,757 @@
+{
+ "fecha": "2027-01-01",
+ "edicion": "manana",
+ "titulo": "Milei cierra el año con promesas y una encuesta adversa, Trump no descarta más ataques a Cuba",
+ "apertura": "Arranca 2027 en medio del feriado de Año Nuevo, con la agenda oficial en pausa hasta el lunes y un mensaje de Milei que promete un año de recuperación, mientras una encuesta privada ubica a la mitad del electorado a favor de un cambio de gobierno. En lo económico, la inflación de diciembre sería la más baja para ese mes en diez años, pero la actividad quedó en recesión técnica y el desempleo llegó al 8,3 por ciento. Un ciberataque a la procesadora de pagos Prisma dejó miles de tarjetas bloqueadas, y Donald Trump no descartó nuevos ataques contra Cuba tras el bombardeo a La Habana.",
+ "claves": [
+  "Milei pasó el fin de año en Olivos y prometió para 2027 menos inflación y mejoras en salarios y jubilaciones.",
+  "Una encuesta de Analogías mostró que el 50,2% quiere un cambio de gobierno, frente a un 33% que respalda la continuidad de Milei.",
+  "Villarruel despidió el año con un mensaje que marcó distancia del oficialismo y alertó por el empleo.",
+  "La fiscal del caso Adorni pidió indagarlo por evasión tributaria; el exfuncionario busca vender un departamento inhibido.",
+  "Un ciberataque a Prisma, procesadora de Visa, Mastercard y American Express, dejó miles de tarjetas bloqueadas.",
+  "El dólar oficial cerró 2026 en 1.655 pesos con una suba anual del 11,82%; el blue terminó en 1.715 pesos.",
+  "Trump no descartó nuevos ataques contra Cuba tras el bombardeo a instalaciones en La Habana.",
+  "Arrancó el mercado de pases de la Liga Profesional con 33 refuerzos confirmados, y la Selección de básquet clasificó al Mundial de Qatar 2027."
+ ],
+ "cifras": [
+  {
+   "nombre": "Merval en pesos (2026)",
+   "valor": "-12,3%",
+   "fuente": "CR-07"
+  },
+  {
+   "nombre": "Merval en dólares (2026)",
+   "valor": "-24,1%",
+   "fuente": "CR-07"
+  },
+  {
+   "nombre": "Desempleo",
+   "valor": "8,3%",
+   "fuente": "IB-24"
+  },
+  {
+   "nombre": "PBI 2026 (estimado privado)",
+   "valor": "+0,7%",
+   "fuente": "CR-05"
+  },
+  {
+   "nombre": "Producción industrial (UIA, ene-nov 2026)",
+   "valor": "-2%",
+   "fuente": "LN-18"
+  },
+  {
+   "nombre": "Bitcoin",
+   "valor": "en torno a US$ 50.000",
+   "variacion": "peor año desde 2022",
+   "fuente": "AM-15"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "LN-12",
+     "titulo": "Milei cerró el año con mensaje optimista, pero se queda en Olivos hasta el lunes",
+     "resumen": "El presidente Javier Milei regresó el miércoles de su viaje a Estados Unidos y pasó el fin de año en la quinta de Olivos, sin invitados, con la agenda oficial en pausa hasta el lunes. En su mensaje de Año Nuevo aseguró que en 2027 bajará más la inflación y mejorará el poder adquisitivo de salarios y jubilaciones, y reconoció que millones de personas todavía esperan que la recuperación les llegue. Este jueves mantuvo un contacto telefónico con el nuevo primer ministro de Israel, Gadi Eisenkot.",
+     "relacionadas": [
+      {
+       "id": "LN-10",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”, dijo el Presidente",
+       "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-estamos-recuperando-la-certeza-de-que-tenemos-futuro-dijo-el-nid01012027/"
+      },
+      {
+       "id": "LN-13",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Milei publicó un mensaje de fin de año: “Sé que todavía hay millones que esperan que la recuperación llegue de lleno a su casa”",
+       "url": "https://www.lanacion.com.ar/politica/milei-publico-un-mensaje-de-fin-de-ano-se-que-todavia-hay-millones-que-esperan-que-la-recuperacion-nid31122026/"
+      },
+      {
+       "id": "CL-12",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "El mensaje de Año Nuevo de Milei: dijo que millones aún esperan “que la recuperación llegue a su casa” y que en 2027 Argentina dará el gran salto hacia el futuro",
+       "url": "https://www.clarin.com/politica/mensaje-ano-nuevo-milei-dijo-millones-esperan-recuperacion-llegue-casa-2027-argentina-dara-gran-salto-futuro_0_j9RcwLG5HT.html"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/politica/milei-pasa-el-fin-de-ano-en-la-quinta-de-olivos-y-pone-en-pausa-la-agenda-oficial-hasta-el-lunes-nid31122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/IAS5LVPAINEAREW34UCQAINPH4.jpg?auth=6ef61532d2c3781227c5d101a0598257bab4804f1480a20aa8c65b0dfc4f9248&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "03:21",
+     "autor": "Cecilia Devanna",
+     "titulo_original": "Javier Milei pasa el fin de año en la quinta de Olivos y pone en pausa la agenda oficial hasta el lunes"
+    },
+    {
+     "id": "CR-04",
+     "titulo": "Una encuesta mostró que la mitad del electorado prefiere un cambio de gobierno",
+     "resumen": "Según un relevamiento de Analogías sobre 2.964 casos telefónicos realizado entre el 19 y el 23 de diciembre, el 50,2% de los consultados prefiere una alternativa a la Casa Rosada, frente a un 33% que opta por la continuidad de Milei. El estudio, con un margen de error de más menos 2 puntos, detectó además un deterioro en la percepción de la situación económica personal y mayor preocupación por salarios y empleo.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/economia-politica/milei-termina-2026-con-una-senal-de-alerta-electoral-que-revelo-una-nueva-encuesta-sobre-el-humor-social/",
+     "imagen": "https://www.cronista.com/resizer/v2/LETHXUZQQVET5EFJOI6D5D5U3E.jpg?auth=033f32df52dbcff9199a130df3b49cb7ed2171f65f7b04c9d3a276848c23f77c&smart=true&width=900&height=507",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "17:18",
+     "autor": "Equipo Mesa Web",
+     "titulo_original": "Milei termina 2026 con una señal de alerta electoral: qué reveló una nueva encuesta sobre el humor social"
+    },
+    {
+     "id": "AM-12",
+     "titulo": "Villarruel despidió el año con un mensaje que marcó distancia del Gobierno",
+     "resumen": "La vicepresidenta Victoria Villarruel compartió en redes sociales un balance del año en el que expresó preocupación por la incertidumbre laboral y el cierre de fuentes de producción, en un tono distinto al del oficialismo.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/politica/victoria-villarruel-despidio-el-ano-tomando-distancia-javier-milei-y-expreso-su-preocupacion-el-empleo-n6361554",
+     "imagen": "https://media.ambito.com/p/89d9ee9a51c427d8751a7a14ee0fba54/adjuntos/239/imagenes/043/755/0043755172/1200x675/smart/victoria-villarruel.jpeg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "16:28",
+     "autor": "",
+     "titulo_original": "Victoria Villarruel despidió el año tomando distancia de Javier Milei y expresó su preocupación por el empleo"
+    },
+    {
+     "id": "IB-22",
+     "titulo": "Frigerio pidió un acuerdo nacional entre La Libertad Avanza y el PRO",
+     "resumen": "El gobernador de Entre Ríos, Rogelio Frigerio, dijo a Infobae que hay que construir una alternativa política en común de cara a las elecciones de 2027, y sostuvo que Milei debe tener manos libres para definir a su candidato a vicepresidente. Evitó opinar sobre si Patricia Bullrich debe integrar la fórmula.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2027/01/01/rogelio-frigerio-abogo-por-un-acuerdo-nacional-lla-pro-y-planteo-que-milei-debe-tener-manos-libres-para-definir-su-vice/",
+     "imagen": "https://www.infobae.com/resizer/v2/32ZOZO4SDVCYVP7XSTA3WGSVBI.png?auth=5b182e7df9eea61f76f280ff3f7f11bcfb95dc8e64ad114a7452fdac955b905c&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "01:26",
+     "autor": "Juan A. Bracco",
+     "titulo_original": "Rogelio Frigerio abogó por un acuerdo nacional LLA-PRO y planteó que Milei debe tener manos libres para definir su vice"
+    },
+    {
+     "id": "LN-19",
+     "titulo": "Federico Pinedo renunció como sherpa argentino ante el G-20",
+     "resumen": "El exsenador del PRO presentó la renuncia al cargo que ocupaba desde febrero de 2024, tras el cierre del G-20 bajo presidencia argentina. El canciller Pablo Quirno le agradeció su valiosa experiencia en la preparación de las cumbres y las negociaciones previas.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/federico-pinedo-renuncio-como-sherpa-en-el-g-20-nid31122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/A4MDZZ4BLVBHFEJWRPMA56BCXI.JPG?auth=785c913c300080869e11d4b7c0fbea179f070e74891f3545f1d9172bac2ad8a2&smart=true&width=900&height=602",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "16:11",
+     "autor": "",
+     "titulo_original": "Federico Pinedo renunció como sherpa en el G-20"
+    },
+    {
+     "id": "AM-02",
+     "titulo": "El Congreso de 2027 arranca marcado por internas y disputas de liderazgo provincial",
+     "resumen": "El anuncio de candidaturas y los desplantes dentro de los principales bloques legislativos anticipan que la agenda parlamentaria quedará subordinada a la lógica electoral durante el año.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/politica/congreso-2027-una-caja-resonancia-las-internas-y-las-disputas-los-liderazgos-provinciales-n6361239",
+     "imagen": "https://media.ambito.com/p/4e198518159c6aadd799df4bf330ca8a/adjuntos/239/imagenes/043/798/0043798918/1200x675/smart/homenaje-minuto-silencio-sesion-diputados.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "07:00",
+     "autor": "",
+     "titulo_original": "Congreso 2027: una caja de resonancia de las internas y las disputas por los liderazgos provinciales"
+    },
+    {
+     "id": "AM-09",
+     "titulo": "La Justicia rechazó dos recursos en la causa por la criptomoneda Libra",
+     "resumen": "La Cámara declaró inadmisibles las presentaciones de Martín Romeo y de la Procuraduría de Investigaciones Administrativas, por lo que los damnificados no podrán cuestionar los sobreseimientos dictados en la causa. La Corte Suprema todavía debe resolver el planteo para que puedan volver a ser querellantes.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/politica/caso-libra-la-camara-rechazo-dos-recursos-y-los-damnificados-no-podran-cuestionar-los-sobreseimientos-n6361582",
+     "imagen": "https://media.ambito.com/p/11f65d370596f69a6784c9284449557a/adjuntos/239/imagenes/043/748/0043748114/1200x675/693x335:713x355/causa-libra.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "18:11",
+     "autor": "",
+     "titulo_original": "Caso $LIBRA: la Cámara rechazó dos recursos y los damnificados no podrán cuestionar los sobreseimientos"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "CR-01",
+     "titulo": "El dólar cerró 2026 con una suba de casi 12% y la brecha se amplió",
+     "resumen": "El dólar oficial terminó la última rueda del año en 1.605 pesos para la compra y 1.655 para la venta, con un alza acumulada en 2026 del 11,82%, 175 pesos por encima del cierre de 2025. El blue cerró a 1.715 pesos, con una suba anual del 12,10%, mientras el mayorista quedó en 1.651,70 pesos, lejos del techo de la banda cambiaria que el Banco Central fija en 2.031,45 pesos. Para una empresa: el ritmo de devaluación oficial por debajo de la inflación del año sostiene presión sobre costos en dólares y financiamiento de importaciones.",
+     "relacionadas": [
+      {
+       "id": "CR-02",
+       "fuente_codigo": "CR",
+       "fuente": "El Cronista",
+       "titulo": "Dólar oficial hoy: a cuánto cotiza en los bancos de la City este viernes 1 de enero",
+       "url": "https://www.cronista.com/finanzas-mercados/dolar-oficial-hoy-a-cuanto-cotiza-en-los-bancos-de-la-city-este-viernes-1-de-enero/"
+      },
+      {
+       "id": "AM-13",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Dólar blue hoy: a cuánto cotiza este jueves 31 de diciembre",
+       "url": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-jueves-31-diciembre-n6361550"
+      },
+      {
+       "id": "AM-14",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Dólar hoy: a cuánto cotiza este jueves 31 de diciembre",
+       "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-31-diciembre-n6361549"
+      }
+     ],
+     "url": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-viernes-1-de-enero-con-el-mep-y-el-ccl/",
+     "imagen": "https://www.cronista.com/resizer/v2/7SDAA6JGBFF4VMKND7JAZ7WEP4.jpg?auth=4c72478fca01a1e73e7b9697e1581e5c9f7967627d7a57315e5b2ead4e6ea8b7&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "00:00",
+     "autor": "Equipo Mesa Web",
+     "titulo_original": "Dólar blue hoy: a cuánto cotiza este viernes 1 de enero con el MEP y el CCL"
+    },
+    {
+     "id": "IP-02",
+     "titulo": "La inflación de diciembre sería la más baja para ese mes en diez años",
+     "resumen": "Según analistas consultados por iProfesional, el freno en el ritmo de precios de diciembre se explica por la estabilidad de insumos clave y una menor demanda de productos básicos.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/economia/473918-inflacion-diciembre-seria-la-mas-baja-para-este-mes-en-los-ultimos-diez-anos",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2026/04/615402.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "18:10",
+     "autor": "",
+     "titulo_original": "La inflación de diciembre sería la más baja para este mes en los últimos diez años"
+    },
+    {
+     "id": "IB-24",
+     "titulo": "El Gobierno entra al año electoral con respaldo de Estados Unidos y señales mixtas en la economía real",
+     "resumen": "El equipo económico buscará capitalizar la desaceleración de la inflación, un superávit fiscal que completaría su tercer año consecutivo, exportaciones récord y la acumulación de reservas del Banco Central, además del respaldo financiero y político de Estados Unidos. En contraste, la actividad cayó en el segundo y el tercer trimestre y entró en recesión técnica, mientras el desempleo llegó al 8,3 por ciento.",
+     "relacionadas": [
+      {
+       "id": "AM-01",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Los motores apagados de la economía real, el rescate de Scott Bessent y la hora del wait and see: las claves de 2027",
+       "url": "https://www.ambito.com/economia/los-motores-apagados-la-real-el-rescate-scott-bessent-y-la-hora-del-wait-and-see-las-claves-2027-n6361326"
+      }
+     ],
+     "url": "https://www.infobae.com/economia/2027/01/01/el-gobierno-entra-al-ano-electoral-con-el-apoyo-de-eeuu-mayor-espalda-financiera-y-senales-mixtas-en-la-economia-real/",
+     "imagen": "https://www.infobae.com/resizer/v2/IGJD4BRAWZAGPPIVCXJMTRU2MY.JPG?auth=fa9ef155da90a7fdb669122b0c1181e2059b73b2f5ddaea126a2af025c467a67&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "01:21",
+     "autor": "Martín Fernández Nadale",
+     "titulo_original": "El Gobierno entra al año electoral con el apoyo de EEUU, mayor espalda financiera y señales mixtas en la economía real"
+    },
+    {
+     "id": "IB-25",
+     "titulo": "Inflación, dólar, actividad, riesgo país y desempleo: las cinco variables que seguirá el mercado",
+     "resumen": "De cara a las elecciones presidenciales, el Relevamiento de Expectativas de Mercado del Banco Central, el FMI y las consultoras privadas proyectan una desaceleración de precios y una expansión moderada de la actividad, con tensiones financieras que persisten.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2027/01/01/las-cinco-claves-economicas-que-monitoreara-el-mercado-de-cara-a-las-elecciones-presidenciales/",
+     "imagen": "https://www.infobae.com/resizer/v2/NZLFD7SU4BSSNDINDPIN7MG22U.jpg?auth=85ebe36982401fe6a2d727794c2719b61e7e84a22e74ac8f000dc5a192a67e14&smart=true&width=800&height=533",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "01:21",
+     "autor": "Lucrecia Eterovich",
+     "titulo_original": "Las cinco claves económicas que monitoreará el mercado de cara a las elecciones presidenciales"
+    },
+    {
+     "id": "CR-08",
+     "titulo": "Cavallo pidió eliminar el cepo y advirtió que la estanflación no terminó",
+     "resumen": "El exministro de Economía Domingo Cavallo hizo un balance de los primeros tres años del gobierno de Milei y sostuvo que recuperar el crédito público es clave para reactivar la economía, además de pedir eliminar el cepo cambiario que restringe la compra de dólares a las empresas. En un posteo aparte advirtió que la estanflación todavía no terminó y que hace falta avanzar hacia la desregulación total del mercado financiero.",
+     "relacionadas": [
+      {
+       "id": "AM-18",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Domingo Cavallo hizo un balance de los tres años de Javier Milei y advirtió que la estanflación aún no terminó",
+       "url": "https://www.ambito.com/economia/domingo-cavallo-hizo-un-balance-los-tres-anos-javier-milei-y-advirtio-que-la-estanflacion-aun-no-termino-n6361530"
+      }
+     ],
+     "url": "https://www.cronista.com/finanzas-mercados/cavallo-presento-su-hoja-de-ruta-para-2027-la-receta-para-evitar-un-salto-del-dolar-y-reactivar-la-economia/",
+     "imagen": "https://www.cronista.com/resizer/v2/I3UIFH6BBNFXZGBRK7JEVADCWI.jpg?auth=aee6e9476ecb8db3623fbc3d3928f41130491909fff8e7097e43916bc336085a&smart=true&width=860&height=480",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "15:13",
+     "autor": "Equipo Mesa Web",
+     "titulo_original": "Cavallo presentó su hoja de ruta para 2027: la receta para evitar un salto del dólar y reactivar la economía"
+    },
+    {
+     "id": "AM-03",
+     "titulo": "Wall Street cerró en rojo y las acciones argentinas terminaron un año de bajas",
+     "resumen": "La última rueda del año en la bolsa estadounidense estuvo condicionada por dudas sobre la Reserva Federal y un repunte del petróleo y de los rendimientos de bonos. Los papeles argentinos operaron con volatilidad y cerraron 2026 con perspectivas defensivas de cara a las elecciones de 2027.",
+     "relacionadas": [
+      {
+       "id": "AM-04",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Las acciones argentinas operaron con volatilidad en Wall Street y cerraron un año de bajas",
+       "url": "https://www.ambito.com/finanzas/las-acciones-argentinas-operan-volatilidad-wall-street-y-cierran-un-ano-bajas-n6361575"
+      }
+     ],
+     "url": "https://www.ambito.com/finanzas/wall-street-retrocede-la-ultima-rueda-del-ano-la-disparada-del-petroleo-y-los-nuevos-aranceles-eeuu-n6361427",
+     "imagen": "https://media.ambito.com/p/d9400ec5bcca6d11f37970b163e063ff/adjuntos/239/imagenes/041/911/0041911352/mercados-eeuu-wall-street.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "19:03",
+     "autor": "",
+     "titulo_original": "Wall Street cerró en rojo tras repunte del petróleo y rendimientos de bonos en la última rueda del año"
+    },
+    {
+     "id": "CR-07",
+     "titulo": "La morosidad bancaria dio una tregua, pero el crédito para 2027 sigue en duda",
+     "resumen": "El vicepresidente del Banco Central, Vladimir Werning, destacó la caída de la irregularidad crediticia, aunque persisten señales de estancamiento. El Merval terminó 2026 con una pérdida de 12,3% en pesos y 24,1% en dólares, los bonos globales cerraron con caídas de entre 5% y 11%, y el riesgo país terminó el año en 801 puntos, tras haber escalado hasta 1.000 puntos durante 2026.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/afloja-o-no-empeora-la-morosidad-bancaria-el-desafio-del-credito-para-2027/",
+     "imagen": "https://www.cronista.com/resizer/v2/TRZ6O3BD5JEZNAJB44BIECS3LI.jpg?auth=f77e4d66871c882a02a3161e2bd6ec03aa7055c9413624611cbad7043da11ee2&smart=true&width=521&height=378",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "15:16",
+     "autor": "Ariel Cohen",
+     "titulo_original": "¿Afloja o no empeora la morosidad bancaria? El desafío del crédito para 2027"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "CL-13",
+     "titulo": "Un ciberataque a Prisma bloqueó tarjetas de Visa, Mastercard y American Express",
+     "resumen": "Prisma, la procesadora de pagos propiedad de Visa, sufrió una filtración de datos por un ciberataque detectado el miércoles 30 de diciembre y debió inhabilitar preventivamente miles de tarjetas de crédito. Los bancos ya notifican a los clientes afectados, que recibirán una reimpresión de sus plásticos; la reposición comenzó esa misma noche y continúa durante el feriado. Quienes detecten compras desconocidas pueden reclamar ante la entidad emisora y ante organismos oficiales.",
+     "relacionadas": [
+      {
+       "id": "AM-08",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Ciberataque y bloqueo de tarjetas de crédito: qué deben hacer los usuarios afectados",
+       "url": "https://www.ambito.com/finanzas/ciberataque-y-bloqueo-tarjetas-credito-que-deben-hacer-los-usuarios-afectados-n6361584"
+      },
+      {
+       "id": "AM-10",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Ciberataque en el sistema financiero: bloquean miles de tarjetas de crédito de distintos bancos tras hackeo",
+       "url": "https://www.ambito.com/finanzas/ciberataque-el-sistema-financiero-bloquean-miles-tarjetas-credito-distintos-bancos-hackeo-n6361580"
+      },
+      {
+       "id": "IP-07",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Hackeo a Prisma: cómo reclamar paso a paso si detectás compras desconocidas en tu tarjeta",
+       "url": "https://www.iprofesional.com/finanzas/473901-hackeo-prisma-como-recuperar-dinero-proteger-tarjeta-ciberataque"
+      }
+     ],
+     "url": "https://www.clarin.com/economia/bloquean-miles-tarjetas-credito-filtracion-datos-ciberataque-prisma_0_u08PV7CZCn.html",
+     "imagen": "https://www.clarin.com/img/2018/12/16/NgveszVNLT_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "18:23",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Hackearon la empresa que procesa pagos de Visa, Mastercard y American Express, y miles de clientes no pueden usar sus tarjetas de crédito"
+    },
+    {
+     "id": "IP-06",
+     "titulo": "Aerolíneas Argentinas transportó más de 13 millones de pasajeros sin aportes del Estado",
+     "resumen": "La empresa aérea estatal cerró un año desafiante con resultados positivos pese a las dificultades generadas por el precio del combustible, según datos difundidos por la compañía.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/negocios/473907-aerolineas-argentinas-batio-record-sin-fondos-estatales-crisis-petroleo",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2024/10/585463.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "16:15",
+     "autor": "",
+     "titulo_original": "Aerolíneas Argentinas transportó más de 13 millones de pasajeros sin aportes estatales"
+    },
+    {
+     "id": "AM-15",
+     "titulo": "Bitcoin busca recuperar los 50.000 dólares tras su peor año desde 2022",
+     "resumen": "La criptomoneda más importante del mercado cerró 2026 con el retroceso anual más marcado desde 2022. Sus desarrolladores trabajan en blindar la red frente a los avances de la computación cuántica.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/finanzas/bitcoin-busca-recuperar-los-us50000-la-ultima-jornada-un-ano-el-olvido-n6361545",
+     "imagen": "https://media.ambito.com/p/629379d356e82133a97d282aacd87057/adjuntos/239/imagenes/043/408/0043408718/1200x675/976x541:996x561/bitcoin-criptomonedas-btc.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "15:52",
+     "autor": "",
+     "titulo_original": "Bitcoin busca recuperar los u$s50.000 en la última jornada de un año para el olvido"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Impuestos, laboral y normativa",
+   "notas": [
+    {
+     "id": "LN-25",
+     "titulo": "La fiscal del caso Adorni pidió indagarlo por presunta evasión tributaria",
+     "resumen": "La fiscal penal económica Gabriela Ruiz Morales solicitó indagar al exjefe de Gabinete Manuel Adorni y a su esposa, Bettina Angeletti, por evasión tributaria, al sostener que el matrimonio ocultó maliciosamente su situación impositiva con datos falsos. El juez Javier López Biscayart dispuso la inhibición general de sus bienes y les prohibió salir del país. Adorni pidió autorización judicial para vender un departamento en Parque Chacabuco, alcanzado por la inhibición, para cancelar una hipoteca; el juez analizará el planteo desde el lunes.",
+     "relacionadas": [
+      {
+       "id": "IP-04",
+       "fuente_codigo": "IP",
+       "fuente": "iProfesional",
+       "titulo": "Adorni dice que no tiene plata y pidió autorización para vender un departamento inhibido",
+       "url": "https://www.iprofesional.com/legales/473912-adorni-dice-que-no-tiene-plata-pidio-autorizacion-para-vender-departamento-inhibido"
+      },
+      {
+       "id": "AM-06",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Manuel Adorni pidió autorización judicial para vender un departamento y cancelar una hipoteca: el juez analizará el planteo desde el lunes",
+       "url": "https://www.ambito.com/politica/adorni-pidio-autorizacion-judicial-vender-un-departamento-y-cancelar-una-hipoteca-el-juez-analizara-el-planteo-el-lunes-n6361585"
+      }
+     ],
+     "url": "https://www.lanacion.com.ar/politica/la-fiscal-del-caso-adorni-quiere-que-lo-indaguen-por-presunta-evasion-nid31122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/CMFQX7K2DNAMJP5WWZD6PBDSDE.JPG?auth=1f680a5d735952f475f4fd4e84424d77ad00dfdeb032bf6eb8b3b7c13f8c17c5&smart=true&width=900&height=675",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "15:24",
+     "autor": "",
+     "titulo_original": "La fiscal del caso Adorni quiere que lo indaguen por presunta evasión"
+    },
+    {
+     "id": "AM-07",
+     "titulo": "Cómo tramitar el subsidio de luz y gas con la tarifa social",
+     "resumen": "Las familias con ingresos menores a 5.091.384 pesos pueden solicitar la reducción en sus facturas de luz y gas, un beneficio que supervisa la Secretaría de Energía tras los últimos cambios en el esquema. Para una empresa: el esquema de subsidios residenciales es una referencia para dimensionar la capacidad de consumo de los hogares en el corto plazo.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/informacion-general/tarifas-descuentos-la-guia-completa-tramitar-el-subsidio-luz-y-gas-n6361586",
+     "imagen": "https://media.ambito.com/p/c7beb28352168d4548c1b23ef10dc897/adjuntos/239/imagenes/043/483/0043483584/1200x675/3258x1963:3278x1983/luz-electricidad-subsidios-tarifas-gas.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "18:36",
+     "autor": "",
+     "titulo_original": "Tarifas con descuentos: la guía completa para tramitar el subsidio de luz y gas"
+    },
+    {
+     "id": "IB-23",
+     "titulo": "Los senadores empiezan a cobrar más de 13 millones de pesos brutos por mes",
+     "resumen": "La nueva dieta, que ingresará en los próximos días, surge de un acuerdo paritario de agosto que tuvo actualizaciones hasta diciembre: 1,9% en septiembre, 1,8% en octubre, 1,6% en noviembre y 1,5% en diciembre, un acumulado de 6,96%. Los incrementos son idénticos a los pactados por el Gobierno con los empleados estatales.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2027/01/01/desde-enero-los-senadores-pasaron-a-cobrar-mas-de-13-millones-en-bruto/",
+     "imagen": "https://www.infobae.com/resizer/v2/LISYRPV4MVBOXNE4G5NXULSG5E.JPG?auth=b7f9dd40f92e436f5c5b1ce88c33e181bb517f5f4f85d41b69887ef5e6fc9d46&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "01:25",
+     "autor": "Mariano Casal",
+     "titulo_original": "Desde enero, los senadores pasaron a cobrar más de $13 millones en bruto"
+    }
+   ],
+   "id": "impuestos-laboral-y-normativa"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "notas": [
+    {
+     "id": "LN-03",
+     "titulo": "El fenómeno de El Niño golpea a la economía argentina más allá del campo",
+     "resumen": "La Organización Meteorológica Mundial estima una probabilidad cercana al 100% de que El Niño continúe durante el verano y hasta mayo, en lo que consideran el episodio más intenso desde 1950. En la Argentina el fenómeno afecta, además del agro, la infraestructura urbana, el transporte, la logística, la generación de energía, la construcción, el turismo y los servicios públicos. Para una empresa: la prolongación del fenómeno puede demorar obras y complicar la provisión de insumos durante el verano.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/economia/el-supernino-ya-golpea-a-la-economia-argentina-mas-alla-del-campo-nid01012027/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/PYBF6XF47RDK5H6AFDXHAWBLDY.jpg?auth=a3de07aa5286beec53a25f6263f9e757d66cdcb404ec9fdbb4dd071966818eb0&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "06:00",
+     "autor": "Gabriela Origlia",
+     "titulo_original": "El Superniño ya golpea a la economía argentina más allá del campo"
+    },
+    {
+     "id": "CR-05",
+     "titulo": "El consumo con tarjeta y los cheques quedaron muy lejos de la inflación en 2026",
+     "resumen": "Según cálculos privados sobre datos del Banco Central a noviembre, el PBI de 2026 habría crecido apenas 0,7%, impulsado en gran parte por oil and gas, minería y el campo. El amesetamiento de la actividad se refleja en la evolución de los pagos minoristas, en un año marcado por el aumento de la morosidad bancaria y las restricciones al crédito.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/consumo-y-actividad-menos-pagos-con-tarjeta-y-cheques-muy-lejos-de-la-inflacion/",
+     "imagen": "https://www.cronista.com/resizer/v2/CBFWHDF6BRHT7BJNSUUVTBRUVM.jpg?auth=7115f4c3062cc1eb96872a985a7865a6c8adb03bf6de610873c9ea0c021fc297&smart=true&width=621&height=418",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "16:07",
+     "autor": "Ariel Cohen",
+     "titulo_original": "Consumo y actividad: menos pagos con tarjeta y cheques muy lejos de la inflación"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "CL-11",
+     "titulo": "Trump no descartó nuevos ataques contra Cuba",
+     "resumen": "El presidente estadounidense aseguró que todas las opciones están abiertas y evitó precisar si Washington evalúa una intervención con tropas terrestres, tres días después del bombardeo contra instalaciones en La Habana. Desde Cuba, Raúl Castro envió un mensaje de Año Nuevo al pueblo cubano en el que aseguró que vencerán los obstáculos.",
+     "relacionadas": [
+      {
+       "id": "LN-11",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Estados Unidos atacó Cuba, EN VIVO: Raúl Castro envió un mensaje al pueblo cubano y aseguró que “vencerán los obstáculos”",
+       "url": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-trump-reactivo-la-ley-de-control-comunista-de-1954-nid01012027/"
+      }
+     ],
+     "url": "https://www.clarin.com/mundo/donald-trump-descarto-nuevos-ataques-cuba-lanzo-advertencia-futuro-regimen_0_ktrFhVhJse.html",
+     "imagen": "https://www.clarin.com/img/2027/01/01/ulJ_MU2xM_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "02:04",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Donald Trump no descartó nuevos ataques contra Cuba y lanzó una advertencia sobre el futuro del régimen"
+    },
+    {
+     "id": "IB-14",
+     "titulo": "El OIEA alertó por dos cortes eléctricos en un día en la central de Zaporiyia",
+     "resumen": "Según el organismo, la planta ocupada por Rusia en el sureste de Ucrania perdió dos veces en un solo día el suministro eléctrico externo, lo que obligó a activar generadores diésel de emergencia. El director general, Rafael Grossi, señaló que fue la interrupción número 31 desde el inicio de la invasión rusa, en febrero de 2022.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2027/01/01/el-oiea-alerto-por-dos-cortes-electricos-en-un-dia-en-la-central-de-zaporiyia/",
+     "imagen": "https://www.infobae.com/resizer/v2/YYL23ENTAFFETLZMAQVUJRBQWU.jpg?auth=e553a477ec08ebe1d42084c642e2fb3cc2fa073529453ce6f66daf3e9f92ea47&smart=true&width=900&height=483",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "03:46",
+     "autor": "",
+     "titulo_original": "El OIEA alertó por dos cortes eléctricos en un día en la central de Zaporiyia"
+    },
+    {
+     "id": "CL-16",
+     "titulo": "Un temporal con vientos de más de 100 kilómetros por hora dejó dos muertos en el sur de Brasil",
+     "resumen": "Un ciclón extratropical golpeó el estado de Río Grande do Sul, con un apagón que afectó a más de un millón de viviendas. Porto Alegre debió suspender sus festejos de Año Nuevo por los destrozos, en una zona de tránsito habitual de turistas argentinos rumbo a Florianópolis.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/mundo/violento-temporal-vientos-100-kmh-sur-brasil-muertos-porto-alegre-suspendio-festejos-ano-nuevo-destrozos_0_usdX60AV6C.html",
+     "imagen": "https://www.clarin.com/img/2026/12/31/hdo42imCe_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "16:10",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Violento temporal con vientos de más de 100 km/h en el Sur de Brasil: dos muertos y Porto Alegre suspendió los festejos de Año Nuevo por los destrozos"
+    },
+    {
+     "id": "IB-20",
+     "titulo": "Europa enfrenta un año electoral que podría paralizar las decisiones de la Unión Europea",
+     "resumen": "Para fines de 2027, cuatro de los cinco países más grandes de la Unión Europea habrán votado en elecciones marcadas por el auge de fuerzas euroescépticas que buscan devolver poder a los Estados miembros. El ciclo electoral había comenzado el mes pasado en España.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2027/01/01/europa-afrontara-un-ano-electoral-clave-que-podria-alterar-el-equilibrio-politico-y-paralizar-las-decisiones-de-la-ue/",
+     "imagen": "https://www.infobae.com/resizer/v2/KI4YDEDKU5FW5L24EVGX3TCWAY.jpg?auth=15d7f3ea6423e1b21dc443aa55bbdf168ef27619d2e46789c47283ba04eccf4c&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "01:28",
+     "autor": "Camille Camdessus",
+     "titulo_original": "Europa afrontará un año electoral clave que podría alterar el equilibrio político y paralizar las decisiones de la UE"
+    },
+    {
+     "id": "CL-14",
+     "titulo": "El papa León XIV pidió avanzar por el camino de la justicia, la fraternidad y la paz",
+     "resumen": "Encabezó el Tedeum de fin de año y la ceremonia de Primeras Vísperas de Santa María en la Plaza de San Pedro, donde agradeció por el año transcurrido y pidió dirigir la mirada hacia quienes sufren.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/mundo/tedeum-fin-ano-papa-leon-xiv-pidio-avanzar-camino-justicia-fraternidad-paz_0_TQ0uvu2Tia.html",
+     "imagen": "https://www.clarin.com/img/2026/12/31/23rv9o2wR_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "16:42",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "En el Tedeum de fin de año, el papa León XIV pidió avanzar \"por el camino de la justicia, la fraternidad y la paz\""
+    },
+    {
+     "id": "IB-09",
+     "titulo": "La Guardia Civil interceptó una embarcación con 15 migrantes en el Estrecho de Gibraltar",
+     "resumen": "La intervención se produjo a las 3:45 de la madrugada cuando los agentes detectaron una embarcación semirrígida que había partido desde Benzú, cerca de la frontera con Marruecos, con rumbo a Cádiz.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/espana/agencias/2027/01/01/la-guardia-civil-intercepta-una-embarcacion-con-15-migrantes-cuando-cruzaba-el-estrecho/",
+     "imagen": null,
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "07:01",
+     "autor": "Newsroom Infobae",
+     "titulo_original": "La Guardia Civil intercepta una embarcación con 15 migrantes cuando cruzaba el Estrecho"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Europa y geopolítica",
+   "intro": "Le Grand Continent analiza el impacto geopolítico de la inteligencia artificial en el año que comienza.",
+   "notas": [
+    {
+     "id": "GC-01",
+     "titulo": "Mustafa Suleyman, de Microsoft AI, anticipa sus predicciones sobre la inteligencia artificial para 2027",
+     "resumen": "El cofundador de DeepMind e Inflection AI, hoy al frente de Microsoft AI, vuelve a advertir sobre una ola tecnológica que, según sostiene, nada podrá contener. Le Grand Continent recupera su análisis sobre cómo la disputa por el desarrollo de la inteligencia artificial redefinirá el poder económico y geopolítico durante el año que empieza.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2027/01/01/una-inteligencia-extraterrestre-esta-llegando/",
+     "imagen": null,
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "02:30",
+     "autor": "Louis Puel",
+     "titulo_original": "Una inteligencia extraterrestre está a punto de llegar. No estamos preparados"
+    }
+   ],
+   "id": "europa-y-geopolitica"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "IB-18",
+     "titulo": "Mundiales, Grand Slams y Fórmula 1: así será el calendario deportivo de 2027",
+     "resumen": "La agenda del año incluye Copas del Mundo de fútbol femenino, playa, sub 20 y sub 17, además de handball, natación, básquet, rugby y vóley, los Grand Slams de tenis, el Rally Dakar, la Fórmula 1 con Franco Colapinto, el All Star Game de la NBA, el Super Bowl y las finales de la Champions League y la Copa Libertadores. Enero abre con la United Cup de tenis, del 1 al 10 en Perth y Sídney, antesala del Abierto de Australia, que se jugará del 17 al 31 en Melbourne; Argentina integra el Grupo F junto con España y Bélgica.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2027/01/01/mundiales-de-futbol-femenino-rugby-handball-basquet-y-voley-la-formula-1-futbol-y-tenis-asi-sera-el-calendario-deportivo-del-2027/",
+     "imagen": "https://www.infobae.com/resizer/v2/5RH6W6YPK5GSZL7GYPLRXYYFQE.png?auth=53e55326a4fd8cbf90ee2125ac7edbb8e9de28eb445c7b2fee77d50847dd9e07&smart=true&width=900&height=502",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "01:49",
+     "autor": "",
+     "titulo_original": "Mundiales de fútbol femenino, rugby, handball, básquet y vóley, la Fórmula 1, fútbol y tenis: así será el calendario deportivo del 2027"
+    },
+    {
+     "id": "LN-23",
+     "titulo": "La clasificación al Mundial de Qatar 2027 sostiene a Prigioni al frente de la Selección de básquet",
+     "resumen": "La Confederación Argentina de Básquetbol destaca la continuidad del proceso de Pablo Prigioni tras lograr el acceso a la Copa del Mundo, luego de haber quedado afuera del Mundial de 2023 y de los Juegos Olímpicos de París 2024.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/basquetbol/seleccion-argentina-de-basquetbol-el-sosten-a-prigioni-en-el-momento-mas-duro-e-ir-por-todo-a-qatar-nid31122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/V47RNOHQ4BDFJGXXX7Z4Z3WQHU.jpeg?auth=69a788b57e646988d93168d4903aa7225f9c92ef341c0fbe7119d7f39ceeddf8&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "15:28",
+     "autor": "Emir Diamante",
+     "titulo_original": "Selección argentina de básquetbol: el sostén a Prigioni en el momento más duro e “ir por todo” a Qatar"
+    },
+    {
+     "id": "LN-24",
+     "titulo": "Más del 80% de los clubes de primera división cambiaron de técnico en 2026",
+     "resumen": "A lo largo del año, 96 entrenadores recorrieron la máxima categoría del fútbol argentino y apenas seis resistieron de punta a punta. Entre los movimientos más resonantes estuvieron las salidas de Gustavo Álvarez de Liga de Quito hacia Independiente y de Frank Kudelka de Talleres.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/futbol/mas-del-80-de-los-clubes-de-primera-division-cambiaron-de-director-tecnico-en-2026-nid31122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/KSH5ZRL3CZENLDAGBUV5XQGXC4.JPG?auth=7d5689309f09d83f46920eb7c975e7fe681544b2b1e399d42adf4f613799f165&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "15:25",
+     "autor": "Cristian Grosso",
+     "titulo_original": "Más del 80% de los clubes de primera división cambiaron de director técnico en 2026"
+    },
+    {
+     "id": "IB-17",
+     "titulo": "Arrancó el mercado de pases de la Liga Profesional 2027 con 33 refuerzos confirmados",
+     "resumen": "El fútbol argentino ya contabiliza 12 cambios de entrenador oficializados de cara al Torneo Apertura, que comenzará a fin de mes, con Diego Dabove cerca de asumir en Unión de Santa Fe. La máxima categoría sumará a los ascendidos en reemplazo de los descendidos Estudiantes de Río Cuarto y Aldosivi de Mar del Plata.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2027/01/01/los-33-pases-confirmados-para-la-liga-profesional-2027-el-club-que-ya-contrato-a-nueve-futbolistas/",
+     "imagen": "https://www.infobae.com/resizer/v2/S4WK653BXZBXHCKPX352GMXFAQ.jpg?auth=5466652226e8d6aff8c1bbdd1cee0cd151c4937f8ec7ce400649a74c7b2806ad&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "01:50",
+     "autor": "",
+     "titulo_original": "Los 33 pases confirmados para la Liga Profesional 2027: el club que ya contrató a nueve futbolistas"
+    },
+    {
+     "id": "AM-11",
+     "titulo": "Leandro Paredes fue elegido Rey de América 2026 por encima de Messi",
+     "resumen": "El mediocampista argentino resultó elegido en la tradicional encuesta del diario El País, superando a Gustavo Gómez y a Lionel Messi, que quedó cuarto en la votación.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/deportes/leandro-paredes-rey-america-2026-messi-cuarto-el-arquero-palmeiras-cuestiona-n6361562",
+     "imagen": "https://media.ambito.com/p/e44f1e7bb62b7fd05a51e69059a4ae55/adjuntos/239/imagenes/043/866/0043866981/1200x675/smart/paredes-copa-sudameriana.png",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "16:58",
+     "autor": "",
+     "titulo_original": "Leandro Paredes, rey de América 2026: Messi, cuarto; el arquero de Palmeiras cuestiona"
+    },
+    {
+     "id": "CL-17",
+     "titulo": "Messi se entrenó en Leones FC, el club familiar que juega en la Primera C",
+     "resumen": "El astro rosarino aprovechó sus vacaciones en Funes para entrenarse físicamente en las instalaciones del club, donde su hermano Matías es el principal dirigente, de cara a la segunda temporada de la institución en los torneos de AFA. En 2026 Messi había puesto fin a su carrera en la Selección tras el Mundial de Norteamérica, donde España se consagró campeón.",
+     "relacionadas": [
+      {
+       "id": "IB-19",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "Lionel Messi ganó su último Mundial: del amor que recibió de todo el planeta al sostén de la Selección en el momento más difícil de su vida",
+       "url": "https://www.infobae.com/deportes/2027/01/01/lionel-messi-gano-su-ultimo-mundial-del-amor-que-recibio-de-todo-el-planeta-al-sosten-de-la-seleccion-en-el-momento-mas-dificil-de-su-vida/"
+      }
+     ],
+     "url": "https://www.clarin.com/deportes/lionel-messi-fin-ano-entreno-leones-fc-club-familiar-juega-primera-c_0_T94VGKmS5Z.html",
+     "imagen": "https://www.clarin.com/img/2026/12/31/87Kc282kt_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "15:26",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Lionel Messi no para ni a fin de año: se entrenó en Leones FC, el club familiar que juega en la Primera C"
+    },
+    {
+     "id": "AM-19",
+     "titulo": "Franco Colapinto cambió el volante por la bicicleta en sus vacaciones",
+     "resumen": "El piloto argentino de Fórmula 1 completó una travesía de más de 200 kilómetros por Buenos Aires junto a tres ciclistas, en un recorrido de cinco horas y 13 minutos, y bromeó en redes sociales sobre el cansancio que le dejó la experiencia.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/deportes/franco-colapinto-cambio-el-volante-la-bicicleta-y-recorrio-mas-200-kilometros-buenos-aires-n6361537",
+     "imagen": "https://media.ambito.com/p/80a25abbfb9b63293a671fe98e31dfb1/adjuntos/239/imagenes/043/866/0043866653/1200x675/752x470:772x490/franco-colapinto-bicileta-1.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "15:22",
+     "autor": "",
+     "titulo_original": "Franco Colapinto cambió el volante por la bicicleta y recorrió más de 200 kilómetros por Buenos Aires"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "IP-05",
+     "titulo": "Qué prohíben este verano los parques nacionales de la Patagonia y cómo evitar multas",
+     "resumen": "La campaña Solo Huellas rige en los parques Lanín, Nahuel Huapi, Los Arrayanes, Lago Puelo y Los Alerces, con reglas específicas para quienes visiten la región durante la temporada de verano.",
+     "relacionadas": [],
+     "url": "https://www.iprofesional.com/actualidad/473916-parques-nacionales-de-la-patagonia-que-prohiben-este-verano-y-como-evitar-multas",
+     "imagen": "https://resizer.iproimg.com/unsafe/640x/https://assets.iprofesional.com/assets/jpg/2025/01/590097.jpg",
+     "fuente_codigo": "IP",
+     "fuente": "iProfesional",
+     "hora": "16:20",
+     "autor": "",
+     "titulo_original": "Parques Nacionales de la Patagonia: qué prohíben este verano y cómo evitar multas"
+    },
+    {
+     "id": "LN-16",
+     "titulo": "La ruta de la costa de California que National Geographic eligió entre los destinos imperdibles de 2027",
+     "resumen": "La Pacific Coast Highway reabrió en su totalidad tras tres años de interrupción por deslizamientos de tierra cerca de Big Sur y fue incluida entre los 25 destinos del informe anual de National Geographic sobre los mejores lugares del mundo para viajar.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/estados-unidos/california/la-ruta-que-recorre-el-pacifico-desde-california-y-figura-en-los-imperdibles-de-national-geographic-nid31122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/5ZWLOR46NRAAFF6UQX7FIUTTEI.jpg?auth=84684d1606248f2d637d41ee511f03dbb82a89d6b33b32d95a94d53e79429aa8&smart=true&width=900&height=599",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "03:00",
+     "autor": "",
+     "titulo_original": "La ruta que recorre el Pacífico desde California y figura en “los imperdibles” de National Geographic para 2027"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "LN-22",
+     "titulo": "Una sudestada provocó inundaciones en el AMBA por la crecida del Río de la Plata",
+     "resumen": "El Servicio de Hidrografía Naval midió que el río llegó a 3,39 metros en Palermo, 3,18 en San Fernando y 3,29 en La Plata durante la noche del miércoles, y anticipó una nueva suba, de menor magnitud, para la madrugada del viernes. El organismo atribuye el fenómeno a los primeros efectos de El Niño sobre la región.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/sociedad/alerta-por-la-crecida-del-rio-de-la-plata-en-ano-nuevo-los-efectos-de-el-nino-empiezan-a-bajar-al-nid31122026/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/HCYPG5OATNGAHFUCXDBXSQQVE4.jpg?auth=71406189e606c250cb3bc5243b99c8a153788532efa1e0f90060d6010ccb5d33&smart=true&width=900&height=506",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "16:04",
+     "autor": "",
+     "titulo_original": "Alerta por la crecida del Río de la Plata en Año Nuevo: los efectos de El Niño empiezan a bajar al AMBA"
+    },
+    {
+     "id": "IB-11",
+     "titulo": "Un hombre de 74 años fue rescatado tras ser arrastrado por la crecida en Concordia",
+     "resumen": "El vecino había intentado cruzar un puente en camioneta sobre el arroyo Yeruá, en Entre Ríos, cuando la corriente lo arrastró; permaneció sujeto a unos árboles hasta que la Policía logró rescatarlo.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/2027/01/01/dramatico-rescate-en-concordia-un-hombre-de-74-fue-arrastrado-por-la-crecida/",
+     "imagen": "https://www.infobae.com/resizer/v2/WIQSKQTLLFGFLI6M5A5ERA5PWQ.jpg?auth=50a7b2827e8b3f06654a511c75c19583dcaab381169d60aef1b709ce2134bb21&smart=true&width=900&height=491",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "05:20",
+     "autor": "",
+     "titulo_original": "Dramático rescate en Concordia: un hombre de 74 fue arrastrado por la crecida"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buen día. Este es el resumen de la mañana del viernes 1 de enero. Arranca 2027 en medio del feriado de Año Nuevo, con la agenda oficial en pausa hasta el lunes y un mensaje del presidente Javier Milei que promete un año de recuperación, mientras una encuesta privada ubica a la mitad del electorado a favor de un cambio de gobierno. En lo económico, la inflación de diciembre sería la más baja para ese mes en diez años, pero la actividad quedó en recesión técnica y el desempleo llegó al ocho coma tres por ciento. Un ciberataque a la procesadora de pagos Prisma dejó miles de tarjetas bloqueadas, y Donald Trump no descartó nuevos ataques contra Cuba tras el bombardeo a La Habana. En el panel de mercados, el dólar oficial cerró en mil seiscientos cincuenta y cinco pesos para la venta, el dólar blue en mil setecientos quince pesos, el riesgo país en ochocientos un puntos y la inflación interanual en torno al treinta y dos por ciento. En política, Milei regresó el miércoles de su viaje a Estados Unidos y pasó el fin de año en la quinta de Olivos, sin invitados, con la agenda en pausa hasta el lunes. En su mensaje de Año Nuevo aseguró que en 2027 bajará más la inflación y mejorará el poder adquisitivo de salarios y jubilaciones, y reconoció que millones de personas todavía esperan que la recuperación les llegue. Una encuesta de Analogías, sobre casi tres mil casos, mostró que el cincuenta coma dos por ciento de los consultados prefiere una alternativa a la Casa Rosada, frente a un treinta y tres por ciento que respalda la continuidad de Milei. La vicepresidenta Victoria Villarruel despidió el año con un mensaje que marcó distancia del oficialismo y expresó preocupación por el empleo. El gobernador de Entre Ríos, Rogelio Frigerio, pidió un acuerdo nacional entre La Libertad Avanza y el PRO de cara a las elecciones. Federico Pinedo renunció como sherpa argentino ante el Grupo de los Veinte, tras el cierre del G-20 bajo presidencia argentina. Y la Cámara rechazó dos recursos en la causa por la criptomoneda Libra, por lo que los damnificados no podrán cuestionar los sobreseimientos. En economía y mercados, el dólar oficial cerró 2026 con una suba anual del once coma ochenta y dos por ciento y el blue con una suba del doce coma diez por ciento, mientras el mayorista quedó lejos del techo de la banda cambiaria. Según analistas consultados por iProfesional, la inflación de diciembre sería la más baja para ese mes en diez años. El Gobierno entra al año electoral con el respaldo financiero y político de Estados Unidos y señales mixtas en la economía real, con exportaciones récord pero una actividad que cayó en el segundo y el tercer trimestre. El exministro Domingo Cavallo pidió eliminar el cepo cambiario y advirtió que la estanflación todavía no terminó. Wall Street cerró en rojo la última rueda del año y las acciones argentinas terminaron con perspectivas defensivas. El Merval cerró 2026 con una pérdida del doce coma tres por ciento en pesos y del veinticuatro coma uno por ciento en dólares, y el riesgo país terminó el año en ochocientos un puntos. En negocios y empresas, un ciberataque a Prisma, la procesadora de pagos de Visa, Mastercard y American Express, obligó a bloquear preventivamente miles de tarjetas de crédito; los bancos ya notifican a los clientes afectados y la reposición de plásticos continúa durante el feriado. Aerolíneas Argentinas informó que transportó más de trece millones de pasajeros durante el año sin aportes del Estado. Y el bitcoin busca recuperar los cincuenta mil dólares tras su peor año desde dos mil veintidós. En impuestos y normativa, la fiscal del caso del exvocero Manuel Adorni pidió indagarlo por presunta evasión tributaria, al sostener que el matrimonio ocultó maliciosamente su situación impositiva; el juez dispuso la inhibición general de sus bienes y Adorni pidió autorización para vender un departamento y cancelar una hipoteca. Las familias con ingresos menores a los cinco millones noventa y un mil pesos pueden tramitar el subsidio de luz y gas de la tarifa social. Y los senadores empezarán a cobrar más de trece millones de pesos brutos por mes, tras un acuerdo paritario que acumuló un seis coma noventa y seis por ciento de aumento desde agosto. En consumo y construcción, el fenómeno de El Niño golpea a la economía argentina más allá del campo: además del agro, afecta la infraestructura urbana, el transporte, la logística, la generación de energía, la construcción y el turismo, con riesgo de demoras en obras y en la provisión de insumos durante el verano. El consumo con tarjeta y los cheques quedaron muy lejos de la inflación en 2026, en un año en que el producto bruto apenas habría crecido un cero coma siete por ciento, según cálculos privados. En el mundo, Donald Trump no descartó nuevos ataques contra Cuba y aseguró que todas las opciones están abiertas, tres días después del bombardeo a instalaciones en La Habana; Raúl Castro respondió con un mensaje de Año Nuevo al pueblo cubano. El Organismo Internacional de Energía Atómica alertó por dos cortes eléctricos en un solo día en la central nuclear de Zaporiyia, ocupada por Rusia en Ucrania. Un temporal con vientos de más de cien kilómetros por hora dejó dos muertos en el sur de Brasil y obligó a suspender los festejos de Año Nuevo en Porto Alegre. Europa afronta un año electoral que podría paralizar las decisiones de la Unión Europea, con cuatro de sus cinco países más grandes votando antes de que termine 2027. El papa León XIV pidió, en el Tedeum de fin de año, avanzar por el camino de la justicia, la fraternidad y la paz. Le Grand Continent analiza las predicciones sobre inteligencia artificial para 2027 de Mustafa Suleyman, al frente de Microsoft AI, sobre cómo esa disputa tecnológica redefinirá el poder económico y geopolítico. En deportes, el calendario de 2027 incluye Copas del Mundo de fútbol femenino, handball, básquet, rugby y vóley, los Grand Slams de tenis, el Rally Dakar, la Fórmula 1 con Franco Colapinto y las finales de la Champions League y la Copa Libertadores; enero abre con la United Cup de tenis en Australia. La Selección argentina de básquetbol clasificó al Mundial de Qatar 2027, lo que sostiene el proceso de Pablo Prigioni. Más del ochenta por ciento de los clubes de primera división cambiaron de técnico durante 2026. Ya arrancó el mercado de pases de la Liga Profesional, con treinta y tres refuerzos confirmados de cara al Torneo Apertura. Leandro Paredes fue elegido Rey de América 2026 por el diario El País, por encima de Lionel Messi, que quedó cuarto. Messi, de vacaciones en Funes, se entrenó en Leones FC, el club familiar que dirige su hermano Matías. Y Franco Colapinto cambió el volante por la bicicleta: completó una travesía de más de doscientos kilómetros por Buenos Aires en sus vacaciones. En turismo, los parques nacionales de la Patagonia, como Lanín, Nahuel Huapi y Los Alerces, tienen nuevas reglas de la campaña Solo Huellas para evitar multas durante el verano. Y la ruta de la costa de California, la Pacific Coast Highway, fue elegida por National Geographic entre los destinos imperdibles de 2027, tras reabrir totalmente después de tres años de deslizamientos de tierra. Eso fue todo por ahora. La próxima edición sale al mediodía.",
+ "notas_del_editor": "Edición de feriado, con poco movimiento en negocios, consumo y construcción más allá del impacto de El Niño y el consumo con tarjeta; se incluyen igual las secciones con el material disponible. Le Grand Continent aportó una sola nota en esta corrida. No hubo noticias de Club Atlético Tigre en el material de esta edición.",
+ "slug": "2027-01-01-manana",
+ "generado_ba": "01/01/2027 10:13"
+}
