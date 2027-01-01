@@ -1,0 +1,647 @@
+{
+ "fecha": "2027-01-01",
+ "edicion": "tarde",
+ "titulo": "Milei acusó a Villarruel de cómplice y Trump redobla la presión sobre Cuba",
+ "apertura": "La tarde del primero de enero profundiza la interna oficialista: Javier Milei acusó a la vicepresidenta Victoria Villarruel de haber sido \"cómplice\" de un intento de golpe de Estado en 2025, horas después de que ella expresara preocupación por el empleo en su mensaje de fin de año. En el plano internacional, Cuba admitió que fabricaba drones pero la CIA descartó que representaran una amenaza para Estados Unidos, Trump elevó al 35% los aranceles a los autos canadienses y el domingo asumirá en Washington un nuevo Congreso con mayoría demócrata. En la economía, comenzó a regir la baja de retenciones al agro, el techo de la banda cambiaria podría llegar a 2.061 pesos a fin de mes y Nvidia tuvo su peor año en Wall Street pese a duplicar ingresos.",
+ "claves": [
+  "Milei acusó a Villarruel de ser \"cómplice\" de un intento de golpe de Estado en 2025, horas después de que ella expresara preocupación por el empleo.",
+  "El domingo asume en Washington un Congreso con mayoría demócrata; Trump amenaza con una ley de 1954 contra el \"cubanismo\" y Cuba admitió que fabricaba drones, aunque la CIA descartó que fueran una amenaza.",
+  "Trump elevó al 35% los aranceles a los autos canadienses; el primer ministro Mark Carney calificó la medida de \"totalmente injustificada\" y evalúa represalias.",
+  "Comenzó a regir la baja gradual de retenciones al agro, con un costo fiscal de 415 millones de dólares este año, y el techo de la banda cambiaria podría llegar a 2.061 pesos a fin de enero.",
+  "Nvidia se hundió 28% en Wall Street en 2026 pese a duplicar ingresos y ganancias, y un informe ubicó a YPF detrás de otras cuatro empresas en solidez crediticia para 2027.",
+  "Supermercados alertaron por el avance de la informalidad comercial en el interior, y las importaciones de bienes de consumo y autos desde China se duplicaron desde 2023.",
+  "Murió el futbolista brasileño Arthur Sales tras un accidente en un entrenamiento, y Neymar despidió al arquero del Santos fallecido en un naufragio en Búzios.",
+  "Mar del Plata recibió el año con reservas del 86% para la temporada de verano, y una avalancha en el Himalaya dejó al menos 72 muertos."
+ ],
+ "cifras": [
+  {
+   "nombre": "Techo de la banda cambiaria (dólar mayorista, fin de enero)",
+   "valor": "$ 2.061,39",
+   "fuente": "AM-06"
+  },
+  {
+   "nombre": "Costo fiscal de la baja de retenciones al agro (2027)",
+   "valor": "US$ 415 millones",
+   "variacion": "sube a US$ 1.224 millones en 2028",
+   "fuente": "AM-13"
+  },
+  {
+   "nombre": "Importaciones de bienes de consumo y autos desde China (ene-nov 2026)",
+   "valor": "US$ 4.390 millones",
+   "variacion": "vs. US$ 1.963 millones en igual período de 2023",
+   "fuente": "IB-19"
+  },
+  {
+   "nombre": "Nvidia en Wall Street (2026)",
+   "valor": "-28%",
+   "fuente": "AM-03"
+  }
+ ],
+ "secciones": [
+  {
+   "nombre": "Política",
+   "notas": [
+    {
+     "id": "CL-02",
+     "titulo": "Milei apunta a ganar en primera vuelta en medio de la pelea con Kicillof",
+     "resumen": "Clarín informó que el plan oficial para las elecciones de 2027 se apoya en los acuerdos que negocia Karina Milei con gobernadores y en la polarización con el gobernador bonaerense Axel Kicillof. El Presidente viajará al Foro Económico Mundial en Suiza y a Córdoba, y se recluirá en Olivos antes del inicio de las sesiones extraordinarias del Congreso.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/plan-milei-ganar-primera-vuelta-acuerdos-karina-pelea-kicillof_0_CRPTml4GlB.html",
+     "imagen": "https://www.clarin.com/img/2026/12/22/K-0futXqc_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "17:47",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El plan de Milei para ganar en primera vuelta: los acuerdos de Karina y la pelea con Kicillof"
+    },
+    {
+     "id": "CL-07",
+     "titulo": "Milei redobló las acusaciones contra Villarruel tras su mensaje de fin de año",
+     "resumen": "El Presidente afirmó que en 2025 el kirchnerismo intentó un golpe de Estado y acusó a la vicepresidenta Victoria Villarruel de haber trabajado activamente para ayudar a que eso se concretara, calificándola de \"cómplice adentro\". La acusación llegó horas después de que Villarruel expresara, en su mensaje de Año Nuevo, preocupación por la incertidumbre laboral y el cierre de fuentes de producción.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/politica/milei-redoblo-acusaciones-villarruel-mensaje-vice-publico-ano-nuevo-foco-crisis-laboral-complice-adentro_0_IzHxfjtczq.html",
+     "imagen": "https://www.clarin.com/img/2027/01/01/jkvPztvyA_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "17:03",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Milei redobló sus acusaciones contra Villarruel tras el mensaje que la vice publicó por Año Nuevo con foco en la crisis laboral: \"Había una cómplice adentro\""
+    },
+    {
+     "id": "IB-23",
+     "titulo": "Cambios de Gabinete y la reelección: lo que espera Milei del 2027",
+     "resumen": "Según Infobae, el Gobierno cierra el año con una batería de leyes aprobadas y el respaldo renovado de Washington, y ya trabaja en la estrategia electoral, las alianzas territoriales y la definición del compañero de fórmula presidencial de cara a octubre. El oficialismo busca sostener el clima de optimismo logrado sobre el final de 2026 tras meses de tensión financiera y caída en la imagen presidencial.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2027/01/01/los-posibles-cambios-de-gabinete-y-el-objetivo-de-lograr-la-reeleccion-lo-que-espera-javier-milei-del-2027/",
+     "imagen": "https://www.infobae.com/resizer/v2/SJXS737OIVCHHA57R32GNX67GE.jpg?auth=8692f8051a20206538a034ea95fc285a5167af6d80ac8bf4aeaf844d0592a45b&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "13:40",
+     "autor": "Federico Galligani",
+     "titulo_original": "Los posibles cambios de Gabinete y el objetivo de lograr la reelección: lo que espera Javier Milei del 2027"
+    },
+    {
+     "id": "CR-04",
+     "titulo": "Milei cierra su tercer año con victorias legislativas y una elección abierta",
+     "resumen": "El Cronista repasa el tercer año de gobierno de Javier Milei, marcado por la aprobación de la reforma laboral, el Presupuesto y la suspensión de las PASO, además del respaldo renovado de Washington y el Fondo Monetario Internacional. Los sondeos privados consultados por el medio ubican al oficialismo mejor parado que a comienzos de año si la elección fuera hoy, sobre todo en un escenario de balotaje.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/columnistas/milei-cierra-2026-con-un-diciembre-positivo-y-un-2027-abierto/",
+     "imagen": "https://www.cronista.com/resizer/v2/IJXFNI35RFF4RP6L3VL5MWQ3PA.jpg?auth=1e1bb7f1f56a33fe872a16b4e7a796e235bf8423ddf00b7bc3a6f94eb2e434f3&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "12:54",
+     "autor": "Nuria Am",
+     "titulo_original": "Milei cierra su tercer año con victorias legislativas y una elección abierta para 2027"
+    },
+    {
+     "id": "AM-02",
+     "titulo": "Kicillof viajará a la asunción de Lula en Brasil; hay dudas sobre Villarruel",
+     "resumen": "El gobernador bonaerense Axel Kicillof confirmó su presencia en el acto de asunción del cuarto mandato de Lula da Silva, el próximo 5 de enero, mientras persisten las dudas sobre si asistirá la vicepresidenta Victoria Villarruel, ya que el mandatario brasileño decidió no invitar al jefe de Estado argentino.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/politica/asuncion-lula-brasil-axel-kicillof-viajara-al-acto-y-hay-dudas-la-presencia-victoria-villarruel-n6361716",
+     "imagen": null,
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "17:55",
+     "autor": "",
+     "titulo_original": "Asunción de Lula en Brasil: Axel Kicillof viajará al acto y hay dudas sobre la presencia de Victoria Villarruel"
+    },
+    {
+     "id": "LN-06",
+     "titulo": "Según The Washington Post, Milei apuesta a Trump para reforzar el reclamo por Malvinas",
+     "resumen": "El diario estadounidense sostuvo que el Presidente revivió la causa de la soberanía sobre las islas Malvinas confiado en su cercanía con Donald Trump, en medio de una economía estancada y de cara a su intento de reelección. Sin embargo, el Departamento de Estado aclaró que la posición de Washington sobre la disputa no cambió.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/politica/segun-the-washington-post-milei-apuesta-a-su-vinculo-con-trump-para-fortalecer-su-reclamo-populista-nid01012027/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/MLREWT2OXRCPHP5CTJIK2WY7CM.jpg?auth=76a5e088fa09327e5e8a9f3300ffb385d96b2df49eb8b81e072d013c689e19a7&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:56",
+     "autor": "",
+     "titulo_original": "Según The Washington Post, Milei apuesta a su vínculo con Trump para fortalecer su reclamo “populista” por Malvinas"
+    }
+   ],
+   "id": "politica"
+  },
+  {
+   "nombre": "Economía y mercados",
+   "notas": [
+    {
+     "id": "LN-02",
+     "titulo": "Los bancos anticipan un 2027 con ruido político y más ciberataques",
+     "resumen": "Cinco grandes entidades financieras que operan en el país coincidieron en que la política dominará la economía durante el año electoral, por encima de los fundamentos construidos en tres años de gestión. Advirtieron que habrá tensión cambiaria y que el equipo económico deberá optar entre controlar el mercado de dólares o el de pesos. Para una empresa: anticipar la volatilidad cambiaria de un año electoral conviene incorporarla a la planificación financiera y de precios.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/economia/los-bancos-esperan-ruido-politico-tension-con-el-dolar-y-mas-ciberataques-nid01012027/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/CKL6WQD2WVE67D2HKHT24YKDZA.jpg?auth=35eda42e8c5f80e5f51738257b66445e0890387f024f66da341856d057a12b77&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "18:01",
+     "autor": "Francisco Jueguen",
+     "titulo_original": "Los bancos esperan ruido político, tensión con el dólar y más ciberataques"
+    },
+    {
+     "id": "AM-06",
+     "titulo": "La banda cambiaria permitiría que el dólar suba hasta 2.061 pesos a fin de enero",
+     "resumen": "El esquema vigente desde 2026 ajusta los límites de la banda cambiaria según la inflación con dos meses de rezago, lo que amplía el techo del tipo de cambio mayorista hasta 2.061,39 pesos para fines de enero. La última rueda hábil de 2026 había cerrado en 1.628,80 pesos. Para una empresa: el margen de suba del techo de la banda es una referencia para estimar el piso de cobertura cambiaria en el primer mes del año.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/finanzas/dolar-cuanto-puede-llegar-la-divisa-enero-que-intervenga-el-gobierno-la-demanda-record-noviembre-n6361700",
+     "imagen": "https://media.ambito.com/p/21e1e03cab053fc10ecf015194785de4/adjuntos/239/imagenes/043/812/0043812453/1200x675/2026x987:2046x1007/dolar-blue-finanzas.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "15:34",
+     "autor": "",
+     "titulo_original": "Dólar: a cuánto puede llegar la divisa en enero sin que intervenga el Gobierno tras la demanda récord de noviembre"
+    },
+    {
+     "id": "AM-03",
+     "titulo": "Nvidia sufrió su peor año en Wall Street pese a duplicar ingresos y ganancias",
+     "resumen": "La fabricante de chips se hundió 28% en 2026, su mayor caída en cuatro años, pese a haber duplicado ingresos y ganancias. Las dudas sobre la rentabilidad de las inversiones en inteligencia artificial, la controversia en torno a su director Jensen Huang, la presión regulatoria y el avance de competidores explican el desempeño negativo.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/finanzas/nvidia-se-hundio-28-wall-street-2026-y-registro-su-peor-perdida-cuatro-anos-n6361719",
+     "imagen": "https://media.ambito.com/p/05ef0d90cd4582285e3b6989d7392b7a/adjuntos/239/imagenes/043/868/0043868152/1200x675/smart/nvidia-caida.jpeg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "17:33",
+     "autor": "",
+     "titulo_original": "Nvidia se hundió 28% en Wall Street durante 2026 y registró su peor pérdida en cuatro años"
+    },
+    {
+     "id": "CR-01",
+     "titulo": "Siete empresas argentinas, mejor preparadas para el año electoral según un informe",
+     "resumen": "Un análisis de Consultatio Asset Management sobre los balances de diecinueve empresas argentinas identificó a siete con mejor perfil para invertir en dólares durante 2027. YPF, pese a reducir su endeudamiento al nivel más bajo en más de una década y lograr su segundo mejor resultado operativo trimestral, quedó detrás de otras cuatro compañías en el ranking de solidez crediticia.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/finanzas-mercados/donde-invertir-los-dolares-en-2027-las-siete-empresas-argentinas-que-mejor-preparadas-llegan-al-ano-electoral/",
+     "imagen": "https://www.cronista.com/resizer/v2/75SP6UERAJCXLNIMMYTBZCYQTA.jpg?auth=c710981cdf9801a0ae90069632aefb983fdfc6d41adf5de978b34b51ab88ca4b&smart=true&width=900&height=506",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "17:58",
+     "autor": "Santiago Escobar",
+     "titulo_original": "Dónde invertir los dólares en 2027: las siete empresas argentinas que mejor preparadas llegan al año electoral"
+    },
+    {
+     "id": "AM-13",
+     "titulo": "Arrancó la baja gradual de retenciones al campo, con un costo fiscal de 415 millones de dólares este año",
+     "resumen": "El esquema de reducción gradual de los derechos de exportación para la soja, el maíz, el sorgo y el girasol comenzó a regir este 1 de enero. El costo fiscal estimado será de 415 millones de dólares durante 2027 y treparía a 1.224 millones de dólares en 2028. Para una empresa: la baja de retenciones mejora los ingresos del sector agropecuario, un comprador relevante de materiales e insumos en el interior del país.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/arranca-la-baja-retenciones-gradual-el-campo-el-costo-fiscal-superara-los-us16-millones-dos-anos-n6361662",
+     "imagen": "https://media.ambito.com/p/d711f1c142f73198c1a1c85c03eb8eae/adjuntos/239/imagenes/042/276/0042276853/dolar-soja-retenciones.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "12:31",
+     "autor": "",
+     "titulo_original": "Arranca la baja de retenciones gradual para el campo: el costo fiscal superará los u$s1.600 millones en dos años"
+    },
+    {
+     "id": "CL-17",
+     "titulo": "El oro tuvo su peor año desde 2013 y golpea a la minería argentina",
+     "resumen": "El metal perdió 17% de su valor durante 2026 y retrocedió 36% desde su máximo histórico de enero, según Clarín. El oro representa casi el 60% de las exportaciones mineras argentinas, por lo que la caída de precios preocupa al sector.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/energia-y-mineria/oro-cerro-peor-ano-2013-paso-preocupa-mineria-argentina_0_qwSWhm36n4.html",
+     "imagen": "https://www.clarin.com/img/2027/01/01/jLCcXh4cc_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "12:41",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El oro cerró su peor año desde 2013: qué pasó y por qué preocupa a la minería argentina"
+    }
+   ],
+   "id": "economia-y-mercados"
+  },
+  {
+   "nombre": "Negocios y empresas",
+   "notas": [
+    {
+     "id": "CL-13",
+     "titulo": "Michelin confirmó que fue víctima de un ciberataque",
+     "resumen": "La fabricante francesa de neumáticos desplegó personal técnico para aislar las áreas comprometidas e implementar medidas de resguardo tras el ataque. La compañía reconoció que estos protocolos preventivos podrían provocar alteraciones en el funcionamiento de distintas aplicaciones y prestaciones.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/mundo/fabricante-neumaticos-michelin-confirma-victima-ciberataque-puede-afectar-servicios_0_UTx2O1LJwL.html",
+     "imagen": "https://www.clarin.com/img/2027/01/01/PoKnLFgPb_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "15:02",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El fabricante de neumáticos Michelin confirma que fue víctima de un ciberataque que puede afectar a sus servicios"
+    },
+    {
+     "id": "IB-19",
+     "titulo": "Las importaciones de bienes de consumo y autos desde China se duplicaron desde 2023",
+     "resumen": "Entre enero y noviembre de 2026 las compras a China de bienes de consumo y automóviles sumaron 4.390 millones de dólares, frente a 1.963 millones de dólares en igual período de 2023, según un informe del Instituto Argentina Grande sobre datos del INDEC. Las importaciones de bienes de consumo treparon 63% y las de autos se multiplicaron por 17 en el período. Para una empresa: el avance de las importaciones chinas presiona a los proveedores locales de bienes sustituibles y obliga a revisar la competitividad de precios.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2027/01/01/las-importaciones-de-bienes-de-consumo-y-autos-desde-china-se-duplicaron-respecto-de-2023/",
+     "imagen": "https://www.infobae.com/resizer/v2/4ULYCYEHDRHBTBQH6TZESFVKLM.png?auth=713d458abd07b15987e22476d100dabc1a18971f061bfe1340982bb96aed8541&smart=true&width=900&height=502",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "14:45",
+     "autor": "",
+     "titulo_original": "Las importaciones de bienes de consumo y autos desde China se duplicaron respecto de 2023"
+    },
+    {
+     "id": "AM-09",
+     "titulo": "Trump elevó al 35% los aranceles a los autos canadienses y reavivó la guerra comercial",
+     "resumen": "La Casa Blanca argumentó que las políticas comerciales de Ottawa perjudican la seguridad nacional de la industria automotriz estadounidense. El primer ministro canadiense, Mark Carney, calificó la decisión de \"totalmente injustificada\" y anticipó que su gobierno evalúa represalias.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/economia/donald-trump-elevo-al-35-los-aranceles-la-industria-automotriz-canadienses-y-reaviva-la-guerra-comercial-n6361685",
+     "imagen": "https://media.ambito.com/p/8adef7d76f25e07dece91fc9aba705c0/adjuntos/239/imagenes/037/179/0037179875/1200x675/2627x1725:2647x1745/industria-automotrizjpg.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "14:06",
+     "autor": "",
+     "titulo_original": "Donald Trump elevó al 35% los aranceles a la industria automotriz canadienses y reaviva la guerra comercial"
+    },
+    {
+     "id": "IB-13",
+     "titulo": "Chile espera negociar con Estados Unidos tras el nuevo arancel al cobre",
+     "resumen": "El ministro de Minería chileno, Daniel Mas, pidió calma mientras la Cancillería evalúa el impacto del arancel al cobre dispuesto por Donald Trump, que golpea a la principal exportación del país. Mas remarcó que Chile es un socio comercial relevante de Estados Unidos, dada la magnitud de sus exportaciones de cobre.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/america-latina/2027/01/01/el-gobierno-de-chile-preve-una-negociacion-con-estados-unidos-tras-el-nuevo-arancel-al-cobre/",
+     "imagen": "https://www.infobae.com/resizer/v2/GHKW4EEIHJHZHJFK5H62MS77B4.jpg?auth=d4aced75efd39868f0c24f472bf08a631655ccc432db0cfb8046b9bdb2885252&smart=true&width=800&height=519",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "17:52",
+     "autor": "",
+     "titulo_original": "El Gobierno de Chile prevé una negociación con Estados Unidos tras el nuevo arancel al cobre"
+    }
+   ],
+   "id": "negocios-y-empresas"
+  },
+  {
+   "nombre": "Consumo, construcción y retail",
+   "intro": "Los bloques de vidrio abren la sección por su vínculo directo con materiales de construcción.",
+   "notas": [
+    {
+     "id": "LN-10",
+     "titulo": "Los bloques de vidrio vuelven a ganar protagonismo en el diseño de viviendas",
+     "resumen": "Un material antes relegado a baños y cocinas recupera terreno entre los arquitectos: una nueva generación de bloques de vidrio permite construir paredes curvas y fachadas que cambian de apariencia según la luz, en distintos formatos, espesores, texturas y colores. China es uno de los países que más explora estas posibilidades constructivas y estéticas. Para una empresa de materiales de construcción: la tendencia abre una categoría de producto con mayor valor agregado frente a los materiales tradicionales.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/propiedades/construccion-y-diseno/ni-cemento-ni-ladrillo-tradicional-los-innovadores-bloques-de-vidrio-que-permiten-hacer-paredes-nid01012027/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/TZCKAH2B2ZDKRJZJNDO7EKLAHE.jpg?auth=d9a17347b831681f4ac75df4d686813f2719aa7e98dc5f89abd66534e8f9b9b8&smart=true&width=900&height=562",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:33",
+     "autor": "",
+     "titulo_original": "Ni cemento ni ladrillo tradicional: los innovadores bloques de vidrio que permiten hacer paredes curvas y hasta que entren los rayos de sol"
+    },
+    {
+     "id": "IB-26",
+     "titulo": "Supermercados alertaron por el avance de la informalidad comercial en el interior",
+     "resumen": "La Cámara Argentina de Supermercados y la Federación Argentina de Supermercados y Autoservicios advirtieron sobre el cierre de locales formales en distintas localidades del país, con el caso de Concordia, Entre Ríos, entre los ejemplos citados. Las entidades reclamaron mayores controles para garantizar condiciones de competencia equitativas frente a los comercios informales.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/economia/2027/01/01/supermercados-alertaron-por-el-avance-de-la-informalidad-comercial-y-advirtieron-sobre-el-cierre-de-locales-en-el-interior/",
+     "imagen": "https://www.infobae.com/resizer/v2/MSYNVXMNGVFQJPHAQGALESY2B4.png?auth=18855a1c8809db4524fdfa24f2220dcede11e5d1832e0e9f27753dce2d09c34e&smart=true&width=900&height=502",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "12:52",
+     "autor": "",
+     "titulo_original": "Supermercados alertaron por el avance de la informalidad comercial y advirtieron sobre el cierre de locales en el interior"
+    },
+    {
+     "id": "AM-11",
+     "titulo": "Aumentó el transporte público en el AMBA desde el 1 de enero",
+     "resumen": "Las nuevas tarifas de colectivo y subte rigen de manera escalonada según la jurisdicción; en la provincia de Buenos Aires el incremento comenzará a regir el 4 de enero.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/informacion-general/aumento-el-transporte-publico-el-amba-cuanto-cuesta-viajar-colectivo-y-subte-el-1-enero-2027-n6361676",
+     "imagen": "https://media.ambito.com/p/b5c42b476e987115f7024b9c904f492c/adjuntos/239/imagenes/043/617/0043617326/colectivos-transporte-publico-paradas-sube-paro.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "13:27",
+     "autor": "",
+     "titulo_original": "Aumentó el transporte público en el AMBA: cuánto cuesta viajar en colectivo y subte desde el 1 de enero de 2027"
+    },
+    {
+     "id": "AM-12",
+     "titulo": "Los peajes ya no aceptan efectivo en las rutas nacionales",
+     "resumen": "La medida comenzó a regir este 1 de enero en las trazas nacionales concesionadas, que incorporan modalidades de cobro automático. Para una empresa con logística propia o tercerizada: conviene verificar la adecuación de los vehículos de reparto a los nuevos medios de pago electrónico en rutas.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/informacion-general/los-peajes-ya-no-aceptan-efectivo-como-pagar-rutas-y-autopistas-el-1-enero-2027-n6361669",
+     "imagen": "https://media.ambito.com/p/4573221f359f5f77ede0d1c0cfb7cc2a/adjuntos/239/imagenes/043/861/0043861220/telepase.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "13:23",
+     "autor": "",
+     "titulo_original": "Los peajes ya no aceptan efectivo: cómo pagar en rutas y autopistas desde el 1 de enero de 2027"
+    }
+   ],
+   "id": "consumo-construccion-y-retail"
+  },
+  {
+   "nombre": "Mundo",
+   "notas": [
+    {
+     "id": "CL-11",
+     "titulo": "Cuba admitió que construía drones, pero la CIA descartó que fueran un peligro para Estados Unidos",
+     "resumen": "Un militar cubano informó que el material que fabricaba la isla era puramente defensivo, contradiciendo el argumento usado por Washington para justificar el bombardeo a una instalación en La Habana. Expertos de la CIA señalaron en una carta al Congreso que esos equipos no representaban una amenaza real para Estados Unidos. Pese a haber roto relaciones diplomáticas tras el ataque, el viceministro cubano de Relaciones Exteriores aseguró que la isla está preparada para entablar conversaciones serias y responsables con Washington.",
+     "relacionadas": [
+      {
+       "id": "AM-10",
+       "fuente_codigo": "AM",
+       "fuente": "Ámbito",
+       "titulo": "Cuba aseguró estar preparada para entablar conversaciones \"serias y responsables\" con EEUU",
+       "url": "https://www.ambito.com/mundo/cuba-aseguro-estar-preparada-entablar-conversaciones-serias-y-responsables-eeuu-n6361668"
+      }
+     ],
+     "url": "https://www.clarin.com/mundo/cuba-admite-construia-drones-cia-descarta-peligro-eeuu_0_9cN2oF4XAI.html",
+     "imagen": "https://www.clarin.com/img/2027/01/01/pStAkTB2__1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "15:51",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Cuba admite que construía drones, pero la CIA descarta que fuera un peligro para EE.UU."
+    },
+    {
+     "id": "CL-19",
+     "titulo": "El domingo asume el nuevo Congreso de Estados Unidos con mayoría demócrata y Trump amenaza con una ley de 1954 contra el \"cubanismo\"",
+     "resumen": "La bancada demócrata tomará el control del Capitolio con la intención de restringir las facultades bélicas del Ejecutivo tras los bombardeos a Cuba, mientras la Unión Europea espera que el nuevo equilibrio político en Washington modere las posturas más agresivas de Trump. Como respuesta, la Casa Blanca ordenó evaluar sanciones penales de hasta cinco años de prisión para organizaciones vinculadas al régimen cubano, y el Departamento de Justicia abrió una investigación contra presuntos activistas pro cubanos en el sur de Florida.",
+     "relacionadas": [
+      {
+       "id": "CL-05",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Los demócratas asumen la mayoría en el Congreso de EE.UU. y Europa respira aliviada",
+       "url": "https://www.clarin.com/mundo/democratas-asumen-mayoria-congreso-eeuu-europa-respira-aliviada_0_XJXKkBywod.html"
+      },
+      {
+       "id": "LN-05",
+       "fuente_codigo": "LN",
+       "fuente": "La Nación",
+       "titulo": "Estados Unidos atacó Cuba, EN VIVO: La Habana reconoció que fabricaba drones “defensivos” en la instalación bombardeada",
+       "url": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-raul-castro-envio-un-mensaje-al-pueblo-cubano-y-aseguro-que-nid01012027/"
+      }
+     ],
+     "url": "https://www.clarin.com/mundo/domingo-asume-nuevo-congreso-estados-unidos-trump-amenaza-ley-1954-cubanismo_0_bc4ewbajU4.html",
+     "imagen": "https://www.clarin.com/img/2027/01/01/Yzu40hpaI_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "12:21",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El domingo asume el nuevo Congreso en Estados Unidos y Trump amenaza con una ley de 1954 contra el \"cubanismo\""
+    },
+    {
+     "id": "LN-08",
+     "titulo": "Al menos 72 muertos por una avalancha que sepultó una aldea aislada en el Himalaya",
+     "resumen": "El alud sepultó viviendas de la aldea de GG Sheikh, en la región de Cachemira, del lado indio, y cortó toda comunicación con el asentamiento. Las autoridades se enteraron del desastre recién cuatro días después, cuando los residentes lograron acceder a una señal de red móvil; diez personas siguen desaparecidas.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/el-mundo/al-menos-72-muertos-en-una-avalancha-que-sepulto-una-aldea-aislada-en-los-himalayas-nid01012027/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/Y6R6NCTFDBE7VLRMJVGZMCS43A.JPG?auth=60bdb5df20a9ffbcf830800c66210835f51677cc80ddb4f2a2f48d2fcc944261&smart=true&width=900&height=600",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:49",
+     "autor": "",
+     "titulo_original": "Al menos 72 muertos en una avalancha que sepultó una aldea aislada en los Himalayas"
+    },
+    {
+     "id": "IB-24",
+     "titulo": "La tormenta Éric dejó nevadas, vendavales y cortes de energía en el Reino Unido y Francia",
+     "resumen": "El fenómeno golpeó simultáneamente a ambos países con vientos de hasta 140 kilómetros por hora, decenas de miles de viviendas sin electricidad y el tráfico ferroviario paralizado en tres regiones de Francia. En el Reino Unido, la Oficina Meteorológica activó alertas amarillas por nieve y viento en el sur de Inglaterra y gran parte de Gales.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2027/01/01/la-tormenta-eric-cubre-de-blanco-la-campina-britanica-y-azota-a-francia-con-vientos-de-140-kmh-hay-cortes-de-energia/",
+     "imagen": "https://www.infobae.com/resizer/v2/UYQ7RVIG4ZB37LW3V43OV7I3RY.JPG?auth=bbaee149a8fd9501c80831b990ea3a48fc6db5ae3d3dc0558cb16b8c9e5b001e&smart=true&width=900&height=600",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "13:12",
+     "autor": "",
+     "titulo_original": "La tormenta Éric cubre de blanco la campiña británica y azota a Francia con vientos de 140 km/h: hay cortes de energía"
+    },
+    {
+     "id": "CR-03",
+     "titulo": "La doble apuesta de Lula para su cuarto mandato: ortodoxia económica y radicalización exterior",
+     "resumen": "El Cronista señala que el mandatario brasileño asumirá el 5 de enero con un 35% de los brasileños esperando un gobierno malo o pésimo, el mayor nivel de pesimismo para un presidente electo desde 1990, según Datafolha. Lula buscará en el plano internacional el respaldo y la legitimidad que ya no puede procurarse en el plano doméstico, posicionándose como líder de la resistencia global a Trump.",
+     "relacionadas": [],
+     "url": "https://www.cronista.com/columnistas/la-doble-apuesta-de-lula-para-su-cuarto-mandato-ortodoxia-economica-y-radicalizacion-en-politica-exterior/",
+     "imagen": "https://www.cronista.com/resizer/v2/FOFULF6PQNDEHLP2MA2BRJIPY4.jpeg?auth=f6e2cbbf838ccbabc57931af9c5da5c77a07de2acfab239481cf257175d029e9&smart=true&width=778&height=503",
+     "fuente_codigo": "CR",
+     "fuente": "El Cronista",
+     "hora": "13:18",
+     "autor": "Dario Mizrahi",
+     "titulo_original": "La doble apuesta de Lula para su cuarto mandato: ortodoxia económica y radicalización en política exterior"
+    },
+    {
+     "id": "IB-16",
+     "titulo": "La FINUL inició su retirada gradual del sur del Líbano",
+     "resumen": "La misión de la ONU, desplegada desde 1978 como zona de separación entre Líbano e Israel, comenzó el repliegue un día después de vencer su mandato y deberá completarlo a fines de 2027. El personal, el material y las instalaciones serán retirados o transferidos de manera gradual para evitar una salida abrupta que multiplique los riesgos de seguridad en la zona.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/america/mundo/2027/01/01/la-finul-anuncio-el-inicio-de-su-retirada-gradual-de-libano/",
+     "imagen": "https://www.infobae.com/resizer/v2/IJB3OTT6PBALJMYL4ZHIFBJOPA.jpg?auth=38d11a965a0dbe4843c6d7065e0664de02f83b4e6dc17cb1f8908f2ffc6fb69f&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "15:55",
+     "autor": "",
+     "titulo_original": "La FINUL anunció el inicio de su retirada gradual de Líbano"
+    }
+   ],
+   "id": "mundo"
+  },
+  {
+   "nombre": "Europa y geopolítica",
+   "intro": "Le Grand Continent repasa el calendario electoral europeo de 2027 y evalúa el riesgo de un giro político en el continente.",
+   "notas": [
+    {
+     "id": "GC-01",
+     "titulo": "Más de uno de cada dos votantes europeos irá a las urnas en 2027",
+     "resumen": "Le Grand Continent repasa un año electoral que convocará a más de 200 millones de ciudadanos europeos, con comicios en Estonia el 7 de marzo, Francia el 11 y 25 de abril, Finlandia el 18 de abril, Grecia antes del 25 de julio, Eslovaquia a fines de septiembre, Eslovenia en octubre y Polonia a mediados de octubre o comienzos de noviembre, además de Italia. La revista analiza si este ciclo puede derivar en un cambio de régimen en distintos países del continente.",
+     "relacionadas": [],
+     "url": "https://legrandcontinent.eu/es/2027/01/01/en-2027-mas-de-uno-de-cada-dos-votantes-europeos-acudira-urnas/",
+     "imagen": null,
+     "fuente_codigo": "GC",
+     "fuente": "Le Grand Continent",
+     "hora": "13:16",
+     "autor": "Gilles Gressani",
+     "titulo_original": "En 2027, más de uno de cada dos votantes europeos acudirá a las urnas"
+    }
+   ],
+   "id": "europa-y-geopolitica"
+  },
+  {
+   "nombre": "Deportes",
+   "notas": [
+    {
+     "id": "CL-06",
+     "titulo": "Neymar viajó en helicóptero para despedir al arquero del Santos",
+     "resumen": "El brasileño se sumó al último homenaje a Diógenes Vinicius da Silva, el arquero fallecido junto a su madre, su hijo y la niñera en un naufragio en Búzios. También estuvieron presentes Elano y César Sampaio; sus restos descansan en el mismo cementerio que Pelé y otras figuras del deporte y la cultura brasileña.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/conmovedor-adios-arquero-santos-neymar-viajo-helicoptero-ultimo-homenaje-diogenes-familia_0_x37uFHNfQk.html",
+     "imagen": "https://www.clarin.com/img/2027/01/01/8BBKpqsgH_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "17:04",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El conmovedor adiós al arquero de Santos: Neymar viajó en helicóptero para el último homenaje a Diógenes y su familia"
+    },
+    {
+     "id": "AM-05",
+     "titulo": "Murió Arthur Sales, delantero brasileño que se golpeó la cabeza en un entrenamiento",
+     "resumen": "El futbolista de 24 años, del Mamelodi Sundowns y subcampeón de la Copa Intercontinental, falleció tras la cirugía de urgencia a la que fue sometido por la lesión sufrida el 19 de diciembre. Su esposa, Eduarda Pagnoncelli, lo despidió en redes sociales: \"el amor de mi vida se me fue\".",
+     "relacionadas": [
+      {
+       "id": "CL-15",
+       "fuente_codigo": "CL",
+       "fuente": "Clarín",
+       "titulo": "Otra tragedia en el fútbol: murió Arthur Sales, el jugador del Mamelodi subcampeón de la Copa Intercontinental que se golpeó la cabeza en una práctica",
+       "url": "https://www.clarin.com/deportes/tragedia-futbol-murio-arthur-sales-jugador-mamelodi-subcampeon-copa-intercontinental-golpeo-cabeza-practica_0_fmThzE0is6.html"
+      },
+      {
+       "id": "IB-20",
+       "fuente_codigo": "IB",
+       "fuente": "Infobae",
+       "titulo": "El desgarrador mensaje de la esposa del jugador brasileño que murió tras un accidente en una práctica: “El amor de mi vida se me fue”",
+       "url": "https://www.infobae.com/deportes/2027/01/01/el-desgarrador-mensaje-de-la-esposa-del-jugador-brasileno-que-murio-tras-un-accidente-en-una-practica-el-amor-de-mi-vida-se-me-fue/"
+      }
+     ],
+     "url": "https://www.ambito.com/deportes/de-que-murio-arthur-sales-el-futbolista-brasileno-24-anos-que-se-habia-golpeado-la-cabeza-un-entrenamiento-n6361702",
+     "imagen": "https://media.ambito.com/p/1197535119efbf80dd0b5f02000824d2/adjuntos/239/imagenes/043/868/0043868064/arthur-sales.jpeg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "17:05",
+     "autor": "",
+     "titulo_original": "De qué murió Arthur Sales, el futbolista brasileño de 24 años que se había golpeado la cabeza en un entrenamiento"
+    },
+    {
+     "id": "CL-12",
+     "titulo": "Cristiano Ronaldo tuvo el peor arranque de año: no hizo goles y Al Nassr perdió el clásico",
+     "resumen": "El delantero portugués, que sigue a ocho goles de los mil, fue reemplazado en el final del partido que Al Nassr perdió 1-0 ante Al Hilal, que amplió a seis puntos su ventaja como líder. Los hinchas rivales le gritaron \"Messi, Messi, Messi\" durante el encuentro.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/cristiano-ronaldo-peor-inicio-2027-hizo-goles-nassr-perdio-clasico-rivales-gritaron-messi-messi-messi_0_LEGhvjv9oz.html",
+     "imagen": "https://www.clarin.com/img/2027/01/01/w4GlCPi4j_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "15:40",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Cristiano Ronaldo y su peor inicio de 2027: no hizo goles, Al Nassr perdió el clásico y los rivales le gritaron \"Messi, Messi, Messi\""
+    },
+    {
+     "id": "CL-18",
+     "titulo": "Doncic brilló con los Lakers y Wembanyama sumó otro récord con los Spurs en la noche de Año Nuevo",
+     "resumen": "El esloveno dio un recital en la victoria de Los Angeles Lakers, mientras el francés Victor Wembanyama volvió a ser la figura de San Antonio en el triunfo sobre Charlotte Hornets, en la habitual jornada de despedida de año de la NBA.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/deportes/ano-nuevo-nba-repleto-partidos-wembanyama-logro-record-san-antonio-spurs-doncic-dio-recital-angeles-lakers_0_6h1CHO5Y9f.html",
+     "imagen": "https://www.clarin.com/img/2027/01/01/Vz9bd-YqC_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "12:23",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "El Año Nuevo de la NBA, repleto de partidos: Wembanyama logró otro récord en San Antonio Spurs y Doncic dio un recital en Los Angeles Lakers"
+    },
+    {
+     "id": "LN-01",
+     "titulo": "El Mundial de básquetbol 2027 se jugará por primera vez en Medio Oriente, con la Argentina de regreso",
+     "resumen": "La vigésima edición del torneo se disputará en Doha, Qatar, entre el 27 de agosto y el 12 de septiembre, con 32 selecciones que competirán por el trofeo James Naismith. La Argentina vuelve a la cita tras haberse ausentado en 2023.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/deportes/basquetbol/el-mundial-de-basquetbol-tendra-el-regreso-de-argentina-y-se-jugara-en-medio-oriente-por-primera-vez-nid01012027/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/ITGSLDUBQFBSJIZAOONWZGBVOI.png?auth=5ad42b6e3c879324395cfcfaadcc05014e22f45306c91c8a25a89fb6a7c4497e&smart=true&width=900&height=599",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "18:03",
+     "autor": "Emir Diamante",
+     "titulo_original": "El Mundial de básquetbol tendrá el regreso de Argentina y se jugará en Medio Oriente por primera vez en la historia"
+    },
+    {
+     "id": "AM-07",
+     "titulo": "Manchester United evalúa pagar 20 millones de dólares por Leonel Flores, la joya de Boca",
+     "resumen": "Según The Sun, el club inglés también sigue a Facundo Herrera, defensor de 20 años del mismo plantel. Boca no podría frenar la venta de Flores si se abona el monto que fija su cláusula, vigente hasta 2029.",
+     "relacionadas": [],
+     "url": "https://www.ambito.com/deportes/manchester-united-evalua-pagar-us20-millones-llevarse-leonel-flores-la-joya-boca-n6361693",
+     "imagen": "https://media.ambito.com/p/25351a49fbbeff899aab4c84a7d8a02e/adjuntos/239/imagenes/043/868/0043868015/1200x675/571x202:591x222/leonel-flores.jpg",
+     "fuente_codigo": "AM",
+     "fuente": "Ámbito",
+     "hora": "14:57",
+     "autor": "",
+     "titulo_original": "Manchester United evalúa pagar u$s20 millones para llevarse a Leonel Flores, la joya de Boca"
+    },
+    {
+     "id": "IB-21",
+     "titulo": "La singular presentación del nuevo refuerzo de Newell's",
+     "resumen": "Gonzalo Ríos se convirtió en nuevo futbolista de Newell's Old Boys, que lo presentó con un video protagonizado por la abuela del jugador durante una cobertura televisiva casual en la terminal de Retiro. Su último club había sido Independiente Rivadavia de Mendoza.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/deportes/2027/01/01/a-ver-que-dijo-mi-abuela-en-la-tele-la-singular-presentacion-del-nuevo-refuerzo-de-newells/",
+     "imagen": "https://www.infobae.com/resizer/v2/RSMF3J6VINADBHFTDZVGKBN3UI.jpg?auth=267d6c53b507063082f09394733e645e99d2a738938718c466436c3694bb2f12&smart=true&width=640&height=360",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "14:10",
+     "autor": "",
+     "titulo_original": "“A ver qué dijo mi abuela en la tele”: la singular presentación del nuevo refuerzo de Newell’s"
+    }
+   ],
+   "id": "deportes"
+  },
+  {
+   "nombre": "Turismo",
+   "notas": [
+    {
+     "id": "CL-16",
+     "titulo": "Mar del Plata recibió el Año Nuevo con brindis en la playa y buen pronóstico para la temporada",
+     "resumen": "Las reservas llegaron al 86%, once puntos por encima del arranque del verano pasado. Pese a los números positivos, en el sector hotelero marplatense hay cautela sobre cómo seguirá el nivel de ocupación durante el resto de las vacaciones.",
+     "relacionadas": [],
+     "url": "https://www.clarin.com/sociedad/mar-plata-recibio-ano-nuevo-brindis-playa-buen-pronostico-temporada-2027_0_5kx8vMRFNg.html",
+     "imagen": "https://www.clarin.com/img/2026/12/31/6q51TJ4i8_1200x630__1.jpg",
+     "fuente_codigo": "CL",
+     "fuente": "Clarín",
+     "hora": "12:55",
+     "autor": "Clarin.com - Home",
+     "titulo_original": "Mar del Plata recibió el Año Nuevo con brindis en la playa y buen pronóstico para la temporada 2027"
+    }
+   ],
+   "id": "turismo"
+  },
+  {
+   "nombre": "Sociedad",
+   "notas": [
+    {
+     "id": "LN-14",
+     "titulo": "Una adolescente de 17 años, primera víctima de violencia de género de 2027",
+     "resumen": "La menor fue baleada en un barrio de San Javier, Santa Fe, por su novio de 18 años, quien se suicidó poco después del crimen. La provincia había cerrado 2026 con la tasa de muerte de mujeres más alta del país, con 52 víctimas vinculadas a violencia de género y 102 intentos de femicidio, según la organización MuMaLá.",
+     "relacionadas": [],
+     "url": "https://www.lanacion.com.ar/seguridad/una-menor-de-17-anos-la-primera-victima-mortal-de-la-violencia-de-genero-en-2027-nid01012027/",
+     "imagen": "https://resizer.glanacion.com/resizer/v2/6QGPSKYZZFCLJL2NBIVMKWX7KA.jpg?auth=53f16817a608bb693fc6deef03a77bfa5ab2239100ef830ed97a99d16f4a6e3e&smart=true&width=642&height=428",
+     "fuente_codigo": "LN",
+     "fuente": "La Nación",
+     "hora": "17:26",
+     "autor": "José E. Bordón",
+     "titulo_original": "Una menor de 17 años, la primera víctima mortal de la violencia de género en 2027"
+    },
+    {
+     "id": "IB-18",
+     "titulo": "Murió un joven de 19 años en un choque entre dos motos en Córdoba",
+     "resumen": "El siniestro ocurrió en la Ruta Nacional 38, a la altura de Serrezuela, con otras tres personas heridas, entre ellas dos adolescentes de 14 y 15 años. Uno de los lesionados sufrió la amputación de una pierna y permanece internado en estado grave.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/policiales/2027/01/01/choque-fatal-entre-dos-motos-en-cordoba-murio-un-joven-de-19-anos-y-hay-tres-heridos/",
+     "imagen": "https://www.infobae.com/resizer/v2/UR5RPSQMCJBW7LE2V42BUKBZAU.jpg?auth=12335aceba5e2e515eddbd971726b7fc3cd2c029eceb0fa38ceee66cec90d13f&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "15:13",
+     "autor": "",
+     "titulo_original": "Choque fatal entre dos motos en Córdoba: murió un joven de 19 años y hay tres heridos"
+    },
+    {
+     "id": "IB-09",
+     "titulo": "Buscan a una beba de 7 meses arrastrada por la corriente de un arroyo en Misiones",
+     "resumen": "La niña cayó al arroyo Tupicuá en el barrio Obrero de Wanda cuando su primo de 17 años, que la llevaba en brazos, resbaló al intentar cruzar el cauce por un sector no habilitado. El hecho ocurrió ante la presencia de sus propios padres.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/sociedad/2027/01/01/buscan-desesperadamente-a-una-beba-de-7-meses-que-cayo-al-agua-y-fue-arrastrada-por-la-corriente-de-un-arroyo-en-misiones/",
+     "imagen": "https://www.infobae.com/resizer/v2/EX54YLBFPRBB7BHMHMFCVNXFRQ.jpg?auth=2bacc4bf3ae2da1f1e3c8400164d4a81158b96f488d805727cf99aca907871ee&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "17:55",
+     "autor": "",
+     "titulo_original": "Buscan desesperadamente a una beba de 7 meses que cayó al agua y fue arrastrada por la corriente de un arroyo en Misiones"
+    },
+    {
+     "id": "IB-25",
+     "titulo": "El Niño: la creciente del Paraná podría llevar a Rosario a una situación de evacuación",
+     "resumen": "Un informe del Instituto Nacional del Agua anticipó que el tramo medio del río continuará en ascenso en las próximas horas, por las lluvias en la cuenca del Paraguay y el aporte desde Yacyretá, y que los niveles superarán los del primer pico de la creciente registrado a fines de octubre. El Gobierno nacional ya destinó unos 25.000 millones de pesos para enfrentar el fenómeno climático.",
+     "relacionadas": [],
+     "url": "https://www.infobae.com/politica/2027/01/01/el-nino-por-la-creciente-del-parana-rosario-podria-entrar-en-situacion-de-evacuacion-en-los-proximos-dias/",
+     "imagen": "https://www.infobae.com/resizer/v2/3S3LHXUQHJHRTFAE6RIWI6MKWI.jpeg?auth=c30e75bca88f2df6e61471a015c88e7d17eb9f10eb7fa7c833c4dcc980f62cd8&smart=true&width=900&height=506",
+     "fuente_codigo": "IB",
+     "fuente": "Infobae",
+     "hora": "13:00",
+     "autor": "Juan A. Bracco",
+     "titulo_original": "El Niño: por la creciente del Paraná, Rosario podría entrar en situación de evacuación en los próximos días"
+    }
+   ],
+   "id": "sociedad"
+  }
+ ],
+ "audio_guion": "Buenas tardes. Este es el resumen de la tarde del viernes primero de enero. La jornada profundiza la interna oficialista: el presidente Javier Milei acusó a la vicepresidenta Victoria Villarruel de haber sido cómplice de un intento de golpe de Estado en dos mil veinticinco, horas después de que ella expresara, en su mensaje de fin de año, preocupación por la incertidumbre laboral. En el plano internacional, Cuba admitió que fabricaba drones, aunque la CIA descartó que representaran una amenaza para Estados Unidos, Donald Trump elevó al treinta y cinco por ciento los aranceles a los autos canadienses, y el domingo asumirá en Washington un nuevo Congreso con mayoría demócrata. En la economía, comenzó a regir la baja de retenciones al campo y Nvidia tuvo su peor año en Wall Street pese a duplicar ingresos y ganancias. En el panel de mercados, el dólar oficial cerró en mil seiscientos cincuenta y cinco pesos para la venta, el dólar blue en mil setecientos quince pesos, el riesgo país en ochocientos un puntos y la inflación interanual en torno al treinta y dos por ciento. En política, Clarín informó que el plan oficial para ganar las elecciones en primera vuelta se apoya en los acuerdos que negocia Karina Milei con gobernadores y en la polarización con el gobernador bonaerense Axel Kicillof. Según Infobae, el Gobierno ya trabaja en posibles cambios de gabinete, en las alianzas territoriales y en la definición del compañero de fórmula presidencial rumbo a octubre. El Cronista repasa el balance legislativo del año, con la reforma laboral, el Presupuesto y la suspensión de las PASO, y sondeos privados que ubican al oficialismo mejor parado que a comienzos de año, sobre todo en un balotaje. El gobernador Kicillof viajará a la asunción del cuarto mandato de Lula en Brasil, mientras hay dudas sobre si asistirá Villarruel, ya que Lula no invitó al jefe de Estado argentino. Y el Washington Post sostuvo que Milei apuesta a su cercanía con Trump para reforzar el reclamo de soberanía sobre las islas Malvinas, aunque el Departamento de Estado aclaró que la posición de Washington no cambió. En economía y mercados, cinco grandes bancos del país coincidieron en que la política dominará la economía durante el año electoral y anticiparon tensión cambiaria. El esquema de banda cambiaria permitiría que el techo del dólar mayorista llegue a dos mil sesenta y un pesos hacia fin de enero. Nvidia se hundió veintiocho por ciento en Wall Street durante el año, su peor caída en cuatro años, pese a haber duplicado ingresos y ganancias. Un informe de Consultatio Asset Management identificó a siete empresas argentinas mejor preparadas para invertir en dólares durante dos mil veintisiete, con YPF detrás de otras cuatro firmas en solidez crediticia. Arrancó la baja gradual de retenciones a la soja, el maíz, el sorgo y el girasol, con un costo fiscal de cuatrocientos quince millones de dólares este año. Y el oro tuvo su peor año desde dos mil trece, con una caída del diecisiete por ciento, lo que preocupa a la minería argentina, ya que representa casi el sesenta por ciento de las exportaciones mineras del país. En negocios, la fabricante francesa de neumáticos Michelin confirmó que fue víctima de un ciberataque. Un informe mostró que las importaciones de bienes de consumo y autos desde China se duplicaron desde dos mil veintitrés, con compras por cuatro mil trescientos noventa millones de dólares entre enero y noviembre del año pasado. Trump elevó al treinta y cinco por ciento los aranceles a los autos canadienses, y el primer ministro Mark Carney calificó la medida de totalmente injustificada. Y en Chile, el ministro de Minería pidió calma mientras la Cancillería negocia con Estados Unidos los efectos del nuevo arancel al cobre. En consumo y construcción, los bloques de vidrio recuperan protagonismo en el diseño de viviendas, con piezas en distintos formatos y colores que permiten paredes curvas y fachadas que cambian según la luz. Las cámaras de supermercados alertaron por el avance de la informalidad comercial y el cierre de locales formales en el interior, con el caso de Concordia, en Entre Ríos. Desde hoy aumentó el transporte público en el área metropolitana de manera escalonada, y los peajes de las rutas nacionales dejaron de aceptar efectivo. En el mundo, Cuba admitió que fabricaba drones, pero un militar cubano y expertos de la CIA coincidieron en que el material era defensivo, contradiciendo el argumento oficial para el bombardeo a La Habana; el viceministro cubano dijo que la isla está lista para dialogar con Washington. El domingo asumirá en Washington un nuevo Congreso con mayoría demócrata dispuesta a restringir las facultades bélicas del Ejecutivo, mientras la Casa Blanca evalúa sanciones penales para organizaciones vinculadas al régimen cubano. Una avalancha sepultó una aldea aislada del Himalaya, del lado indio de Cachemira, y dejó al menos setenta y dos muertos. La tormenta Éric golpeó al Reino Unido y Francia con vientos de hasta ciento cuarenta kilómetros por hora y decenas de miles de viviendas sin luz. El Cronista analiza la doble apuesta de Lula para su cuarto mandato, entre la ortodoxia económica y la radicalización en política exterior, con el treinta y cinco por ciento de los brasileños esperando un gobierno malo o pésimo. Y la misión de la ONU en el Líbano inició su retirada gradual del sur del país. Le Grand Continent repasa el calendario electoral europeo de dos mil veintisiete, que convocará a más de doscientos millones de ciudadanos, empezando por Estonia en marzo y siguiendo con Francia, Finlandia, Grecia, Eslovaquia, Eslovenia, Polonia e Italia. En deportes, murió el futbolista brasileño Arthur Sales, de veinticuatro años, tras un accidente en un entrenamiento del Mamelodi Sundowns; su esposa lo despidió con un mensaje en redes sociales. Neymar viajó en helicóptero para despedir al arquero del Santos fallecido junto a su familia en un naufragio en Búzios. Cristiano Ronaldo tuvo el peor arranque de año: no convirtió goles y Al Nassr perdió el clásico ante Al Hilal. En la NBA, Luka Doncic dio un recital con Los Angeles Lakers y Victor Wembanyama volvió a ser figura con los San Antonio Spurs. El Mundial de básquetbol de dos mil veintisiete se jugará por primera vez en Medio Oriente, en Doha, con la Argentina de regreso. Y el Manchester United evaluaría pagar veinte millones de dólares por Leonel Flores, la joven figura de Boca Juniors. En turismo, Mar del Plata recibió el Año Nuevo con brindis en la playa y un buen pronóstico para la temporada: las reservas llegaron al ochenta y seis por ciento, once puntos por encima del año pasado. En sociedad, una adolescente de diecisiete años se convirtió en la primera víctima de violencia de género de dos mil veintisiete en Santa Fe, baleada por su novio de dieciocho años, que se suicidó después del crimen. Un joven de diecinueve años murió en un choque entre dos motos en Córdoba. En Misiones se busca a una beba de siete meses arrastrada por la corriente de un arroyo en Wanda. Y un informe oficial advirtió que la creciente del río Paraná podría llevar a Rosario a una situación de evacuación en los próximos días. Eso fue todo por ahora. Mañana a las siete.",
+ "notas_del_editor": "iProfesional no tuvo notas nuevas en la ventana de esta corrida (no fue una falla de descarga, simplemente no hubo actualizaciones); por eso se omitieron las secciones de Impuestos, laboral y normativa y de Management y finanzas corporativas, que suelen nutrirse de ese feed. No hubo noticias de Franco Colapinto ni de Club Atlético Tigre en el material de esta edición. Europa y geopolítica aportó una sola nota de Le Grand Continent.",
+ "slug": "2027-01-01-tarde",
+ "generado_ba": "01/01/2027 21:16"
+}
